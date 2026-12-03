@@ -1,0 +1,1039 @@
+{
+  "plan": "conv-everyday",
+  "row": 2,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Where are you from?",
+        "ko": "어디에서 오셨어요?",
+        "fr": "D'où venez-vous ?",
+        "de": "Woher kommen Sie?",
+        "ja": "ご出身は？"
+      },
+      "setting": {
+        "en": "You meet a stranger and talk about where you are from.",
+        "ko": "처음 만난 사람과 어디에서 왔는지 이야기해요.",
+        "fr": "Vous rencontrez un inconnu et parlez de vos pays.",
+        "de": "Sie lernen jemanden kennen und sprechen über Ihre Herkunft.",
+        "ja": "初めて会った人と出身について話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Stranger",
+          "ko": "낯선 사람",
+          "fr": "Inconnu",
+          "de": "Fremder",
+          "ja": "知らない人"
+        },
+        "B": {
+          "en": "Stranger",
+          "ko": "낯선 사람",
+          "fr": "Inconnu",
+          "de": "Fremder",
+          "ja": "知らない人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-01-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Where are you from?",
+            "ko": "어디에서 오셨어요?",
+            "fr": "D'où venez-vous ?",
+            "de": "Woher kommen Sie?",
+            "ja": "どちらのご出身ですか？"
+          }
+        },
+        {
+          "id": "conv-02-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm from Canada. And you?",
+            "ko": "캐나다에서 왔어요. 그쪽은요?",
+            "fr": "Je viens du Canada. Et vous ?",
+            "de": "Ich komme aus Kanada. Und Sie?",
+            "ja": "カナダから来ました。そちらは？"
+          }
+        },
+        {
+          "id": "conv-02-01-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm from Brazil.",
+            "ko": "브라질에서 왔어요.",
+            "fr": "Je viens du Brésil.",
+            "de": "Ich komme aus Brasilien.",
+            "ja": "ブラジルから来ました。"
+          }
+        },
+        {
+          "id": "conv-02-01-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Oh, nice! Do you live here now?",
+            "ko": "아, 그렇군요! 지금은 여기 사세요?",
+            "fr": "Ah, très bien ! Vous habitez ici maintenant ?",
+            "de": "Ah, schön! Wohnen Sie jetzt hier?",
+            "ja": "そうですか。今はここに住んでいますか？"
+          }
+        },
+        {
+          "id": "conv-02-01-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, I live here now.",
+            "ko": "네, 지금은 여기 살아요.",
+            "fr": "Oui, j'habite ici maintenant.",
+            "de": "Ja, ich wohne jetzt hier.",
+            "ja": "はい、今はここに住んでいます。"
+          }
+        },
+        {
+          "id": "conv-02-01-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Welcome!",
+            "ko": "환영해요!",
+            "fr": "Bienvenue !",
+            "de": "Willkommen!",
+            "ja": "ようこそ！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "What do you do?",
+        "ko": "무슨 일을 하세요?",
+        "fr": "Que faites-vous ?",
+        "de": "Was machen Sie beruflich?",
+        "ja": "お仕事は？"
+      },
+      "setting": {
+        "en": "A neighbor asks about your work.",
+        "ko": "이웃이 무슨 일을 하는지 물어봐요.",
+        "fr": "Un voisin vous demande quel est votre métier.",
+        "de": "Ein Nachbar fragt nach Ihrem Beruf.",
+        "ja": "近所の人に仕事を聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Neighbor",
+          "ko": "이웃",
+          "fr": "Voisin",
+          "de": "Nachbar",
+          "ja": "近所の人"
+        },
+        "B": {
+          "en": "New neighbor",
+          "ko": "새 이웃",
+          "fr": "Nouveau voisin",
+          "de": "Neuer Nachbar",
+          "ja": "引っ越してきた人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-02-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What do you do?",
+            "ko": "무슨 일을 하세요?",
+            "fr": "Que faites-vous dans la vie ?",
+            "de": "Was machen Sie beruflich?",
+            "ja": "お仕事は何ですか？"
+          }
+        },
+        {
+          "id": "conv-02-02-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I work at a school. And you?",
+            "ko": "저는 학교에서 일해요. 그쪽은요?",
+            "fr": "Je travaille dans une école. Et vous ?",
+            "de": "Ich arbeite in einer Schule. Und Sie?",
+            "ja": "私は学校で働いています。そちらは？"
+          }
+        },
+        {
+          "id": "conv-02-02-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm a nurse.",
+            "ko": "저는 간호사예요.",
+            "fr": "Je suis infirmier.",
+            "de": "Ich bin Krankenpfleger.",
+            "ja": "私は看護師です。"
+          }
+        },
+        {
+          "id": "conv-02-02-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Do you like your work?",
+            "ko": "일은 마음에 드세요?",
+            "fr": "Votre travail vous plaît ?",
+            "de": "Gefällt Ihnen Ihre Arbeit?",
+            "ja": "お仕事は気に入っていますか？"
+          }
+        },
+        {
+          "id": "conv-02-02-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, I like it a lot.",
+            "ko": "네, 아주 좋아해요.",
+            "fr": "Oui, je l'aime beaucoup.",
+            "de": "Ja, sie gefällt mir sehr.",
+            "ja": "はい、とても気に入っています。"
+          }
+        },
+        {
+          "id": "conv-02-02-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "That's good. I like my work too.",
+            "ko": "좋네요. 저도 제 일이 좋아요.",
+            "fr": "C'est bien. J'aime aussi mon travail.",
+            "de": "Das ist gut. Mir gefällt meine Arbeit auch.",
+            "ja": "いいですね。私も自分の仕事が好きです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "Numbers one to ten",
+        "ko": "하나부터 열까지",
+        "fr": "De un à dix",
+        "de": "Von eins bis zehn",
+        "ja": "1から10まで"
+      },
+      "setting": {
+        "en": "You count things with a friend.",
+        "ko": "친구와 함께 물건을 세어요.",
+        "fr": "Vous comptez des objets avec un ami.",
+        "de": "Sie zählen mit einem Freund Dinge.",
+        "ja": "友達といっしょに物を数えます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-03-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "How many chairs are there?",
+            "ko": "의자가 몇 개 있어요?",
+            "fr": "Il y a combien de chaises ?",
+            "de": "Wie viele Stühle gibt es?",
+            "ja": "椅子はいくつありますか？"
+          }
+        },
+        {
+          "id": "conv-02-03-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "There are five.",
+            "ko": "다섯 개 있어요.",
+            "fr": "Il y en a cinq.",
+            "de": "Es gibt fünf.",
+            "ja": "5つあります。"
+          }
+        },
+        {
+          "id": "conv-02-03-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "And how many tables?",
+            "ko": "테이블은 몇 개예요?",
+            "fr": "Et combien de tables ?",
+            "de": "Und wie viele Tische?",
+            "ja": "テーブルはいくつですか？"
+          }
+        },
+        {
+          "id": "conv-02-03-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "There are two.",
+            "ko": "두 개 있어요.",
+            "fr": "Il y en a deux.",
+            "de": "Es gibt zwei.",
+            "ja": "2つあります。"
+          }
+        },
+        {
+          "id": "conv-02-03-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Can you count to ten?",
+            "ko": "열까지 셀 수 있어요?",
+            "fr": "Tu sais compter jusqu'à dix ?",
+            "de": "Kannst du bis zehn zählen?",
+            "ja": "10まで数えられますか？"
+          }
+        },
+        {
+          "id": "conv-02-03-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "One, two, three, four, five, six, seven, eight, nine, ten.",
+            "ko": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열.",
+            "fr": "Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix.",
+            "de": "Eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn.",
+            "ja": "いち、に、さん、し、ご、ろく、しち、はち、きゅう、じゅう。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "How old are you?",
+        "ko": "몇 살이에요?",
+        "fr": "Quel âge as-tu ?",
+        "de": "Wie alt bist du?",
+        "ja": "おいくつですか？"
+      },
+      "setting": {
+        "en": "You talk about your age with a friend.",
+        "ko": "친구와 나이 이야기를 해요.",
+        "fr": "Vous parlez de votre âge avec un ami.",
+        "de": "Sie sprechen mit einem Freund über Ihr Alter.",
+        "ja": "友達と年齢について話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-04-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "How old are you?",
+            "ko": "몇 살이에요?",
+            "fr": "Tu as quel âge ?",
+            "de": "Wie alt bist du?",
+            "ja": "おいくつですか？"
+          }
+        },
+        {
+          "id": "conv-02-04-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm eighteen. And you?",
+            "ko": "열여덟 살이에요. 그쪽은요?",
+            "fr": "J'ai dix-huit ans. Et toi ?",
+            "de": "Ich bin achtzehn. Und du?",
+            "ja": "18歳です。そちらは？"
+          }
+        },
+        {
+          "id": "conv-02-04-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm nineteen.",
+            "ko": "열아홉 살이에요.",
+            "fr": "J'ai dix-neuf ans.",
+            "de": "Ich bin neunzehn.",
+            "ja": "19歳です。"
+          }
+        },
+        {
+          "id": "conv-02-04-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "And how old is your cousin?",
+            "ko": "사촌은 몇 살이에요?",
+            "fr": "Et ton cousin, il a quel âge ?",
+            "de": "Und wie alt ist dein Cousin?",
+            "ja": "いとこは何歳ですか？"
+          }
+        },
+        {
+          "id": "conv-02-04-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "He is fifteen.",
+            "ko": "열다섯 살이에요.",
+            "fr": "Il a quinze ans.",
+            "de": "Er ist fünfzehn.",
+            "ja": "15歳です。"
+          }
+        },
+        {
+          "id": "conv-02-04-6",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "That's young!",
+            "ko": "어리네요!",
+            "fr": "Il est jeune !",
+            "de": "Das ist jung!",
+            "ja": "若いですね！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "My family",
+        "ko": "우리 가족",
+        "fr": "Ma famille",
+        "de": "Meine Familie",
+        "ja": "私の家族"
+      },
+      "setting": {
+        "en": "A friend asks about your family.",
+        "ko": "친구가 가족에 대해 물어봐요.",
+        "fr": "Un ami vous interroge sur votre famille.",
+        "de": "Ein Freund fragt nach Ihrer Familie.",
+        "ja": "友達に家族について聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-06-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Tell me about your family.",
+            "ko": "가족 이야기를 해 주세요.",
+            "fr": "Parle-moi de ta famille.",
+            "de": "Erzähl mir von deiner Familie.",
+            "ja": "ご家族のことを教えてください。"
+          }
+        },
+        {
+          "id": "conv-02-06-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I have a mother, a father and a sister.",
+            "ko": "어머니, 아버지, 여동생이 있어요.",
+            "fr": "J'ai une mère, un père et une sœur.",
+            "de": "Ich habe eine Mutter, einen Vater und eine Schwester.",
+            "ja": "母と父と妹がいます。"
+          }
+        },
+        {
+          "id": "conv-02-06-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Do you have a brother?",
+            "ko": "남자 형제는 있어요?",
+            "fr": "Tu as un frère ?",
+            "de": "Hast du einen Bruder?",
+            "ja": "兄弟はいますか？"
+          }
+        },
+        {
+          "id": "conv-02-06-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, I don't.",
+            "ko": "아니요, 없어요.",
+            "fr": "Non, je n'en ai pas.",
+            "de": "Nein, habe ich nicht.",
+            "ja": "いいえ、いません。"
+          }
+        },
+        {
+          "id": "conv-02-06-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Does your sister live with you?",
+            "ko": "여동생은 같이 살아요?",
+            "fr": "Ta sœur habite avec toi ?",
+            "de": "Wohnt deine Schwester bei dir?",
+            "ja": "妹さんは一緒に住んでいますか？"
+          }
+        },
+        {
+          "id": "conv-02-06-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, we live together.",
+            "ko": "네, 같이 살아요.",
+            "fr": "Oui, nous habitons ensemble.",
+            "de": "Ja, wir wohnen zusammen.",
+            "ja": "はい、一緒に住んでいます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "A photo of the family",
+        "ko": "가족사진",
+        "fr": "Une photo de famille",
+        "de": "Ein Familienfoto",
+        "ja": "家族の写真"
+      },
+      "setting": {
+        "en": "You show a friend a photo of your family.",
+        "ko": "친구에게 가족사진을 보여 줘요.",
+        "fr": "Vous montrez à un ami une photo de famille.",
+        "de": "Sie zeigen einem Freund ein Familienfoto.",
+        "ja": "友達に家族の写真を見せます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-07-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Who is this in the photo?",
+            "ko": "사진 속 이 사람은 누구예요?",
+            "fr": "Qui est-ce sur la photo ?",
+            "de": "Wer ist das auf dem Foto?",
+            "ja": "写真のこの人は誰ですか？"
+          }
+        },
+        {
+          "id": "conv-02-07-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "This is my grandmother.",
+            "ko": "우리 할머니예요.",
+            "fr": "C'est ma grand-mère.",
+            "de": "Das ist meine Großmutter.",
+            "ja": "祖母です。"
+          }
+        },
+        {
+          "id": "conv-02-07-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "And this man?",
+            "ko": "그럼 이 남자는요?",
+            "fr": "Et cet homme ?",
+            "de": "Und dieser Mann?",
+            "ja": "こちらの男性は？"
+          }
+        },
+        {
+          "id": "conv-02-07-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "That's my uncle.",
+            "ko": "삼촌이에요.",
+            "fr": "C'est mon oncle.",
+            "de": "Das ist mein Onkel.",
+            "ja": "叔父です。"
+          }
+        },
+        {
+          "id": "conv-02-07-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "You have a nice family.",
+            "ko": "멋진 가족이네요.",
+            "fr": "Tu as une belle famille.",
+            "de": "Du hast eine schöne Familie.",
+            "ja": "すてきなご家族ですね。"
+          }
+        },
+        {
+          "id": "conv-02-07-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you! They are very kind.",
+            "ko": "고마워요! 모두 친절해요.",
+            "fr": "Merci ! Ils sont très gentils.",
+            "de": "Danke! Sie sind alle sehr nett.",
+            "ja": "ありがとう。みんなとても優しいです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "Numbers up to 100",
+        "ko": "100까지 숫자",
+        "fr": "Les nombres jusqu'à 100",
+        "de": "Zahlen bis 100",
+        "ja": "100までの数"
+      },
+      "setting": {
+        "en": "You and a friend talk about the ages of your family.",
+        "ko": "친구와 가족의 나이를 이야기해요.",
+        "fr": "Vous parlez avec un ami de l'âge de votre famille.",
+        "de": "Sie sprechen mit einem Freund über das Alter Ihrer Familie.",
+        "ja": "友達と家族の年齢について話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-08-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "How old is your father?",
+            "ko": "아버지는 몇 살이세요?",
+            "fr": "Quel âge a ton père ?",
+            "de": "Wie alt ist dein Vater?",
+            "ja": "お父さんは何歳ですか？"
+          }
+        },
+        {
+          "id": "conv-02-08-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "He is 50. My mother is 48.",
+            "ko": "50살이에요. 어머니는 48살이에요.",
+            "fr": "Il a 50 ans. Ma mère a 48 ans.",
+            "de": "Er ist 50. Meine Mutter ist 48.",
+            "ja": "50歳です。母は48歳です。"
+          }
+        },
+        {
+          "id": "conv-02-08-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "And your grandmother?",
+            "ko": "할머니는요?",
+            "fr": "Et ta grand-mère ?",
+            "de": "Und deine Großmutter?",
+            "ja": "おばあさんは？"
+          }
+        },
+        {
+          "id": "conv-02-08-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "She is 80.",
+            "ko": "80살이에요.",
+            "fr": "Elle a 80 ans.",
+            "de": "Sie ist 80.",
+            "ja": "80歳です。"
+          }
+        },
+        {
+          "id": "conv-02-08-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Can you count by tens?",
+            "ko": "열 단위로 셀 수 있어요?",
+            "fr": "Tu sais compter de dix en dix ?",
+            "de": "Kannst du in Zehnerschritten zählen?",
+            "ja": "10ずつ数えられますか？"
+          }
+        },
+        {
+          "id": "conv-02-08-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes! 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+            "ko": "네! 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+            "fr": "Oui ! 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+            "de": "Ja! 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+            "ja": "はい！10、20、30、40、50、60、70、80、90、100。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "My phone number",
+        "ko": "내 전화번호",
+        "fr": "Mon numéro de téléphone",
+        "de": "Meine Telefonnummer",
+        "ja": "私の電話番号"
+      },
+      "setting": {
+        "en": "A neighbor asks for your phone number.",
+        "ko": "이웃이 전화번호를 물어봐요.",
+        "fr": "Un voisin vous demande votre numéro de téléphone.",
+        "de": "Ein Nachbar fragt nach Ihrer Telefonnummer.",
+        "ja": "近所の人に電話番号を聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Neighbor",
+          "ko": "이웃",
+          "fr": "Voisin",
+          "de": "Nachbar",
+          "ja": "近所の人"
+        },
+        "B": {
+          "en": "New neighbor",
+          "ko": "새 이웃",
+          "fr": "Nouveau voisin",
+          "de": "Neuer Nachbar",
+          "ja": "引っ越してきた人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-09-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What is your phone number?",
+            "ko": "전화번호가 어떻게 되세요?",
+            "fr": "Quel est votre numéro de téléphone ?",
+            "de": "Wie ist Ihre Telefonnummer?",
+            "ja": "電話番号を教えてください。"
+          }
+        },
+        {
+          "id": "conv-02-09-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "It's 555 0142.",
+            "ko": "555 0142예요.",
+            "fr": "C'est le 555 0142.",
+            "de": "Es ist die 555 0142.",
+            "ja": "555の0142です。"
+          }
+        },
+        {
+          "id": "conv-02-09-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Can you say it again?",
+            "ko": "다시 말해 주시겠어요?",
+            "fr": "Pouvez-vous répéter ?",
+            "de": "Können Sie es wiederholen?",
+            "ja": "もう一度言っていただけますか？"
+          }
+        },
+        {
+          "id": "conv-02-09-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes. 555 0142.",
+            "ko": "네. 555 0142예요.",
+            "fr": "Oui. Le 555 0142.",
+            "de": "Ja. 555 0142.",
+            "ja": "はい。555の0142です。"
+          }
+        },
+        {
+          "id": "conv-02-09-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Thank you. I wrote it down.",
+            "ko": "감사합니다. 적었어요.",
+            "fr": "Merci. Je l'ai noté.",
+            "de": "Danke. Ich habe es notiert.",
+            "ja": "ありがとうございます。メモしました。"
+          }
+        },
+        {
+          "id": "conv-02-09-6",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "You're welcome. See you soon!",
+            "ko": "천만에요. 곧 봐요!",
+            "fr": "Je vous en prie. À bientôt !",
+            "de": "Gern geschehen. Bis bald!",
+            "ja": "どういたしまして。また近いうちに。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "Getting to know a neighbor",
+        "ko": "이웃과 알아 가기",
+        "fr": "Faire connaissance avec un voisin",
+        "de": "Einen Nachbarn kennenlernen",
+        "ja": "近所の人と知り合う"
+      },
+      "setting": {
+        "en": "You talk with a new neighbor about home, work and family.",
+        "ko": "새 이웃과 고향, 일, 가족 이야기를 해요.",
+        "fr": "Vous parlez avec un nouveau voisin de votre pays, de votre travail et de votre famille.",
+        "de": "Sie sprechen mit einem neuen Nachbarn über Herkunft, Arbeit und Familie.",
+        "ja": "新しい近所の人と、出身や仕事、家族について話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Neighbor",
+          "ko": "이웃",
+          "fr": "Voisin",
+          "de": "Nachbar",
+          "ja": "近所の人"
+        },
+        "B": {
+          "en": "New neighbor",
+          "ko": "새 이웃",
+          "fr": "Nouveau voisin",
+          "de": "Neuer Nachbar",
+          "ja": "引っ越してきた人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-02-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Where are you from?",
+            "ko": "어디에서 오셨어요?",
+            "fr": "D'où venez-vous ?",
+            "de": "Woher kommen Sie?",
+            "ja": "どちらのご出身ですか？"
+          }
+        },
+        {
+          "id": "conv-02-10-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm from Canada. And you?",
+            "ko": "캐나다에서 왔어요. 그쪽은요?",
+            "fr": "Je viens du Canada. Et vous ?",
+            "de": "Ich komme aus Kanada. Und Sie?",
+            "ja": "カナダから来ました。そちらは？"
+          }
+        },
+        {
+          "id": "conv-02-10-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm from Brazil.",
+            "ko": "브라질에서 왔어요.",
+            "fr": "Je viens du Brésil.",
+            "de": "Ich komme aus Brasilien.",
+            "ja": "ブラジルから来ました。"
+          }
+        },
+        {
+          "id": "conv-02-10-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "What do you do?",
+            "ko": "무슨 일을 하세요?",
+            "fr": "Que faites-vous dans la vie ?",
+            "de": "Was machen Sie beruflich?",
+            "ja": "お仕事は何ですか？"
+          }
+        },
+        {
+          "id": "conv-02-10-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm a nurse. And you?",
+            "ko": "저는 간호사예요. 그쪽은요?",
+            "fr": "Je suis infirmier. Et vous ?",
+            "de": "Ich bin Krankenpfleger. Und Sie?",
+            "ja": "私は看護師です。そちらは？"
+          }
+        },
+        {
+          "id": "conv-02-10-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I work at a school.",
+            "ko": "저는 학교에서 일해요.",
+            "fr": "Je travaille dans une école.",
+            "de": "Ich arbeite in einer Schule.",
+            "ja": "私は学校で働いています。"
+          }
+        },
+        {
+          "id": "conv-02-10-7",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Tell me about your family.",
+            "ko": "가족 이야기를 해 주세요.",
+            "fr": "Parlez-moi de votre famille.",
+            "de": "Erzählen Sie mir von Ihrer Familie.",
+            "ja": "ご家族のことを教えてください。"
+          }
+        },
+        {
+          "id": "conv-02-10-8",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I have a mother, a father and a sister.",
+            "ko": "어머니, 아버지, 여동생이 있어요.",
+            "fr": "J'ai une mère, un père et une sœur.",
+            "de": "Ich habe eine Mutter, einen Vater und eine Schwester.",
+            "ja": "母と父と妹がいます。"
+          }
+        },
+        {
+          "id": "conv-02-10-9",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "How old is your sister?",
+            "ko": "여동생은 몇 살이에요?",
+            "fr": "Quel âge a votre sœur ?",
+            "de": "Wie alt ist Ihre Schwester?",
+            "ja": "妹さんは何歳ですか？"
+          }
+        },
+        {
+          "id": "conv-02-10-10",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "She is 25.",
+            "ko": "25살이에요.",
+            "fr": "Elle a 25 ans.",
+            "de": "Sie ist 25.",
+            "ja": "25歳です。"
+          }
+        }
+      ]
+    }
+  ]
+}

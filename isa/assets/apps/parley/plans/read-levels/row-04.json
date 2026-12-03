@@ -1,0 +1,1673 @@
+{
+  "plan": "read-levels",
+  "row": 4,
+  "level": 2,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "A shopping list",
+        "ko": "장보기 목록",
+        "fr": "Une liste de courses",
+        "de": "Eine Einkaufsliste",
+        "ja": "買い物リスト"
+      },
+      "form": "list",
+      "sentences": [
+        {
+          "id": "read-04-01-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Shopping list",
+            "ko": "장보기 목록",
+            "fr": "Liste de courses",
+            "de": "Einkaufsliste",
+            "ja": "買い物リスト"
+          }
+        },
+        {
+          "id": "read-04-01-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "6 apples",
+            "ko": "사과 6개",
+            "fr": "6 pommes",
+            "de": "6 Äpfel",
+            "ja": "りんご6個"
+          }
+        },
+        {
+          "id": "read-04-01-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "2 bottles of milk",
+            "ko": "우유 2병",
+            "fr": "2 bouteilles de lait",
+            "de": "2 Flaschen Milch",
+            "ja": "牛乳2本"
+          }
+        },
+        {
+          "id": "read-04-01-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "1 loaf of bread",
+            "ko": "빵 1개",
+            "fr": "1 pain",
+            "de": "1 Brot",
+            "ja": "パン1個"
+          }
+        },
+        {
+          "id": "read-04-01-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "A bag of rice",
+            "ko": "쌀 한 봉지",
+            "fr": "Un sac de riz",
+            "de": "Ein Sack Reis",
+            "ja": "お米1袋"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-01-q1",
+          "q": {
+            "en": "How many apples are on the list?",
+            "ko": "목록에 사과는 몇 개인가요?",
+            "fr": "Combien de pommes y a-t-il sur la liste ?",
+            "de": "Wie viele Äpfel stehen auf der Liste?",
+            "ja": "リストにりんごは何個ありますか。"
+          },
+          "options": [
+            {
+              "en": "2",
+              "ko": "2개",
+              "fr": "2",
+              "de": "2",
+              "ja": "2個"
+            },
+            {
+              "en": "1",
+              "ko": "1개",
+              "fr": "1",
+              "de": "1",
+              "ja": "1個"
+            },
+            {
+              "en": "6",
+              "ko": "6개",
+              "fr": "6",
+              "de": "6",
+              "ja": "6個"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-04-01-q2",
+          "q": {
+            "en": "What comes in two bottles?",
+            "ko": "두 병은 무엇인가요?",
+            "fr": "Qu'y a-t-il en deux bouteilles ?",
+            "de": "Was kommt in zwei Flaschen?",
+            "ja": "2本なのはどれですか。"
+          },
+          "options": [
+            {
+              "en": "Milk",
+              "ko": "우유",
+              "fr": "Du lait",
+              "de": "Milch",
+              "ja": "牛乳"
+            },
+            {
+              "en": "Rice",
+              "ko": "쌀",
+              "fr": "Du riz",
+              "de": "Reis",
+              "ja": "お米"
+            },
+            {
+              "en": "Bread",
+              "ko": "빵",
+              "fr": "Du pain",
+              "de": "Brot",
+              "ja": "パン"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-04-01-q3",
+          "q": {
+            "en": "Which food is on the list?",
+            "ko": "목록에 있는 음식은 무엇인가요?",
+            "fr": "Quel aliment figure sur la liste ?",
+            "de": "Welches Essen steht auf der Liste?",
+            "ja": "リストにある食べ物はどれですか。"
+          },
+          "options": [
+            {
+              "en": "Fish",
+              "ko": "생선",
+              "fr": "Du poisson",
+              "de": "Fisch",
+              "ja": "魚"
+            },
+            {
+              "en": "Cheese",
+              "ko": "치즈",
+              "fr": "Du fromage",
+              "de": "Käse",
+              "ja": "チーズ"
+            },
+            {
+              "en": "Rice",
+              "ko": "쌀",
+              "fr": "Du riz",
+              "de": "Reis",
+              "ja": "お米"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "To do today",
+        "ko": "오늘 할 일",
+        "fr": "À faire aujourd'hui",
+        "de": "Heute zu erledigen",
+        "ja": "今日やること"
+      },
+      "form": "list",
+      "sentences": [
+        {
+          "id": "read-04-02-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "To do today",
+            "ko": "오늘 할 일",
+            "fr": "À faire aujourd'hui",
+            "de": "Heute zu erledigen",
+            "ja": "今日やること"
+          }
+        },
+        {
+          "id": "read-04-02-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Call the shop",
+            "ko": "가게에 전화하기",
+            "fr": "Appeler le magasin",
+            "de": "Den Laden anrufen",
+            "ja": "店に電話する"
+          }
+        },
+        {
+          "id": "read-04-02-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Buy bread at 10:00",
+            "ko": "10시에 빵 사기",
+            "fr": "Acheter du pain à 10 h",
+            "de": "Um 10 Uhr Brot kaufen",
+            "ja": "10時にパンを買う"
+          }
+        },
+        {
+          "id": "read-04-02-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Clean the kitchen",
+            "ko": "부엌 청소하기",
+            "fr": "Nettoyer la cuisine",
+            "de": "Die Küche putzen",
+            "ja": "台所を掃除する"
+          }
+        },
+        {
+          "id": "read-04-02-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Read page ten",
+            "ko": "열 쪽 읽기",
+            "fr": "Lire la page dix",
+            "de": "Seite zehn lesen",
+            "ja": "10ページを読む"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-02-q1",
+          "q": {
+            "en": "What time should you buy bread?",
+            "ko": "몇 시에 빵을 사야 하나요?",
+            "fr": "À quelle heure faut-il acheter du pain ?",
+            "de": "Um wie viel Uhr soll man Brot kaufen?",
+            "ja": "何時にパンを買いますか。"
+          },
+          "options": [
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            },
+            {
+              "en": "At 10:00",
+              "ko": "10시",
+              "fr": "À 10 h",
+              "de": "Um 10 Uhr",
+              "ja": "10時"
+            },
+            {
+              "en": "At 12:00",
+              "ko": "12시",
+              "fr": "À 12 h",
+              "de": "Um 12 Uhr",
+              "ja": "12時"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-04-02-q2",
+          "q": {
+            "en": "What should you call?",
+            "ko": "어디에 전화해야 하나요?",
+            "fr": "Qui faut-il appeler ?",
+            "de": "Wen soll man anrufen?",
+            "ja": "どこに電話しますか。"
+          },
+          "options": [
+            {
+              "en": "The shop",
+              "ko": "가게",
+              "fr": "Le magasin",
+              "de": "Den Laden",
+              "ja": "店"
+            },
+            {
+              "en": "A friend",
+              "ko": "친구",
+              "fr": "Un ami",
+              "de": "Einen Freund",
+              "ja": "友だち"
+            },
+            {
+              "en": "The school",
+              "ko": "학교",
+              "fr": "L'école",
+              "de": "Die Schule",
+              "ja": "学校"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-04-02-q3",
+          "q": {
+            "en": "Which room should you clean?",
+            "ko": "어느 방을 청소해야 하나요?",
+            "fr": "Quelle pièce faut-il nettoyer ?",
+            "de": "Welchen Raum soll man putzen?",
+            "ja": "どの部屋を掃除しますか。"
+          },
+          "options": [
+            {
+              "en": "The bedroom",
+              "ko": "침실",
+              "fr": "La chambre",
+              "de": "Das Schlafzimmer",
+              "ja": "寝室"
+            },
+            {
+              "en": "The kitchen",
+              "ko": "부엌",
+              "fr": "La cuisine",
+              "de": "Die Küche",
+              "ja": "台所"
+            },
+            {
+              "en": "The garden",
+              "ko": "마당",
+              "fr": "Le jardin",
+              "de": "Den Garten",
+              "ja": "庭"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "At a small café",
+        "ko": "작은 카페에서",
+        "fr": "Dans un petit café",
+        "de": "In einem kleinen Café",
+        "ja": "小さなカフェで"
+      },
+      "form": "menu",
+      "sentences": [
+        {
+          "id": "read-04-03-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Café menu",
+            "ko": "카페 메뉴",
+            "fr": "Menu du café",
+            "de": "Speisekarte",
+            "ja": "カフェのメニュー"
+          }
+        },
+        {
+          "id": "read-04-03-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Tea: 2 dollars",
+            "ko": "차: 2달러",
+            "fr": "Thé : 2 dollars",
+            "de": "Tee: 2 Dollar",
+            "ja": "お茶：2ドル"
+          }
+        },
+        {
+          "id": "read-04-03-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Coffee: 3 dollars",
+            "ko": "커피: 3달러",
+            "fr": "Café : 3 dollars",
+            "de": "Kaffee: 3 Dollar",
+            "ja": "コーヒー：3ドル"
+          }
+        },
+        {
+          "id": "read-04-03-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Soup of the day: 5 dollars",
+            "ko": "오늘의 수프: 5달러",
+            "fr": "Soupe du jour : 5 dollars",
+            "de": "Tagessuppe: 5 Dollar",
+            "ja": "本日のスープ：5ドル"
+          }
+        },
+        {
+          "id": "read-04-03-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Sandwich: 4 dollars",
+            "ko": "샌드위치: 4달러",
+            "fr": "Sandwich : 4 dollars",
+            "de": "Sandwich: 4 Dollar",
+            "ja": "サンドイッチ：4ドル"
+          }
+        },
+        {
+          "id": "read-04-03-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Water is free.",
+            "ko": "물은 무료입니다.",
+            "fr": "L'eau est gratuite.",
+            "de": "Wasser ist kostenlos.",
+            "ja": "お水は無料です。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-03-q1",
+          "q": {
+            "en": "How much is the soup?",
+            "ko": "수프는 얼마인가요?",
+            "fr": "Combien coûte la soupe ?",
+            "de": "Was kostet die Suppe?",
+            "ja": "スープはいくらですか。"
+          },
+          "options": [
+            {
+              "en": "2 dollars",
+              "ko": "2달러",
+              "fr": "2 dollars",
+              "de": "2 Dollar",
+              "ja": "2ドル"
+            },
+            {
+              "en": "4 dollars",
+              "ko": "4달러",
+              "fr": "4 dollars",
+              "de": "4 Dollar",
+              "ja": "4ドル"
+            },
+            {
+              "en": "5 dollars",
+              "ko": "5달러",
+              "fr": "5 dollars",
+              "de": "5 Dollar",
+              "ja": "5ドル"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-04-03-q2",
+          "q": {
+            "en": "What is free?",
+            "ko": "무엇이 무료인가요?",
+            "fr": "Qu'est-ce qui est gratuit ?",
+            "de": "Was ist kostenlos?",
+            "ja": "無料のものは何ですか。"
+          },
+          "options": [
+            {
+              "en": "Water",
+              "ko": "물",
+              "fr": "L'eau",
+              "de": "Wasser",
+              "ja": "お水"
+            },
+            {
+              "en": "Tea",
+              "ko": "차",
+              "fr": "Le thé",
+              "de": "Tee",
+              "ja": "お茶"
+            },
+            {
+              "en": "Coffee",
+              "ko": "커피",
+              "fr": "Le café",
+              "de": "Kaffee",
+              "ja": "コーヒー"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-04-03-q3",
+          "q": {
+            "en": "Which drink costs 3 dollars?",
+            "ko": "3달러인 음료는 무엇인가요?",
+            "fr": "Quelle boisson coûte 3 dollars ?",
+            "de": "Welches Getränk kostet 3 Dollar?",
+            "ja": "3ドルの飲み物はどれですか。"
+          },
+          "options": [
+            {
+              "en": "Tea",
+              "ko": "차",
+              "fr": "Le thé",
+              "de": "Tee",
+              "ja": "お茶"
+            },
+            {
+              "en": "Coffee",
+              "ko": "커피",
+              "fr": "Le café",
+              "de": "Kaffee",
+              "ja": "コーヒー"
+            },
+            {
+              "en": "Water",
+              "ko": "물",
+              "fr": "L'eau",
+              "de": "Wasser",
+              "ja": "お水"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "My friend",
+        "ko": "내 친구",
+        "fr": "Mon ami",
+        "de": "Mein Freund",
+        "ja": "私の友だち"
+      },
+      "form": "description",
+      "sentences": [
+        {
+          "id": "read-04-04-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "This is my friend Leo.",
+            "ko": "이 사람은 내 친구 레오예요.",
+            "fr": "Voici mon ami Léo.",
+            "de": "Das ist mein Freund Leo.",
+            "ja": "こちらは友だちのレオです。"
+          }
+        },
+        {
+          "id": "read-04-04-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "He is tall and has short dark hair.",
+            "ko": "레오는 키가 크고, 짧은 검은 머리예요.",
+            "fr": "Il est grand et il a les cheveux courts et foncés.",
+            "de": "Er ist groß und hat kurze dunkle Haare.",
+            "ja": "背が高くて、髪は短くて黒っぽいです。"
+          }
+        },
+        {
+          "id": "read-04-04-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "He likes soup.",
+            "ko": "레오는 수프를 좋아해요.",
+            "fr": "Il aime la soupe.",
+            "de": "Er mag Suppe.",
+            "ja": "スープが好きです。"
+          }
+        },
+        {
+          "id": "read-04-04-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "He can play the guitar.",
+            "ko": "레오는 기타를 칠 수 있어요.",
+            "fr": "Il sait jouer de la guitare.",
+            "de": "Er kann Gitarre spielen.",
+            "ja": "ギターをひくことができます。"
+          }
+        },
+        {
+          "id": "read-04-04-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "He lives near the park.",
+            "ko": "레오는 공원 근처에 살아요.",
+            "fr": "Il habite près du parc.",
+            "de": "Er wohnt in der Nähe des Parks.",
+            "ja": "公園の近くに住んでいます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-04-q1",
+          "q": {
+            "en": "What is the friend's name?",
+            "ko": "친구의 이름은 무엇인가요?",
+            "fr": "Comment s'appelle l'ami ?",
+            "de": "Wie heißt der Freund?",
+            "ja": "友だちの名前は何ですか。"
+          },
+          "options": [
+            {
+              "en": "Leo",
+              "ko": "레오",
+              "fr": "Léo",
+              "de": "Leo",
+              "ja": "レオ"
+            },
+            {
+              "en": "Mina",
+              "ko": "미나",
+              "fr": "Mina",
+              "de": "Mina",
+              "ja": "ミナ"
+            },
+            {
+              "en": "The neighbor",
+              "ko": "이웃",
+              "fr": "Le voisin",
+              "de": "Der Nachbar",
+              "ja": "近所の人"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-04-04-q2",
+          "q": {
+            "en": "What can he play?",
+            "ko": "레오는 무엇을 연주할 수 있나요?",
+            "fr": "De quoi sait-il jouer ?",
+            "de": "Was kann er spielen?",
+            "ja": "何をひくことができますか。"
+          },
+          "options": [
+            {
+              "en": "The piano",
+              "ko": "피아노",
+              "fr": "Du piano",
+              "de": "Klavier",
+              "ja": "ピアノ"
+            },
+            {
+              "en": "The guitar",
+              "ko": "기타",
+              "fr": "De la guitare",
+              "de": "Gitarre",
+              "ja": "ギター"
+            },
+            {
+              "en": "The drums",
+              "ko": "드럼",
+              "fr": "De la batterie",
+              "de": "Schlagzeug",
+              "ja": "ドラム"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-04-04-q3",
+          "q": {
+            "en": "Where does he live?",
+            "ko": "레오는 어디에 사나요?",
+            "fr": "Où habite-t-il ?",
+            "de": "Wo wohnt er?",
+            "ja": "どこに住んでいますか。"
+          },
+          "options": [
+            {
+              "en": "Near the school",
+              "ko": "학교 근처",
+              "fr": "Près de l'école",
+              "de": "In der Nähe der Schule",
+              "ja": "学校の近く"
+            },
+            {
+              "en": "Near the market",
+              "ko": "시장 근처",
+              "fr": "Près du marché",
+              "de": "In der Nähe des Marktes",
+              "ja": "市場の近く"
+            },
+            {
+              "en": "Near the park",
+              "ko": "공원 근처",
+              "fr": "Près du parc",
+              "de": "In der Nähe des Parks",
+              "ja": "公園の近く"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "Things for the trip",
+        "ko": "여행 준비물",
+        "fr": "Pour le voyage",
+        "de": "Für die Reise",
+        "ja": "旅行の持ち物"
+      },
+      "form": "list",
+      "sentences": [
+        {
+          "id": "read-04-06-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Things for the trip",
+            "ko": "여행 준비물",
+            "fr": "Pour le voyage",
+            "de": "Für die Reise",
+            "ja": "旅行の持ち物"
+          }
+        },
+        {
+          "id": "read-04-06-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "1 coat",
+            "ko": "외투 1벌",
+            "fr": "1 manteau",
+            "de": "1 Mantel",
+            "ja": "コート1着"
+          }
+        },
+        {
+          "id": "read-04-06-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "2 shirts",
+            "ko": "셔츠 2벌",
+            "fr": "2 chemises",
+            "de": "2 Hemden",
+            "ja": "シャツ2枚"
+          }
+        },
+        {
+          "id": "read-04-06-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "1 book",
+            "ko": "책 1권",
+            "fr": "1 livre",
+            "de": "1 Buch",
+            "ja": "本1冊"
+          }
+        },
+        {
+          "id": "read-04-06-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "A bottle of water",
+            "ko": "물 한 병",
+            "fr": "Une bouteille d'eau",
+            "de": "Eine Flasche Wasser",
+            "ja": "水1本"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-06-q1",
+          "q": {
+            "en": "How many shirts are on the list?",
+            "ko": "목록에 셔츠는 몇 벌인가요?",
+            "fr": "Combien de chemises y a-t-il sur la liste ?",
+            "de": "Wie viele Hemden stehen auf der Liste?",
+            "ja": "リストにシャツは何枚ありますか。"
+          },
+          "options": [
+            {
+              "en": "1",
+              "ko": "1벌",
+              "fr": "1",
+              "de": "1",
+              "ja": "1枚"
+            },
+            {
+              "en": "2",
+              "ko": "2벌",
+              "fr": "2",
+              "de": "2",
+              "ja": "2枚"
+            },
+            {
+              "en": "5",
+              "ko": "5벌",
+              "fr": "5",
+              "de": "5",
+              "ja": "5枚"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-04-06-q2",
+          "q": {
+            "en": "What do you need for water?",
+            "ko": "물에 대해 무엇이 필요한가요?",
+            "fr": "De quoi a-t-on besoin pour l'eau ?",
+            "de": "Was braucht man für das Wasser?",
+            "ja": "水には何が必要ですか。"
+          },
+          "options": [
+            {
+              "en": "A glass",
+              "ko": "컵",
+              "fr": "Un verre",
+              "de": "Ein Glas",
+              "ja": "コップ"
+            },
+            {
+              "en": "A bag",
+              "ko": "가방",
+              "fr": "Un sac",
+              "de": "Eine Tasche",
+              "ja": "かばん"
+            },
+            {
+              "en": "A bottle",
+              "ko": "병",
+              "fr": "Une bouteille",
+              "de": "Eine Flasche",
+              "ja": "びん"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-04-06-q3",
+          "q": {
+            "en": "Which clothes are on the list?",
+            "ko": "목록에 있는 옷은 무엇인가요?",
+            "fr": "Quels vêtements figurent sur la liste ?",
+            "de": "Welche Kleidung steht auf der Liste?",
+            "ja": "リストにある服はどれですか。"
+          },
+          "options": [
+            {
+              "en": "A coat and shirts",
+              "ko": "외투와 셔츠",
+              "fr": "Un manteau et des chemises",
+              "de": "Ein Mantel und Hemden",
+              "ja": "コートとシャツ"
+            },
+            {
+              "en": "Shoes and a hat",
+              "ko": "신발과 모자",
+              "fr": "Des chaussures et un chapeau",
+              "de": "Schuhe und ein Hut",
+              "ja": "くつと帽子"
+            },
+            {
+              "en": "Only a coat",
+              "ko": "외투뿐",
+              "fr": "Seulement un manteau",
+              "de": "Nur ein Mantel",
+              "ja": "コートだけ"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "Lunch at school",
+        "ko": "학교 점심",
+        "fr": "Le déjeuner à l'école",
+        "de": "Mittagessen in der Schule",
+        "ja": "学校の昼ごはん"
+      },
+      "form": "menu",
+      "sentences": [
+        {
+          "id": "read-04-07-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Lunch menu",
+            "ko": "점심 메뉴",
+            "fr": "Menu du déjeuner",
+            "de": "Mittagsmenü",
+            "ja": "昼ごはんのメニュー"
+          }
+        },
+        {
+          "id": "read-04-07-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Monday: rice and fish",
+            "ko": "월요일: 밥과 생선",
+            "fr": "Lundi : riz et poisson",
+            "de": "Montag: Reis und Fisch",
+            "ja": "月曜日：ご飯と魚"
+          }
+        },
+        {
+          "id": "read-04-07-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Tuesday: soup and bread",
+            "ko": "화요일: 수프와 빵",
+            "fr": "Mardi : soupe et pain",
+            "de": "Dienstag: Suppe und Brot",
+            "ja": "火曜日：スープとパン"
+          }
+        },
+        {
+          "id": "read-04-07-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Wednesday: noodles",
+            "ko": "수요일: 국수",
+            "fr": "Mercredi : nouilles",
+            "de": "Mittwoch: Nudeln",
+            "ja": "水曜日：めん"
+          }
+        },
+        {
+          "id": "read-04-07-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thursday: rice and eggs",
+            "ko": "목요일: 밥과 달걀",
+            "fr": "Jeudi : riz et œufs",
+            "de": "Donnerstag: Reis und Eier",
+            "ja": "木曜日：ご飯とたまご"
+          }
+        },
+        {
+          "id": "read-04-07-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Friday: fruit and bread",
+            "ko": "금요일: 과일과 빵",
+            "fr": "Vendredi : fruits et pain",
+            "de": "Freitag: Obst und Brot",
+            "ja": "金曜日：果物とパン"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-07-q1",
+          "q": {
+            "en": "What is for lunch on Tuesday?",
+            "ko": "화요일 점심은 무엇인가요?",
+            "fr": "Qu'y a-t-il au déjeuner le mardi ?",
+            "de": "Was gibt es am Dienstag zum Mittagessen?",
+            "ja": "火曜日の昼ごはんは何ですか。"
+          },
+          "options": [
+            {
+              "en": "Noodles",
+              "ko": "국수",
+              "fr": "Des nouilles",
+              "de": "Nudeln",
+              "ja": "めん"
+            },
+            {
+              "en": "Soup and bread",
+              "ko": "수프와 빵",
+              "fr": "De la soupe et du pain",
+              "de": "Suppe und Brot",
+              "ja": "スープとパン"
+            },
+            {
+              "en": "Rice and fish",
+              "ko": "밥과 생선",
+              "fr": "Du riz et du poisson",
+              "de": "Reis und Fisch",
+              "ja": "ご飯と魚"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-04-07-q2",
+          "q": {
+            "en": "Which day are there noodles?",
+            "ko": "어느 날에 국수가 나오나요?",
+            "fr": "Quel jour y a-t-il des nouilles ?",
+            "de": "An welchem Tag gibt es Nudeln?",
+            "ja": "何曜日にめんが出ますか。"
+          },
+          "options": [
+            {
+              "en": "Monday",
+              "ko": "월요일",
+              "fr": "Lundi",
+              "de": "Montag",
+              "ja": "月曜日"
+            },
+            {
+              "en": "Friday",
+              "ko": "금요일",
+              "fr": "Vendredi",
+              "de": "Freitag",
+              "ja": "金曜日"
+            },
+            {
+              "en": "Wednesday",
+              "ko": "수요일",
+              "fr": "Mercredi",
+              "de": "Mittwoch",
+              "ja": "水曜日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-04-07-q3",
+          "q": {
+            "en": "What is for lunch on Monday?",
+            "ko": "월요일 점심은 무엇인가요?",
+            "fr": "Qu'y a-t-il au déjeuner le lundi ?",
+            "de": "Was gibt es am Montag zum Mittagessen?",
+            "ja": "月曜日の昼ごはんは何ですか。"
+          },
+          "options": [
+            {
+              "en": "Rice and fish",
+              "ko": "밥과 생선",
+              "fr": "Du riz et du poisson",
+              "de": "Reis und Fisch",
+              "ja": "ご飯と魚"
+            },
+            {
+              "en": "Fruit and bread",
+              "ko": "과일과 빵",
+              "fr": "Des fruits et du pain",
+              "de": "Obst und Brot",
+              "ja": "果物とパン"
+            },
+            {
+              "en": "Rice and eggs",
+              "ko": "밥과 달걀",
+              "fr": "Du riz et des œufs",
+              "de": "Reis und Eier",
+              "ja": "ご飯とたまご"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "My room",
+        "ko": "내 방",
+        "fr": "Ma chambre",
+        "de": "Mein Zimmer",
+        "ja": "私の部屋"
+      },
+      "form": "description",
+      "sentences": [
+        {
+          "id": "read-04-08-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "My room is small.",
+            "ko": "내 방은 작아요.",
+            "fr": "Ma chambre est petite.",
+            "de": "Mein Zimmer ist klein.",
+            "ja": "私の部屋は小さいです。"
+          }
+        },
+        {
+          "id": "read-04-08-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "There is a bed near the window.",
+            "ko": "창문 옆에 침대가 있어요.",
+            "fr": "Il y a un lit près de la fenêtre.",
+            "de": "Neben dem Fenster steht ein Bett.",
+            "ja": "窓の近くにベッドがあります。"
+          }
+        },
+        {
+          "id": "read-04-08-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "There is a desk and a lamp.",
+            "ko": "책상과 램프도 있어요.",
+            "fr": "Il y a aussi un bureau et une lampe.",
+            "de": "Es gibt auch einen Schreibtisch und eine Lampe.",
+            "ja": "机とランプもあります。"
+          }
+        },
+        {
+          "id": "read-04-08-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I can see the park from my window.",
+            "ko": "창문으로 공원이 보여요.",
+            "fr": "Je vois le parc depuis ma fenêtre.",
+            "de": "Aus dem Fenster sehe ich den Park.",
+            "ja": "窓から公園が見えます。"
+          }
+        },
+        {
+          "id": "read-04-08-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I like my room.",
+            "ko": "저는 제 방이 마음에 들어요.",
+            "fr": "J'aime ma chambre.",
+            "de": "Ich mag mein Zimmer.",
+            "ja": "私は自分の部屋が好きです。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-08-q1",
+          "q": {
+            "en": "Where is the bed?",
+            "ko": "침대는 어디에 있나요?",
+            "fr": "Où est le lit ?",
+            "de": "Wo steht das Bett?",
+            "ja": "ベッドはどこにありますか。"
+          },
+          "options": [
+            {
+              "en": "Near the window",
+              "ko": "창문 옆",
+              "fr": "Près de la fenêtre",
+              "de": "Neben dem Fenster",
+              "ja": "窓の近く"
+            },
+            {
+              "en": "In the kitchen",
+              "ko": "부엌",
+              "fr": "Dans la cuisine",
+              "de": "In der Küche",
+              "ja": "台所"
+            },
+            {
+              "en": "Near the door",
+              "ko": "문 옆",
+              "fr": "Près de la porte",
+              "de": "Neben der Tür",
+              "ja": "ドアの近く"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-04-08-q2",
+          "q": {
+            "en": "What can the writer see from the window?",
+            "ko": "쓴 사람은 창문으로 무엇을 볼 수 있나요?",
+            "fr": "Que voit la personne depuis la fenêtre ?",
+            "de": "Was sieht die Person aus dem Fenster?",
+            "ja": "書いた人は窓から何が見えますか。"
+          },
+          "options": [
+            {
+              "en": "The market",
+              "ko": "시장",
+              "fr": "Le marché",
+              "de": "Den Markt",
+              "ja": "市場"
+            },
+            {
+              "en": "The park",
+              "ko": "공원",
+              "fr": "Le parc",
+              "de": "Den Park",
+              "ja": "公園"
+            },
+            {
+              "en": "The school",
+              "ko": "학교",
+              "fr": "L'école",
+              "de": "Die Schule",
+              "ja": "学校"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-04-08-q3",
+          "q": {
+            "en": "Is the room big or small?",
+            "ko": "방은 큰가요, 작은가요?",
+            "fr": "La chambre est-elle grande ou petite ?",
+            "de": "Ist das Zimmer groß oder klein?",
+            "ja": "部屋は大きいですか、小さいですか。"
+          },
+          "options": [
+            {
+              "en": "Big",
+              "ko": "커요",
+              "fr": "Grande",
+              "de": "Groß",
+              "ja": "大きい"
+            },
+            {
+              "en": "Very big",
+              "ko": "아주 커요",
+              "fr": "Très grande",
+              "de": "Sehr groß",
+              "ja": "とても大きい"
+            },
+            {
+              "en": "Small",
+              "ko": "작아요",
+              "fr": "Petite",
+              "de": "Klein",
+              "ja": "小さい"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "The market",
+        "ko": "시장",
+        "fr": "Le marché",
+        "de": "Der Markt",
+        "ja": "市場"
+      },
+      "form": "description",
+      "sentences": [
+        {
+          "id": "read-04-09-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The market is in the center of town.",
+            "ko": "시장은 마을 중심에 있어요.",
+            "fr": "Le marché est au centre de la ville.",
+            "de": "Der Markt ist im Zentrum der Stadt.",
+            "ja": "市場は町の中心にあります。"
+          }
+        },
+        {
+          "id": "read-04-09-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "It is open on Saturday.",
+            "ko": "시장은 토요일에 열려요.",
+            "fr": "Il est ouvert le samedi.",
+            "de": "Er ist samstags geöffnet.",
+            "ja": "土曜日に開いています。"
+          }
+        },
+        {
+          "id": "read-04-09-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "You can buy fruit, bread and flowers.",
+            "ko": "과일, 빵, 꽃을 살 수 있어요.",
+            "fr": "On peut y acheter des fruits, du pain et des fleurs.",
+            "de": "Man kann Obst, Brot und Blumen kaufen.",
+            "ja": "果物、パン、花が買えます。"
+          }
+        },
+        {
+          "id": "read-04-09-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It is busy in the morning.",
+            "ko": "아침에는 붐벼요.",
+            "fr": "Il y a du monde le matin.",
+            "de": "Am Morgen ist viel los.",
+            "ja": "朝は混んでいます。"
+          }
+        },
+        {
+          "id": "read-04-09-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "There is a café next to it.",
+            "ko": "바로 옆에 카페가 있어요.",
+            "fr": "Il y a un café à côté.",
+            "de": "Daneben gibt es ein Café.",
+            "ja": "隣にカフェがあります。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-09-q1",
+          "q": {
+            "en": "Where is the market?",
+            "ko": "시장은 어디에 있나요?",
+            "fr": "Où est le marché ?",
+            "de": "Wo ist der Markt?",
+            "ja": "市場はどこにありますか。"
+          },
+          "options": [
+            {
+              "en": "In the center of town",
+              "ko": "마을 중심",
+              "fr": "Au centre de la ville",
+              "de": "Im Zentrum der Stadt",
+              "ja": "町の中心"
+            },
+            {
+              "en": "Next to the park",
+              "ko": "공원 옆",
+              "fr": "À côté du parc",
+              "de": "Neben dem Park",
+              "ja": "公園の隣"
+            },
+            {
+              "en": "Near the school",
+              "ko": "학교 근처",
+              "fr": "Près de l'école",
+              "de": "In der Nähe der Schule",
+              "ja": "学校の近く"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-04-09-q2",
+          "q": {
+            "en": "Which day is the market open?",
+            "ko": "시장은 무슨 요일에 열리나요?",
+            "fr": "Quel jour le marché est-il ouvert ?",
+            "de": "An welchem Tag ist der Markt geöffnet?",
+            "ja": "市場は何曜日に開いていますか。"
+          },
+          "options": [
+            {
+              "en": "Monday",
+              "ko": "월요일",
+              "fr": "Lundi",
+              "de": "Montag",
+              "ja": "月曜日"
+            },
+            {
+              "en": "Sunday",
+              "ko": "일요일",
+              "fr": "Dimanche",
+              "de": "Sonntag",
+              "ja": "日曜日"
+            },
+            {
+              "en": "Saturday",
+              "ko": "토요일",
+              "fr": "Samedi",
+              "de": "Samstag",
+              "ja": "土曜日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-04-09-q3",
+          "q": {
+            "en": "What can you buy there?",
+            "ko": "거기에서 무엇을 살 수 있나요?",
+            "fr": "Qu'est-ce qu'on peut y acheter ?",
+            "de": "Was kann man dort kaufen?",
+            "ja": "そこで何が買えますか。"
+          },
+          "options": [
+            {
+              "en": "Shoes and coats",
+              "ko": "신발과 외투",
+              "fr": "Des chaussures et des manteaux",
+              "de": "Schuhe und Mäntel",
+              "ja": "くつとコート"
+            },
+            {
+              "en": "Fruit, bread and flowers",
+              "ko": "과일, 빵, 꽃",
+              "fr": "Des fruits, du pain et des fleurs",
+              "de": "Obst, Brot und Blumen",
+              "ja": "果物、パン、花"
+            },
+            {
+              "en": "Books and pens",
+              "ko": "책과 펜",
+              "fr": "Des livres et des stylos",
+              "de": "Bücher und Stifte",
+              "ja": "本とペン"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "The café menu",
+        "ko": "카페 메뉴",
+        "fr": "Le menu du café",
+        "de": "Die Speisekarte",
+        "ja": "カフェのメニュー"
+      },
+      "form": "menu",
+      "sentences": [
+        {
+          "id": "read-04-10-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Café menu",
+            "ko": "카페 메뉴",
+            "fr": "Menu du café",
+            "de": "Speisekarte",
+            "ja": "カフェのメニュー"
+          }
+        },
+        {
+          "id": "read-04-10-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Tea: 2 dollars",
+            "ko": "차: 2달러",
+            "fr": "Thé : 2 dollars",
+            "de": "Tee: 2 Dollar",
+            "ja": "お茶：2ドル"
+          }
+        },
+        {
+          "id": "read-04-10-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Coffee: 3 dollars",
+            "ko": "커피: 3달러",
+            "fr": "Café : 3 dollars",
+            "de": "Kaffee: 3 Dollar",
+            "ja": "コーヒー：3ドル"
+          }
+        },
+        {
+          "id": "read-04-10-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Soup of the day: 5 dollars",
+            "ko": "오늘의 수프: 5달러",
+            "fr": "Soupe du jour : 5 dollars",
+            "de": "Tagessuppe: 5 Dollar",
+            "ja": "本日のスープ：5ドル"
+          }
+        },
+        {
+          "id": "read-04-10-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Juice: 2 dollars",
+            "ko": "주스: 2달러",
+            "fr": "Jus : 2 dollars",
+            "de": "Saft: 2 Dollar",
+            "ja": "ジュース：2ドル"
+          }
+        },
+        {
+          "id": "read-04-10-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Cake: 3 dollars",
+            "ko": "케이크: 3달러",
+            "fr": "Gâteau : 3 dollars",
+            "de": "Kuchen: 3 Dollar",
+            "ja": "ケーキ：3ドル"
+          }
+        },
+        {
+          "id": "read-04-10-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Sandwich: 4 dollars",
+            "ko": "샌드위치: 4달러",
+            "fr": "Sandwich : 4 dollars",
+            "de": "Sandwich: 4 Dollar",
+            "ja": "サンドイッチ：4ドル"
+          }
+        },
+        {
+          "id": "read-04-10-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Water is free.",
+            "ko": "물은 무료입니다.",
+            "fr": "L'eau est gratuite.",
+            "de": "Wasser ist kostenlos.",
+            "ja": "お水は無料です。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-04-10-q1",
+          "q": {
+            "en": "How much is the juice?",
+            "ko": "주스는 얼마인가요?",
+            "fr": "Combien coûte le jus ?",
+            "de": "Was kostet der Saft?",
+            "ja": "ジュースはいくらですか。"
+          },
+          "options": [
+            {
+              "en": "2 dollars",
+              "ko": "2달러",
+              "fr": "2 dollars",
+              "de": "2 Dollar",
+              "ja": "2ドル"
+            },
+            {
+              "en": "3 dollars",
+              "ko": "3달러",
+              "fr": "3 dollars",
+              "de": "3 Dollar",
+              "ja": "3ドル"
+            },
+            {
+              "en": "5 dollars",
+              "ko": "5달러",
+              "fr": "5 dollars",
+              "de": "5 Dollar",
+              "ja": "5ドル"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-04-10-q2",
+          "q": {
+            "en": "Which costs more, the soup or the sandwich?",
+            "ko": "수프와 샌드위치 중 어느 쪽이 더 비싼가요?",
+            "fr": "Qui coûte plus cher, la soupe ou le sandwich ?",
+            "de": "Was ist teurer, die Suppe oder das Sandwich?",
+            "ja": "スープとサンドイッチのどちらが高いですか。"
+          },
+          "options": [
+            {
+              "en": "The sandwich",
+              "ko": "샌드위치",
+              "fr": "Le sandwich",
+              "de": "Das Sandwich",
+              "ja": "サンドイッチ"
+            },
+            {
+              "en": "They cost the same",
+              "ko": "가격이 같아요",
+              "fr": "Ils coûtent le même prix",
+              "de": "Beides kostet gleich viel",
+              "ja": "同じ値段です"
+            },
+            {
+              "en": "The soup",
+              "ko": "수프",
+              "fr": "La soupe",
+              "de": "Die Suppe",
+              "ja": "スープ"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-04-10-q3",
+          "q": {
+            "en": "What is free?",
+            "ko": "무엇이 무료인가요?",
+            "fr": "Qu'est-ce qui est gratuit ?",
+            "de": "Was ist kostenlos?",
+            "ja": "無料のものは何ですか。"
+          },
+          "options": [
+            {
+              "en": "The cake",
+              "ko": "케이크",
+              "fr": "Le gâteau",
+              "de": "Der Kuchen",
+              "ja": "ケーキ"
+            },
+            {
+              "en": "The water",
+              "ko": "물",
+              "fr": "L'eau",
+              "de": "Das Wasser",
+              "ja": "お水"
+            },
+            {
+              "en": "The tea",
+              "ko": "차",
+              "fr": "Le thé",
+              "de": "Der Tee",
+              "ja": "お茶"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

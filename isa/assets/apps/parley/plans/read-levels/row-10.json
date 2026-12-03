@@ -1,0 +1,2765 @@
+{
+  "plan": "read-levels",
+  "row": 10,
+  "level": 5,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Should school start later?",
+        "ko": "학교는 더 늦게 시작해야 할까요?",
+        "fr": "L'école devrait-elle commencer plus tard ?",
+        "de": "Sollte die Schule später beginnen?",
+        "ja": "学校はもっと遅く始めるべきでしょうか"
+      },
+      "form": "opinion",
+      "sentences": [
+        {
+          "id": "read-10-01-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I think the school day should start later, at about 9:00 instead of 8:00.",
+            "ko": "저는 학교가 8시가 아니라 9시쯤 더 늦게 시작해야 한다고 생각합니다.",
+            "fr": "Je pense que la journée d'école devrait commencer plus tard, vers 9 h au lieu de 8 h.",
+            "de": "Ich finde, der Schultag sollte später beginnen, etwa um 9 Uhr statt um 8 Uhr.",
+            "ja": "学校は8時ではなく、9時ごろからに遅らせるべきだと私は思います。"
+          }
+        },
+        {
+          "id": "read-10-01-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Many students are tired in the morning, because they go to bed late.",
+            "ko": "많은 학생이 밤늦게 자서 아침에 피곤해합니다.",
+            "fr": "Beaucoup d'élèves sont fatigués le matin, parce qu'ils se couchent tard.",
+            "de": "Viele Schüler sind morgens müde, weil sie spät ins Bett gehen.",
+            "ja": "多くの生徒は夜遅く寝るので、朝は疲れています。"
+          }
+        },
+        {
+          "id": "read-10-01-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "A tired student cannot listen well and cannot remember much.",
+            "ko": "피곤한 학생은 잘 듣지도, 많이 기억하지도 못합니다.",
+            "fr": "Un élève fatigué n'écoute pas bien et retient peu de choses.",
+            "de": "Ein müder Schüler kann nicht gut zuhören und behält wenig.",
+            "ja": "疲れた生徒は、よく聞けず、あまり覚えられません。"
+          }
+        },
+        {
+          "id": "read-10-01-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Doctors say that young people need more sleep than adults.",
+            "ko": "의사들은 젊은 사람이 어른보다 잠이 더 필요하다고 말합니다.",
+            "fr": "Les médecins disent que les jeunes ont besoin de plus de sommeil que les adultes.",
+            "de": "Ärzte sagen, junge Menschen brauchen mehr Schlaf als Erwachsene.",
+            "ja": "医者は、若い人は大人より多くの睡眠が必要だと言っています。"
+          }
+        },
+        {
+          "id": "read-10-01-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Some people disagree.",
+            "ko": "동의하지 않는 사람도 있습니다.",
+            "fr": "Certains ne sont pas d'accord.",
+            "de": "Manche sind anderer Meinung.",
+            "ja": "反対する人もいます。"
+          }
+        },
+        {
+          "id": "read-10-01-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "They say that a later start means a later finish, and then children have less time for sports.",
+            "ko": "시작이 늦으면 끝나는 시간도 늦어져 아이들이 운동할 시간이 줄어든다고 합니다.",
+            "fr": "Ils disent qu'un début plus tardif signifie une fin plus tardive, et que les enfants ont moins de temps pour le sport.",
+            "de": "Sie sagen, ein späterer Beginn bedeute ein späteres Ende, und dann hätten die Kinder weniger Zeit für Sport.",
+            "ja": "始まりが遅いと終わりも遅くなり、子どもが運動する時間が減るという意見です。"
+          }
+        },
+        {
+          "id": "read-10-01-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Parents who work early also worry, because they cannot take their children to school.",
+            "ko": "일찍 출근하는 부모도 아이를 학교에 데려다줄 수 없어서 걱정합니다.",
+            "fr": "Les parents qui travaillent tôt s'inquiètent aussi, car ils ne peuvent pas emmener leurs enfants à l'école.",
+            "de": "Auch Eltern, die früh arbeiten, machen sich Sorgen, weil sie ihre Kinder nicht zur Schule bringen können.",
+            "ja": "朝早く働く親も、子どもを学校に送れないので心配しています。"
+          }
+        },
+        {
+          "id": "read-10-01-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "These are real problems, and I do not want to ignore them.",
+            "ko": "이것은 실제 문제이므로 저는 외면하고 싶지 않습니다.",
+            "fr": "Ce sont de vrais problèmes, et je ne veux pas les ignorer.",
+            "de": "Das sind echte Probleme, und ich möchte sie nicht übergehen.",
+            "ja": "これらは現実の問題で、無視したくはありません。"
+          }
+        },
+        {
+          "id": "read-10-01-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "However, I think the town can find solutions.",
+            "ko": "그러나 마을이 해결책을 찾을 수 있다고 생각합니다.",
+            "fr": "Pourtant, je pense que la ville peut trouver des solutions.",
+            "de": "Ich glaube jedoch, dass die Stadt Lösungen finden kann.",
+            "ja": "それでも、町は解決策を見つけられると私は考えます。"
+          }
+        },
+        {
+          "id": "read-10-01-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "For example, the school could open its doors at 8:00 for children who need to come early.",
+            "ko": "예를 들어 일찍 와야 하는 아이들을 위해 학교가 8시에 문을 열 수 있습니다.",
+            "fr": "Par exemple, l'école pourrait ouvrir ses portes à 8 h pour les enfants qui doivent arriver tôt.",
+            "de": "Die Schule könnte zum Beispiel um 8 Uhr für Kinder öffnen, die früh kommen müssen.",
+            "ja": "たとえば、早く来る必要のある子どものために、学校は8時に門を開けられます。"
+          }
+        },
+        {
+          "id": "read-10-01-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "It could also offer a quiet room with books and games.",
+            "ko": "책과 게임이 있는 조용한 방도 마련할 수 있습니다.",
+            "fr": "Elle pourrait aussi proposer une salle calme avec des livres et des jeux.",
+            "de": "Sie könnte auch einen ruhigen Raum mit Büchern und Spielen anbieten.",
+            "ja": "本やゲームのある静かな部屋を用意することもできます。"
+          }
+        },
+        {
+          "id": "read-10-01-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "In my opinion, learning is more important than a few extra minutes in the afternoon.",
+            "ko": "제 생각에는 오후의 몇 분보다 배움이 더 중요합니다.",
+            "fr": "À mon avis, apprendre est plus important que quelques minutes de plus l'après-midi.",
+            "de": "Meiner Meinung nach ist Lernen wichtiger als ein paar Minuten mehr am Nachmittag.",
+            "ja": "私の考えでは、午後の数分より学ぶことのほうが大切です。"
+          }
+        },
+        {
+          "id": "read-10-01-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "If students are awake, they learn faster.",
+            "ko": "학생이 깨어 있으면 더 빨리 배웁니다.",
+            "fr": "Quand les élèves sont bien réveillés, ils apprennent plus vite.",
+            "de": "Wenn Schüler wach sind, lernen sie schneller.",
+            "ja": "目が覚めていれば、生徒はもっと早く学べます。"
+          }
+        },
+        {
+          "id": "read-10-01-14",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "For this reason, I hope the school will try a later start for one year and see what happens.",
+            "ko": "그래서 학교가 일 년 동안 늦은 시작을 시험해 보고 결과를 보기를 바랍니다.",
+            "fr": "Pour cette raison, j'espère que l'école essaiera un début plus tardif pendant un an pour voir ce qui se passe.",
+            "de": "Deshalb hoffe ich, dass die Schule ein Jahr lang einen späteren Beginn ausprobiert und abwartet, was passiert.",
+            "ja": "そのため、学校には1年間遅い開始を試して、様子を見てほしいと思います。"
+          }
+        },
+        {
+          "id": "read-10-01-15",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "If it does not work, it can go back.",
+            "ko": "효과가 없으면 원래대로 돌아가면 됩니다.",
+            "fr": "Si cela ne marche pas, elle peut revenir en arrière.",
+            "de": "Wenn es nicht klappt, kann man wieder zum alten Beginn zurückkehren.",
+            "ja": "うまくいかなければ、元に戻せばよいのです。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-01-q1",
+          "q": {
+            "en": "Why are many students tired in the morning?",
+            "ko": "많은 학생이 아침에 왜 피곤한가요?",
+            "fr": "Pourquoi beaucoup d'élèves sont-ils fatigués le matin ?",
+            "de": "Warum sind viele Schüler morgens müde?",
+            "ja": "多くの生徒はなぜ朝疲れていますか。"
+          },
+          "options": [
+            {
+              "en": "They get up too early to eat",
+              "ko": "밥 먹으려고 너무 일찍 일어나서",
+              "fr": "Ils se lèvent trop tôt pour manger",
+              "de": "Sie stehen zum Essen zu früh auf",
+              "ja": "食事のために早く起きすぎるから"
+            },
+            {
+              "en": "They go to bed late",
+              "ko": "늦게 자서",
+              "fr": "Ils se couchent tard",
+              "de": "Sie gehen spät ins Bett",
+              "ja": "遅く寝るから"
+            },
+            {
+              "en": "They have too much homework",
+              "ko": "숙제가 너무 많아서",
+              "fr": "Ils ont trop de devoirs",
+              "de": "Sie haben zu viele Hausaufgaben",
+              "ja": "宿題が多すぎるから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-01-q2",
+          "q": {
+            "en": "What worries parents who work early?",
+            "ko": "일찍 출근하는 부모는 무엇을 걱정하나요?",
+            "fr": "Qu'est-ce qui inquiète les parents qui travaillent tôt ?",
+            "de": "Was beunruhigt Eltern, die früh arbeiten?",
+            "ja": "朝早く働く親は何を心配していますか。"
+          },
+          "options": [
+            {
+              "en": "They cannot take their children to school",
+              "ko": "아이를 학교에 데려다줄 수 없는 것",
+              "fr": "Ils ne peuvent pas emmener leurs enfants à l'école",
+              "de": "Sie können ihre Kinder nicht zur Schule bringen",
+              "ja": "子どもを学校に送れないこと"
+            },
+            {
+              "en": "Their children will be late for sports",
+              "ko": "아이들이 운동에 늦는 것",
+              "fr": "Leurs enfants seront en retard au sport",
+              "de": "Ihre Kinder kommen zu spät zum Sport",
+              "ja": "子どもが運動に遅れること"
+            },
+            {
+              "en": "The school will close",
+              "ko": "학교가 문을 닫는 것",
+              "fr": "L'école va fermer",
+              "de": "Die Schule wird schließen",
+              "ja": "学校が閉まること"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-10-01-q3",
+          "q": {
+            "en": "What does the writer hope the school will do?",
+            "ko": "쓴 사람은 학교가 무엇을 하기를 바라나요?",
+            "fr": "Qu'espère l'auteur que l'école fera ?",
+            "de": "Was hofft der Schreiber von der Schule?",
+            "ja": "書いた人は学校に何をしてほしいと思っていますか。"
+          },
+          "options": [
+            {
+              "en": "Stop sports for a year",
+              "ko": "일 년 동안 운동을 멈추기",
+              "fr": "Arrêter le sport pendant un an",
+              "de": "Ein Jahr lang keinen Sport machen",
+              "ja": "1年間運動をやめる"
+            },
+            {
+              "en": "Start earlier than before",
+              "ko": "이전보다 일찍 시작하기",
+              "fr": "Commencer plus tôt qu'avant",
+              "de": "Früher als bisher anfangen",
+              "ja": "これまでより早く始める"
+            },
+            {
+              "en": "Try a later start for one year",
+              "ko": "일 년 동안 늦은 시작을 시험하기",
+              "fr": "Essayer un début plus tardif pendant un an",
+              "de": "Ein Jahr lang einen späteren Beginn ausprobieren",
+              "ja": "1年間、遅い開始を試す"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "The long way home",
+        "ko": "집으로 가는 먼 길",
+        "fr": "Le long chemin du retour",
+        "de": "Der lange Heimweg",
+        "ja": "家までの長い道"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-10-02-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Last winter, Mina missed the last bus.",
+            "ko": "지난겨울 미나는 막차를 놓쳤다.",
+            "fr": "L'hiver dernier, Mina a raté le dernier bus.",
+            "de": "Letzten Winter verpasste Mina den letzten Bus.",
+            "ja": "去年の冬、ミナは終バスに乗り遅れました。"
+          }
+        },
+        {
+          "id": "read-10-02-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It was already 9:00 p.m., and the streets were empty.",
+            "ko": "벌써 오후 9시였고 거리는 텅 비어 있었다.",
+            "fr": "Il était déjà 21 h, et les rues étaient vides.",
+            "de": "Es war schon 21 Uhr, und die Straßen waren leer.",
+            "ja": "もう午後9時で、通りには誰もいませんでした。"
+          }
+        },
+        {
+          "id": "read-10-02-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "She had no money for a taxi, so she decided to walk.",
+            "ko": "택시비가 없어서 걸어가기로 했다.",
+            "fr": "Elle n'avait pas d'argent pour un taxi, alors elle a décidé de marcher.",
+            "de": "Sie hatte kein Geld für ein Taxi, also beschloss sie zu laufen.",
+            "ja": "タクシー代がなかったので、歩くことにしました。"
+          }
+        },
+        {
+          "id": "read-10-02-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The walk home would take about an hour.",
+            "ko": "집까지는 걸어서 한 시간쯤 걸릴 것이었다.",
+            "fr": "La marche jusqu'à chez elle prendrait environ une heure.",
+            "de": "Der Heimweg zu Fuß würde etwa eine Stunde dauern.",
+            "ja": "家まで歩いて1時間ほどかかりそうでした。"
+          }
+        },
+        {
+          "id": "read-10-02-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She put on her coat and started to walk slowly along the river.",
+            "ko": "외투를 입고 강을 따라 천천히 걷기 시작했다.",
+            "fr": "Elle a mis son manteau et a commencé à marcher lentement le long de la rivière.",
+            "de": "Sie zog ihren Mantel an und ging langsam am Fluss entlang.",
+            "ja": "コートを着て、川沿いをゆっくり歩き始めました。"
+          }
+        },
+        {
+          "id": "read-10-02-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "After ten minutes, it began to rain.",
+            "ko": "십 분 뒤 비가 내리기 시작했다.",
+            "fr": "Au bout de dix minutes, il s'est mis à pleuvoir.",
+            "de": "Nach zehn Minuten begann es zu regnen.",
+            "ja": "10分後、雨が降り出しました。"
+          }
+        },
+        {
+          "id": "read-10-02-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "She had no umbrella, and soon her shoes were wet.",
+            "ko": "우산이 없어서 곧 신발이 젖었다.",
+            "fr": "Elle n'avait pas de parapluie, et bientôt ses chaussures étaient mouillées.",
+            "de": "Sie hatte keinen Regenschirm, und bald waren ihre Schuhe nass.",
+            "ja": "傘がなかったので、すぐにくつがぬれました。"
+          }
+        },
+        {
+          "id": "read-10-02-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Then she saw a small light in a window: it was the café where she often had lunch.",
+            "ko": "그때 창문에서 작은 불빛이 보였다. 자주 점심을 먹는 카페였다.",
+            "fr": "Puis elle a vu une petite lumière à une fenêtre : c'était le café où elle déjeunait souvent.",
+            "de": "Dann sah sie ein kleines Licht in einem Fenster: Es war das Café, in dem sie oft zu Mittag aß.",
+            "ja": "そのとき、窓に小さな明かりが見えました。よく昼ごはんを食べるカフェでした。"
+          }
+        },
+        {
+          "id": "read-10-02-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The owner was cleaning the tables.",
+            "ko": "주인이 탁자를 닦고 있었다.",
+            "fr": "Le patron nettoyait les tables.",
+            "de": "Der Inhaber wischte gerade die Tische.",
+            "ja": "オーナーがテーブルをふいていました。"
+          }
+        },
+        {
+          "id": "read-10-02-10",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "When he saw Mina, he opened the door and said, \"Come in before you catch a cold.\"",
+            "ko": "미나를 보자 주인은 문을 열고 \"감기 걸리기 전에 들어와요.\"라고 말했다.",
+            "fr": "En voyant Mina, il a ouvert la porte et a dit : \"Entrez avant d'attraper un rhume.\"",
+            "de": "Als er Mina sah, öffnete er die Tür und sagte: \"Kommen Sie herein, bevor Sie sich erkälten.\"",
+            "ja": "ミナを見ると、オーナーはドアを開けて「風邪をひく前に入ってください」と言いました。"
+          }
+        },
+        {
+          "id": "read-10-02-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "He made her a cup of hot tea and gave her a towel.",
+            "ko": "주인은 따뜻한 차 한 잔을 끓여 주고 수건도 건넸다.",
+            "fr": "Il lui a préparé une tasse de thé chaud et lui a donné une serviette.",
+            "de": "Er machte ihr eine Tasse heißen Tee und gab ihr ein Handtuch.",
+            "ja": "オーナーは温かいお茶をいれて、タオルを貸してくれました。"
+          }
+        },
+        {
+          "id": "read-10-02-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "They talked for half an hour about the weather, the market and his plans for a new menu.",
+            "ko": "둘은 날씨와 시장, 새 메뉴 계획에 대해 삼십 분쯤 이야기를 나눴다.",
+            "fr": "Ils ont parlé une demi-heure de la météo, du marché et de ses projets pour un nouveau menu.",
+            "de": "Eine halbe Stunde sprachen sie über das Wetter, den Markt und seine Pläne für eine neue Speisekarte.",
+            "ja": "二人は、天気や市場や新しいメニューの計画について30分ほど話しました。"
+          }
+        },
+        {
+          "id": "read-10-02-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Then the rain stopped.",
+            "ko": "그러자 비가 그쳤다.",
+            "fr": "Puis la pluie s'est arrêtée.",
+            "de": "Dann hörte der Regen auf.",
+            "ja": "やがて雨がやみました。"
+          }
+        },
+        {
+          "id": "read-10-02-14",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "The owner offered to drive her home, because it was late.",
+            "ko": "늦은 시간이라 주인이 집까지 차로 데려다주겠다고 했다.",
+            "fr": "Le patron a proposé de la ramener en voiture, parce qu'il était tard.",
+            "de": "Der Inhaber bot an, sie nach Hause zu fahren, weil es spät war.",
+            "ja": "遅い時間だったので、オーナーは車で家まで送ると言ってくれました。"
+          }
+        },
+        {
+          "id": "read-10-02-15",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "In the car, Mina thought, \"It was a bad evening, but it ended well.\"",
+            "ko": "차 안에서 미나는 \"나쁜 저녁이었지만 잘 끝났어.\"라고 생각했다.",
+            "fr": "Dans la voiture, Mina a pensé : \"La soirée était mauvaise, mais elle a bien fini.\"",
+            "de": "Im Auto dachte Mina: \"Es war ein schlechter Abend, aber er ging gut zu Ende.\"",
+            "ja": "車の中で、ミナは「ひどい夜でしたが、いい終わり方になりました」と思いました。"
+          }
+        },
+        {
+          "id": "read-10-02-16",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "The next morning, she brought him a cake to say thank you.",
+            "ko": "다음 날 아침 미나는 고마움의 뜻으로 케이크를 가져다주었다.",
+            "fr": "Le lendemain matin, elle lui a apporté un gâteau pour le remercier.",
+            "de": "Am nächsten Morgen brachte sie ihm einen Kuchen, um sich zu bedanken.",
+            "ja": "次の朝、ミナはお礼にケーキを持っていきました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-02-q1",
+          "q": {
+            "en": "Why did Mina decide to walk home?",
+            "ko": "미나는 왜 걸어서 집에 가기로 했나요?",
+            "fr": "Pourquoi Mina a-t-elle décidé de rentrer à pied ?",
+            "de": "Warum beschloss Mina, nach Hause zu laufen?",
+            "ja": "ミナはなぜ歩いて帰ることにしましたか。"
+          },
+          "options": [
+            {
+              "en": "She missed the last bus and had no money for a taxi",
+              "ko": "막차를 놓쳤고 택시비도 없어서",
+              "fr": "Elle avait raté le dernier bus et n'avait pas d'argent pour un taxi",
+              "de": "Sie hatte den letzten Bus verpasst und kein Geld für ein Taxi",
+              "ja": "終バスに乗り遅れ、タクシー代もなかったから"
+            },
+            {
+              "en": "She wanted some exercise",
+              "ko": "운동을 하고 싶어서",
+              "fr": "Elle voulait faire de l'exercice",
+              "de": "Sie wollte Bewegung",
+              "ja": "運動したかったから"
+            },
+            {
+              "en": "It was a sunny evening",
+              "ko": "맑은 저녁이어서",
+              "fr": "C'était une soirée ensoleillée",
+              "de": "Es war ein sonniger Abend",
+              "ja": "晴れた夜だったから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-10-02-q2",
+          "q": {
+            "en": "Why did the owner open the door?",
+            "ko": "주인은 왜 문을 열었나요?",
+            "fr": "Pourquoi le patron a-t-il ouvert la porte ?",
+            "de": "Warum öffnete der Inhaber die Tür?",
+            "ja": "オーナーはなぜドアを開けましたか。"
+          },
+          "options": [
+            {
+              "en": "He was closing the café",
+              "ko": "카페 문을 닫으려고",
+              "fr": "Il fermait le café",
+              "de": "Er schloss das Café",
+              "ja": "店を閉めるところだったから"
+            },
+            {
+              "en": "He wanted to sell her a cake",
+              "ko": "케이크를 팔고 싶어서",
+              "fr": "Il voulait lui vendre un gâteau",
+              "de": "Er wollte ihr einen Kuchen verkaufen",
+              "ja": "ケーキを売りたかったから"
+            },
+            {
+              "en": "So she would not catch a cold",
+              "ko": "그녀가 감기에 걸리지 않게 하려고",
+              "fr": "Pour qu'elle n'attrape pas un rhume",
+              "de": "Damit sie sich nicht erkältet",
+              "ja": "彼女が風邪をひかないように"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-10-02-q3",
+          "q": {
+            "en": "What happened after the rain stopped?",
+            "ko": "비가 그친 뒤 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé après l'arrêt de la pluie ?",
+            "de": "Was geschah, nachdem der Regen aufgehört hatte?",
+            "ja": "雨がやんだあと、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "Mina walked home alone",
+              "ko": "미나는 혼자 걸어서 갔다",
+              "fr": "Mina est rentrée à pied toute seule",
+              "de": "Mina ging allein nach Hause",
+              "ja": "ミナは一人で歩いて帰った"
+            },
+            {
+              "en": "The owner offered to drive her home",
+              "ko": "주인이 집까지 태워 주겠다고 했다",
+              "fr": "Le patron a proposé de la ramener",
+              "de": "Der Inhaber bot an, sie nach Hause zu fahren",
+              "ja": "オーナーが家まで送ると言った"
+            },
+            {
+              "en": "The café closed",
+              "ko": "카페가 문을 닫았다",
+              "fr": "Le café a fermé",
+              "de": "Das Café schloss",
+              "ja": "カフェが閉まった"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "City or small town?",
+        "ko": "도시일까, 작은 마을일까?",
+        "fr": "Ville ou petite ville ?",
+        "de": "Großstadt oder Kleinstadt?",
+        "ja": "都会か、小さな町か"
+      },
+      "form": "opinion",
+      "sentences": [
+        {
+          "id": "read-10-03-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "People often ask me whether it is better to live in a big city or in a small town.",
+            "ko": "사람들은 큰 도시와 작은 마을 중 어디에 사는 것이 더 좋으냐고 자주 묻습니다.",
+            "fr": "On me demande souvent s'il vaut mieux vivre dans une grande ville ou dans une petite ville.",
+            "de": "Man fragt mich oft, ob es besser ist, in einer Großstadt oder in einer Kleinstadt zu leben.",
+            "ja": "大都会と小さな町のどちらに住むほうがよいか、よく聞かれます。"
+          }
+        },
+        {
+          "id": "read-10-03-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I have lived in both, and my answer is: it depends on what you need.",
+            "ko": "저는 두 곳 모두에서 살아 봤고, 제 대답은 필요에 따라 다르다는 것입니다.",
+            "fr": "J'ai vécu dans les deux, et ma réponse est : cela dépend de ce dont on a besoin.",
+            "de": "Ich habe in beiden gelebt, und meine Antwort lautet: Es hängt davon ab, was man braucht.",
+            "ja": "私は両方に住んだことがあり、答えは「何を必要とするかによる」です。"
+          }
+        },
+        {
+          "id": "read-10-03-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "In a big city, you can find almost anything: many jobs, many shops and many kinds of food.",
+            "ko": "큰 도시에는 많은 일자리와 가게, 다양한 음식 등 거의 모든 것이 있습니다.",
+            "fr": "Dans une grande ville, on trouve presque tout : beaucoup d'emplois, de magasins et de sortes de nourriture.",
+            "de": "In einer Großstadt findet man fast alles: viele Arbeitsplätze, viele Geschäfte und viele Arten von Essen.",
+            "ja": "大都会には、たくさんの仕事や店、いろいろな食べ物など、ほとんど何でもあります。"
+          }
+        },
+        {
+          "id": "read-10-03-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "There is always something to do, even at midnight.",
+            "ko": "한밤중에도 할 일이 항상 있습니다.",
+            "fr": "Il y a toujours quelque chose à faire, même à minuit.",
+            "de": "Es gibt immer etwas zu tun, sogar um Mitternacht.",
+            "ja": "真夜中でも、いつも何かすることがあります。"
+          }
+        },
+        {
+          "id": "read-10-03-5",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "However, a big city is also noisy, and it is expensive.",
+            "ko": "하지만 큰 도시는 시끄럽고 물가도 비쌉니다.",
+            "fr": "Pourtant, une grande ville est aussi bruyante, et elle coûte cher.",
+            "de": "Eine Großstadt ist jedoch auch laut und teuer.",
+            "ja": "しかし、大都会はうるさく、お金もかかります。"
+          }
+        },
+        {
+          "id": "read-10-03-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "My small apartment there cost more than a large house in a small town.",
+            "ko": "그곳의 제 작은 아파트는 작은 마을의 큰 집보다 비쌌습니다.",
+            "fr": "Mon petit appartement là-bas coûtait plus cher qu'une grande maison dans une petite ville.",
+            "de": "Meine kleine Wohnung dort kostete mehr als ein großes Haus in einer Kleinstadt.",
+            "ja": "そこでの私の小さな部屋は、小さな町の大きな家より高かったです。"
+          }
+        },
+        {
+          "id": "read-10-03-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I often felt tired, because I traveled two hours every day to work.",
+            "ko": "매일 직장에 가는 데 두 시간이 걸려서 자주 피곤했습니다.",
+            "fr": "J'étais souvent à bout de forces, parce que je passais deux heures par jour dans les transports pour aller travailler.",
+            "de": "Ich war oft müde, weil ich jeden Tag zwei Stunden zur Arbeit unterwegs war.",
+            "ja": "毎日、仕事に行くのに2時間かかるので、よく疲れていました。"
+          }
+        },
+        {
+          "id": "read-10-03-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "In a small town, life is calmer, and neighbors know each other.",
+            "ko": "작은 마을은 생활이 더 차분하고 이웃끼리 서로 압니다.",
+            "fr": "Dans une petite ville, la vie est plus calme et les voisins se connaissent.",
+            "de": "In einer Kleinstadt ist das Leben ruhiger, und die Nachbarn kennen sich.",
+            "ja": "小さな町は暮らしが穏やかで、近所の人どうしが知り合いです。"
+          }
+        },
+        {
+          "id": "read-10-03-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "When I was ill last year, three neighbors brought me soup.",
+            "ko": "작년에 제가 아팠을 때 이웃 세 분이 수프를 가져다주었습니다.",
+            "fr": "Quand j'ai été malade l'an dernier, trois voisins m'ont apporté de la soupe.",
+            "de": "Als ich letztes Jahr krank war, brachten mir drei Nachbarn Suppe.",
+            "ja": "去年、私が病気のときには、近所の3人がスープを届けてくれました。"
+          }
+        },
+        {
+          "id": "read-10-03-10",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "On the other hand, a small town has fewer jobs.",
+            "ko": "반면에 작은 마을은 일자리가 적습니다.",
+            "fr": "En revanche, une petite ville offre moins d'emplois.",
+            "de": "Dafür gibt es in einer Kleinstadt weniger Arbeitsplätze.",
+            "ja": "一方、小さな町は仕事が少ないです。"
+          }
+        },
+        {
+          "id": "read-10-03-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Young people often leave because they cannot find interesting work.",
+            "ko": "젊은 사람들은 흥미로운 일을 찾지 못해 자주 떠납니다.",
+            "fr": "Les jeunes partent souvent parce qu'ils ne trouvent pas de travail intéressant.",
+            "de": "Junge Leute ziehen oft weg, weil sie keine interessante Arbeit finden.",
+            "ja": "若い人は、面白い仕事が見つからないので、よく町を出ていきます。"
+          }
+        },
+        {
+          "id": "read-10-03-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Also, if you want to see a good film or a concert, you must travel.",
+            "ko": "또 좋은 영화나 공연을 보려면 멀리 가야 합니다.",
+            "fr": "De plus, pour voir un bon film ou un concert, il faut se déplacer.",
+            "de": "Außerdem muss man reisen, wenn man einen guten Film oder ein Konzert sehen möchte.",
+            "ja": "また、よい映画やコンサートを見たければ、遠出しなければなりません。"
+          }
+        },
+        {
+          "id": "read-10-03-13",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "I think the best choice is a small town near a big city.",
+            "ko": "가장 좋은 선택은 큰 도시 근처의 작은 마을이라고 생각합니다.",
+            "fr": "Je pense que le meilleur choix est une petite ville proche d'une grande ville.",
+            "de": "Ich glaube, die beste Wahl ist eine Kleinstadt in der Nähe einer Großstadt.",
+            "ja": "いちばんよいのは、大都会の近くにある小さな町だと思います。"
+          }
+        },
+        {
+          "id": "read-10-03-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "There, you can have quiet evenings and still go to the city on weekends.",
+            "ko": "그곳에서는 조용한 저녁을 보내면서도 주말에는 도시에 갈 수 있습니다.",
+            "fr": "Là, on a des soirées calmes et on peut tout de même aller en ville le week-end.",
+            "de": "Dort hat man ruhige Abende und kann am Wochenende trotzdem in die Stadt fahren.",
+            "ja": "そこなら、静かな夜を過ごしながら、週末には都会へ出かけられます。"
+          }
+        },
+        {
+          "id": "read-10-03-15",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Of course, everybody is different, and I respect other opinions.",
+            "ko": "물론 사람마다 다르니 다른 의견도 존중합니다.",
+            "fr": "Bien sûr, chacun est différent, et je respecte les autres opinions.",
+            "de": "Natürlich ist jeder anders, und ich respektiere andere Meinungen.",
+            "ja": "もちろん、人はそれぞれ違うので、ほかの意見も尊重します。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-03-q1",
+          "q": {
+            "en": "Why did the writer often feel tired in the city?",
+            "ko": "쓴 사람은 도시에서 왜 자주 피곤했나요?",
+            "fr": "Pourquoi l'auteur se sentait-il souvent fatigué en ville ?",
+            "de": "Warum war der Schreiber in der Großstadt oft müde?",
+            "ja": "書いた人は都会でなぜよく疲れていましたか。"
+          },
+          "options": [
+            {
+              "en": "The apartment was too noisy",
+              "ko": "집이 너무 시끄러워서",
+              "fr": "L'appartement était trop bruyant",
+              "de": "Die Wohnung war zu laut",
+              "ja": "部屋がうるさすぎたから"
+            },
+            {
+              "en": "The trip to work took two hours every day",
+              "ko": "출근길이 매일 두 시간이나 걸려서",
+              "fr": "Le trajet jusqu'au travail prenait deux heures par jour",
+              "de": "Der Weg zur Arbeit dauerte jeden Tag zwei Stunden",
+              "ja": "毎日、通勤に2時間かかったから"
+            },
+            {
+              "en": "He worked at midnight",
+              "ko": "한밤중에 일해서",
+              "fr": "Il travaillait à minuit",
+              "de": "Er arbeitete um Mitternacht",
+              "ja": "真夜中に働いていたから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-03-q2",
+          "q": {
+            "en": "What happened when the writer was ill last year?",
+            "ko": "작년에 쓴 사람이 아팠을 때 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé quand l'auteur a été malade l'an dernier ?",
+            "de": "Was geschah, als der Schreiber letztes Jahr krank war?",
+            "ja": "去年、書いた人が病気のとき、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "Nobody helped",
+              "ko": "아무도 돕지 않았다",
+              "fr": "Personne n'a aidé",
+              "de": "Niemand half",
+              "ja": "誰も助けなかった"
+            },
+            {
+              "en": "Three neighbors brought soup",
+              "ko": "이웃 세 명이 수프를 가져다주었다",
+              "fr": "Trois voisins ont apporté de la soupe",
+              "de": "Drei Nachbarn brachten Suppe",
+              "ja": "近所の3人がスープを届けた"
+            },
+            {
+              "en": "A doctor visited every day",
+              "ko": "의사가 매일 찾아왔다",
+              "fr": "Un médecin est venu chaque jour",
+              "de": "Ein Arzt kam jeden Tag",
+              "ja": "医者が毎日来た"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-03-q3",
+          "q": {
+            "en": "What does the writer think is the best choice?",
+            "ko": "쓴 사람은 무엇이 가장 좋은 선택이라고 생각하나요?",
+            "fr": "Que pense l'auteur du meilleur choix ?",
+            "de": "Was hält der Schreiber für die beste Wahl?",
+            "ja": "書いた人は何がいちばんよい選択だと考えていますか。"
+          },
+          "options": [
+            {
+              "en": "A small town near a big city",
+              "ko": "큰 도시 근처의 작은 마을",
+              "fr": "Une petite ville proche d'une grande ville",
+              "de": "Eine Kleinstadt nahe einer Großstadt",
+              "ja": "大都会の近くの小さな町"
+            },
+            {
+              "en": "A big city center",
+              "ko": "큰 도시의 중심",
+              "fr": "Le centre d'une grande ville",
+              "de": "Das Zentrum einer Großstadt",
+              "ja": "大都会の中心"
+            },
+            {
+              "en": "A village far from everything",
+              "ko": "모든 곳에서 먼 시골 마을",
+              "fr": "Un village loin de tout",
+              "de": "Ein Dorf weit weg von allem",
+              "ja": "どこからも遠い村"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "The first day of work",
+        "ko": "출근 첫날",
+        "fr": "Le premier jour de travail",
+        "de": "Der erste Arbeitstag",
+        "ja": "仕事の初日"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-10-04-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "On Monday, April 7, Leo woke up before his alarm.",
+            "ko": "4월 7일 월요일, 레오는 알람이 울리기 전에 눈을 떴다.",
+            "fr": "Le lundi 7 avril, Léo s'est réveillé avant son réveil.",
+            "de": "Am Montag, den 7. April, wachte Leo vor seinem Wecker auf.",
+            "ja": "4月7日の月曜日、レオは目覚ましが鳴る前に目が覚めました。"
+          }
+        },
+        {
+          "id": "read-10-04-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "He was nervous, because it was his first day at the bookshop.",
+            "ko": "서점에서의 첫 출근날이라 레오는 긴장했다.",
+            "fr": "Il était nerveux, parce que c'était son premier jour à la librairie.",
+            "de": "Er war nervös, weil es sein erster Tag in der Buchhandlung war.",
+            "ja": "書店での初日だったので、レオは緊張していました。"
+          }
+        },
+        {
+          "id": "read-10-04-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "He put on his best shirt, ate a small breakfast and left the house early.",
+            "ko": "가장 좋은 셔츠를 입고 간단히 아침을 먹은 뒤 일찍 집을 나섰다.",
+            "fr": "Il a mis sa plus belle chemise, a pris un petit-déjeuner léger et est parti tôt.",
+            "de": "Er zog sein bestes Hemd an, frühstückte ein wenig und verließ früh das Haus.",
+            "ja": "いちばんよいシャツを着て、軽く朝ごはんを食べ、早めに家を出ました。"
+          }
+        },
+        {
+          "id": "read-10-04-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The bus came on time, and he arrived at 8:45, fifteen minutes before opening.",
+            "ko": "버스가 제시간에 와서 개점 십오 분 전인 8시 45분에 도착했다.",
+            "fr": "Le bus est arrivé à l'heure, et il est arrivé à 8 h 45, quinze minutes avant l'ouverture.",
+            "de": "Der Bus kam pünktlich, und er war um 8:45 Uhr da, fünfzehn Minuten vor der Öffnung.",
+            "ja": "バスは時間どおりに来て、開店15分前の8時45分に着きました。"
+          }
+        },
+        {
+          "id": "read-10-04-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The owner, a kind man with gray hair, showed him the shop.",
+            "ko": "흰머리가 난 친절한 주인이 레오에게 가게를 보여 주었다.",
+            "fr": "Le patron, un homme gentil aux cheveux gris, lui a fait visiter la librairie.",
+            "de": "Der Inhaber, ein freundlicher Mann mit grauen Haaren, zeigte ihm den Laden.",
+            "ja": "白髪のやさしいオーナーが、店の中を案内してくれました。"
+          }
+        },
+        {
+          "id": "read-10-04-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "He explained where the new books go and how to use the machine at the desk.",
+            "ko": "새 책을 어디에 두는지, 계산대 기계는 어떻게 쓰는지 설명해 주었다.",
+            "fr": "Il lui a expliqué où vont les nouveaux livres et comment utiliser la machine du comptoir.",
+            "de": "Er erklärte, wohin die neuen Bücher kommen und wie man die Maschine am Tresen bedient.",
+            "ja": "新しい本をどこに置くか、カウンターの機械をどう使うかを説明してくれました。"
+          }
+        },
+        {
+          "id": "read-10-04-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Leo tried to remember everything, but there was so much to learn.",
+            "ko": "레오는 모두 기억하려 했지만 배울 것이 너무 많았다.",
+            "fr": "Léo a essayé de tout retenir, mais il y avait tant à apprendre.",
+            "de": "Leo versuchte, sich alles zu merken, aber es gab so viel zu lernen.",
+            "ja": "レオは全部覚えようとしましたが、学ぶことがあまりにも多かったです。"
+          }
+        },
+        {
+          "id": "read-10-04-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "At 10:00, the first customer came.",
+            "ko": "10시에 첫 손님이 왔다.",
+            "fr": "À 10 h, la première cliente est arrivée.",
+            "de": "Um 10 Uhr kam die erste Kundin.",
+            "ja": "10時に、最初のお客さんが来ました。"
+          }
+        },
+        {
+          "id": "read-10-04-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "She wanted a book for her grandson, but she did not remember the title.",
+            "ko": "손자에게 줄 책을 찾았지만 제목이 기억나지 않는다고 했다.",
+            "fr": "Elle voulait un livre pour son petit-fils, mais elle ne se souvenait pas du titre.",
+            "de": "Sie wollte ein Buch für ihren Enkel, aber sie erinnerte sich nicht an den Titel.",
+            "ja": "その人は孫に贈る本を探していましたが、題名を思い出せませんでした。"
+          }
+        },
+        {
+          "id": "read-10-04-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Leo asked her a few questions, and together they found it.",
+            "ko": "레오가 몇 가지를 묻자 둘이 함께 그 책을 찾아냈다.",
+            "fr": "Léo lui a posé quelques questions, et ils l'ont trouvé ensemble.",
+            "de": "Leo stellte ihr ein paar Fragen, und gemeinsam fanden sie es.",
+            "ja": "レオがいくつか質問して、二人でその本を見つけました。"
+          }
+        },
+        {
+          "id": "read-10-04-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "At noon, Leo was hungry, but he was also happy.",
+            "ko": "정오에 레오는 배가 고팠지만 기분도 좋았다.",
+            "fr": "À midi, Léo avait faim, mais il était aussi content.",
+            "de": "Mittags hatte Leo Hunger, aber er war auch glücklich.",
+            "ja": "正午、レオはおなかがすいていましたが、うれしくもありました。"
+          }
+        },
+        {
+          "id": "read-10-04-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "The owner invited him to have lunch with the other workers.",
+            "ko": "주인이 다른 직원들과 함께 점심을 먹자고 청했다.",
+            "fr": "Le patron l'a invité à déjeuner avec les autres employés.",
+            "de": "Der Inhaber lud ihn ein, mit den anderen Mitarbeitern zu Mittag zu essen.",
+            "ja": "オーナーは、ほかの店員たちと一緒に昼ごはんを食べようと誘ってくれました。"
+          }
+        },
+        {
+          "id": "read-10-04-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "They ate soup and bread and laughed about the strange questions customers ask.",
+            "ko": "수프와 빵을 먹으며 손님들의 이상한 질문에 대해 웃었다.",
+            "fr": "Ils ont mangé de la soupe et du pain en riant des questions étranges des clients.",
+            "de": "Sie aßen Suppe und Brot und lachten über die seltsamen Fragen der Kunden.",
+            "ja": "スープとパンを食べながら、お客さんの変わった質問について笑い合いました。"
+          }
+        },
+        {
+          "id": "read-10-04-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "In the afternoon, Leo dropped a pile of books, but the owner said it happens to everyone.",
+            "ko": "오후에 레오가 책 더미를 떨어뜨렸지만 주인은 누구나 겪는 일이라고 했다.",
+            "fr": "L'après-midi, Léo a fait tomber une pile de livres, mais le patron a dit que cela arrive à tout le monde.",
+            "de": "Am Nachmittag ließ Leo einen Bücherstapel fallen, aber der Inhaber sagte, das passiere jedem.",
+            "ja": "午後、レオは本の山を落としてしまいましたが、オーナーは誰にでもあることだと言いました。"
+          }
+        },
+        {
+          "id": "read-10-04-15",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "At 6:00, he went home tired, but he knew that he would like this job.",
+            "ko": "6시에 레오는 피곤한 채 집에 갔지만 이 일이 마음에 들 거라는 걸 알았다.",
+            "fr": "À 18 h, il est rentré fatigué, mais il savait qu'il aimerait ce travail.",
+            "de": "Um 18 Uhr ging er müde nach Hause, aber er wusste, dass ihm diese Arbeit gefallen würde.",
+            "ja": "6時、レオは疲れて家に帰りましたが、この仕事が気に入ると確信していました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-04-q1",
+          "q": {
+            "en": "Why was Leo nervous?",
+            "ko": "레오는 왜 긴장했나요?",
+            "fr": "Pourquoi Léo était-il nerveux ?",
+            "de": "Warum war Leo nervös?",
+            "ja": "レオはなぜ緊張していましたか。"
+          },
+          "options": [
+            {
+              "en": "It was his first day at the bookshop",
+              "ko": "서점에서의 첫 출근날이어서",
+              "fr": "C'était son premier jour à la librairie",
+              "de": "Es war sein erster Tag in der Buchhandlung",
+              "ja": "書店での初日だったから"
+            },
+            {
+              "en": "He lost his key",
+              "ko": "열쇠를 잃어버려서",
+              "fr": "Il avait perdu sa clé",
+              "de": "Er hatte seinen Schlüssel verloren",
+              "ja": "鍵をなくしたから"
+            },
+            {
+              "en": "He was late",
+              "ko": "늦어서",
+              "fr": "Il était en retard",
+              "de": "Er war zu spät",
+              "ja": "遅刻したから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-10-04-q2",
+          "q": {
+            "en": "What happened at 10:00?",
+            "ko": "10시에 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé à 10 h ?",
+            "de": "Was geschah um 10 Uhr?",
+            "ja": "10時に何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "The owner went home",
+              "ko": "주인이 집에 갔다",
+              "fr": "Le patron est rentré",
+              "de": "Der Inhaber ging nach Hause",
+              "ja": "オーナーが帰った"
+            },
+            {
+              "en": "The first customer came",
+              "ko": "첫 손님이 왔다",
+              "fr": "La première cliente est arrivée",
+              "de": "Die erste Kundin kam",
+              "ja": "最初のお客さんが来た"
+            },
+            {
+              "en": "Leo had lunch",
+              "ko": "레오가 점심을 먹었다",
+              "fr": "Léo a déjeuné",
+              "de": "Leo aß zu Mittag",
+              "ja": "レオが昼ごはんを食べた"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-04-q3",
+          "q": {
+            "en": "How did Leo feel at the end of the day?",
+            "ko": "레오는 하루가 끝났을 때 기분이 어땠나요?",
+            "fr": "Comment Léo se sentait-il à la fin de la journée ?",
+            "de": "Wie fühlte sich Leo am Ende des Tages?",
+            "ja": "レオは一日の終わりにどんな気持ちでしたか。"
+          },
+          "options": [
+            {
+              "en": "Angry and bored",
+              "ko": "화가 나고 지루했다",
+              "fr": "En colère et ennuyé",
+              "de": "Wütend und gelangweilt",
+              "ja": "腹が立って退屈だった"
+            },
+            {
+              "en": "Sad and lonely",
+              "ko": "슬프고 외로웠다",
+              "fr": "Triste et seul",
+              "de": "Traurig und einsam",
+              "ja": "悲しくてさびしかった"
+            },
+            {
+              "en": "Tired, but sure he would like the job",
+              "ko": "피곤했지만 이 일이 마음에 들 거라고 확신했다",
+              "fr": "Fatigué, mais sûr qu'il aimerait ce travail",
+              "de": "Müde, aber sicher, dass ihm die Arbeit gefallen würde",
+              "ja": "疲れたが、この仕事が気に入ると確信していた"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "Cooking at home",
+        "ko": "집에서 요리하기",
+        "fr": "Cuisiner à la maison",
+        "de": "Zu Hause kochen",
+        "ja": "家で料理すること"
+      },
+      "form": "opinion",
+      "sentences": [
+        {
+          "id": "read-10-06-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I think cooking at home is better than eating out, and I have three reasons.",
+            "ko": "저는 집에서 요리하는 것이 외식보다 낫다고 생각하며, 이유는 세 가지입니다.",
+            "fr": "Je pense que cuisiner à la maison vaut mieux que manger au restaurant, et j'ai trois raisons.",
+            "de": "Ich finde, zu Hause zu kochen ist besser als auswärts zu essen, und ich habe drei Gründe.",
+            "ja": "私は、外食より家で料理するほうがよいと思います。理由は三つあります。"
+          }
+        },
+        {
+          "id": "read-10-06-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "First, it is cheaper.",
+            "ko": "첫째, 더 쌉니다.",
+            "fr": "D'abord, c'est moins cher.",
+            "de": "Erstens ist es billiger.",
+            "ja": "一つ目は、そのほうが安いことです。"
+          }
+        },
+        {
+          "id": "read-10-06-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "A simple soup for four people costs about 8 dollars, but four meals in a café cost 20 dollars.",
+            "ko": "네 명이 먹는 간단한 수프는 약 8달러지만 카페에서 네 끼를 먹으면 20달러입니다.",
+            "fr": "Une soupe simple pour quatre personnes coûte environ 8 dollars, mais quatre repas au café coûtent 20 dollars.",
+            "de": "Eine einfache Suppe für vier Personen kostet etwa 8 Dollar, vier Mahlzeiten im Café dagegen 20 Dollar.",
+            "ja": "4人分の簡単なスープは約8ドルですが、カフェで4食食べると20ドルかかります。"
+          }
+        },
+        {
+          "id": "read-10-06-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Second, you know what is in your food.",
+            "ko": "둘째, 음식에 무엇이 들어가는지 알 수 있습니다.",
+            "fr": "Ensuite, on sait ce qu'il y a dans son repas.",
+            "de": "Zweitens weiß man, was im Essen steckt.",
+            "ja": "二つ目は、食べ物に何が入っているかがわかることです。"
+          }
+        },
+        {
+          "id": "read-10-06-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Third, cooking is a calm and creative activity.",
+            "ko": "셋째, 요리는 차분하고 창의적인 활동입니다.",
+            "fr": "Enfin, cuisiner est une activité calme et créative.",
+            "de": "Drittens ist Kochen eine ruhige und kreative Tätigkeit.",
+            "ja": "三つ目は、料理が落ち着いた創造的な活動だということです。"
+          }
+        },
+        {
+          "id": "read-10-06-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "After a long day, I enjoy cutting vegetables and listening to music.",
+            "ko": "긴 하루를 보낸 뒤 음악을 들으며 채소를 써는 일이 즐겁습니다.",
+            "fr": "Après une longue journée, j'aime couper des légumes en écoutant de la musique.",
+            "de": "Nach einem langen Tag schneide ich gern Gemüse und höre Musik.",
+            "ja": "長い一日のあと、音楽を聞きながら野菜を切るのが楽しいです。"
+          }
+        },
+        {
+          "id": "read-10-06-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "It helps me to forget my worries.",
+            "ko": "걱정을 잊는 데 도움이 됩니다.",
+            "fr": "Cela m'aide à oublier mes soucis.",
+            "de": "Das hilft mir, meine Sorgen zu vergessen.",
+            "ja": "心配ごとを忘れる助けになります。"
+          }
+        },
+        {
+          "id": "read-10-06-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "When friends come to visit, cooking together is also a good way to talk.",
+            "ko": "친구가 놀러 오면 함께 요리하는 것도 이야기하기 좋은 방법입니다.",
+            "fr": "Quand des amis viennent, cuisiner ensemble est aussi une bonne façon de discuter.",
+            "de": "Wenn Freunde zu Besuch kommen, ist gemeinsames Kochen auch eine gute Gelegenheit zum Reden.",
+            "ja": "友だちが来たときも、一緒に料理するのは話をするよい機会です。"
+          }
+        },
+        {
+          "id": "read-10-06-9",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "However, I understand that not everyone has time.",
+            "ko": "하지만 모두에게 시간이 있는 것은 아니라는 점도 이해합니다.",
+            "fr": "Cependant, je comprends que tout le monde n'a pas le temps.",
+            "de": "Mir ist aber klar, dass nicht jeder Zeit hat.",
+            "ja": "ただ、誰もが時間に余裕があるわけではないことも理解しています。"
+          }
+        },
+        {
+          "id": "read-10-06-10",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "If you work late, a simple meal from a café is sometimes the best option.",
+            "ko": "늦게까지 일한다면 카페의 간단한 식사가 때로는 가장 좋은 선택입니다.",
+            "fr": "Si vous finissez tard, un repas simple au café est parfois la meilleure solution.",
+            "de": "Wer lange arbeitet, für den ist eine einfache Mahlzeit im Café manchmal die beste Lösung.",
+            "ja": "遅くまで働く日は、カフェの簡単な食事が最善のこともあります。"
+          }
+        },
+        {
+          "id": "read-10-06-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Also, a café is a nice place to meet people.",
+            "ko": "또 카페는 사람을 만나기 좋은 곳이기도 합니다.",
+            "fr": "De plus, un café est un bel endroit pour retrouver des gens.",
+            "de": "Außerdem ist ein Café ein schöner Ort, um Leute zu treffen.",
+            "ja": "また、カフェは人に会うのにもよい場所です。"
+          }
+        },
+        {
+          "id": "read-10-06-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "So I do not say that eating out is bad.",
+            "ko": "그래서 외식이 나쁘다고 말하는 것은 아닙니다.",
+            "fr": "Je ne dis donc pas que manger dehors est mauvais.",
+            "de": "Ich sage also nicht, dass auswärts zu essen schlecht ist.",
+            "ja": "ですから、外食が悪いと言うつもりはありません。"
+          }
+        },
+        {
+          "id": "read-10-06-13",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "In my opinion, the best way is to cook at home most days and to go out once or twice a week.",
+            "ko": "제 생각에 가장 좋은 방법은 대부분 집에서 요리하고 일주일에 한두 번 외식하는 것입니다.",
+            "fr": "À mon avis, le mieux est de cuisiner chez soi la plupart des jours et de sortir une ou deux fois par semaine.",
+            "de": "Meiner Meinung nach ist es am besten, an den meisten Tagen zu Hause zu kochen und ein- oder zweimal pro Woche auszugehen.",
+            "ja": "私は、ほとんどの日は家で料理して、週に1、2回外食するのがいちばんだと思います。"
+          }
+        },
+        {
+          "id": "read-10-06-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "That way, you save money, and you still have special evenings.",
+            "ko": "그렇게 하면 돈도 아끼고 특별한 저녁도 즐길 수 있습니다.",
+            "fr": "Ainsi, on économise de l'argent et on garde des soirées spéciales.",
+            "de": "So spart man Geld und hat trotzdem besondere Abende.",
+            "ja": "そうすれば、お金も節約できて、特別な夜も楽しめます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-06-q1",
+          "q": {
+            "en": "Why is cooking at home cheaper, according to the writer?",
+            "ko": "쓴 사람에 따르면 집에서 요리하면 왜 더 싼가요?",
+            "fr": "Pourquoi cuisiner chez soi coûte-t-il moins cher, selon l'auteur ?",
+            "de": "Warum ist Kochen zu Hause laut dem Schreiber billiger?",
+            "ja": "書いた人によると、家で料理するとなぜ安いのですか。"
+          },
+          "options": [
+            {
+              "en": "Because food is free at home",
+              "ko": "집에서는 음식이 공짜여서",
+              "fr": "Parce que la nourriture est gratuite chez soi",
+              "de": "Weil das Essen zu Hause gratis ist",
+              "ja": "家では食べ物が無料だから"
+            },
+            {
+              "en": "A soup for four costs about 8 dollars, and four café meals cost 20",
+              "ko": "네 명 수프는 약 8달러, 카페 네 끼는 20달러여서",
+              "fr": "Une soupe pour quatre coûte environ 8 dollars, et quatre repas au café en coûtent 20",
+              "de": "Eine Suppe für vier kostet etwa 8 Dollar, vier Café-Mahlzeiten kosten 20",
+              "ja": "4人分のスープは約8ドル、カフェの4食は20ドルだから"
+            },
+            {
+              "en": "Because cafés are closed",
+              "ko": "카페가 문을 닫아서",
+              "fr": "Parce que les cafés sont fermés",
+              "de": "Weil Cafés geschlossen sind",
+              "ja": "カフェが閉まっているから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-06-q2",
+          "q": {
+            "en": "Why does the writer enjoy cooking after a long day?",
+            "ko": "쓴 사람은 긴 하루 뒤에 요리하는 것이 왜 즐겁다고 하나요?",
+            "fr": "Pourquoi l'auteur aime-t-il cuisiner après une longue journée ?",
+            "de": "Warum kocht der Schreiber nach einem langen Tag gern?",
+            "ja": "書いた人は長い一日のあと、なぜ料理が楽しいのですか。"
+          },
+          "options": [
+            {
+              "en": "It helps to forget worries",
+              "ko": "걱정을 잊는 데 도움이 돼서",
+              "fr": "Cela aide à oublier ses soucis",
+              "de": "Es hilft, die Sorgen zu vergessen",
+              "ja": "心配ごとを忘れられるから"
+            },
+            {
+              "en": "It helps with sleep",
+              "ko": "잠이 잘 와서",
+              "fr": "Cela aide à dormir",
+              "de": "Es hilft beim Schlafen",
+              "ja": "よく眠れるから"
+            },
+            {
+              "en": "It is a fast way to eat",
+              "ko": "빨리 먹을 수 있어서",
+              "fr": "C'est une façon rapide de manger",
+              "de": "Es geht schnell",
+              "ja": "早く食べられるから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-10-06-q3",
+          "q": {
+            "en": "What does the writer think is the best way?",
+            "ko": "쓴 사람은 무엇이 가장 좋은 방법이라고 생각하나요?",
+            "fr": "Quelle est la meilleure façon, selon l'auteur ?",
+            "de": "Was hält der Schreiber für den besten Weg?",
+            "ja": "書いた人は何がいちばんよい方法だと考えていますか。"
+          },
+          "options": [
+            {
+              "en": "Eat out every day",
+              "ko": "매일 외식하기",
+              "fr": "Manger dehors chaque jour",
+              "de": "Jeden Tag auswärts essen",
+              "ja": "毎日外食する"
+            },
+            {
+              "en": "Cook at home most days and eat out once or twice a week",
+              "ko": "대부분 집에서 요리하고 주 1~2회 외식하기",
+              "fr": "Cuisiner chez soi la plupart des jours et sortir une ou deux fois par semaine",
+              "de": "An den meisten Tagen zu Hause kochen und ein- oder zweimal pro Woche auswärts essen",
+              "ja": "ほとんどの日は家で料理し、週に1、2回外食する"
+            },
+            {
+              "en": "Never cook",
+              "ko": "절대 요리하지 않기",
+              "fr": "Ne jamais cuisiner",
+              "de": "Nie kochen",
+              "ja": "全く料理しない"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "A surprise birthday",
+        "ko": "깜짝 생일 파티",
+        "fr": "Un anniversaire surprise",
+        "de": "Eine Überraschungsparty",
+        "ja": "サプライズの誕生日"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-10-07-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Mina's birthday was on Saturday, but she thought that everybody had forgotten it.",
+            "ko": "미나의 생일은 토요일이었지만 미나는 모두가 잊었다고 생각했다.",
+            "fr": "L'anniversaire de Mina tombait un samedi, mais elle croyait que tout le monde l'avait oublié.",
+            "de": "Minas Geburtstag war am Samstag, aber sie dachte, alle hätten ihn vergessen.",
+            "ja": "ミナの誕生日は土曜日でしたが、ミナはみんなに忘れられたと思っていました。"
+          }
+        },
+        {
+          "id": "read-10-07-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Nobody had called her in the morning, and there were no messages on her phone.",
+            "ko": "아침에 아무도 전화하지 않았고 휴대전화에 메시지도 없었다.",
+            "fr": "Personne ne l'avait appelée le matin, et il n'y avait aucun message sur son téléphone.",
+            "de": "Am Morgen hatte niemand angerufen, und auf ihrem Telefon war keine Nachricht.",
+            "ja": "朝、誰からも電話はなく、携帯電話にメッセージもありませんでした。"
+          }
+        },
+        {
+          "id": "read-10-07-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She felt a little sad, so she decided to go for a walk in the park.",
+            "ko": "조금 슬퍼져서 공원으로 산책을 가기로 했다.",
+            "fr": "Elle se sentait un peu triste, alors elle a décidé de se promener dans le parc.",
+            "de": "Sie war ein bisschen traurig und beschloss deshalb, im Park spazieren zu gehen.",
+            "ja": "少し悲しくなって、公園へ散歩に行くことにしました。"
+          }
+        },
+        {
+          "id": "read-10-07-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The weather was warm, and many families were having picnics.",
+            "ko": "날씨는 따뜻했고 많은 가족이 소풍을 즐기고 있었다.",
+            "fr": "Il faisait doux, et beaucoup de familles pique-niquaient.",
+            "de": "Das Wetter war warm, und viele Familien machten ein Picknick.",
+            "ja": "天気は暖かく、たくさんの家族がピクニックをしていました。"
+          }
+        },
+        {
+          "id": "read-10-07-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "At 3:00, her phone rang.",
+            "ko": "3시에 전화가 울렸다.",
+            "fr": "À 15 h, son téléphone a sonné.",
+            "de": "Um 15 Uhr klingelte ihr Telefon.",
+            "ja": "3時に、携帯電話が鳴りました。"
+          }
+        },
+        {
+          "id": "read-10-07-6",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "It was Leo, and he asked her to come to the library, because he needed help with a book.",
+            "ko": "레오였고, 책 때문에 도움이 필요하다며 도서관으로 와 달라고 했다.",
+            "fr": "C'était Léo, et il lui a demandé de venir à la bibliothèque, parce qu'il avait besoin d'aide pour un livre.",
+            "de": "Es war Leo, und er bat sie, in die Bibliothek zu kommen, weil er Hilfe mit einem Buch brauchte.",
+            "ja": "レオからで、本のことで手伝ってほしいから図書館に来てほしいと言われました。"
+          }
+        },
+        {
+          "id": "read-10-07-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Mina was surprised, because the library is usually closed on Saturday afternoon.",
+            "ko": "도서관은 보통 토요일 오후에 닫기 때문에 미나는 놀랐다.",
+            "fr": "Mina était surprise, car la bibliothèque est d'habitude fermée le samedi après-midi.",
+            "de": "Mina war überrascht, denn die Bibliothek ist samstagnachmittags normalerweise geschlossen.",
+            "ja": "図書館は土曜日の午後はたいてい閉まっているので、ミナは驚きました。"
+          }
+        },
+        {
+          "id": "read-10-07-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "However, she agreed, and she walked there.",
+            "ko": "그래도 미나는 승낙하고 걸어서 도서관으로 갔다.",
+            "fr": "Elle a quand même accepté et y est allée à pied.",
+            "de": "Trotzdem sagte sie zu und ging zu Fuß dorthin.",
+            "ja": "それでも承知して、歩いて向かいました。"
+          }
+        },
+        {
+          "id": "read-10-07-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The door was open, and the room was dark.",
+            "ko": "문은 열려 있었고 방 안은 어두웠다.",
+            "fr": "La porte était ouverte, et la salle était sombre.",
+            "de": "Die Tür stand offen, und der Raum war dunkel.",
+            "ja": "ドアは開いていて、部屋の中は暗かったです。"
+          }
+        },
+        {
+          "id": "read-10-07-10",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "When she came in, the lights went on, and ten people shouted, \"Happy birthday!\"",
+            "ko": "미나가 들어서자 불이 켜졌고 열 명이 \"생일 축하해!\" 하고 외쳤다.",
+            "fr": "Quand elle est entrée, les lumières se sont allumées, et dix personnes ont crié : \"Joyeux anniversaire !\"",
+            "de": "Als sie hereinkam, ging das Licht an, und zehn Leute riefen: \"Alles Gute zum Geburtstag!\"",
+            "ja": "中に入ると明かりがつき、10人が「お誕生日おめでとう！」と叫びました。"
+          }
+        },
+        {
+          "id": "read-10-07-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Her mother, her brother and her friends were there, with a big cake on the table.",
+            "ko": "어머니와 오빠와 친구들이 있었고 탁자에는 큰 케이크가 놓여 있었다.",
+            "fr": "Sa mère, son frère et ses amis étaient là, avec un grand gâteau sur la table.",
+            "de": "Ihre Mutter, ihr Bruder und ihre Freunde waren da, mit einer großen Torte auf dem Tisch.",
+            "ja": "母と兄と友だちがいて、テーブルには大きなケーキがありました。"
+          }
+        },
+        {
+          "id": "read-10-07-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Mina laughed and cried at the same time.",
+            "ko": "미나는 웃으면서 울었다.",
+            "fr": "Mina riait et pleurait en même temps.",
+            "de": "Mina lachte und weinte zugleich.",
+            "ja": "ミナは笑いながら泣きました。"
+          }
+        },
+        {
+          "id": "read-10-07-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Leo said, \"We kept the secret for two weeks, and it was not easy.\"",
+            "ko": "레오가 \"이 비밀을 2주 동안 지켰는데 쉽지 않았어.\" 하고 말했다.",
+            "fr": "Léo a dit : \"Nous avons gardé le secret pendant deux semaines, et ce n'était pas facile.\"",
+            "de": "Leo sagte: \"Wir haben das Geheimnis zwei Wochen lang bewahrt, und das war nicht leicht.\"",
+            "ja": "レオは「2週間も秘密にしていたんだ。簡単じゃなかったよ」と言いました。"
+          }
+        },
+        {
+          "id": "read-10-07-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "They ate cake, drank tea and sang for hours.",
+            "ko": "모두 케이크를 먹고 차를 마시며 몇 시간 동안 노래했다.",
+            "fr": "Ils ont mangé du gâteau, bu du thé et chanté pendant des heures.",
+            "de": "Sie aßen Kuchen, tranken Tee und sangen stundenlang.",
+            "ja": "みんなでケーキを食べ、お茶を飲み、何時間も歌いました。"
+          }
+        },
+        {
+          "id": "read-10-07-15",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "Later, Mina said it was the best birthday of her life, because it was a complete surprise.",
+            "ko": "나중에 미나는 완전한 깜짝 선물이어서 인생 최고의 생일이었다고 말했다.",
+            "fr": "Plus tard, Mina a dit que c'était le plus bel anniversaire de sa vie, parce que c'était une surprise totale.",
+            "de": "Später sagte Mina, es sei der schönste Geburtstag ihres Lebens gewesen, weil es eine völlige Überraschung war.",
+            "ja": "あとで、ミナは完全なサプライズだったので、人生で最高の誕生日だったと話しました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-07-q1",
+          "q": {
+            "en": "Why did Mina feel sad in the morning?",
+            "ko": "미나는 아침에 왜 슬펐나요?",
+            "fr": "Pourquoi Mina était-elle triste le matin ?",
+            "de": "Warum war Mina am Morgen traurig?",
+            "ja": "ミナは朝なぜ悲しかったのですか。"
+          },
+          "options": [
+            {
+              "en": "She was ill",
+              "ko": "몸이 아파서",
+              "fr": "Elle était malade",
+              "de": "Sie war krank",
+              "ja": "具合が悪かったから"
+            },
+            {
+              "en": "Nobody had called her or written",
+              "ko": "아무도 전화나 메시지를 보내지 않아서",
+              "fr": "Personne ne l'avait appelée ni ne lui avait écrit",
+              "de": "Niemand hatte angerufen oder geschrieben",
+              "ja": "誰も電話もメッセージもくれなかったから"
+            },
+            {
+              "en": "It was raining",
+              "ko": "비가 와서",
+              "fr": "Il pleuvait",
+              "de": "Es regnete",
+              "ja": "雨が降っていたから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-07-q2",
+          "q": {
+            "en": "Why was Mina surprised that the library was open?",
+            "ko": "도서관이 열려 있어서 미나가 왜 놀랐나요?",
+            "fr": "Pourquoi Mina était-elle surprise que la bibliothèque soit ouverte ?",
+            "de": "Warum war Mina überrascht, dass die Bibliothek offen war?",
+            "ja": "図書館が開いていてミナはなぜ驚きましたか。"
+          },
+          "options": [
+            {
+              "en": "It was a holiday",
+              "ko": "휴일이어서",
+              "fr": "C'était un jour férié",
+              "de": "Es war ein Feiertag",
+              "ja": "休日だったから"
+            },
+            {
+              "en": "It was too early",
+              "ko": "너무 이른 시간이어서",
+              "fr": "Il était trop tôt",
+              "de": "Es war zu früh",
+              "ja": "早すぎる時間だったから"
+            },
+            {
+              "en": "It is usually closed on Saturday afternoon",
+              "ko": "보통 토요일 오후에는 닫혀 있어서",
+              "fr": "Elle est d'habitude fermée le samedi après-midi",
+              "de": "Sie ist samstagnachmittags normalerweise geschlossen",
+              "ja": "土曜日の午後はたいてい閉まっているから"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-10-07-q3",
+          "q": {
+            "en": "What happened when Mina came into the library?",
+            "ko": "미나가 도서관에 들어서자 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé quand Mina est entrée dans la bibliothèque ?",
+            "de": "Was geschah, als Mina die Bibliothek betrat?",
+            "ja": "ミナが図書館に入ると、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "The lights went on and ten people shouted \"Happy birthday!\"",
+              "ko": "불이 켜지고 열 명이 \"생일 축하해!\" 하고 외쳤다",
+              "fr": "Les lumières se sont allumées et dix personnes ont crié \"Joyeux anniversaire !\"",
+              "de": "Das Licht ging an, und zehn Leute riefen \"Alles Gute zum Geburtstag!\"",
+              "ja": "明かりがつき、10人が「お誕生日おめでとう！」と叫んだ"
+            },
+            {
+              "en": "Leo gave her a book",
+              "ko": "레오가 책을 한 권 주었다",
+              "fr": "Léo lui a donné un livre",
+              "de": "Leo gab ihr ein Buch",
+              "ja": "レオが本をくれた"
+            },
+            {
+              "en": "The library closed",
+              "ko": "도서관이 문을 닫았다",
+              "fr": "La bibliothèque a fermé",
+              "de": "Die Bibliothek schloss",
+              "ja": "図書館が閉まった"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "Why read for fun?",
+        "ko": "왜 즐거움으로 읽어야 할까요?",
+        "fr": "Pourquoi lire pour le plaisir ?",
+        "de": "Warum zum Vergnügen lesen?",
+        "ja": "なぜ楽しみのために読むのか"
+      },
+      "form": "opinion",
+      "sentences": [
+        {
+          "id": "read-10-08-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "In my opinion, everyone should read something for fun every day, even if it is only for 15 minutes.",
+            "ko": "제 생각에 누구나 하루 15분만이라도 즐거움으로 무언가를 읽어야 합니다.",
+            "fr": "À mon avis, chacun devrait lire quelque chose pour le plaisir chaque jour, même seulement 15 minutes.",
+            "de": "Meiner Meinung nach sollte jeder jeden Tag zum Vergnügen etwas lesen, und sei es nur 15 Minuten.",
+            "ja": "私は、たった15分でも、誰もが毎日楽しみのために何かを読むべきだと思います。"
+          }
+        },
+        {
+          "id": "read-10-08-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Reading is not only for school.",
+            "ko": "독서는 학교 공부만을 위한 것이 아닙니다.",
+            "fr": "La lecture n'est pas seulement pour l'école.",
+            "de": "Lesen ist nicht nur etwas für die Schule.",
+            "ja": "読書は学校のためだけのものではありません。"
+          }
+        },
+        {
+          "id": "read-10-08-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "When we read, we see the world through other people's eyes.",
+            "ko": "책을 읽으면 다른 사람의 눈으로 세상을 보게 됩니다.",
+            "fr": "Quand nous lisons, nous voyons le monde avec les yeux des autres.",
+            "de": "Beim Lesen sehen wir die Welt mit den Augen anderer.",
+            "ja": "本を読むと、他の人の目を通して世界を見ることができます。"
+          }
+        },
+        {
+          "id": "read-10-08-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "This helps us to understand why people think and act as they do.",
+            "ko": "그러면 사람들이 왜 그렇게 생각하고 행동하는지 이해하는 데 도움이 됩니다.",
+            "fr": "Cela nous aide à comprendre pourquoi les gens pensent et agissent comme ils le font.",
+            "de": "Das hilft uns zu verstehen, warum Menschen so denken und handeln, wie sie es tun.",
+            "ja": "それは、人がなぜそう考え、そう行動するのかを理解する助けになります。"
+          }
+        },
+        {
+          "id": "read-10-08-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I started to read for fun when I was twelve.",
+            "ko": "저는 열두 살에 즐거움으로 책을 읽기 시작했습니다.",
+            "fr": "J'ai commencé à lire pour le plaisir à douze ans.",
+            "de": "Ich fing mit zwölf an, zum Vergnügen zu lesen.",
+            "ja": "私は12歳のときに、楽しみのために読み始めました。"
+          }
+        },
+        {
+          "id": "read-10-08-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "At first, I read only short stories, because long books looked too difficult.",
+            "ko": "처음에는 긴 책이 너무 어려워 보여서 짧은 이야기만 읽었습니다.",
+            "fr": "Au début, je ne lisais que des histoires courtes, car les longs livres me semblaient trop difficiles.",
+            "de": "Anfangs las ich nur kurze Geschichten, weil lange Bücher mir zu schwer vorkamen.",
+            "ja": "最初は、長い本は難しそうだったので、短い話だけを読んでいました。"
+          }
+        },
+        {
+          "id": "read-10-08-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Little by little, I enjoyed longer stories, and my words became richer.",
+            "ko": "조금씩 더 긴 이야기를 즐기게 되었고 어휘도 풍부해졌습니다.",
+            "fr": "Petit à petit, j'ai aimé des histoires plus longues, et mon vocabulaire s'est enrichi.",
+            "de": "Nach und nach mochte ich längere Geschichten, und mein Wortschatz wurde reicher.",
+            "ja": "少しずつ長い話も楽しめるようになり、言葉も豊かになりました。"
+          }
+        },
+        {
+          "id": "read-10-08-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Today, I can write a letter or an email without a dictionary.",
+            "ko": "지금은 사전 없이도 편지나 이메일을 쓸 수 있습니다.",
+            "fr": "Aujourd'hui, je peux écrire une lettre ou un e-mail sans dictionnaire.",
+            "de": "Heute kann ich einen Brief oder eine E-Mail ohne Wörterbuch schreiben.",
+            "ja": "今では、辞書なしで手紙やメールが書けます。"
+          }
+        },
+        {
+          "id": "read-10-08-9",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Some people say that they have no time to read.",
+            "ko": "읽을 시간이 없다고 말하는 사람도 있습니다.",
+            "fr": "Certains disent qu'ils n'ont pas le temps de lire.",
+            "de": "Manche sagen, sie hätten keine Zeit zum Lesen.",
+            "ja": "読む時間がないと言う人もいます。"
+          }
+        },
+        {
+          "id": "read-10-08-10",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "However, I think the problem is not time but habit.",
+            "ko": "하지만 저는 문제가 시간이 아니라 습관이라고 생각합니다.",
+            "fr": "Pourtant, je pense que le problème n'est pas le temps, mais l'habitude.",
+            "de": "Ich glaube jedoch, das Problem ist nicht die Zeit, sondern die Gewohnheit.",
+            "ja": "しかし、問題は時間ではなく習慣だと私は思います。"
+          }
+        },
+        {
+          "id": "read-10-08-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "If you read on the bus or before bed, you can finish a book in a month.",
+            "ko": "버스에서나 자기 전에 읽으면 한 달에 한 권을 끝낼 수 있습니다.",
+            "fr": "Si vous lisez dans le bus ou avant de dormir, vous pouvez finir un livre en un mois.",
+            "de": "Wer im Bus oder vor dem Schlafen liest, kann in einem Monat ein Buch beenden.",
+            "ja": "バスの中や寝る前に読めば、1か月で1冊読み終えられます。"
+          }
+        },
+        {
+          "id": "read-10-08-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "A small habit can change a lot in a year.",
+            "ko": "작은 습관이 일 년이면 많은 것을 바꿀 수 있습니다.",
+            "fr": "Une petite habitude peut beaucoup changer en un an.",
+            "de": "Eine kleine Gewohnheit kann in einem Jahr viel verändern.",
+            "ja": "小さな習慣が、1年で多くのことを変えられます。"
+          }
+        },
+        {
+          "id": "read-10-08-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Of course, a book does not need to be famous or long.",
+            "ko": "물론 책이 유명하거나 길 필요는 없습니다.",
+            "fr": "Bien sûr, un livre n'a pas besoin d'être célèbre ou long.",
+            "de": "Natürlich muss ein Buch weder berühmt noch lang sein.",
+            "ja": "もちろん、本は有名である必要も、長い必要もありません。"
+          }
+        },
+        {
+          "id": "read-10-08-14",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "The best book is the one you want to finish.",
+            "ko": "가장 좋은 책은 끝까지 읽고 싶은 책입니다.",
+            "fr": "Le meilleur livre est celui qu'on a envie de finir.",
+            "de": "Das beste Buch ist das, das man zu Ende lesen möchte.",
+            "ja": "いちばんよい本は、最後まで読みたくなる本です。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-08-q1",
+          "q": {
+            "en": "Why did the writer first read only short stories?",
+            "ko": "쓴 사람은 처음에 왜 짧은 이야기만 읽었나요?",
+            "fr": "Pourquoi l'auteur ne lisait-il d'abord que des histoires courtes ?",
+            "de": "Warum las der Schreiber zuerst nur kurze Geschichten?",
+            "ja": "書いた人は最初なぜ短い話だけを読みましたか。"
+          },
+          "options": [
+            {
+              "en": "Long books looked too difficult",
+              "ko": "긴 책이 너무 어려워 보여서",
+              "fr": "Les longs livres semblaient trop difficiles",
+              "de": "Lange Bücher kamen ihm zu schwer vor",
+              "ja": "長い本は難しそうに見えたから"
+            },
+            {
+              "en": "Short stories were free",
+              "ko": "짧은 이야기는 공짜여서",
+              "fr": "Les histoires courtes étaient gratuites",
+              "de": "Kurze Geschichten waren kostenlos",
+              "ja": "短い話は無料だったから"
+            },
+            {
+              "en": "The teacher asked for them",
+              "ko": "선생님이 요구해서",
+              "fr": "Le professeur les demandait",
+              "de": "Der Lehrer verlangte sie",
+              "ja": "先生に言われたから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-10-08-q2",
+          "q": {
+            "en": "What happened as the writer read more?",
+            "ko": "쓴 사람이 더 많이 읽자 어떻게 되었나요?",
+            "fr": "Que s'est-il passé quand l'auteur a lu davantage ?",
+            "de": "Was geschah, als der Schreiber mehr las?",
+            "ja": "書いた人がたくさん読むようになって、どうなりましたか。"
+          },
+          "options": [
+            {
+              "en": "The writer stopped reading",
+              "ko": "읽기를 그만두었다",
+              "fr": "L'auteur a arrêté de lire",
+              "de": "Der Schreiber hörte auf zu lesen",
+              "ja": "書いた人は読むのをやめた"
+            },
+            {
+              "en": "His words became richer",
+              "ko": "어휘가 풍부해졌다",
+              "fr": "Son vocabulaire s'est enrichi",
+              "de": "Sein Wortschatz wurde reicher",
+              "ja": "言葉が豊かになった"
+            },
+            {
+              "en": "The writer moved to a new town",
+              "ko": "새 도시로 이사했다",
+              "fr": "L'auteur a déménagé dans une nouvelle ville",
+              "de": "Der Schreiber zog in eine neue Stadt",
+              "ja": "書いた人は新しい町に引っ越した"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-08-q3",
+          "q": {
+            "en": "What does the writer think is the real problem for people with no time?",
+            "ko": "시간이 없다는 사람들의 진짜 문제는 무엇이라고 보나요?",
+            "fr": "Quel est le vrai problème des gens sans temps, selon l'auteur ?",
+            "de": "Was ist laut dem Schreiber das eigentliche Problem der Menschen ohne Zeit?",
+            "ja": "時間がないと言う人の本当の問題は何だと考えていますか。"
+          },
+          "options": [
+            {
+              "en": "The books are too expensive",
+              "ko": "책이 너무 비싼 것",
+              "fr": "Les livres sont trop chers",
+              "de": "Die Bücher sind zu teuer",
+              "ja": "本が高すぎること"
+            },
+            {
+              "en": "It is habit, not time",
+              "ko": "시간이 아니라 습관",
+              "fr": "C'est l'habitude, pas le temps",
+              "de": "Es ist die Gewohnheit, nicht die Zeit",
+              "ja": "時間ではなく習慣"
+            },
+            {
+              "en": "They do not like stories",
+              "ko": "이야기를 싫어하는 것",
+              "fr": "Ils n'aiment pas les histoires",
+              "de": "Sie mögen keine Geschichten",
+              "ja": "物語が好きではないこと"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "The lost dog",
+        "ko": "길 잃은 강아지",
+        "fr": "Le chien perdu",
+        "de": "Der verlaufene Hund",
+        "ja": "迷子の犬"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-10-09-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "One evening in autumn, Leo heard a noise outside the building.",
+            "ko": "가을 어느 저녁 레오는 건물 밖에서 나는 소리를 들었다.",
+            "fr": "Un soir d'automne, Léo a entendu un bruit devant l'immeuble.",
+            "de": "An einem Abend im Herbst hörte Leo draußen vor dem Haus ein Geräusch.",
+            "ja": "ある秋の夕方、レオは建物の外で物音を聞きました。"
+          }
+        },
+        {
+          "id": "read-10-09-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It was a small brown dog, and it was shaking, because it was cold and wet.",
+            "ko": "작고 갈색인 강아지였고, 춥고 젖어서 떨고 있었다.",
+            "fr": "C'était un petit chien brun, et il tremblait, parce qu'il avait froid et qu'il était mouillé.",
+            "de": "Es war ein kleiner brauner Hund, und er zitterte, weil er fror und nass war.",
+            "ja": "小さな茶色の犬が、寒くてぬれて、震えていました。"
+          }
+        },
+        {
+          "id": "read-10-09-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "It had no collar, so Leo did not know where it came from.",
+            "ko": "목걸이가 없어서 레오는 어디서 왔는지 알 수 없었다.",
+            "fr": "Il n'avait pas de collier, alors Léo ne savait pas d'où il venait.",
+            "de": "Er hatte kein Halsband, also wusste Leo nicht, woher er kam.",
+            "ja": "首輪がなかったので、レオはどこから来たのかわかりませんでした。"
+          }
+        },
+        {
+          "id": "read-10-09-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "He gave it some water and a piece of bread, and the dog ate everything.",
+            "ko": "물과 빵 한 조각을 주자 강아지는 모두 먹었다.",
+            "fr": "Il lui a donné de l'eau et un morceau de pain, et le chien a tout mangé.",
+            "de": "Er gab ihm Wasser und ein Stück Brot, und der Hund fraß alles.",
+            "ja": "水とパンを少し与えると、犬は全部食べました。"
+          }
+        },
+        {
+          "id": "read-10-09-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Leo did not want to leave the dog outside.",
+            "ko": "레오는 강아지를 밖에 둘 수 없었다.",
+            "fr": "Léo ne voulait pas laisser le chien dehors.",
+            "de": "Leo wollte den Hund nicht draußen lassen.",
+            "ja": "レオは犬を外に置いておきたくありませんでした。"
+          }
+        },
+        {
+          "id": "read-10-09-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "He took it to his apartment and dried it with a towel.",
+            "ko": "집으로 데려가 수건으로 닦아 주었다.",
+            "fr": "Il l'a emmené chez lui et l'a séché avec une serviette.",
+            "de": "Er nahm ihn mit in seine Wohnung und rubbelte ihn mit einem Handtuch trocken.",
+            "ja": "部屋に連れて帰り、タオルでふいてやりました。"
+          }
+        },
+        {
+          "id": "read-10-09-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The next morning, he put signs on the trees near the park: \"Found: small brown dog.\"",
+            "ko": "다음 날 아침 공원 근처 나무마다 \"발견: 작은 갈색 강아지\"라는 안내문을 붙였다.",
+            "fr": "Le lendemain matin, il a mis des affiches sur les arbres près du parc : \"Trouvé : petit chien brun.\"",
+            "de": "Am nächsten Morgen hängte er Zettel an die Bäume beim Park: \"Gefunden: kleiner brauner Hund.\"",
+            "ja": "次の朝、公園の近くの木に「保護しています：小さな茶色の犬」と書いた紙を貼りました。"
+          }
+        },
+        {
+          "id": "read-10-09-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "For three days, nobody called.",
+            "ko": "사흘 동안 아무도 연락하지 않았다.",
+            "fr": "Pendant trois jours, personne n'a appelé.",
+            "de": "Drei Tage lang rief niemand an.",
+            "ja": "3日間、誰からも連絡はありませんでした。"
+          }
+        },
+        {
+          "id": "read-10-09-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Leo began to worry, because he could not keep the dog forever.",
+            "ko": "레오는 영원히 강아지를 키울 수는 없어서 걱정되기 시작했다.",
+            "fr": "Léo a commencé à s'inquiéter, parce qu'il ne pouvait pas garder le chien pour toujours.",
+            "de": "Leo begann sich Sorgen zu machen, weil er den Hund nicht für immer behalten konnte.",
+            "ja": "ずっと飼い続けることはできないので、レオは心配になってきました。"
+          }
+        },
+        {
+          "id": "read-10-09-10",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "On the fourth day, a boy came to his door with his mother.",
+            "ko": "나흘째 되는 날 한 소년이 어머니와 함께 문 앞에 찾아왔다.",
+            "fr": "Le quatrième jour, un garçon est venu à sa porte avec sa mère.",
+            "de": "Am vierten Tag kam ein Junge mit seiner Mutter an seine Tür.",
+            "ja": "4日目に、男の子がお母さんと一緒に玄関へやって来ました。"
+          }
+        },
+        {
+          "id": "read-10-09-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "When the dog saw the boy, it jumped into his arms.",
+            "ko": "강아지는 소년을 보자 품으로 뛰어들었다.",
+            "fr": "Quand le chien a vu le garçon, il a sauté dans ses bras.",
+            "de": "Als der Hund den Jungen sah, sprang er ihm in die Arme.",
+            "ja": "犬は男の子を見ると、その腕に飛び込みました。"
+          }
+        },
+        {
+          "id": "read-10-09-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "The boy's mother explained that the dog had escaped through a broken gate.",
+            "ko": "소년의 어머니는 강아지가 부서진 대문 사이로 빠져나왔다고 설명했다.",
+            "fr": "La mère du garçon a expliqué que le chien s'était échappé par un portail cassé.",
+            "de": "Die Mutter des Jungen erklärte, der Hund sei durch ein kaputtes Tor entwischt.",
+            "ja": "母親は、犬は壊れた門から逃げ出したのだと説明しました。"
+          }
+        },
+        {
+          "id": "read-10-09-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "They had looked for it everywhere, even at night.",
+            "ko": "그들은 밤에도 사방으로 찾아다녔다고 했다.",
+            "fr": "Ils l'avaient cherché partout, même la nuit.",
+            "de": "Sie hatten ihn überall gesucht, sogar nachts.",
+            "ja": "二人は夜までかけて、あちこちを探していたそうです。"
+          }
+        },
+        {
+          "id": "read-10-09-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "The boy hugged Leo and said thank you many times.",
+            "ko": "소년은 레오를 안고 몇 번이나 고맙다고 말했다.",
+            "fr": "Le garçon a serré Léo dans ses bras et l'a remercié plusieurs fois.",
+            "de": "Der Junge umarmte Leo und bedankte sich viele Male.",
+            "ja": "男の子はレオを抱きしめて、何度もお礼を言いました。"
+          }
+        },
+        {
+          "id": "read-10-09-15",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "Leo felt both happy and a little sad, because he had liked the dog.",
+            "ko": "레오는 그 강아지가 마음에 들었기에 기쁘면서도 조금 슬펐다.",
+            "fr": "Léo était à la fois content et un peu triste, parce qu'il s'était attaché au chien.",
+            "de": "Leo war froh und ein wenig traurig zugleich, weil er den Hund gemocht hatte.",
+            "ja": "レオは犬が気に入っていたので、うれしい気持ちと少しさびしい気持ちが入り混じっていました。"
+          }
+        },
+        {
+          "id": "read-10-09-16",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "A week later, the boy brought him a drawing of the dog, and Leo put it on his wall.",
+            "ko": "일주일 뒤 소년이 강아지 그림을 가져왔고 레오는 그것을 벽에 붙였다.",
+            "fr": "Une semaine plus tard, le garçon lui a apporté un dessin du chien, et Léo l'a accroché au mur.",
+            "de": "Eine Woche später brachte der Junge ihm eine Zeichnung des Hundes, und Leo hängte sie an die Wand.",
+            "ja": "1週間後、男の子が犬の絵を持ってきて、レオはそれを壁にかざりました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-09-q1",
+          "q": {
+            "en": "Why was the dog shaking?",
+            "ko": "강아지는 왜 떨고 있었나요?",
+            "fr": "Pourquoi le chien tremblait-il ?",
+            "de": "Warum zitterte der Hund?",
+            "ja": "犬はなぜ震えていましたか。"
+          },
+          "options": [
+            {
+              "en": "It was cold and wet",
+              "ko": "춥고 젖어서",
+              "fr": "Il avait froid et il était mouillé",
+              "de": "Ihm war kalt und er war nass",
+              "ja": "寒くてぬれていたから"
+            },
+            {
+              "en": "It was hungry",
+              "ko": "배가 고파서",
+              "fr": "Il avait faim",
+              "de": "Er hatte Hunger",
+              "ja": "おなかがすいていたから"
+            },
+            {
+              "en": "It was afraid of Leo",
+              "ko": "레오가 무서워서",
+              "fr": "Il avait peur de Léo",
+              "de": "Er hatte Angst vor Leo",
+              "ja": "レオが怖かったから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-10-09-q2",
+          "q": {
+            "en": "Why did Leo begin to worry?",
+            "ko": "레오는 왜 걱정되기 시작했나요?",
+            "fr": "Pourquoi Léo a-t-il commencé à s'inquiéter ?",
+            "de": "Warum machte sich Leo Sorgen?",
+            "ja": "レオはなぜ心配になりましたか。"
+          },
+          "options": [
+            {
+              "en": "The dog was sick",
+              "ko": "강아지가 아파서",
+              "fr": "Le chien était malade",
+              "de": "Der Hund war krank",
+              "ja": "犬が病気だったから"
+            },
+            {
+              "en": "He could not keep the dog forever",
+              "ko": "영원히 키울 수 없어서",
+              "fr": "Il ne pouvait pas garder le chien pour toujours",
+              "de": "Er konnte den Hund nicht für immer behalten",
+              "ja": "ずっと飼い続けられないから"
+            },
+            {
+              "en": "The dog ran away",
+              "ko": "강아지가 도망가서",
+              "fr": "Le chien s'est enfui",
+              "de": "Der Hund lief weg",
+              "ja": "犬が逃げたから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-09-q3",
+          "q": {
+            "en": "What happened on the fourth day?",
+            "ko": "나흘째 되는 날 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé le quatrième jour ?",
+            "de": "Was geschah am vierten Tag?",
+            "ja": "4日目に何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "The dog ran away again",
+              "ko": "강아지가 다시 도망갔다",
+              "fr": "Le chien s'est encore enfui",
+              "de": "Der Hund lief wieder weg",
+              "ja": "犬がまた逃げた"
+            },
+            {
+              "en": "Leo took the dog to the park",
+              "ko": "레오가 강아지를 공원에 데려갔다",
+              "fr": "Léo a emmené le chien au parc",
+              "de": "Leo ging mit dem Hund in den Park",
+              "ja": "レオが犬を公園に連れていった"
+            },
+            {
+              "en": "A boy and his mother came to Leo's door",
+              "ko": "한 소년과 어머니가 레오의 집 문 앞에 왔다",
+              "fr": "Un garçon et sa mère sont venus à la porte de Léo",
+              "de": "Ein Junge und seine Mutter kamen zu Leos Tür",
+              "ja": "男の子とお母さんがレオの家に来た"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "A tiring week",
+        "ko": "힘들었던 한 주",
+        "fr": "Une semaine fatigante",
+        "de": "Eine anstrengende Woche",
+        "ja": "疲れた一週間"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-10-10-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Last Saturday, Mina went for a long walk, because the weather was finally warm.",
+            "ko": "지난 토요일 날씨가 드디어 따뜻해져서 미나는 오래 산책을 나갔다.",
+            "fr": "Samedi dernier, Mina est partie faire une longue promenade, parce que le temps était enfin doux.",
+            "de": "Letzten Samstag machte Mina einen langen Spaziergang, weil das Wetter endlich warm war.",
+            "ja": "先週の土曜日、ようやく暖かくなったので、ミナは長い散歩に出かけました。"
+          }
+        },
+        {
+          "id": "read-10-10-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She walked along the river and thought about her week.",
+            "ko": "강을 따라 걸으며 지난 한 주를 돌아보았다.",
+            "fr": "Elle a marché le long de la rivière en repensant à sa semaine.",
+            "de": "Sie ging am Fluss entlang und dachte über ihre Woche nach.",
+            "ja": "川沿いを歩きながら、この一週間のことを考えました。"
+          }
+        },
+        {
+          "id": "read-10-10-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "It had been a busy week at work, and she was tired.",
+            "ko": "직장에서 바쁜 한 주였고 미나는 피곤했다.",
+            "fr": "La semaine avait été chargée au travail, et elle était fatiguée.",
+            "de": "Es war eine arbeitsreiche Woche gewesen, und sie war müde.",
+            "ja": "仕事の忙しい一週間で、ミナは疲れていました。"
+          }
+        },
+        {
+          "id": "read-10-10-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "At noon, she was hungry, so she stopped at the small café near the market.",
+            "ko": "정오가 되자 배가 고파서 시장 근처의 작은 카페에 들렀다.",
+            "fr": "À midi, elle avait faim, alors elle s'est arrêtée au petit café près du marché.",
+            "de": "Mittags hatte sie Hunger und kehrte deshalb in das kleine Café beim Markt ein.",
+            "ja": "正午になっておなかがすいたので、市場の近くの小さなカフェに入りました。"
+          }
+        },
+        {
+          "id": "read-10-10-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The owner knew her well and asked, \"The usual?\"",
+            "ko": "주인은 미나를 잘 알아서 \"늘 먹던 걸로요?\" 하고 물었다.",
+            "fr": "Le patron la connaissait bien et a demandé : \"La même chose que d'habitude ?\"",
+            "de": "Der Inhaber kannte sie gut und fragte: \"Das Übliche?\"",
+            "ja": "オーナーはミナをよく知っていて、「いつものですか」と聞きました。"
+          }
+        },
+        {
+          "id": "read-10-10-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "While she was waiting, she heard a quiet noise under the table.",
+            "ko": "기다리는 동안 탁자 밑에서 작은 소리가 들렸다.",
+            "fr": "Pendant qu'elle attendait, elle a entendu un petit bruit sous la table.",
+            "de": "Während sie wartete, hörte sie unter dem Tisch ein leises Geräusch.",
+            "ja": "待っているあいだに、テーブルの下から小さな音が聞こえました。"
+          }
+        },
+        {
+          "id": "read-10-10-7",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "It was a small brown dog, and it was shaking, because it was cold and wet.",
+            "ko": "작고 갈색인 강아지였고, 춥고 젖어서 떨고 있었다.",
+            "fr": "C'était un petit chien brun, et il tremblait, parce qu'il avait froid et qu'il était mouillé.",
+            "de": "Es war ein kleiner brauner Hund, und er zitterte, weil er fror und nass war.",
+            "ja": "小さな茶色の犬が、寒くてぬれて、震えていました。"
+          }
+        },
+        {
+          "id": "read-10-10-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Mina did not want to leave the dog alone.",
+            "ko": "미나는 강아지를 혼자 둘 수 없었다.",
+            "fr": "Mina ne voulait pas laisser le chien seul.",
+            "de": "Mina wollte den Hund nicht allein lassen.",
+            "ja": "ミナは犬を一人にしておきたくありませんでした。"
+          }
+        },
+        {
+          "id": "read-10-10-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The owner brought her a towel for the dog and a cup of hot tea.",
+            "ko": "주인이 강아지를 닦을 수건과 따뜻한 차 한 잔을 가져다주었다.",
+            "fr": "Le patron lui a apporté une serviette pour le chien et une tasse de thé chaud.",
+            "de": "Der Inhaber brachte ihr ein Handtuch für den Hund und eine Tasse heißen Tee.",
+            "ja": "オーナーは、犬をふくタオルと温かいお茶を持ってきてくれました。"
+          }
+        },
+        {
+          "id": "read-10-10-10",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "However, nobody in the café knew the dog.",
+            "ko": "그러나 카페에 있는 누구도 그 강아지를 알지 못했다.",
+            "fr": "Pourtant, personne dans le café ne connaissait le chien.",
+            "de": "Aber niemand im Café kannte den Hund.",
+            "ja": "しかし、カフェの誰もその犬を知りませんでした。"
+          }
+        },
+        {
+          "id": "read-10-10-11",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Mina put a sign on the door: \"Found: small brown dog.\"",
+            "ko": "미나는 문에 \"발견: 작은 갈색 강아지\"라는 안내문을 붙였다.",
+            "fr": "Mina a mis une affiche sur la porte : \"Trouvé : petit chien brun.\"",
+            "de": "Mina hängte einen Zettel an die Tür: \"Gefunden: kleiner brauner Hund.\"",
+            "ja": "ミナはドアに「保護しています：小さな茶色の犬」と書いた紙を貼りました。"
+          }
+        },
+        {
+          "id": "read-10-10-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "She stayed until closing time, but nobody came.",
+            "ko": "문 닫을 때까지 기다렸지만 아무도 오지 않았다.",
+            "fr": "Elle est restée jusqu'à la fermeture, mais personne n'est venu.",
+            "de": "Sie blieb bis zum Ladenschluss, aber niemand kam.",
+            "ja": "閉店まで待ちましたが、誰も来ませんでした。"
+          }
+        },
+        {
+          "id": "read-10-10-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Because it was getting late, she took the dog home.",
+            "ko": "시간이 늦어지고 있어서 강아지를 집에 데려갔다.",
+            "fr": "Comme il se faisait tard, elle a emmené le chien chez elle.",
+            "de": "Weil es spät wurde, nahm sie den Hund mit nach Hause.",
+            "ja": "遅くなってきたので、犬を家に連れて帰りました。"
+          }
+        },
+        {
+          "id": "read-10-10-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "In the evening, she called Leo and told him the whole story.",
+            "ko": "저녁에 미나는 레오에게 전화해 모든 이야기를 들려주었다.",
+            "fr": "Le soir, elle a appelé Léo et lui a raconté toute l'histoire.",
+            "de": "Am Abend rief sie Leo an und erzählte ihm die ganze Geschichte.",
+            "ja": "夜、ミナはレオに電話して、一部始終を話しました。"
+          }
+        },
+        {
+          "id": "read-10-10-15",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "Leo laughed and said, \"I think you have a new friend.\"",
+            "ko": "레오는 웃으며 \"새 친구가 생겼나 보네.\"라고 말했다.",
+            "fr": "Léo a ri et a dit : \"Je pense que tu as un nouvel ami.\"",
+            "de": "Leo lachte und sagte: \"Ich glaube, du hast einen neuen Freund.\"",
+            "ja": "レオは笑って、「新しい友だちができたみたいだね」と言いました。"
+          }
+        },
+        {
+          "id": "read-10-10-16",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "The next morning, a boy and his mother came to the café.",
+            "ko": "다음 날 아침 한 소년이 어머니와 함께 카페에 왔다.",
+            "fr": "Le lendemain matin, un garçon et sa mère sont venus au café.",
+            "de": "Am nächsten Morgen kamen ein Junge und seine Mutter ins Café.",
+            "ja": "次の朝、男の子とお母さんがカフェにやって来ました。"
+          }
+        },
+        {
+          "id": "read-10-10-17",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "When the dog saw the boy, it jumped into his arms.",
+            "ko": "강아지는 소년을 보자 품으로 뛰어들었다.",
+            "fr": "Quand le chien a vu le garçon, il a sauté dans ses bras.",
+            "de": "Als der Hund den Jungen sah, sprang er ihm in die Arme.",
+            "ja": "犬は男の子を見ると、その腕に飛び込みました。"
+          }
+        },
+        {
+          "id": "read-10-10-18",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "The owner called Mina, and she brought the dog back at once.",
+            "ko": "주인이 미나에게 전화하자 미나는 곧바로 강아지를 데려왔다.",
+            "fr": "Le patron a appelé Mina, et elle a ramené le chien tout de suite.",
+            "de": "Der Inhaber rief Mina an, und sie brachte den Hund sofort zurück.",
+            "ja": "オーナーがミナに電話すると、ミナはすぐに犬を連れてきました。"
+          }
+        },
+        {
+          "id": "read-10-10-19",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "The boy hugged her and said thank you many times.",
+            "ko": "소년은 미나를 안고 몇 번이나 고맙다고 말했다.",
+            "fr": "Le garçon l'a serrée dans ses bras et l'a remerciée plusieurs fois.",
+            "de": "Der Junge umarmte sie und bedankte sich viele Male.",
+            "ja": "男の子はミナを抱きしめて、何度もお礼を言いました。"
+          }
+        },
+        {
+          "id": "read-10-10-20",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "Mina was happy, because the dog had a home again.",
+            "ko": "미나는 강아지가 다시 집을 찾아서 기뻤다.",
+            "fr": "Mina était contente, parce que le chien avait de nouveau un foyer.",
+            "de": "Mina war froh, weil der Hund wieder ein Zuhause hatte.",
+            "ja": "犬にまた家ができたので、ミナはうれしかったです。"
+          }
+        },
+        {
+          "id": "read-10-10-21",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "On her way home, she thought, \"It was a tiring week, but it ended well.\"",
+            "ko": "집에 가는 길에 미나는 \"힘든 한 주였지만 잘 끝났어.\"라고 생각했다.",
+            "fr": "Sur le chemin du retour, elle a pensé : \"La semaine était fatigante, mais elle a bien fini.\"",
+            "de": "Auf dem Heimweg dachte sie: \"Es war eine anstrengende Woche, aber sie ging gut zu Ende.\"",
+            "ja": "帰り道、ミナは「疲れる一週間でしたが、いい終わり方になりました」と思いました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-10-10-q1",
+          "q": {
+            "en": "Why did Mina stop at the café?",
+            "ko": "미나는 왜 카페에 들렀나요?",
+            "fr": "Pourquoi Mina s'est-elle arrêtée au café ?",
+            "de": "Warum kehrte Mina im Café ein?",
+            "ja": "ミナはなぜカフェに入りましたか。"
+          },
+          "options": [
+            {
+              "en": "She had to meet Leo",
+              "ko": "레오를 만나야 해서",
+              "fr": "Elle devait retrouver Léo",
+              "de": "Sie musste Leo treffen",
+              "ja": "レオに会う約束があったから"
+            },
+            {
+              "en": "She was hungry at noon",
+              "ko": "정오에 배가 고파서",
+              "fr": "Elle avait faim à midi",
+              "de": "Sie hatte mittags Hunger",
+              "ja": "正午でおなかがすいたから"
+            },
+            {
+              "en": "It started to rain",
+              "ko": "비가 내리기 시작해서",
+              "fr": "Il s'est mis à pleuvoir",
+              "de": "Es begann zu regnen",
+              "ja": "雨が降り出したから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-10-10-q2",
+          "q": {
+            "en": "What happened when the dog saw the boy?",
+            "ko": "강아지가 소년을 보자 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé quand le chien a vu le garçon ?",
+            "de": "Was geschah, als der Hund den Jungen sah?",
+            "ja": "犬が男の子を見たとき、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "It jumped into his arms",
+              "ko": "소년의 품으로 뛰어들었다",
+              "fr": "Il a sauté dans ses bras",
+              "de": "Er sprang ihm in die Arme",
+              "ja": "腕に飛び込んだ"
+            },
+            {
+              "en": "It ran away",
+              "ko": "도망갔다",
+              "fr": "Il s'est enfui",
+              "de": "Er lief weg",
+              "ja": "逃げた"
+            },
+            {
+              "en": "It fell asleep",
+              "ko": "잠들었다",
+              "fr": "Il s'est endormi",
+              "de": "Er schlief ein",
+              "ja": "眠ってしまった"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-10-10-q3",
+          "q": {
+            "en": "Why did Mina take the dog home?",
+            "ko": "미나는 왜 강아지를 집에 데려갔나요?",
+            "fr": "Pourquoi Mina a-t-elle emmené le chien chez elle ?",
+            "de": "Warum nahm Mina den Hund mit nach Hause?",
+            "ja": "ミナはなぜ犬を家に連れて帰りましたか。"
+          },
+          "options": [
+            {
+              "en": "The owner asked her to",
+              "ko": "주인이 부탁해서",
+              "fr": "Le patron le lui avait demandé",
+              "de": "Der Inhaber bat sie darum",
+              "ja": "オーナーに頼まれたから"
+            },
+            {
+              "en": "Leo wanted a dog",
+              "ko": "레오가 강아지를 원해서",
+              "fr": "Léo voulait un chien",
+              "de": "Leo wollte einen Hund",
+              "ja": "レオが犬を欲しがったから"
+            },
+            {
+              "en": "It was getting late and nobody came",
+              "ko": "늦어졌는데 아무도 오지 않아서",
+              "fr": "Il se faisait tard et personne n'est venu",
+              "de": "Es wurde spät und niemand kam",
+              "ja": "遅くなっても誰も来なかったから"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

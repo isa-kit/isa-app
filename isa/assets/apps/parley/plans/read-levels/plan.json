@@ -1,0 +1,329 @@
+{
+  "id": "read-levels",
+  "version": 1,
+  "kind": "reading",
+  "langs": [
+    "en",
+    "ko",
+    "fr",
+    "de",
+    "ja"
+  ],
+  "title": {
+    "en": "Reading, step by step",
+    "ko": "단계별 읽기",
+    "fr": "Lire pas à pas",
+    "de": "Lesen, Schritt für Schritt",
+    "ja": "読む力を一歩ずつ"
+  },
+  "endGoal": {
+    "en": "You can read a one-page everyday text and answer questions about it without help.",
+    "ko": "하루 한 쪽 분량의 일상적인 글을 도움 없이 읽고 그 내용에 대한 질문에 답할 수 있어요.",
+    "fr": "Vous savez lire seul un texte du quotidien d'une page et répondre à des questions à son sujet.",
+    "de": "Sie können einen alltäglichen Text von einer Seite ohne Hilfe lesen und Fragen dazu beantworten.",
+    "ja": "日常的な1ページの文章を、助けなしで読んで、内容について質問に答えることができます。"
+  },
+  "labels": [
+    "practiceText",
+    "notYetChecked"
+  ],
+  "levels": [
+    {
+      "n": 1,
+      "rows": [
+        1,
+        2
+      ],
+      "title": {
+        "en": "Level 1",
+        "ko": "1단계",
+        "fr": "Niveau 1",
+        "de": "Stufe 1",
+        "ja": "レベル1"
+      },
+      "after": {
+        "en": "You can read signs, labels and short notes.",
+        "ko": "표지판, 라벨, 짧은 쪽지를 읽을 수 있어요.",
+        "fr": "Vous savez lire des panneaux, des étiquettes et de courts mots.",
+        "de": "Sie können Schilder, Etiketten und kurze Zettel lesen.",
+        "ja": "看板やラベル、短いメモが読めます。"
+      }
+    },
+    {
+      "n": 2,
+      "rows": [
+        3,
+        4
+      ],
+      "title": {
+        "en": "Level 2",
+        "ko": "2단계",
+        "fr": "Niveau 2",
+        "de": "Stufe 2",
+        "ja": "レベル2"
+      },
+      "after": {
+        "en": "You can read a message from a friend or a shop.",
+        "ko": "친구나 가게에서 온 메시지를 읽을 수 있어요.",
+        "fr": "Vous savez lire un message d'un ami ou d'un magasin.",
+        "de": "Sie können eine Nachricht von einem Freund oder einem Laden lesen.",
+        "ja": "友だちや店からのメッセージが読めます。"
+      }
+    },
+    {
+      "n": 3,
+      "rows": [
+        5,
+        6
+      ],
+      "title": {
+        "en": "Level 3",
+        "ko": "3단계",
+        "fr": "Niveau 3",
+        "de": "Stufe 3",
+        "ja": "レベル3"
+      },
+      "after": {
+        "en": "You can read a short story.",
+        "ko": "짧은 이야기를 읽을 수 있어요.",
+        "fr": "Vous savez lire une courte histoire.",
+        "de": "Sie können eine kurze Geschichte lesen.",
+        "ja": "短い話が読めます。"
+      }
+    },
+    {
+      "n": 4,
+      "rows": [
+        7,
+        8
+      ],
+      "title": {
+        "en": "Level 4",
+        "ko": "4단계",
+        "fr": "Niveau 4",
+        "de": "Stufe 4",
+        "ja": "レベル4"
+      },
+      "after": {
+        "en": "You can read a practical text you must act on.",
+        "ko": "그에 따라 행동해야 하는 실용적인 글을 읽을 수 있어요.",
+        "fr": "Vous savez lire un texte pratique qui demande d'agir.",
+        "de": "Sie können einen praktischen Text lesen, nach dem Sie handeln müssen.",
+        "ja": "それに従って行動する必要のある実用的な文章が読めます。"
+      }
+    },
+    {
+      "n": 5,
+      "rows": [
+        9,
+        10
+      ],
+      "title": {
+        "en": "Level 5",
+        "ko": "5단계",
+        "fr": "Niveau 5",
+        "de": "Stufe 5",
+        "ja": "レベル5"
+      },
+      "after": {
+        "en": "You can read a one-page everyday text.",
+        "ko": "한 쪽 분량의 일상적인 글을 읽을 수 있어요.",
+        "fr": "Vous savez lire un texte du quotidien d'une page.",
+        "de": "Sie können einen alltäglichen Text von einer Seite lesen.",
+        "ja": "日常的な1ページの文章が読めます。"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "n": 1,
+      "file": "row-01.json",
+      "level": 1,
+      "title": {
+        "en": "Signs and labels",
+        "ko": "표지판과 라벨",
+        "fr": "Panneaux et étiquettes",
+        "de": "Schilder und Etiketten",
+        "ja": "看板とラベル"
+      },
+      "after": {
+        "en": "You can read signs, labels and opening hours.",
+        "ko": "표지판과 라벨, 영업시간을 읽을 수 있어요.",
+        "fr": "Vous savez lire des panneaux, des étiquettes et des horaires d'ouverture.",
+        "de": "Sie können Schilder, Etiketten und Öffnungszeiten lesen.",
+        "ja": "看板やラベル、営業時間が読めます。"
+      }
+    },
+    {
+      "n": 2,
+      "file": "row-02.json",
+      "level": 1,
+      "title": {
+        "en": "Short notes",
+        "ko": "짧은 쪽지",
+        "fr": "Petits mots",
+        "de": "Kurze Zettel",
+        "ja": "短いメモ"
+      },
+      "after": {
+        "en": "You can read a short note and understand what to do.",
+        "ko": "짧은 쪽지를 읽고 무엇을 해야 하는지 알 수 있어요.",
+        "fr": "Vous savez lire un petit mot et comprendre ce qu'il faut faire.",
+        "de": "Sie können einen kurzen Zettel lesen und verstehen, was zu tun ist.",
+        "ja": "短いメモを読んで、何をすればよいかがわかります。"
+      }
+    },
+    {
+      "n": 3,
+      "file": "row-03.json",
+      "level": 2,
+      "title": {
+        "en": "Messages",
+        "ko": "메시지",
+        "fr": "Messages",
+        "de": "Nachrichten",
+        "ja": "メッセージ"
+      },
+      "after": {
+        "en": "You can read a short message from a friend or a shop.",
+        "ko": "친구나 가게에서 온 짧은 메시지를 읽을 수 있어요.",
+        "fr": "Vous savez lire un court message d'un ami ou d'un magasin.",
+        "de": "Sie können eine kurze Nachricht von einem Freund oder einem Laden lesen.",
+        "ja": "友だちや店からの短いメッセージが読めます。"
+      }
+    },
+    {
+      "n": 4,
+      "file": "row-04.json",
+      "level": 2,
+      "title": {
+        "en": "Lists and descriptions",
+        "ko": "목록과 설명",
+        "fr": "Listes et descriptions",
+        "de": "Listen und Beschreibungen",
+        "ja": "リストと説明"
+      },
+      "after": {
+        "en": "You can read a list, a menu and a simple description of a person or a place.",
+        "ko": "목록과 메뉴, 사람이나 장소에 대한 간단한 설명을 읽을 수 있어요.",
+        "fr": "Vous savez lire une liste, un menu et une description simple d'une personne ou d'un lieu.",
+        "de": "Sie können eine Liste, eine Speisekarte und eine einfache Beschreibung einer Person oder eines Ortes lesen.",
+        "ja": "リストやメニュー、人や場所の簡単な説明が読めます。"
+      }
+    },
+    {
+      "n": 5,
+      "file": "row-05.json",
+      "level": 3,
+      "title": {
+        "en": "A day in a life",
+        "ko": "하루의 이야기",
+        "fr": "Une journée de vie",
+        "de": "Ein Tag im Leben",
+        "ja": "ある一日の話"
+      },
+      "after": {
+        "en": "You can read a short story about someone's day.",
+        "ko": "어떤 사람의 하루에 대한 짧은 이야기를 읽을 수 있어요.",
+        "fr": "Vous savez lire une courte histoire sur la journée de quelqu'un.",
+        "de": "Sie können eine kurze Geschichte über den Tag einer Person lesen.",
+        "ja": "ある人の一日についての短い話が読めます。"
+      }
+    },
+    {
+      "n": 6,
+      "file": "row-06.json",
+      "level": 3,
+      "title": {
+        "en": "People and places",
+        "ko": "사람과 장소",
+        "fr": "Personnes et lieux",
+        "de": "Menschen und Orte",
+        "ja": "人と場所"
+      },
+      "after": {
+        "en": "You can read a short story about a person or a place and follow what happened.",
+        "ko": "사람이나 장소에 대한 짧은 이야기를 읽고 어떤 일이 있었는지 따라갈 수 있어요.",
+        "fr": "Vous savez lire une courte histoire sur une personne ou un lieu et suivre ce qui s'est passé.",
+        "de": "Sie können eine kurze Geschichte über eine Person oder einen Ort lesen und dem Geschehen folgen.",
+        "ja": "人や場所についての短い話を読んで、何が起きたかを追えます。"
+      }
+    },
+    {
+      "n": 7,
+      "file": "row-07.json",
+      "level": 4,
+      "title": {
+        "en": "Instructions and announcements",
+        "ko": "안내문과 방송",
+        "fr": "Consignes et annonces",
+        "de": "Anleitungen und Durchsagen",
+        "ja": "説明書きとお知らせ"
+      },
+      "after": {
+        "en": "You can read instructions and announcements and know what to do.",
+        "ko": "사용 방법과 공지를 읽고 무엇을 해야 하는지 알 수 있어요.",
+        "fr": "Vous savez lire des consignes et des annonces et savoir quoi faire.",
+        "de": "Sie können Anleitungen und Durchsagen lesen und wissen, was zu tun ist.",
+        "ja": "手順の説明やお知らせを読んで、何をすればよいかがわかります。"
+      }
+    },
+    {
+      "n": 8,
+      "file": "row-08.json",
+      "level": 4,
+      "title": {
+        "en": "Emails, timetables and news",
+        "ko": "이메일, 시간표, 뉴스",
+        "fr": "E-mails, horaires et actualités",
+        "de": "E-Mails, Fahrpläne und Nachrichten",
+        "ja": "メール、時刻表、ニュース"
+      },
+      "after": {
+        "en": "You can read an email, a timetable and a short news item and find the facts you need.",
+        "ko": "이메일, 시간표, 짧은 뉴스를 읽고 필요한 정보를 찾을 수 있어요.",
+        "fr": "Vous savez lire un e-mail, un horaire et une courte actualité et y trouver les informations utiles.",
+        "de": "Sie können eine E-Mail, einen Fahrplan und eine kurze Nachricht lesen und die nötigen Fakten finden.",
+        "ja": "メールや時刻表、短いニュースを読んで、必要な情報を見つけられます。"
+      }
+    },
+    {
+      "n": 9,
+      "file": "row-09.json",
+      "level": 5,
+      "title": {
+        "en": "Articles and letters",
+        "ko": "기사와 편지",
+        "fr": "Articles et lettres",
+        "de": "Artikel und Briefe",
+        "ja": "記事と手紙"
+      },
+      "after": {
+        "en": "You can read a one-page article or letter and say what it is about.",
+        "ko": "한 쪽짜리 기사나 편지를 읽고 무엇에 관한 글인지 말할 수 있어요.",
+        "fr": "Vous savez lire un article ou une lettre d'une page et dire de quoi il s'agit.",
+        "de": "Sie können einen einseitigen Artikel oder Brief lesen und sagen, worum es geht.",
+        "ja": "1ページの記事や手紙を読んで、何についての文章かを言えます。"
+      }
+    },
+    {
+      "n": 10,
+      "file": "row-10.json",
+      "level": 5,
+      "title": {
+        "en": "Opinions and stories",
+        "ko": "의견과 이야기",
+        "fr": "Opinions et histoires",
+        "de": "Meinungen und Geschichten",
+        "ja": "意見と物語"
+      },
+      "after": {
+        "en": "You can read a one-page opinion or story and answer questions about it without help.",
+        "ko": "한 쪽짜리 의견글이나 이야기를 읽고 도움 없이 질문에 답할 수 있어요.",
+        "fr": "Vous savez lire seul une opinion ou une histoire d'une page et répondre aux questions.",
+        "de": "Sie können eine einseitige Meinung oder Geschichte ohne Hilfe lesen und Fragen dazu beantworten.",
+        "ja": "1ページの意見文や物語を読んで、助けなしで質問に答えられます。"
+      }
+    }
+  ]
+}

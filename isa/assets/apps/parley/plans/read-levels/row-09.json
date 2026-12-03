@@ -1,0 +1,2753 @@
+{
+  "plan": "read-levels",
+  "row": 9,
+  "level": 5,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Why more people ride bikes",
+        "ko": "자전거 타는 사람이 늘어나는 이유",
+        "fr": "Pourquoi de plus en plus de gens font du vélo",
+        "de": "Warum mehr Menschen Fahrrad fahren",
+        "ja": "自転車に乗る人が増えている理由"
+      },
+      "form": "article",
+      "sentences": [
+        {
+          "id": "read-09-01-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "In recent years, more people in the town have started to ride bikes to work.",
+            "ko": "최근 몇 년 사이 마을에서 자전거로 출근하는 사람이 늘었습니다.",
+            "fr": "Ces dernières années, de plus en plus d'habitants de la ville vont au travail à vélo.",
+            "de": "In den letzten Jahren fahren immer mehr Menschen in der Stadt mit dem Fahrrad zur Arbeit.",
+            "ja": "ここ数年、町では自転車で通勤する人が増えています。"
+          }
+        },
+        {
+          "id": "read-09-01-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "One reason is that the town built new bike lanes along the river.",
+            "ko": "한 가지 이유는 마을이 강을 따라 새 자전거 도로를 만들었기 때문입니다.",
+            "fr": "Une raison est que la ville a construit de nouvelles pistes cyclables le long de la rivière.",
+            "de": "Ein Grund ist, dass die Stadt am Fluss neue Radwege gebaut hat.",
+            "ja": "理由の一つは、町が川沿いに新しい自転車道を作ったことです。"
+          }
+        },
+        {
+          "id": "read-09-01-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Another reason is the price of bus tickets, which went up last spring.",
+            "ko": "또 다른 이유는 지난봄에 오른 버스 승차권 가격입니다.",
+            "fr": "Une autre raison est le prix des tickets de bus, qui a augmenté au printemps dernier.",
+            "de": "Ein weiterer Grund ist der Preis der Busfahrkarten, der im letzten Frühling gestiegen ist.",
+            "ja": "もう一つは、昨年の春に上がったバスの運賃です。"
+          }
+        },
+        {
+          "id": "read-09-01-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Many riders say that cycling is cheaper than the bus.",
+            "ko": "많은 이용자가 자전거가 버스보다 싸다고 말합니다.",
+            "fr": "Beaucoup de cyclistes disent que le vélo coûte moins cher que le bus.",
+            "de": "Viele Radfahrer sagen, Radfahren sei billiger als der Bus.",
+            "ja": "多くの人が、自転車はバスより安いと言っています。"
+          }
+        },
+        {
+          "id": "read-09-01-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "They also say that it is faster in the morning, because the roads are busy.",
+            "ko": "아침에는 도로가 붐벼서 자전거가 더 빠르다고도 합니다.",
+            "fr": "Ils disent aussi que c'est plus rapide le matin, car les routes sont chargées.",
+            "de": "Außerdem sei es morgens schneller, weil die Straßen voll sind.",
+            "ja": "朝は道が混むので、自転車のほうが速いとも言います。"
+          }
+        },
+        {
+          "id": "read-09-01-6",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "However, not everyone is happy about the change.",
+            "ko": "그러나 모두가 이 변화를 반기는 것은 아닙니다.",
+            "fr": "Cependant, tout le monde n'est pas content de ce changement.",
+            "de": "Allerdings sind nicht alle mit der Veränderung zufrieden.",
+            "ja": "しかし、この変化を歓迎する人ばかりではありません。"
+          }
+        },
+        {
+          "id": "read-09-01-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Some drivers think that the bike lanes make the roads too narrow.",
+            "ko": "일부 운전자는 자전거 도로 때문에 도로가 너무 좁아졌다고 생각합니다.",
+            "fr": "Certains automobilistes pensent que les pistes cyclables rétrécissent trop les routes.",
+            "de": "Manche Autofahrer finden, die Radwege machten die Straßen zu eng.",
+            "ja": "一部の運転手は、自転車道のせいで道が狭くなりすぎたと考えています。"
+          }
+        },
+        {
+          "id": "read-09-01-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Shop owners worry that customers will not find a place to park.",
+            "ko": "가게 주인들은 손님이 주차할 곳을 찾지 못할까 봐 걱정합니다.",
+            "fr": "Les commerçants craignent que les clients ne trouvent pas de place pour se garer.",
+            "de": "Ladenbesitzer fürchten, dass Kunden keinen Parkplatz finden.",
+            "ja": "店の人たちは、お客さんが駐車する場所を見つけられないのではと心配しています。"
+          }
+        },
+        {
+          "id": "read-09-01-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "The town answered that it will build a new parking area near the market.",
+            "ko": "마을은 시장 근처에 새 주차장을 만들겠다고 답했습니다.",
+            "fr": "La ville a répondu qu'elle construira un nouveau parking près du marché.",
+            "de": "Die Stadt antwortete, sie werde in der Nähe des Marktes einen neuen Parkplatz bauen.",
+            "ja": "町は、市場の近くに新しい駐車場を作ると答えました。"
+          }
+        },
+        {
+          "id": "read-09-01-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "It also plans to add more bike stands in front of the shops.",
+            "ko": "가게 앞에 자전거 거치대도 더 늘릴 계획입니다.",
+            "fr": "Elle prévoit aussi d'ajouter des supports à vélos devant les magasins.",
+            "de": "Außerdem sollen vor den Geschäften mehr Fahrradständer aufgestellt werden.",
+            "ja": "店の前に自転車置き場を増やす計画もあります。"
+          }
+        },
+        {
+          "id": "read-09-01-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Experts say that cycling is good for health, because it keeps the heart strong.",
+            "ko": "전문가들은 자전거가 심장을 튼튼하게 해 주어 건강에 좋다고 말합니다.",
+            "fr": "Les experts disent que le vélo est bon pour la santé, car il renforce le cœur.",
+            "de": "Experten sagen, Radfahren sei gesund, weil es das Herz stärkt.",
+            "ja": "専門家は、自転車は心臓を丈夫にするので健康によいと言っています。"
+          }
+        },
+        {
+          "id": "read-09-01-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "They advise beginners to start with short trips of about 20 minutes.",
+            "ko": "초보자는 20분 정도의 짧은 거리부터 시작하라고 조언합니다.",
+            "fr": "Ils conseillent aux débutants de commencer par de courts trajets d'environ 20 minutes.",
+            "de": "Anfängern raten sie, mit kurzen Fahrten von etwa 20 Minuten zu beginnen.",
+            "ja": "初心者は、20分ほどの短い距離から始めるようすすめています。"
+          }
+        },
+        {
+          "id": "read-09-01-13",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "I think the town made a good choice, because everyone can find a way to travel.",
+            "ko": "저는 누구나 이동 방법을 찾을 수 있으니 마을이 좋은 선택을 했다고 생각합니다.",
+            "fr": "Je pense que la ville a fait un bon choix, car chacun peut trouver sa façon de se déplacer.",
+            "de": "Ich finde, die Stadt hat gut gewählt, denn jeder kann seinen Weg finden.",
+            "ja": "誰もが自分に合った移動手段を見つけられるので、町は良い選択をしたと思います。"
+          }
+        },
+        {
+          "id": "read-09-01-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "In the end, a busy town needs more than one kind of road.",
+            "ko": "결국 활기찬 마을에는 한 가지 종류의 길만으로는 부족합니다.",
+            "fr": "Au fond, une ville animée a besoin de plus d'un type de route.",
+            "de": "Letztlich braucht eine lebhafte Stadt mehr als eine Art von Straße.",
+            "ja": "結局のところ、にぎやかな町には、一種類の道だけでは足りません。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-01-q1",
+          "q": {
+            "en": "Why have more people started to ride bikes?",
+            "ko": "자전거를 타는 사람이 왜 늘었나요?",
+            "fr": "Pourquoi plus de gens se sont-ils mis au vélo ?",
+            "de": "Warum fahren mehr Menschen Fahrrad?",
+            "ja": "なぜ自転車に乗る人が増えましたか。"
+          },
+          "options": [
+            {
+              "en": "The buses stopped running",
+              "ko": "버스가 운행을 멈춰서",
+              "fr": "Les bus ont arrêté de circuler",
+              "de": "Die Busse fahren nicht mehr",
+              "ja": "バスが運行をやめたから"
+            },
+            {
+              "en": "There are new bike lanes, and bus tickets cost more",
+              "ko": "새 자전거 도로가 생기고 버스 승차권이 비싸져서",
+              "fr": "Il y a de nouvelles pistes cyclables et les tickets de bus coûtent plus cher",
+              "de": "Es gibt neue Radwege, und Busfahrkarten sind teurer",
+              "ja": "新しい自転車道ができ、バスの運賃が上がったから"
+            },
+            {
+              "en": "The weather got warmer",
+              "ko": "날씨가 따뜻해져서",
+              "fr": "Le temps s'est réchauffé",
+              "de": "Das Wetter wurde wärmer",
+              "ja": "天気が暖かくなったから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-09-01-q2",
+          "q": {
+            "en": "Why are shop owners worried?",
+            "ko": "가게 주인들은 왜 걱정하나요?",
+            "fr": "Pourquoi les commerçants sont-ils inquiets ?",
+            "de": "Warum sind die Ladenbesitzer besorgt?",
+            "ja": "店の人たちはなぜ心配していますか。"
+          },
+          "options": [
+            {
+              "en": "Bikes are too expensive",
+              "ko": "자전거가 너무 비싸서",
+              "fr": "Les vélos sont trop chers",
+              "de": "Fahrräder sind zu teuer",
+              "ja": "自転車が高すぎるから"
+            },
+            {
+              "en": "There are too many drivers",
+              "ko": "운전자가 너무 많아서",
+              "fr": "Il y a trop d'automobilistes",
+              "de": "Es gibt zu viele Autofahrer",
+              "ja": "運転手が多すぎるから"
+            },
+            {
+              "en": "Customers may not find a place to park",
+              "ko": "손님이 주차할 곳을 찾지 못할 수 있어서",
+              "fr": "Les clients risquent de ne pas trouver de place",
+              "de": "Kunden finden vielleicht keinen Parkplatz",
+              "ja": "お客さんが駐車場所を見つけられないかもしれないから"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-09-01-q3",
+          "q": {
+            "en": "What did the town answer?",
+            "ko": "마을은 무엇이라고 답했나요?",
+            "fr": "Qu'a répondu la ville ?",
+            "de": "Was antwortete die Stadt?",
+            "ja": "町は何と答えましたか。"
+          },
+          "options": [
+            {
+              "en": "It will build a new parking area near the market",
+              "ko": "시장 근처에 새 주차장을 만들겠다고",
+              "fr": "Qu'elle construira un nouveau parking près du marché",
+              "de": "Sie baut einen neuen Parkplatz in der Nähe des Marktes",
+              "ja": "市場の近くに新しい駐車場を作ると"
+            },
+            {
+              "en": "It will close the bike lanes",
+              "ko": "자전거 도로를 닫겠다고",
+              "fr": "Qu'elle fermera les pistes cyclables",
+              "de": "Sie schließt die Radwege",
+              "ja": "自転車道を閉鎖すると"
+            },
+            {
+              "en": "It will lower bus prices",
+              "ko": "버스 요금을 내리겠다고",
+              "fr": "Qu'elle baissera le prix des bus",
+              "de": "Sie senkt die Buspreise",
+              "ja": "バスの運賃を下げると"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "A letter to a friend",
+        "ko": "친구에게 쓴 편지",
+        "fr": "Une lettre à un ami",
+        "de": "Ein Brief an einen Freund",
+        "ja": "友だちへの手紙"
+      },
+      "form": "letter",
+      "sentences": [
+        {
+          "id": "read-09-02-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Dear Leo,",
+            "ko": "레오에게,",
+            "fr": "Cher Léo,",
+            "de": "Lieber Leo,",
+            "ja": "レオへ"
+          }
+        },
+        {
+          "id": "read-09-02-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you for your long letter.",
+            "ko": "긴 편지 고마워요.",
+            "fr": "Merci pour ta longue lettre.",
+            "de": "Danke für deinen langen Brief.",
+            "ja": "長い手紙をありがとう。"
+          }
+        },
+        {
+          "id": "read-09-02-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "It was a joy to read about your new job at the bookshop.",
+            "ko": "서점에서 새로 시작한 일 이야기를 읽으니 정말 기뻤어요.",
+            "fr": "Ça m'a fait plaisir de lire ce que tu racontes sur ton nouveau travail à la librairie.",
+            "de": "Es hat mich gefreut, von deiner neuen Arbeit in der Buchhandlung zu lesen.",
+            "ja": "書店での新しい仕事のことを読んで、うれしくなりました。"
+          }
+        },
+        {
+          "id": "read-09-02-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I think you will like it, because you have always loved books.",
+            "ko": "너는 늘 책을 좋아했으니 그 일이 마음에 들 거라고 생각해요.",
+            "fr": "Je pense que ça te plaira, parce que tu as toujours aimé les livres.",
+            "de": "Ich glaube, es wird dir gefallen, denn du hast Bücher immer geliebt.",
+            "ja": "あなたはずっと本が好きだったから、きっと気に入ると思います。"
+          }
+        },
+        {
+          "id": "read-09-02-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Here, everything is the same as always, but the weather has been strange.",
+            "ko": "이곳은 늘 그대로지만 날씨가 이상해요.",
+            "fr": "Ici, tout est comme d'habitude, mais le temps a été bizarre.",
+            "de": "Hier ist alles wie immer, aber das Wetter war seltsam.",
+            "ja": "こちらはいつもどおりですが、天気がおかしいです。"
+          }
+        },
+        {
+          "id": "read-09-02-6",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Last week, it rained for five days, so I stayed home and cleaned my apartment.",
+            "ko": "지난주에는 닷새 동안 비가 와서 집에서 방을 청소했어요.",
+            "fr": "La semaine dernière, il a plu pendant cinq jours, alors je suis restée chez moi et j'ai nettoyé mon appartement.",
+            "de": "Letzte Woche regnete es fünf Tage lang, deshalb blieb ich zu Hause und putzte meine Wohnung.",
+            "ja": "先週は5日間雨が降ったので、家にいて部屋を掃除しました。"
+          }
+        },
+        {
+          "id": "read-09-02-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I found an old box with photos from our school days.",
+            "ko": "학창 시절 사진이 든 오래된 상자를 찾았어요.",
+            "fr": "J'ai trouvé une vieille boîte avec des photos de notre époque d'école.",
+            "de": "Ich fand eine alte Kiste mit Fotos aus unserer Schulzeit.",
+            "ja": "学生時代の写真が入った古い箱を見つけました。"
+          }
+        },
+        {
+          "id": "read-09-02-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Do you remember the day we got lost on the way to the lake?",
+            "ko": "우리가 호수 가는 길에 길을 잃은 날 기억해요?",
+            "fr": "Tu te souviens du jour où nous nous sommes perdus en allant au lac ?",
+            "de": "Erinnerst du dich an den Tag, an dem wir uns auf dem Weg zum See verlaufen haben?",
+            "ja": "湖へ行く途中で道に迷った日を覚えていますか。"
+          }
+        },
+        {
+          "id": "read-09-02-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "We were so tired that we fell asleep on the bus.",
+            "ko": "우리는 너무 피곤해서 버스에서 잠이 들었어요.",
+            "fr": "Nous étions si fatigués que nous nous sommes endormis dans le bus.",
+            "de": "Wir waren so müde, dass wir im Bus einschliefen.",
+            "ja": "二人ともとても疲れていて、バスで眠ってしまいましたね。"
+          }
+        },
+        {
+          "id": "read-09-02-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I laughed for a long time when I saw that photo.",
+            "ko": "그 사진을 보고 한참 웃었어요.",
+            "fr": "J'ai beaucoup ri en voyant cette photo.",
+            "de": "Als ich das Foto sah, musste ich lange lachen.",
+            "ja": "その写真を見て、長いあいだ笑いました。"
+          }
+        },
+        {
+          "id": "read-09-02-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Next month, I will have a few days off.",
+            "ko": "다음 달에 며칠 쉬어요.",
+            "fr": "Le mois prochain, j'aurai quelques jours de congé.",
+            "de": "Nächsten Monat habe ich ein paar Tage frei.",
+            "ja": "来月、数日休みがあります。"
+          }
+        },
+        {
+          "id": "read-09-02-12",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "If you have time, I would like to visit you.",
+            "ko": "시간이 되면 너를 만나러 가고 싶어요.",
+            "fr": "Si tu as le temps, j'aimerais te rendre visite.",
+            "de": "Wenn du Zeit hast, würde ich dich gern besuchen.",
+            "ja": "時間があれば、あなたに会いに行きたいです。"
+          }
+        },
+        {
+          "id": "read-09-02-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "I can come by train on Friday evening.",
+            "ko": "금요일 저녁에 기차로 갈 수 있어요.",
+            "fr": "Je peux venir en train vendredi soir.",
+            "de": "Ich kann am Freitagabend mit dem Zug kommen.",
+            "ja": "金曜日の夜に電車で行けます。"
+          }
+        },
+        {
+          "id": "read-09-02-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Please tell me which weekend is best for you.",
+            "ko": "어느 주말이 제일 좋은지 알려 주세요.",
+            "fr": "Dis-moi quel week-end te convient le mieux.",
+            "de": "Sag mir bitte, welches Wochenende dir am besten passt.",
+            "ja": "どの週末がいちばん都合がよいか教えてください。"
+          }
+        },
+        {
+          "id": "read-09-02-15",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "Write soon, because I miss your stories.",
+            "ko": "네 이야기가 그리우니 곧 답장해 줘요.",
+            "fr": "Écris-moi vite, parce que tes histoires me manquent.",
+            "de": "Schreib bald, denn ich vermisse deine Geschichten.",
+            "ja": "あなたの話を聞きたいので、早く返事をください。"
+          }
+        },
+        {
+          "id": "read-09-02-16",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "With love, Mina",
+            "ko": "미나 드림",
+            "fr": "Avec toute mon amitié, Mina",
+            "de": "Alles Liebe, Mina",
+            "ja": "心をこめて、ミナ"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-02-q1",
+          "q": {
+            "en": "Why did Mina stay home last week?",
+            "ko": "미나는 지난주에 왜 집에 있었나요?",
+            "fr": "Pourquoi Mina est-elle restée chez elle la semaine dernière ?",
+            "de": "Warum blieb Mina letzte Woche zu Hause?",
+            "ja": "ミナは先週なぜ家にいましたか。"
+          },
+          "options": [
+            {
+              "en": "It rained for five days",
+              "ko": "닷새 동안 비가 와서",
+              "fr": "Il a plu pendant cinq jours",
+              "de": "Es regnete fünf Tage lang",
+              "ja": "5日間雨が降ったから"
+            },
+            {
+              "en": "She was sick",
+              "ko": "몸이 아파서",
+              "fr": "Elle était malade",
+              "de": "Sie war krank",
+              "ja": "具合が悪かったから"
+            },
+            {
+              "en": "She had no money",
+              "ko": "돈이 없어서",
+              "fr": "Elle n'avait pas d'argent",
+              "de": "Sie hatte kein Geld",
+              "ja": "お金がなかったから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-09-02-q2",
+          "q": {
+            "en": "Why does Mina think Leo will like his job?",
+            "ko": "미나는 왜 레오가 그 일을 좋아할 거라고 생각하나요?",
+            "fr": "Pourquoi Mina pense-t-elle que Léo aimera son travail ?",
+            "de": "Warum glaubt Mina, dass Leo seine Arbeit mögen wird?",
+            "ja": "ミナはなぜレオが仕事を気に入ると思っていますか。"
+          },
+          "options": [
+            {
+              "en": "The shop is close to his home",
+              "ko": "가게가 집에서 가까워서",
+              "fr": "Le magasin est près de chez lui",
+              "de": "Der Laden ist nah bei seinem Zuhause",
+              "ja": "店が家から近いから"
+            },
+            {
+              "en": "The pay is good",
+              "ko": "월급이 많아서",
+              "fr": "Le salaire est bon",
+              "de": "Die Bezahlung ist gut",
+              "ja": "給料がよいから"
+            },
+            {
+              "en": "He has always loved books",
+              "ko": "항상 책을 좋아했으니까",
+              "fr": "Il a toujours aimé les livres",
+              "de": "Er hat Bücher immer geliebt",
+              "ja": "ずっと本が好きだったから"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-09-02-q3",
+          "q": {
+            "en": "What does Mina want to do next month?",
+            "ko": "미나는 다음 달에 무엇을 하고 싶어 하나요?",
+            "fr": "Que veut faire Mina le mois prochain ?",
+            "de": "Was möchte Mina nächsten Monat tun?",
+            "ja": "ミナは来月何をしたいですか。"
+          },
+          "options": [
+            {
+              "en": "Move to a new town",
+              "ko": "새 도시로 이사하기",
+              "fr": "Déménager dans une nouvelle ville",
+              "de": "In eine neue Stadt ziehen",
+              "ja": "新しい町へ引っ越す"
+            },
+            {
+              "en": "Visit Leo",
+              "ko": "레오를 만나러 가기",
+              "fr": "Rendre visite à Léo",
+              "de": "Leo besuchen",
+              "ja": "レオを訪ねる"
+            },
+            {
+              "en": "Start a new job",
+              "ko": "새 일을 시작하기",
+              "fr": "Commencer un nouveau travail",
+              "de": "Eine neue Arbeit anfangen",
+              "ja": "新しい仕事を始める"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "The old market is changing",
+        "ko": "달라지는 오래된 시장",
+        "fr": "Le vieux marché change",
+        "de": "Der alte Markt verändert sich",
+        "ja": "変わっていく古い市場"
+      },
+      "form": "article",
+      "sentences": [
+        {
+          "id": "read-09-03-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The Saturday market has been part of the town for more than 50 years.",
+            "ko": "토요 시장은 50년이 넘게 마을의 일부였습니다.",
+            "fr": "Le marché du samedi fait partie de la ville depuis plus de 50 ans.",
+            "de": "Der Samstagsmarkt gehört seit mehr als 50 Jahren zur Stadt.",
+            "ja": "土曜市は、50年以上前から町の一部になっています。"
+          }
+        },
+        {
+          "id": "read-09-03-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Every week, farmers bring fruit, vegetables and flowers from the villages around.",
+            "ko": "매주 농부들이 주변 마을에서 과일, 채소, 꽃을 가져옵니다.",
+            "fr": "Chaque semaine, des agriculteurs apportent des fruits, des légumes et des fleurs des villages voisins.",
+            "de": "Jede Woche bringen Bauern Obst, Gemüse und Blumen aus den umliegenden Dörfern.",
+            "ja": "毎週、周りの村から農家が果物や野菜や花を運んできます。"
+          }
+        },
+        {
+          "id": "read-09-03-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Until last year, most customers were older people from the neighborhood.",
+            "ko": "작년까지만 해도 손님 대부분은 동네의 어르신들이었습니다.",
+            "fr": "Jusqu'à l'an dernier, la plupart des clients étaient des personnes âgées du quartier.",
+            "de": "Bis letztes Jahr waren die meisten Kunden ältere Leute aus der Nachbarschaft.",
+            "ja": "去年までは、お客さんの多くは近所のお年寄りでした。"
+          }
+        },
+        {
+          "id": "read-09-03-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Today, the market is full of young families as well.",
+            "ko": "지금은 젊은 가족들도 시장을 가득 채웁니다.",
+            "fr": "Aujourd'hui, le marché est aussi plein de jeunes familles.",
+            "de": "Heute ist der Markt auch voller junger Familien.",
+            "ja": "今では、若い家族連れでもにぎわっています。"
+          }
+        },
+        {
+          "id": "read-09-03-5",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "The change began when a young baker started selling bread there.",
+            "ko": "변화는 한 젊은 제빵사가 그곳에서 빵을 팔기 시작하면서 시작되었습니다.",
+            "fr": "Le changement a commencé quand une jeune boulangère a commencé à y vendre du pain.",
+            "de": "Die Veränderung begann, als eine junge Bäckerin dort Brot zu verkaufen anfing.",
+            "ja": "変化は、若いパン職人がそこでパンを売り始めたことから始まりました。"
+          }
+        },
+        {
+          "id": "read-09-03-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Her bread became so popular that people waited in line before the market opened.",
+            "ko": "그 빵이 큰 인기를 얻어 시장이 열리기 전부터 사람들이 줄을 섰습니다.",
+            "fr": "Son pain est devenu si populaire que les gens faisaient la queue avant l'ouverture du marché.",
+            "de": "Ihr Brot wurde so beliebt, dass die Leute schon vor der Öffnung des Marktes Schlange standen.",
+            "ja": "そのパンは大人気になり、市場が開く前から人が並びました。"
+          }
+        },
+        {
+          "id": "read-09-03-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Soon, other small shops followed, and a café opened next to the entrance.",
+            "ko": "곧 다른 작은 가게들도 뒤를 이었고 입구 옆에 카페가 문을 열었습니다.",
+            "fr": "Bientôt, d'autres petits commerces ont suivi, et un café a ouvert à côté de l'entrée.",
+            "de": "Bald folgten andere kleine Geschäfte, und neben dem Eingang eröffnete ein Café.",
+            "ja": "まもなく、ほかの小さな店も続き、入口の隣にカフェができました。"
+          }
+        },
+        {
+          "id": "read-09-03-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The farmers were worried at first, because they thought the new shops would take their customers.",
+            "ko": "농부들은 새 가게들이 손님을 빼앗을까 봐 처음에는 걱정했습니다.",
+            "fr": "Les agriculteurs étaient inquiets au début, car ils pensaient que les nouveaux commerces prendraient leurs clients.",
+            "de": "Die Bauern waren anfangs besorgt, weil sie dachten, die neuen Läden nähmen ihnen die Kunden weg.",
+            "ja": "農家の人たちは、新しい店にお客さんを取られると思い、最初は心配しました。"
+          }
+        },
+        {
+          "id": "read-09-03-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "However, the opposite happened: more people came, and everyone sold more.",
+            "ko": "그러나 결과는 반대였습니다. 더 많은 사람이 찾아와 모두의 매출이 늘었습니다.",
+            "fr": "Pourtant, c'est l'inverse qui s'est produit : plus de gens sont venus, et tout le monde a vendu davantage.",
+            "de": "Doch das Gegenteil geschah: Es kamen mehr Leute, und alle verkauften mehr.",
+            "ja": "しかし、結果は逆でした。人が増え、みんなの売り上げも増えたのです。"
+          }
+        },
+        {
+          "id": "read-09-03-10",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Of course, there are some problems.",
+            "ko": "물론 문제도 있습니다.",
+            "fr": "Bien sûr, il y a quelques problèmes.",
+            "de": "Natürlich gibt es auch Probleme.",
+            "ja": "もちろん、問題もあります。"
+          }
+        },
+        {
+          "id": "read-09-03-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "On busy days, the paths are so full that it is hard to walk.",
+            "ko": "붐비는 날에는 길이 가득 차서 걷기 힘듭니다.",
+            "fr": "Les jours d'affluence, les allées sont si pleines qu'il est difficile de marcher.",
+            "de": "An vollen Tagen sind die Wege so überfüllt, dass man kaum gehen kann.",
+            "ja": "混む日は通路がいっぱいで、歩くのも大変です。"
+          }
+        },
+        {
+          "id": "read-09-03-12",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "The town is thinking about opening a second market on Sundays.",
+            "ko": "마을은 일요일에 두 번째 시장을 여는 방안을 검토하고 있습니다.",
+            "fr": "La ville envisage d'ouvrir un deuxième marché le dimanche.",
+            "de": "Die Stadt überlegt, sonntags einen zweiten Markt zu eröffnen.",
+            "ja": "町は、日曜日にもう一つの市場を開くことを考えています。"
+          }
+        },
+        {
+          "id": "read-09-03-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "A farmer told us, \"I do not mind the crowds, because crowds mean customers.\"",
+            "ko": "한 농부는 \"손님이 많다는 뜻이니 붐벼도 괜찮습니다.\"라고 말했습니다.",
+            "fr": "Un agriculteur nous a dit : \"La foule ne me dérange pas, car la foule, ce sont des clients.\"",
+            "de": "Ein Bauer sagte uns: \"Die Menge stört mich nicht, denn Menge bedeutet Kundschaft.\"",
+            "ja": "ある農家の人は、「人が多いのはお客さんが多いということだから、気になりません」と話しました。"
+          }
+        },
+        {
+          "id": "read-09-03-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "If the second market opens, it will start in June.",
+            "ko": "두 번째 시장이 열린다면 6월에 시작됩니다.",
+            "fr": "Si le deuxième marché ouvre, ce sera en juin.",
+            "de": "Falls der zweite Markt eröffnet, beginnt er im Juni.",
+            "ja": "もう一つの市場が開かれる場合は、6月に始まります。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-03-q1",
+          "q": {
+            "en": "What changed about the customers?",
+            "ko": "손님은 어떻게 달라졌나요?",
+            "fr": "Qu'est-ce qui a changé chez les clients ?",
+            "de": "Was hat sich bei den Kunden verändert?",
+            "ja": "お客さんはどう変わりましたか。"
+          },
+          "options": [
+            {
+              "en": "Fewer people came",
+              "ko": "오는 사람이 줄었다",
+              "fr": "Moins de gens venaient",
+              "de": "Es kamen weniger Leute",
+              "ja": "来る人が減った"
+            },
+            {
+              "en": "Only tourists came",
+              "ko": "관광객만 왔다",
+              "fr": "Seuls les touristes venaient",
+              "de": "Nur Touristen kamen",
+              "ja": "観光客だけが来た"
+            },
+            {
+              "en": "Young families came as well as older people",
+              "ko": "어르신뿐 아니라 젊은 가족도 온다",
+              "fr": "Des jeunes familles viennent aussi, en plus des personnes âgées",
+              "de": "Neben älteren Leuten kommen auch junge Familien",
+              "ja": "お年寄りに加えて若い家族も来る"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-09-03-q2",
+          "q": {
+            "en": "Why were the farmers worried at first?",
+            "ko": "농부들은 처음에 왜 걱정했나요?",
+            "fr": "Pourquoi les agriculteurs étaient-ils inquiets au début ?",
+            "de": "Warum waren die Bauern anfangs besorgt?",
+            "ja": "農家の人たちは最初なぜ心配しましたか。"
+          },
+          "options": [
+            {
+              "en": "They thought the new shops would take their customers",
+              "ko": "새 가게가 손님을 빼앗을 거라 생각해서",
+              "fr": "Ils pensaient que les nouveaux commerces prendraient leurs clients",
+              "de": "Sie dachten, die neuen Läden nähmen ihnen die Kunden weg",
+              "ja": "新しい店にお客さんを取られると思ったから"
+            },
+            {
+              "en": "The market was closing",
+              "ko": "시장이 문을 닫을 예정이어서",
+              "fr": "Le marché allait fermer",
+              "de": "Der Markt sollte schließen",
+              "ja": "市場が閉まる予定だったから"
+            },
+            {
+              "en": "Fruit was too expensive",
+              "ko": "과일이 너무 비싸서",
+              "fr": "Les fruits étaient trop chers",
+              "de": "Obst war zu teuer",
+              "ja": "果物が高すぎたから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-09-03-q3",
+          "q": {
+            "en": "What happened after the new shops came?",
+            "ko": "새 가게들이 생긴 뒤 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé après l'arrivée des nouveaux commerces ?",
+            "de": "Was geschah, nachdem die neuen Läden kamen?",
+            "ja": "新しい店ができたあと、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "The farmers left",
+              "ko": "농부들이 떠났다",
+              "fr": "Les agriculteurs sont partis",
+              "de": "Die Bauern gingen weg",
+              "ja": "農家の人たちが去った"
+            },
+            {
+              "en": "The market closed on Saturday",
+              "ko": "시장이 토요일에 문을 닫았다",
+              "fr": "Le marché a fermé le samedi",
+              "de": "Der Markt schloss am Samstag",
+              "ja": "市場が土曜日に閉まった"
+            },
+            {
+              "en": "More people came and everyone sold more",
+              "ko": "더 많은 사람이 오고 모두 더 많이 팔았다",
+              "fr": "Plus de gens sont venus et tout le monde a vendu davantage",
+              "de": "Es kamen mehr Leute und alle verkauften mehr",
+              "ja": "人が増えて、みんなの売り上げが増えた"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "A letter about the heating",
+        "ko": "난방에 관한 편지",
+        "fr": "Une lettre au sujet du chauffage",
+        "de": "Ein Brief über die Heizung",
+        "ja": "暖房についての手紙"
+      },
+      "form": "letter",
+      "sentences": [
+        {
+          "id": "read-09-04-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Dear Sir or Madam,",
+            "ko": "안녕하십니까.",
+            "fr": "Madame, Monsieur,",
+            "de": "Sehr geehrte Damen und Herren,",
+            "ja": "ご担当者様"
+          }
+        },
+        {
+          "id": "read-09-04-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I am writing about the heating in my apartment, number 12.",
+            "ko": "제가 사는 12호 집의 난방 문제로 편지를 드립니다.",
+            "fr": "Je vous écris au sujet du chauffage de mon appartement, le numéro 12.",
+            "de": "Ich schreibe Ihnen wegen der Heizung in meiner Wohnung, Nummer 12.",
+            "ja": "12号室の私の部屋の暖房についてご連絡いたします。"
+          }
+        },
+        {
+          "id": "read-09-04-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "For the past two weeks, the radiator in the living room has not worked.",
+            "ko": "지난 2주 동안 거실 난방기가 작동하지 않고 있습니다.",
+            "fr": "Depuis deux semaines, le radiateur du salon ne fonctionne plus.",
+            "de": "Seit zwei Wochen funktioniert die Heizung im Wohnzimmer nicht mehr.",
+            "ja": "この2週間、居間の暖房器具が動いていません。"
+          }
+        },
+        {
+          "id": "read-09-04-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Because of this, the room is very cold in the evening, and my children cannot do their homework there.",
+            "ko": "그 때문에 저녁에는 방이 매우 추워서 아이들이 그곳에서 숙제를 할 수 없습니다.",
+            "fr": "Pour cette raison, la pièce est très froide le soir et mes enfants ne peuvent pas y faire leurs devoirs.",
+            "de": "Deshalb ist es abends sehr kalt im Zimmer, und meine Kinder können dort nicht ihre Hausaufgaben machen.",
+            "ja": "そのため、夜は部屋がとても寒く、子どもたちはそこで宿題ができません。"
+          }
+        },
+        {
+          "id": "read-09-04-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I told the building manager on March 3, but nobody has come yet.",
+            "ko": "3월 3일에 관리인에게 알렸지만 아직 아무도 오지 않았습니다.",
+            "fr": "J'ai prévenu le gérant de l'immeuble le 3 mars, mais personne n'est encore venu.",
+            "de": "Ich habe dem Hausverwalter am 3. März Bescheid gesagt, aber bisher ist niemand gekommen.",
+            "ja": "3月3日に管理人に伝えましたが、まだ誰も来ていません。"
+          }
+        },
+        {
+          "id": "read-09-04-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I understand that the manager is very busy.",
+            "ko": "관리인이 몹시 바쁘다는 것은 이해합니다.",
+            "fr": "Je comprends que le gérant est très occupé.",
+            "de": "Ich verstehe, dass der Verwalter sehr beschäftigt ist.",
+            "ja": "管理人さんがとても忙しいことは理解しています。"
+          }
+        },
+        {
+          "id": "read-09-04-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "However, the problem is becoming more serious, because the nights are still cold.",
+            "ko": "그러나 밤이 아직 추워서 문제가 점점 심각해지고 있습니다.",
+            "fr": "Cependant, le problème devient plus sérieux, car les nuits sont encore froides.",
+            "de": "Das Problem wird jedoch ernster, weil die Nächte noch kalt sind.",
+            "ja": "しかし、夜はまだ寒いので、問題は深刻になっています。"
+          }
+        },
+        {
+          "id": "read-09-04-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "I would be grateful if someone could come this week.",
+            "ko": "이번 주에 누군가 와 주시면 감사하겠습니다.",
+            "fr": "Je vous serais reconnaissante si quelqu'un pouvait passer cette semaine.",
+            "de": "Ich wäre dankbar, wenn diese Woche jemand kommen könnte.",
+            "ja": "今週中に誰か来ていただけると助かります。"
+          }
+        },
+        {
+          "id": "read-09-04-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I am at home every day after 3:00 p.m.",
+            "ko": "저는 매일 오후 3시 이후에 집에 있습니다.",
+            "fr": "Je suis chez moi tous les jours après 15 h.",
+            "de": "Ich bin jeden Tag nach 15 Uhr zu Hause.",
+            "ja": "私は毎日、午後3時以降は家にいます。"
+          }
+        },
+        {
+          "id": "read-09-04-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If this time is not convenient, please tell me a better one.",
+            "ko": "이 시간이 어려우시면 더 좋은 시간을 알려 주십시오.",
+            "fr": "Si cet horaire ne vous convient pas, indiquez-m'en un meilleur.",
+            "de": "Falls diese Zeit nicht passt, nennen Sie mir bitte eine bessere.",
+            "ja": "この時間が難しければ、よい時間を教えてください。"
+          }
+        },
+        {
+          "id": "read-09-04-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "I would also like to know if the cost of the repair is included in the rent.",
+            "ko": "수리 비용이 월세에 포함되는지도 알고 싶습니다.",
+            "fr": "J'aimerais aussi savoir si le coût de la réparation est compris dans le loyer.",
+            "de": "Außerdem möchte ich wissen, ob die Reparaturkosten in der Miete enthalten sind.",
+            "ja": "また、修理の費用が家賃に含まれているかも知りたいです。"
+          }
+        },
+        {
+          "id": "read-09-04-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "If it is not, please send me the price before the work starts.",
+            "ko": "포함되지 않는다면 작업 전에 금액을 알려 주십시오.",
+            "fr": "Si ce n'est pas le cas, envoyez-moi le prix avant le début des travaux.",
+            "de": "Falls nicht, schicken Sie mir bitte den Preis, bevor die Arbeiten beginnen.",
+            "ja": "含まれていない場合は、作業の前に金額をお知らせください。"
+          }
+        },
+        {
+          "id": "read-09-04-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Thank you for your time and your help.",
+            "ko": "시간을 내어 도와주셔서 감사합니다.",
+            "fr": "Merci du temps que vous m'accordez et de votre aide.",
+            "de": "Vielen Dank für Ihre Zeit und Ihre Hilfe.",
+            "ja": "お時間とご協力に感謝いたします。"
+          }
+        },
+        {
+          "id": "read-09-04-14",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "I look forward to your answer.",
+            "ko": "답변을 기다리겠습니다.",
+            "fr": "J'attends votre réponse avec intérêt.",
+            "de": "Ich freue mich auf Ihre Antwort.",
+            "ja": "お返事をお待ちしております。"
+          }
+        },
+        {
+          "id": "read-09-04-15",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Sincerely, Mina",
+            "ko": "미나 드림",
+            "fr": "Cordialement, Mina",
+            "de": "Mit freundlichen Grüßen, Mina",
+            "ja": "ミナ"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-04-q1",
+          "q": {
+            "en": "What is the problem in the apartment?",
+            "ko": "이 집의 문제는 무엇인가요?",
+            "fr": "Quel est le problème dans l'appartement ?",
+            "de": "Was ist das Problem in der Wohnung?",
+            "ja": "この部屋の問題は何ですか。"
+          },
+          "options": [
+            {
+              "en": "The radiator in the living room does not work",
+              "ko": "거실 난방기가 작동하지 않는다",
+              "fr": "Le radiateur du salon ne fonctionne pas",
+              "de": "Die Heizung im Wohnzimmer funktioniert nicht",
+              "ja": "居間の暖房器具が動かない"
+            },
+            {
+              "en": "The water is cold",
+              "ko": "물이 차갑다",
+              "fr": "L'eau est froide",
+              "de": "Das Wasser ist kalt",
+              "ja": "水が冷たい"
+            },
+            {
+              "en": "The door does not close",
+              "ko": "문이 닫히지 않는다",
+              "fr": "La porte ne ferme pas",
+              "de": "Die Tür schließt nicht",
+              "ja": "ドアが閉まらない"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-09-04-q2",
+          "q": {
+            "en": "Why is the problem becoming more serious?",
+            "ko": "문제는 왜 점점 심각해지고 있나요?",
+            "fr": "Pourquoi le problème devient-il plus sérieux ?",
+            "de": "Warum wird das Problem ernster?",
+            "ja": "問題はなぜ深刻になっていますか。"
+          },
+          "options": [
+            {
+              "en": "The manager is angry",
+              "ko": "관리인이 화가 나서",
+              "fr": "Le gérant est en colère",
+              "de": "Der Verwalter ist wütend",
+              "ja": "管理人が怒っているから"
+            },
+            {
+              "en": "The nights are still cold",
+              "ko": "밤이 아직 추워서",
+              "fr": "Les nuits sont encore froides",
+              "de": "Die Nächte sind noch kalt",
+              "ja": "夜がまだ寒いから"
+            },
+            {
+              "en": "The rent went up",
+              "ko": "월세가 올라서",
+              "fr": "Le loyer a augmenté",
+              "de": "Die Miete ist gestiegen",
+              "ja": "家賃が上がったから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-09-04-q3",
+          "q": {
+            "en": "What happened after Mina told the manager?",
+            "ko": "미나가 관리인에게 알린 뒤 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé après que Mina a prévenu le gérant ?",
+            "de": "Was geschah, nachdem Mina dem Verwalter Bescheid gesagt hatte?",
+            "ja": "ミナが管理人に伝えたあと、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "The manager fixed it the same day",
+              "ko": "같은 날 고쳐 주었다",
+              "fr": "Le gérant l'a réparé le jour même",
+              "de": "Der Verwalter reparierte es am selben Tag",
+              "ja": "その日のうちに直してくれた"
+            },
+            {
+              "en": "Nobody has come yet",
+              "ko": "아직 아무도 오지 않았다",
+              "fr": "Personne n'est encore venu",
+              "de": "Bisher ist niemand gekommen",
+              "ja": "まだ誰も来ていない"
+            },
+            {
+              "en": "The manager sent a letter",
+              "ko": "관리인이 편지를 보냈다",
+              "fr": "Le gérant a envoyé une lettre",
+              "de": "Der Verwalter schickte einen Brief",
+              "ja": "管理人が手紙を送ってきた"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "How to remember new words",
+        "ko": "새 단어를 기억하는 방법",
+        "fr": "Comment retenir de nouveaux mots",
+        "de": "So behält man neue Wörter",
+        "ja": "新しい単語を覚える方法"
+      },
+      "form": "article",
+      "sentences": [
+        {
+          "id": "read-09-06-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Many people say that learning a language is hard, but I think the main problem is not talent.",
+            "ko": "외국어 배우기가 어렵다고들 하지만, 저는 문제의 핵심이 재능이 아니라고 생각합니다.",
+            "fr": "Beaucoup de gens disent qu'apprendre une langue est difficile, mais je pense que le problème n'est pas le talent.",
+            "de": "Viele sagen, eine Sprache zu lernen sei schwer, aber ich glaube, das Hauptproblem ist nicht das Talent.",
+            "ja": "語学は難しいとよく言われますが、問題は才能ではないと私は思います。"
+          }
+        },
+        {
+          "id": "read-09-06-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It is time and habit.",
+            "ko": "필요한 것은 시간과 습관입니다.",
+            "fr": "C'est le temps et l'habitude.",
+            "de": "Es sind Zeit und Gewohnheit.",
+            "ja": "大切なのは時間と習慣です。"
+          }
+        },
+        {
+          "id": "read-09-06-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Most students study for a long time once a week and then forget everything.",
+            "ko": "대부분의 학생은 일주일에 한 번 오래 공부하고 나서 모든 것을 잊어버립니다.",
+            "fr": "La plupart des élèves étudient longtemps une fois par semaine, puis oublient tout.",
+            "de": "Die meisten Lernenden lernen einmal pro Woche lange und vergessen dann alles.",
+            "ja": "ほとんどの人は、週に一度長く勉強して、そのあと全部忘れてしまいます。"
+          }
+        },
+        {
+          "id": "read-09-06-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Experts say that ten minutes every day is better than two hours on Sunday.",
+            "ko": "전문가들은 일요일에 두 시간 하는 것보다 매일 십 분이 낫다고 말합니다.",
+            "fr": "Les experts disent que dix minutes par jour valent mieux que deux heures le dimanche.",
+            "de": "Experten sagen, zehn Minuten täglich seien besser als zwei Stunden am Sonntag.",
+            "ja": "専門家は、日曜日に2時間やるより毎日10分のほうがよいと言っています。"
+          }
+        },
+        {
+          "id": "read-09-06-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "First, write new words on small cards and carry them in your pocket.",
+            "ko": "첫째, 새 단어를 작은 카드에 적어 주머니에 넣고 다니세요.",
+            "fr": "D'abord, écrivez les mots nouveaux sur de petites cartes et gardez-les dans votre poche.",
+            "de": "Schreiben Sie neue Wörter erstens auf kleine Karten und tragen Sie sie in der Tasche.",
+            "ja": "まず、新しい単語を小さなカードに書いて、ポケットに入れて持ち歩きましょう。"
+          }
+        },
+        {
+          "id": "read-09-06-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "You can look at them while you wait for the bus.",
+            "ko": "버스를 기다리는 동안에도 볼 수 있습니다.",
+            "fr": "Vous pouvez les regarder en attendant le bus.",
+            "de": "So können Sie sie ansehen, während Sie auf den Bus warten.",
+            "ja": "バスを待つあいだにも見られます。"
+          }
+        },
+        {
+          "id": "read-09-06-7",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Second, say the words out loud, because your mouth also needs to learn them.",
+            "ko": "둘째, 입도 단어를 익혀야 하니 소리 내어 말해 보세요.",
+            "fr": "Ensuite, dites les mots à voix haute, car votre bouche aussi doit les apprendre.",
+            "de": "Sprechen Sie sie zweitens laut aus, denn auch Ihr Mund muss sie lernen.",
+            "ja": "次に、口も単語を覚える必要があるので、声に出して言いましょう。"
+          }
+        },
+        {
+          "id": "read-09-06-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Third, use new words in sentences about your own life.",
+            "ko": "셋째, 새 단어를 자신의 생활에 관한 문장 속에서 써 보세요.",
+            "fr": "Puis, utilisez les mots nouveaux dans des phrases sur votre propre vie.",
+            "de": "Verwenden Sie neue Wörter drittens in Sätzen über Ihr eigenes Leben.",
+            "ja": "三つ目は、自分の生活についての文の中で新しい単語を使うことです。"
+          }
+        },
+        {
+          "id": "read-09-06-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "A sentence about your breakfast is easier to remember than a list of foods.",
+            "ko": "아침 식사에 관한 문장은 음식 이름 목록보다 기억하기 쉽습니다.",
+            "fr": "Une phrase sur votre petit-déjeuner est plus facile à retenir qu'une liste d'aliments.",
+            "de": "Ein Satz über Ihr Frühstück lässt sich leichter merken als eine Liste von Lebensmitteln.",
+            "ja": "朝ごはんについての文は、食べ物の一覧よりも覚えやすいです。"
+          }
+        },
+        {
+          "id": "read-09-06-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Fourth, read something short every day, even if you understand only half.",
+            "ko": "넷째, 절반만 이해되더라도 매일 짧은 글을 읽으세요.",
+            "fr": "Enfin, lisez chaque jour un texte court, même si vous n'en comprenez que la moitié.",
+            "de": "Lesen Sie viertens jeden Tag etwas Kurzes, auch wenn Sie nur die Hälfte verstehen.",
+            "ja": "四つ目は、半分しかわからなくても、毎日短い文章を読むことです。"
+          }
+        },
+        {
+          "id": "read-09-06-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Finally, do not be afraid of mistakes.",
+            "ko": "마지막으로 실수를 두려워하지 마세요.",
+            "fr": "Surtout, n'ayez pas peur des erreurs.",
+            "de": "Und schließlich: Haben Sie keine Angst vor Fehlern.",
+            "ja": "最後に、間違いを恐れないでください。"
+          }
+        },
+        {
+          "id": "read-09-06-12",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Every mistake shows you what you still need to learn.",
+            "ko": "실수는 아직 배워야 할 것을 알려 줍니다.",
+            "fr": "Chaque erreur vous montre ce qu'il vous reste à apprendre.",
+            "de": "Jeder Fehler zeigt Ihnen, was Sie noch lernen müssen.",
+            "ja": "間違いは、まだ学ぶべきことを教えてくれます。"
+          }
+        },
+        {
+          "id": "read-09-06-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Some students stop because they feel embarrassed when they speak.",
+            "ko": "말할 때 부끄러워서 그만두는 학생도 있습니다.",
+            "fr": "Certains élèves abandonnent parce qu'ils sont gênés quand ils parlent.",
+            "de": "Manche hören auf, weil es ihnen peinlich ist, zu sprechen.",
+            "ja": "話すのが恥ずかしくてやめてしまう人もいます。"
+          }
+        },
+        {
+          "id": "read-09-06-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "However, most people are kind and glad to help.",
+            "ko": "하지만 대부분의 사람은 친절하고 기꺼이 도와줍니다.",
+            "fr": "Pourtant, la plupart des gens sont gentils et heureux d'aider.",
+            "de": "Die meisten Menschen sind jedoch freundlich und helfen gern.",
+            "ja": "しかし、たいていの人は親切で、喜んで助けてくれます。"
+          }
+        },
+        {
+          "id": "read-09-06-15",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "If you keep going for a year, you will be surprised by how much you can say.",
+            "ko": "일 년 동안 계속하면 얼마나 많은 말을 할 수 있는지 놀라게 될 것입니다.",
+            "fr": "Si vous continuez pendant un an, vous serez surpris de tout ce que vous saurez dire.",
+            "de": "Wenn Sie ein Jahr lang weitermachen, werden Sie überrascht sein, wie viel Sie sagen können.",
+            "ja": "1年続ければ、どれだけ話せるようになったかに驚くでしょう。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-06-q1",
+          "q": {
+            "en": "What do experts say?",
+            "ko": "전문가들은 무엇이라고 말하나요?",
+            "fr": "Que disent les experts ?",
+            "de": "Was sagen die Experten?",
+            "ja": "専門家は何と言っていますか。"
+          },
+          "options": [
+            {
+              "en": "Study only on Sunday",
+              "ko": "일요일에만 공부하라고",
+              "fr": "Étudier seulement le dimanche",
+              "de": "Nur sonntags lernen",
+              "ja": "日曜日だけ勉強するように"
+            },
+            {
+              "en": "Ten minutes a day is better than two hours on Sunday",
+              "ko": "매일 십 분이 일요일 두 시간보다 낫다고",
+              "fr": "Dix minutes par jour valent mieux que deux heures le dimanche",
+              "de": "Zehn Minuten täglich sind besser als zwei Stunden am Sonntag",
+              "ja": "毎日10分のほうが日曜日の2時間よりよいと"
+            },
+            {
+              "en": "Talent is the most important thing",
+              "ko": "재능이 가장 중요하다고",
+              "fr": "Le talent est le plus important",
+              "de": "Talent ist das Wichtigste",
+              "ja": "才能がいちばん大切だと"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-09-06-q2",
+          "q": {
+            "en": "Why should you say new words out loud?",
+            "ko": "새 단어를 왜 소리 내어 말해야 하나요?",
+            "fr": "Pourquoi faut-il dire les mots nouveaux à voix haute ?",
+            "de": "Warum soll man neue Wörter laut aussprechen?",
+            "ja": "なぜ新しい単語を声に出して言いますか。"
+          },
+          "options": [
+            {
+              "en": "Because your mouth also needs to learn them",
+              "ko": "입도 단어를 익혀야 해서",
+              "fr": "Parce que votre bouche aussi doit les apprendre",
+              "de": "Weil auch Ihr Mund sie lernen muss",
+              "ja": "口も単語を覚える必要があるから"
+            },
+            {
+              "en": "Because it is quicker than writing",
+              "ko": "쓰는 것보다 빨라서",
+              "fr": "Parce que c'est plus rapide qu'écrire",
+              "de": "Weil es schneller geht als schreiben",
+              "ja": "書くより速いから"
+            },
+            {
+              "en": "Because other people can hear you",
+              "ko": "다른 사람이 들을 수 있어서",
+              "fr": "Parce que d'autres peuvent vous entendre",
+              "de": "Weil andere Sie hören können",
+              "ja": "ほかの人に聞こえるから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-09-06-q3",
+          "q": {
+            "en": "What will happen if you keep going for a year?",
+            "ko": "일 년 동안 계속하면 어떻게 되나요?",
+            "fr": "Que se passera-t-il si vous continuez pendant un an ?",
+            "de": "Was passiert, wenn Sie ein Jahr lang weitermachen?",
+            "ja": "1年続けるとどうなりますか。"
+          },
+          "options": [
+            {
+              "en": "You will stop being afraid of the bus",
+              "ko": "버스가 무섭지 않게 된다",
+              "fr": "Vous n'aurez plus peur du bus",
+              "de": "Sie haben keine Angst mehr vor dem Bus",
+              "ja": "バスが怖くなくなる"
+            },
+            {
+              "en": "You will be surprised by how much you can say",
+              "ko": "얼마나 많이 말할 수 있는지 놀라게 된다",
+              "fr": "Vous serez surpris de tout ce que vous saurez dire",
+              "de": "Sie werden überrascht sein, wie viel Sie sagen können",
+              "ja": "どれだけ話せるかに驚く"
+            },
+            {
+              "en": "You will know every word",
+              "ko": "모든 단어를 알게 된다",
+              "fr": "Vous connaîtrez tous les mots",
+              "de": "Sie kennen jedes Wort",
+              "ja": "すべての単語がわかる"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "A thank-you letter",
+        "ko": "감사 편지",
+        "fr": "Une lettre de remerciement",
+        "de": "Ein Dankesbrief",
+        "ja": "お礼の手紙"
+      },
+      "form": "letter",
+      "sentences": [
+        {
+          "id": "read-09-07-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Dear teacher,",
+            "ko": "선생님께,",
+            "fr": "Chère maîtresse,",
+            "de": "Liebe Lehrerin,",
+            "ja": "先生へ"
+          }
+        },
+        {
+          "id": "read-09-07-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I am writing to thank you for everything you did for me this year.",
+            "ko": "올해 선생님께서 저에게 해 주신 모든 일에 감사드리려고 편지를 씁니다.",
+            "fr": "Je vous écris pour vous remercier de tout ce que vous avez fait pour moi cette année.",
+            "de": "Ich schreibe Ihnen, um Ihnen für alles zu danken, was Sie dieses Jahr für mich getan haben.",
+            "ja": "今年、先生がしてくださったすべてのことにお礼を言いたくて、手紙を書いています。"
+          }
+        },
+        {
+          "id": "read-09-07-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "When I came to your class, I could not say more than a few words.",
+            "ko": "선생님 수업에 처음 왔을 때 저는 몇 마디밖에 할 수 없었어요.",
+            "fr": "Quand je suis arrivé dans votre classe, je ne savais dire que quelques mots.",
+            "de": "Als ich in Ihre Klasse kam, konnte ich nur ein paar Wörter sagen.",
+            "ja": "先生のクラスに来たとき、私は数語しか話せませんでした。"
+          }
+        },
+        {
+          "id": "read-09-07-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I was afraid to speak, because I thought everyone would laugh.",
+            "ko": "모두가 웃을 것 같아 말하는 게 두려웠어요.",
+            "fr": "J'avais peur de parler, parce que je pensais que tout le monde se moquerait de moi.",
+            "de": "Ich hatte Angst zu sprechen, weil ich dachte, alle würden lachen.",
+            "ja": "みんなに笑われると思って、話すのが怖かったです。"
+          }
+        },
+        {
+          "id": "read-09-07-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "You never laughed.",
+            "ko": "선생님은 한 번도 웃지 않으셨어요.",
+            "fr": "Vous ne vous êtes jamais moquée.",
+            "de": "Sie haben nie gelacht.",
+            "ja": "先生は一度も笑いませんでした。"
+          }
+        },
+        {
+          "id": "read-09-07-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Instead, you waited patiently, and you always said, \"Take your time.\"",
+            "ko": "대신 끈기 있게 기다려 주시며 늘 \"천천히 해도 돼요.\"라고 말씀하셨죠.",
+            "fr": "Vous attendiez avec patience et vous disiez toujours : \"Prenez votre temps.\"",
+            "de": "Stattdessen warteten Sie geduldig und sagten immer: \"Lassen Sie sich Zeit.\"",
+            "ja": "その代わり、辛抱強く待って、いつも「ゆっくりでいいですよ」と言ってくださいました。"
+          }
+        },
+        {
+          "id": "read-09-07-7",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Because of that, I started to feel safe.",
+            "ko": "그 덕분에 안심이 되기 시작했어요.",
+            "fr": "Grâce à cela, je me suis senti en sécurité.",
+            "de": "Dadurch fühlte ich mich allmählich sicher.",
+            "ja": "そのおかげで、安心できるようになりました。"
+          }
+        },
+        {
+          "id": "read-09-07-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Little by little, I began to ask questions.",
+            "ko": "조금씩 질문도 하게 되었어요.",
+            "fr": "Petit à petit, j'ai commencé à poser des questions.",
+            "de": "Nach und nach fing ich an, Fragen zu stellen.",
+            "ja": "少しずつ、質問もできるようになりました。"
+          }
+        },
+        {
+          "id": "read-09-07-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Last week, I talked with a neighbor for 20 minutes, and I understood almost everything.",
+            "ko": "지난주에는 이웃과 20분 동안 이야기했는데 거의 다 알아들었어요.",
+            "fr": "La semaine dernière, j'ai parlé avec un voisin pendant 20 minutes et j'ai presque tout compris.",
+            "de": "Letzte Woche habe ich 20 Minuten mit einem Nachbarn gesprochen und fast alles verstanden.",
+            "ja": "先週は近所の人と20分話して、ほとんど全部わかりました。"
+          }
+        },
+        {
+          "id": "read-09-07-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I wanted to tell you this story, because it is your story too.",
+            "ko": "이 이야기는 선생님의 이야기이기도 해서 꼭 전하고 싶었어요.",
+            "fr": "Je voulais vous raconter cela, parce que c'est aussi votre histoire.",
+            "de": "Ich wollte Ihnen das erzählen, denn es ist auch Ihre Geschichte.",
+            "ja": "これは先生の物語でもあるので、お伝えしたかったのです。"
+          }
+        },
+        {
+          "id": "read-09-07-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Next year, I will move to another town for work.",
+            "ko": "내년에는 일 때문에 다른 도시로 이사해요.",
+            "fr": "L'année prochaine, je déménagerai dans une autre ville pour mon travail.",
+            "de": "Nächstes Jahr ziehe ich der Arbeit wegen in eine andere Stadt.",
+            "ja": "来年、仕事で別の町に引っ越します。"
+          }
+        },
+        {
+          "id": "read-09-07-12",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "However, I will keep studying, and I will use the cards you gave me.",
+            "ko": "하지만 계속 공부할 거고, 선생님이 주신 카드도 쓸 거예요.",
+            "fr": "Pourtant, je continuerai à étudier et j'utiliserai les cartes que vous m'avez données.",
+            "de": "Ich werde aber weiterlernen und die Karten benutzen, die Sie mir gegeben haben.",
+            "ja": "でも、勉強は続けますし、先生がくださったカードも使います。"
+          }
+        },
+        {
+          "id": "read-09-07-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "I hope that one day I can visit your class again.",
+            "ko": "언젠가 선생님 수업을 다시 찾아뵐 수 있으면 좋겠어요.",
+            "fr": "J'espère pouvoir un jour revenir dans votre classe.",
+            "de": "Ich hoffe, dass ich Ihre Klasse eines Tages wieder besuchen kann.",
+            "ja": "いつかまた先生のクラスを訪ねられたらうれしいです。"
+          }
+        },
+        {
+          "id": "read-09-07-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Thank you from the bottom of my heart.",
+            "ko": "진심으로 감사드립니다.",
+            "fr": "Merci du fond du cœur.",
+            "de": "Ich danke Ihnen von Herzen.",
+            "ja": "心からありがとうございました。"
+          }
+        },
+        {
+          "id": "read-09-07-15",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "With best wishes, Leo",
+            "ko": "레오 드림",
+            "fr": "Avec mes meilleurs vœux, Léo",
+            "de": "Mit den besten Wünschen, Leo",
+            "ja": "心をこめて、レオ"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-07-q1",
+          "q": {
+            "en": "Why was the writer afraid to speak?",
+            "ko": "쓴 사람은 왜 말하기를 두려워했나요?",
+            "fr": "Pourquoi l'auteur avait-il peur de parler ?",
+            "de": "Warum hatte der Schreiber Angst zu sprechen?",
+            "ja": "書いた人はなぜ話すのが怖かったのですか。"
+          },
+          "options": [
+            {
+              "en": "He thought everyone would laugh",
+              "ko": "모두가 웃을 거라 생각해서",
+              "fr": "Il pensait que tout le monde se moquerait",
+              "de": "Er dachte, alle würden lachen",
+              "ja": "みんなに笑われると思ったから"
+            },
+            {
+              "en": "The class was too big",
+              "ko": "반이 너무 커서",
+              "fr": "La classe était trop grande",
+              "de": "Die Klasse war zu groß",
+              "ja": "クラスが大きすぎたから"
+            },
+            {
+              "en": "He did not know the teacher",
+              "ko": "선생님을 몰라서",
+              "fr": "Il ne connaissait pas la maîtresse",
+              "de": "Er kannte die Lehrerin nicht",
+              "ja": "先生を知らなかったから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-09-07-q2",
+          "q": {
+            "en": "What did the teacher always say?",
+            "ko": "선생님은 늘 무엇이라고 말씀하셨나요?",
+            "fr": "Que disait toujours la maîtresse ?",
+            "de": "Was sagte die Lehrerin immer?",
+            "ja": "先生はいつも何と言いましたか。"
+          },
+          "options": [
+            {
+              "en": "\"Try again.\"",
+              "ko": "\"다시 해 보세요.\"",
+              "fr": "\"Essayez encore.\"",
+              "de": "\"Versuchen Sie es noch einmal.\"",
+              "ja": "「もう一度やってみましょう」"
+            },
+            {
+              "en": "\"Speak louder.\"",
+              "ko": "\"더 크게 말하세요.\"",
+              "fr": "\"Parlez plus fort.\"",
+              "de": "\"Sprechen Sie lauter.\"",
+              "ja": "「もっと大きな声で」"
+            },
+            {
+              "en": "\"Take your time.\"",
+              "ko": "\"천천히 해도 돼요.\"",
+              "fr": "\"Prenez votre temps.\"",
+              "de": "\"Lassen Sie sich Zeit.\"",
+              "ja": "「ゆっくりでいいですよ」"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-09-07-q3",
+          "q": {
+            "en": "What happened last week?",
+            "ko": "지난주에 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé la semaine dernière ?",
+            "de": "Was geschah letzte Woche?",
+            "ja": "先週、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "He moved to another town",
+              "ko": "다른 도시로 이사했다",
+              "fr": "Il a déménagé dans une autre ville",
+              "de": "Er zog in eine andere Stadt",
+              "ja": "別の町に引っ越した"
+            },
+            {
+              "en": "He talked with a neighbor for 20 minutes",
+              "ko": "이웃과 20분 동안 이야기했다",
+              "fr": "Il a parlé 20 minutes avec un voisin",
+              "de": "Er sprach 20 Minuten mit einem Nachbarn",
+              "ja": "近所の人と20分話した"
+            },
+            {
+              "en": "He visited the class",
+              "ko": "수업을 찾아갔다",
+              "fr": "Il est revenu dans la classe",
+              "de": "Er besuchte die Klasse",
+              "ja": "クラスを訪ねた"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "Working from home",
+        "ko": "재택근무",
+        "fr": "Travailler à la maison",
+        "de": "Arbeiten von zu Hause",
+        "ja": "在宅勤務"
+      },
+      "form": "article",
+      "sentences": [
+        {
+          "id": "read-09-08-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Since last year, more people in our town work from home two or three days a week.",
+            "ko": "작년부터 우리 마을에서는 일주일에 이틀이나 사흘씩 집에서 일하는 사람이 늘었습니다.",
+            "fr": "Depuis l'an dernier, de plus en plus de gens de notre ville travaillent chez eux deux ou trois jours par semaine.",
+            "de": "Seit letztem Jahr arbeiten mehr Menschen in unserer Stadt zwei oder drei Tage pro Woche zu Hause.",
+            "ja": "去年から、私たちの町では、週に2、3日在宅で働く人が増えています。"
+          }
+        },
+        {
+          "id": "read-09-08-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Many of them say they sleep longer, because they do not need to travel.",
+            "ko": "많은 사람이 이동할 필요가 없어서 더 오래 잔다고 말합니다.",
+            "fr": "Beaucoup disent dormir plus longtemps, car ils n'ont pas besoin de se déplacer.",
+            "de": "Viele sagen, sie schliefen länger, weil sie nicht pendeln müssen.",
+            "ja": "多くの人が、移動しなくてよいので長く眠れると話しています。"
+          }
+        },
+        {
+          "id": "read-09-08-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "They also save money on bus tickets and lunch.",
+            "ko": "버스 승차권과 점심값도 아낄 수 있습니다.",
+            "fr": "Ils économisent aussi sur les tickets de bus et le déjeuner.",
+            "de": "Außerdem sparen sie Geld für Busfahrkarten und Mittagessen.",
+            "ja": "バスの運賃や昼ごはん代も節約できます。"
+          }
+        },
+        {
+          "id": "read-09-08-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "One woman told us that she now sees her children before school.",
+            "ko": "한 여성은 이제 아이들을 등교 전에 볼 수 있다고 말했습니다.",
+            "fr": "Une femme nous a dit qu'elle voit maintenant ses enfants avant l'école.",
+            "de": "Eine Frau sagte uns, sie sehe ihre Kinder jetzt vor der Schule.",
+            "ja": "ある女性は、今では子どもたちが学校へ行く前に会えると話しました。"
+          }
+        },
+        {
+          "id": "read-09-08-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "However, working at home is not easy for everyone.",
+            "ko": "그러나 집에서 일하는 것이 모두에게 쉬운 것은 아닙니다.",
+            "fr": "Cependant, travailler chez soi n'est pas facile pour tout le monde.",
+            "de": "Zu Hause zu arbeiten ist allerdings nicht für alle einfach.",
+            "ja": "しかし、在宅で働くのは誰にとっても簡単というわけではありません。"
+          }
+        },
+        {
+          "id": "read-09-08-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Some people say it is hard to stop working in the evening.",
+            "ko": "저녁에 일을 멈추기 어렵다는 사람도 있습니다.",
+            "fr": "Certains disent qu'il est difficile de s'arrêter de travailler le soir.",
+            "de": "Manche sagen, es sei schwer, abends mit der Arbeit aufzuhören.",
+            "ja": "夜になっても仕事をやめにくいと言う人もいます。"
+          }
+        },
+        {
+          "id": "read-09-08-7",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Others feel lonely, because they talk to nobody all day.",
+            "ko": "하루 종일 아무와도 이야기하지 않아 외롭다는 사람도 있습니다.",
+            "fr": "D'autres se sentent seuls, parce qu'ils ne parlent à personne de la journée.",
+            "de": "Andere fühlen sich einsam, weil sie den ganzen Tag mit niemandem sprechen.",
+            "ja": "一日中誰とも話さないので、さびしいと感じる人もいます。"
+          }
+        },
+        {
+          "id": "read-09-08-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "A man who works from his kitchen said, \"I miss the sound of colleagues laughing.\"",
+            "ko": "부엌에서 일하는 한 남성은 \"동료들이 웃는 소리가 그립습니다.\"라고 말했습니다.",
+            "fr": "Un homme qui travaille dans sa cuisine a dit : \"Le bruit de mes collègues qui rient me manque.\"",
+            "de": "Ein Mann, der in seiner Küche arbeitet, sagte: \"Mir fehlt das Lachen meiner Kollegen.\"",
+            "ja": "キッチンで働く男性は、「同僚の笑い声が恋しいです」と話しました。"
+          }
+        },
+        {
+          "id": "read-09-08-9",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "To help, the library now offers a quiet room with tables and free tea.",
+            "ko": "도움이 되도록 도서관이 이제 탁자와 무료 차를 갖춘 조용한 방을 제공합니다.",
+            "fr": "Pour aider, la bibliothèque propose désormais une salle calme avec des tables et du thé gratuit.",
+            "de": "Um zu helfen, bietet die Bibliothek jetzt einen ruhigen Raum mit Tischen und kostenlosem Tee an.",
+            "ja": "そこで図書館は、テーブルと無料のお茶がある静かな部屋を用意しました。"
+          }
+        },
+        {
+          "id": "read-09-08-10",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Every morning, about 30 people come to work there.",
+            "ko": "매일 아침 약 30명이 그곳에서 일하러 옵니다.",
+            "fr": "Chaque matin, environ 30 personnes viennent y travailler.",
+            "de": "Jeden Morgen kommen etwa 30 Menschen dorthin, um zu arbeiten.",
+            "ja": "毎朝、約30人がそこで仕事をしに来ます。"
+          }
+        },
+        {
+          "id": "read-09-08-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "They say that it is calm and that they meet friendly faces.",
+            "ko": "그들은 조용하고 반가운 얼굴들을 만날 수 있어서 좋다고 말합니다.",
+            "fr": "Ils disent que c'est calme et qu'ils y croisent des visages sympathiques.",
+            "de": "Sie sagen, es sei ruhig und sie träfen freundliche Gesichter.",
+            "ja": "静かで、親しみやすい顔にも会えると言っています。"
+          }
+        },
+        {
+          "id": "read-09-08-12",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "I think this idea is smart, because it gives people a choice.",
+            "ko": "저는 사람들에게 선택권을 주니 이 아이디어가 영리하다고 생각합니다.",
+            "fr": "Je trouve cette idée intelligente, car elle donne le choix aux gens.",
+            "de": "Ich finde diese Idee klug, weil sie den Leuten eine Wahl lässt.",
+            "ja": "人に選択肢を与えてくれるので、これは賢い考えだと思います。"
+          }
+        },
+        {
+          "id": "read-09-08-13",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "In my view, the best week has both home days and office days.",
+            "ko": "제 생각에 가장 좋은 일주일은 재택 날과 출근 날이 모두 있는 주입니다.",
+            "fr": "À mon avis, la meilleure semaine comprend des jours à la maison et des jours au bureau.",
+            "de": "Meiner Meinung nach hat die beste Woche sowohl Tage zu Hause als auch Tage im Büro.",
+            "ja": "私の考えでは、在宅の日と出社の日の両方がある週がいちばんです。"
+          }
+        },
+        {
+          "id": "read-09-08-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "After all, people need both quiet and company.",
+            "ko": "결국 사람에게는 고요함과 함께 있을 사람이 모두 필요합니다.",
+            "fr": "Après tout, les gens ont besoin à la fois de calme et de compagnie.",
+            "de": "Schließlich brauchen Menschen sowohl Ruhe als auch Gesellschaft.",
+            "ja": "結局のところ、人には静けさも仲間も必要です。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-08-q1",
+          "q": {
+            "en": "Why do many people who work at home sleep longer?",
+            "ko": "집에서 일하는 많은 사람이 왜 더 오래 자나요?",
+            "fr": "Pourquoi beaucoup de gens qui travaillent chez eux dorment-ils plus longtemps ?",
+            "de": "Warum schlafen viele, die zu Hause arbeiten, länger?",
+            "ja": "在宅で働く人の多くはなぜ長く眠れますか。"
+          },
+          "options": [
+            {
+              "en": "They do not need to travel",
+              "ko": "이동할 필요가 없어서",
+              "fr": "Ils n'ont pas besoin de se déplacer",
+              "de": "Sie müssen nicht pendeln",
+              "ja": "移動する必要がないから"
+            },
+            {
+              "en": "They start work later",
+              "ko": "일을 늦게 시작해서",
+              "fr": "Ils commencent à travailler plus tard",
+              "de": "Sie beginnen später mit der Arbeit",
+              "ja": "仕事を始めるのが遅いから"
+            },
+            {
+              "en": "They work fewer hours",
+              "ko": "일하는 시간이 줄어서",
+              "fr": "Ils travaillent moins d'heures",
+              "de": "Sie arbeiten weniger Stunden",
+              "ja": "働く時間が短いから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-09-08-q2",
+          "q": {
+            "en": "Why do some people feel lonely?",
+            "ko": "어떤 사람은 왜 외로움을 느끼나요?",
+            "fr": "Pourquoi certains se sentent-ils seuls ?",
+            "de": "Warum fühlen sich manche einsam?",
+            "ja": "なぜさびしいと感じる人がいますか。"
+          },
+          "options": [
+            {
+              "en": "They have no children",
+              "ko": "아이가 없어서",
+              "fr": "Ils n'ont pas d'enfants",
+              "de": "Sie haben keine Kinder",
+              "ja": "子どもがいないから"
+            },
+            {
+              "en": "They live far from the library",
+              "ko": "도서관에서 멀리 살아서",
+              "fr": "Ils habitent loin de la bibliothèque",
+              "de": "Sie wohnen weit von der Bibliothek",
+              "ja": "図書館から遠くに住んでいるから"
+            },
+            {
+              "en": "They talk to nobody all day",
+              "ko": "하루 종일 아무와도 이야기하지 않아서",
+              "fr": "Ils ne parlent à personne de la journée",
+              "de": "Sie sprechen den ganzen Tag mit niemandem",
+              "ja": "一日中誰とも話さないから"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-09-08-q3",
+          "q": {
+            "en": "What does the library offer?",
+            "ko": "도서관은 무엇을 제공하나요?",
+            "fr": "Que propose la bibliothèque ?",
+            "de": "Was bietet die Bibliothek an?",
+            "ja": "図書館は何を用意していますか。"
+          },
+          "options": [
+            {
+              "en": "A free lunch",
+              "ko": "무료 점심",
+              "fr": "Un déjeuner gratuit",
+              "de": "Ein kostenloses Mittagessen",
+              "ja": "無料の昼ごはん"
+            },
+            {
+              "en": "A quiet room with tables and free tea",
+              "ko": "탁자와 무료 차가 있는 조용한 방",
+              "fr": "Une salle calme avec des tables et du thé gratuit",
+              "de": "Einen ruhigen Raum mit Tischen und kostenlosem Tee",
+              "ja": "テーブルと無料のお茶がある静かな部屋"
+            },
+            {
+              "en": "A bus to the office",
+              "ko": "사무실로 가는 버스",
+              "fr": "Un bus pour le bureau",
+              "de": "Einen Bus zum Büro",
+              "ja": "職場へ行くバス"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "A letter to the neighbors",
+        "ko": "이웃들에게 쓴 편지",
+        "fr": "Une lettre aux voisins",
+        "de": "Ein Brief an die Nachbarn",
+        "ja": "近所のみなさんへの手紙"
+      },
+      "form": "letter",
+      "sentences": [
+        {
+          "id": "read-09-09-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Dear neighbors,",
+            "ko": "이웃 여러분께,",
+            "fr": "Chers voisins,",
+            "de": "Liebe Nachbarn,",
+            "ja": "近所のみなさまへ"
+          }
+        },
+        {
+          "id": "read-09-09-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I am writing because I have an idea for the empty space behind our building.",
+            "ko": "건물 뒤의 빈 공간에 대한 제안이 있어서 편지를 씁니다.",
+            "fr": "Je vous écris parce que j'ai une idée pour l'espace vide derrière notre immeuble.",
+            "de": "Ich schreibe Ihnen, weil ich eine Idee für die freie Fläche hinter unserem Haus habe.",
+            "ja": "建物の裏の空き地についてのアイデアがあり、お手紙を書いています。"
+          }
+        },
+        {
+          "id": "read-09-09-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "At the moment, there is only grass and a few old chairs.",
+            "ko": "지금은 풀과 낡은 의자 몇 개뿐이에요.",
+            "fr": "Pour l'instant, il n'y a que de l'herbe et quelques vieilles chaises.",
+            "de": "Im Moment gibt es dort nur Gras und ein paar alte Stühle.",
+            "ja": "今は、草と古いいすがいくつかあるだけです。"
+          }
+        },
+        {
+          "id": "read-09-09-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Nobody uses it, and in summer it is often dirty.",
+            "ko": "아무도 쓰지 않고 여름에는 자주 지저분해요.",
+            "fr": "Personne ne s'en sert, et en été, c'est souvent sale.",
+            "de": "Niemand nutzt sie, und im Sommer ist sie oft schmutzig.",
+            "ja": "誰も使っておらず、夏はよく汚れています。"
+          }
+        },
+        {
+          "id": "read-09-09-5",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "I think we could make a small garden there.",
+            "ko": "거기에 작은 정원을 만들면 좋겠다고 생각해요.",
+            "fr": "Je pense que nous pourrions y faire un petit jardin.",
+            "de": "Ich finde, wir könnten dort einen kleinen Garten anlegen.",
+            "ja": "そこに小さな庭を作れるのではないかと思います。"
+          }
+        },
+        {
+          "id": "read-09-09-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "We could plant vegetables, herbs and a few flowers.",
+            "ko": "채소와 허브, 꽃 몇 송이를 심을 수 있어요.",
+            "fr": "Nous pourrions planter des légumes, des herbes et quelques fleurs.",
+            "de": "Wir könnten Gemüse, Kräuter und ein paar Blumen pflanzen.",
+            "ja": "野菜やハーブ、少しの花を植えられます。"
+          }
+        },
+        {
+          "id": "read-09-09-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Everyone who helps would take some vegetables home.",
+            "ko": "도와주신 분은 누구나 채소를 조금씩 가져갈 수 있어요.",
+            "fr": "Chaque personne qui aiderait pourrait rapporter des légumes chez elle.",
+            "de": "Wer hilft, dürfte etwas Gemüse mit nach Hause nehmen.",
+            "ja": "手伝ってくれた人は、野菜を持ち帰れます。"
+          }
+        },
+        {
+          "id": "read-09-09-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The children could learn how plants grow, which is more interesting than reading about it.",
+            "ko": "아이들은 식물이 자라는 모습을 배울 수 있어요. 글로 읽는 것보다 훨씬 재미있을 거예요.",
+            "fr": "Les enfants pourraient apprendre comment poussent les plantes, ce qui est plus intéressant que d'en lire.",
+            "de": "Die Kinder könnten lernen, wie Pflanzen wachsen, und das ist spannender, als darüber zu lesen.",
+            "ja": "子どもたちは植物の育ち方を学べますし、読むより面白いはずです。"
+          }
+        },
+        {
+          "id": "read-09-09-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "I asked the building manager, and she said we may use the space if we keep it clean.",
+            "ko": "관리인에게 물어보니 깨끗하게 관리하면 그 공간을 써도 된다고 했어요.",
+            "fr": "J'ai demandé à la gérante de l'immeuble, et elle a dit que nous pouvons utiliser l'espace si nous le gardons propre.",
+            "de": "Ich habe die Hausverwalterin gefragt, und sie sagte, wir dürften die Fläche nutzen, wenn wir sie sauber halten.",
+            "ja": "管理人に聞いたところ、きれいに使うなら、その場所を使ってよいとのことでした。"
+          }
+        },
+        {
+          "id": "read-09-09-10",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "I know some of you are busy, and that is fine.",
+            "ko": "바쁘신 분도 있다는 걸 알아요. 괜찮습니다.",
+            "fr": "Je sais que certains d'entre vous sont occupés, et ce n'est pas un problème.",
+            "de": "Ich weiß, dass einige von Ihnen beschäftigt sind, und das ist in Ordnung.",
+            "ja": "忙しい方もいらっしゃると思いますが、それで構いません。"
+          }
+        },
+        {
+          "id": "read-09-09-11",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "You do not have to dig every week; even one hour a month helps.",
+            "ko": "매주 땅을 팔 필요는 없어요. 한 달에 한 시간만 도와주셔도 큰 힘이 돼요.",
+            "fr": "Vous n'avez pas à bêcher chaque semaine ; même une heure par mois aide.",
+            "de": "Sie müssen nicht jede Woche graben; schon eine Stunde im Monat hilft.",
+            "ja": "毎週土を掘る必要はありません。月に1時間でも助かります。"
+          }
+        },
+        {
+          "id": "read-09-09-12",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "If we start in April, we will have our first tomatoes in July.",
+            "ko": "4월에 시작하면 7월에 첫 토마토를 먹을 수 있어요.",
+            "fr": "Si nous commençons en avril, nous aurons nos premières tomates en juillet.",
+            "de": "Wenn wir im April anfangen, haben wir im Juli die ersten Tomaten.",
+            "ja": "4月に始めれば、7月には最初のトマトが食べられます。"
+          }
+        },
+        {
+          "id": "read-09-09-13",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "Please come to the meeting on Thursday, March 20, at 7:00 p.m. in the entrance hall.",
+            "ko": "3월 20일 목요일 오후 7시에 현관 로비에서 열리는 모임에 와 주세요.",
+            "fr": "Venez à la réunion du jeudi 20 mars à 19 h dans le hall d'entrée.",
+            "de": "Bitte kommen Sie zum Treffen am Donnerstag, den 20. März, um 19 Uhr in der Eingangshalle.",
+            "ja": "3月20日の木曜日、午後7時から玄関ホールで集まりがあります。ぜひお越しください。"
+          }
+        },
+        {
+          "id": "read-09-09-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "We will talk about the plan and drink some tea together.",
+            "ko": "계획에 대해 이야기하고 함께 차도 마실 거예요.",
+            "fr": "Nous parlerons du projet et boirons un thé ensemble.",
+            "de": "Wir sprechen über den Plan und trinken gemeinsam Tee.",
+            "ja": "計画について話しながら、みんなでお茶を飲みます。"
+          }
+        },
+        {
+          "id": "read-09-09-15",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "I hope to see many of you there.",
+            "ko": "많은 분을 뵙길 바랍니다.",
+            "fr": "J'espère vous y voir nombreux.",
+            "de": "Ich hoffe, viele von Ihnen dort zu sehen.",
+            "ja": "たくさんの方にお会いできるのを楽しみにしています。"
+          }
+        },
+        {
+          "id": "read-09-09-16",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Best wishes, your neighbor in apartment 6",
+            "ko": "6호 이웃 드림",
+            "fr": "Cordialement, votre voisine du numéro 6",
+            "de": "Viele Grüße, Ihre Nachbarin aus Wohnung 6",
+            "ja": "6号室の住人より"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-09-q1",
+          "q": {
+            "en": "Why does the writer think of using the empty space?",
+            "ko": "쓴 사람은 왜 빈 공간을 쓰자고 생각했나요?",
+            "fr": "Pourquoi l'auteur pense-t-il à utiliser l'espace vide ?",
+            "de": "Warum denkt die Schreiberin daran, die freie Fläche zu nutzen?",
+            "ja": "書いた人はなぜ空き地を使おうと考えましたか。"
+          },
+          "options": [
+            {
+              "en": "Nobody uses it and it is often dirty",
+              "ko": "아무도 쓰지 않고 자주 지저분해서",
+              "fr": "Personne ne s'en sert et c'est souvent sale",
+              "de": "Niemand nutzt sie und sie ist oft schmutzig",
+              "ja": "誰も使わず、よく汚れているから"
+            },
+            {
+              "en": "It is too small for a party",
+              "ko": "파티를 하기에 너무 작아서",
+              "fr": "Il est trop petit pour une fête",
+              "de": "Sie ist zu klein für eine Party",
+              "ja": "パーティーには小さすぎるから"
+            },
+            {
+              "en": "It is next to the park",
+              "ko": "공원 옆이어서",
+              "fr": "Il est à côté du parc",
+              "de": "Sie liegt neben dem Park",
+              "ja": "公園の隣だから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-09-09-q2",
+          "q": {
+            "en": "Why may the neighbors use the space?",
+            "ko": "이웃들은 왜 그 공간을 써도 되나요?",
+            "fr": "Pourquoi les voisins peuvent-ils utiliser l'espace ?",
+            "de": "Warum dürfen die Nachbarn die Fläche nutzen?",
+            "ja": "近所の人はなぜその場所を使ってよいのですか。"
+          },
+          "options": [
+            {
+              "en": "They pay rent for it",
+              "ko": "사용료를 내서",
+              "fr": "Ils paient un loyer pour cela",
+              "de": "Sie zahlen Miete dafür",
+              "ja": "使用料を払うから"
+            },
+            {
+              "en": "The town gave it to them",
+              "ko": "마을이 주어서",
+              "fr": "La ville la leur a donnée",
+              "de": "Die Stadt hat sie ihnen gegeben",
+              "ja": "町がくれたから"
+            },
+            {
+              "en": "The manager agreed, if they keep it clean",
+              "ko": "깨끗하게 쓰면 관리인이 허락해서",
+              "fr": "La gérante a accepté, s'ils la gardent propre",
+              "de": "Die Verwalterin hat zugestimmt, wenn sie sauber bleibt",
+              "ja": "きれいに使うことを条件に管理人が許可したから"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-09-09-q3",
+          "q": {
+            "en": "When is the meeting?",
+            "ko": "모임은 언제인가요?",
+            "fr": "Quand a lieu la réunion ?",
+            "de": "Wann ist das Treffen?",
+            "ja": "集まりはいつですか。"
+          },
+          "options": [
+            {
+              "en": "Thursday, March 20, at 9:00 a.m.",
+              "ko": "3월 20일 목요일 오전 9시",
+              "fr": "Le jeudi 20 mars à 9 h",
+              "de": "Donnerstag, den 20. März, um 9 Uhr",
+              "ja": "3月20日の木曜日、午前9時"
+            },
+            {
+              "en": "Thursday, March 20, at 7:00 p.m.",
+              "ko": "3월 20일 목요일 오후 7시",
+              "fr": "Le jeudi 20 mars à 19 h",
+              "de": "Donnerstag, den 20. März, um 19 Uhr",
+              "ja": "3月20日の木曜日、午後7時"
+            },
+            {
+              "en": "Saturday, March 22, at 7:00 p.m.",
+              "ko": "3월 22일 토요일 오후 7시",
+              "fr": "Le samedi 22 mars à 19 h",
+              "de": "Samstag, den 22. März, um 19 Uhr",
+              "ja": "3月22日の土曜日、午後7時"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "A letter to the town office",
+        "ko": "시청에 보내는 편지",
+        "fr": "Une lettre à la mairie",
+        "de": "Ein Brief an die Stadtverwaltung",
+        "ja": "町役場への手紙"
+      },
+      "form": "letter",
+      "sentences": [
+        {
+          "id": "read-09-10-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Dear town office,",
+            "ko": "시청 담당자께,",
+            "fr": "Madame, Monsieur,",
+            "de": "Sehr geehrte Damen und Herren,",
+            "ja": "町役場ご担当者様"
+          }
+        },
+        {
+          "id": "read-09-10-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I am writing about the Saturday market.",
+            "ko": "토요 시장에 관해 편지를 드립니다.",
+            "fr": "Je vous écris au sujet du marché du samedi.",
+            "de": "Ich schreibe Ihnen wegen des Samstagsmarktes.",
+            "ja": "土曜市についてご連絡いたします。"
+          }
+        },
+        {
+          "id": "read-09-10-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I have lived near it for ten years, and I go there almost every week.",
+            "ko": "저는 10년 동안 시장 근처에 살았고 거의 매주 갑니다.",
+            "fr": "J'habite près du marché depuis dix ans et j'y vais presque chaque semaine.",
+            "de": "Ich wohne seit zehn Jahren in der Nähe und gehe fast jede Woche hin.",
+            "ja": "私は10年間、市場の近くに住んでいて、ほぼ毎週通っています。"
+          }
+        },
+        {
+          "id": "read-09-10-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Every week, farmers bring fruit, vegetables and flowers from the villages around.",
+            "ko": "매주 농부들이 주변 마을에서 과일, 채소, 꽃을 가져옵니다.",
+            "fr": "Chaque semaine, des agriculteurs apportent des fruits, des légumes et des fleurs des villages voisins.",
+            "de": "Jede Woche bringen Bauern Obst, Gemüse und Blumen aus den umliegenden Dörfern.",
+            "ja": "毎週、周りの村から農家が果物や野菜や花を運んできます。"
+          }
+        },
+        {
+          "id": "read-09-10-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Today, the market is full of young families as well.",
+            "ko": "지금은 젊은 가족들도 시장을 가득 채웁니다.",
+            "fr": "Aujourd'hui, le marché est aussi plein de jeunes familles.",
+            "de": "Heute ist der Markt auch voller junger Familien.",
+            "ja": "今では、若い家族連れでもにぎわっています。"
+          }
+        },
+        {
+          "id": "read-09-10-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I think this is wonderful, because the town feels alive on Saturday mornings.",
+            "ko": "토요일 아침마다 마을이 살아 있는 듯해서 아주 좋다고 생각합니다.",
+            "fr": "Je trouve cela merveilleux, parce que la ville est pleine de vie le samedi matin.",
+            "de": "Ich finde das wunderbar, weil die Stadt samstagmorgens lebendig wirkt.",
+            "ja": "土曜日の朝は町が活気づくので、とてもすばらしいと思います。"
+          }
+        },
+        {
+          "id": "read-09-10-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Many new shops have opened, and the café next to the entrance is always busy.",
+            "ko": "새 가게가 많이 문을 열었고 입구 옆 카페는 늘 붐빕니다.",
+            "fr": "Beaucoup de nouveaux commerces ont ouvert, et le café à côté de l'entrée est toujours plein.",
+            "de": "Viele neue Läden haben eröffnet, und das Café neben dem Eingang ist immer voll.",
+            "ja": "新しい店がたくさん開き、入口の隣のカフェはいつも混んでいます。"
+          }
+        },
+        {
+          "id": "read-09-10-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "However, I want to tell you about two problems.",
+            "ko": "그러나 두 가지 문제를 말씀드리고자 합니다.",
+            "fr": "Cependant, je voudrais vous parler de deux problèmes.",
+            "de": "Ich möchte Sie jedoch auf zwei Probleme hinweisen.",
+            "ja": "ただ、二つの問題についてお伝えしたいと思います。"
+          }
+        },
+        {
+          "id": "read-09-10-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "On busy days, the paths are so full that it is hard to walk.",
+            "ko": "붐비는 날에는 길이 가득 차서 걷기 힘듭니다.",
+            "fr": "Les jours d'affluence, les allées sont si pleines qu'il est difficile de marcher.",
+            "de": "An vollen Tagen sind die Wege so überfüllt, dass man kaum gehen kann.",
+            "ja": "混む日は通路がいっぱいで、歩くのも大変です。"
+          }
+        },
+        {
+          "id": "read-09-10-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Last Saturday, an old man dropped his bag, but the crowd was so thick that nobody could reach him.",
+            "ko": "지난 토요일에는 한 어르신이 가방을 떨어뜨렸는데 사람이 너무 많아 아무도 다가갈 수 없었습니다.",
+            "fr": "Samedi dernier, un vieux monsieur a laissé tomber son sac, mais la foule était si dense que personne n'a pu l'atteindre.",
+            "de": "Letzten Samstag ließ ein alter Mann seine Tasche fallen, aber die Menge war so dicht, dass niemand zu ihm gelangen konnte.",
+            "ja": "先週の土曜日、お年寄りの男性がかばんを落としましたが、人が多すぎて、誰も近づけませんでした。"
+          }
+        },
+        {
+          "id": "read-09-10-11",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The second problem is parking.",
+            "ko": "두 번째 문제는 주차입니다.",
+            "fr": "Le deuxième problème est le stationnement.",
+            "de": "Das zweite Problem ist das Parken.",
+            "ja": "二つ目の問題は駐車です。"
+          }
+        },
+        {
+          "id": "read-09-10-12",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Many people now come by bike, but there are only four bike stands near the entrance.",
+            "ko": "이제 많은 사람이 자전거로 오지만 입구 근처 거치대는 네 개뿐입니다.",
+            "fr": "Beaucoup de gens viennent maintenant à vélo, mais il n'y a que quatre supports près de l'entrée.",
+            "de": "Viele kommen jetzt mit dem Fahrrad, aber am Eingang gibt es nur vier Fahrradständer.",
+            "ja": "今は自転車で来る人も多いのに、入口近くの自転車置き場は4台分しかありません。"
+          }
+        },
+        {
+          "id": "read-09-10-13",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "As a result, bikes are left on the paths, and this makes the crowd even worse.",
+            "ko": "그래서 자전거가 길에 세워져 혼잡이 더 심해집니다.",
+            "fr": "Résultat, des vélos sont laissés dans les allées, ce qui aggrave encore la foule.",
+            "de": "Deshalb stehen Fahrräder auf den Wegen, und das macht das Gedränge noch schlimmer.",
+            "ja": "そのため、自転車が通路に置かれ、混雑がさらにひどくなっています。"
+          }
+        },
+        {
+          "id": "read-09-10-14",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "I have a few ideas.",
+            "ko": "몇 가지 제안이 있습니다.",
+            "fr": "J'ai quelques idées.",
+            "de": "Ich habe ein paar Ideen.",
+            "ja": "いくつか提案があります。"
+          }
+        },
+        {
+          "id": "read-09-10-15",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "First, the town could add more bike stands in front of the market.",
+            "ko": "첫째, 시장 앞에 자전거 거치대를 더 늘릴 수 있습니다.",
+            "fr": "D'abord, la ville pourrait ajouter des supports à vélos devant le marché.",
+            "de": "Erstens könnte die Stadt vor dem Markt mehr Fahrradständer aufstellen.",
+            "ja": "まず、市場の前に自転車置き場を増やしてはどうでしょうか。"
+          }
+        },
+        {
+          "id": "read-09-10-16",
+          "p": 3,
+          "key": true,
+          "t": {
+            "en": "Second, it could open a second market on Sundays, because that would give people more space.",
+            "ko": "둘째, 일요일에 두 번째 시장을 열면 사람들에게 더 넓은 공간을 줄 수 있습니다.",
+            "fr": "Ensuite, elle pourrait ouvrir un deuxième marché le dimanche, car cela donnerait plus de place aux gens.",
+            "de": "Zweitens könnte sie sonntags einen zweiten Markt eröffnen, denn das gäbe den Leuten mehr Platz.",
+            "ja": "次に、日曜日にもう一つ市場を開けば、人々の使える場所が広がります。"
+          }
+        },
+        {
+          "id": "read-09-10-17",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Third, volunteers could wear a bright shirt and help people who need it.",
+            "ko": "셋째, 자원봉사자들이 밝은 색 셔츠를 입고 도움이 필요한 사람을 도울 수 있습니다.",
+            "fr": "Enfin, des bénévoles pourraient porter une chemise de couleur vive et aider ceux qui en ont besoin.",
+            "de": "Drittens könnten Freiwillige ein auffälliges Hemd tragen und Menschen helfen, die Hilfe brauchen.",
+            "ja": "三つ目に、ボランティアが目立つ色のシャツを着て、困っている人を手伝うこともできます。"
+          }
+        },
+        {
+          "id": "read-09-10-18",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "I would be happy to help, because I know the market well.",
+            "ko": "시장을 잘 알고 있어서 기꺼이 돕고 싶습니다.",
+            "fr": "Je serais heureuse d'aider, car je connais bien le marché.",
+            "de": "Ich würde gern helfen, denn ich kenne den Markt gut.",
+            "ja": "市場をよく知っているので、喜んでお手伝いします。"
+          }
+        },
+        {
+          "id": "read-09-10-19",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "If you would like to talk, I am at home every day after 3:00 p.m.",
+            "ko": "이야기를 나누고 싶으시면 저는 매일 오후 3시 이후에 집에 있습니다.",
+            "fr": "Si vous souhaitez en parler, je suis chez moi tous les jours après 15 h.",
+            "de": "Wenn Sie sprechen möchten: Ich bin jeden Tag nach 15 Uhr zu Hause.",
+            "ja": "お話しできる場合は、私は毎日午後3時以降は家にいます。"
+          }
+        },
+        {
+          "id": "read-09-10-20",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Thank you for your time.",
+            "ko": "시간 내어 읽어 주셔서 감사합니다.",
+            "fr": "Merci de votre temps.",
+            "de": "Vielen Dank für Ihre Zeit.",
+            "ja": "お時間をいただき、ありがとうございます。"
+          }
+        },
+        {
+          "id": "read-09-10-21",
+          "p": 3,
+          "key": false,
+          "t": {
+            "en": "Sincerely, Mina",
+            "ko": "미나 드림",
+            "fr": "Cordialement, Mina",
+            "de": "Mit freundlichen Grüßen, Mina",
+            "ja": "ミナ"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-09-10-q1",
+          "q": {
+            "en": "Why does Mina think the change at the market is wonderful?",
+            "ko": "미나는 시장의 변화가 왜 멋지다고 생각하나요?",
+            "fr": "Pourquoi Mina trouve-t-elle le changement du marché merveilleux ?",
+            "de": "Warum findet Mina die Veränderung auf dem Markt wunderbar?",
+            "ja": "ミナは市場の変化をなぜすばらしいと思っていますか。"
+          },
+          "options": [
+            {
+              "en": "The prices are lower",
+              "ko": "값이 더 싸져서",
+              "fr": "Les prix sont plus bas",
+              "de": "Die Preise sind niedriger",
+              "ja": "値段が安くなったから"
+            },
+            {
+              "en": "The town feels alive on Saturday mornings",
+              "ko": "토요일 아침마다 마을이 활기차서",
+              "fr": "La ville est pleine de vie le samedi matin",
+              "de": "Die Stadt wirkt samstagmorgens lebendig",
+              "ja": "土曜日の朝は町が活気づくから"
+            },
+            {
+              "en": "The market is quiet",
+              "ko": "시장이 조용해서",
+              "fr": "Le marché est calme",
+              "de": "Der Markt ist ruhig",
+              "ja": "市場が静かだから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-09-10-q2",
+          "q": {
+            "en": "What happened last Saturday?",
+            "ko": "지난 토요일에 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé samedi dernier ?",
+            "de": "Was geschah letzten Samstag?",
+            "ja": "先週の土曜日に何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "An old man dropped his bag, but nobody could reach him",
+              "ko": "한 어르신이 가방을 떨어뜨렸지만 아무도 다가갈 수 없었다",
+              "fr": "Un vieux monsieur a laissé tomber son sac, mais personne n'a pu l'atteindre",
+              "de": "Ein alter Mann ließ seine Tasche fallen, aber niemand kam zu ihm",
+              "ja": "お年寄りがかばんを落としたが、誰も近づけなかった"
+            },
+            {
+              "en": "A shop closed",
+              "ko": "가게가 문을 닫았다",
+              "fr": "Un magasin a fermé",
+              "de": "Ein Laden schloss",
+              "ja": "店が閉まった"
+            },
+            {
+              "en": "A bike was stolen",
+              "ko": "자전거를 도둑맞았다",
+              "fr": "Un vélo a été volé",
+              "de": "Ein Fahrrad wurde gestohlen",
+              "ja": "自転車が盗まれた"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-09-10-q3",
+          "q": {
+            "en": "Why does Mina suggest a second market on Sundays?",
+            "ko": "미나는 왜 일요일 두 번째 시장을 제안하나요?",
+            "fr": "Pourquoi Mina propose-t-elle un deuxième marché le dimanche ?",
+            "de": "Warum schlägt Mina einen zweiten Markt am Sonntag vor?",
+            "ja": "ミナはなぜ日曜日の二つ目の市場を提案していますか。"
+          },
+          "options": [
+            {
+              "en": "It would be cheaper",
+              "ko": "더 싸니까",
+              "fr": "Ce serait moins cher",
+              "de": "Es wäre billiger",
+              "ja": "安くなるから"
+            },
+            {
+              "en": "Farmers want to rest",
+              "ko": "농부들이 쉬고 싶어서",
+              "fr": "Les agriculteurs veulent se reposer",
+              "de": "Die Bauern wollen sich ausruhen",
+              "ja": "農家の人が休みたいから"
+            },
+            {
+              "en": "It would give people more space",
+              "ko": "사람들에게 더 넓은 공간을 주니까",
+              "fr": "Cela donnerait plus de place aux gens",
+              "de": "Es gäbe den Leuten mehr Platz",
+              "ja": "人々の使える場所が広がるから"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

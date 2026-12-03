@@ -1,0 +1,212 @@
+{
+  "id": "conv-everyday",
+  "version": 1,
+  "kind": "conversation",
+  "langs": [
+    "en",
+    "ko",
+    "fr",
+    "de",
+    "ja"
+  ],
+  "title": {
+    "en": "Everyday conversations",
+    "ko": "일상 대화",
+    "fr": "Conversations du quotidien",
+    "de": "Alltagsgespräche",
+    "ja": "日常会話"
+  },
+  "endGoal": {
+    "en": "You can hold a short everyday conversation: greet, order, shop, ask the way, make plans, and say what happened and how you feel.",
+    "ko": "짧은 일상 대화를 나눌 수 있어요. 인사하고, 주문하고, 쇼핑하고, 길을 묻고, 약속을 잡고, 있었던 일과 기분을 말할 수 있어요.",
+    "fr": "Vous savez tenir une courte conversation du quotidien : saluer, commander, faire des achats, demander votre chemin, faire des projets, et dire ce qui s'est passé et comment vous vous sentez.",
+    "de": "Sie können ein kurzes Alltagsgespräch führen: grüßen, bestellen, einkaufen, nach dem Weg fragen, Pläne machen und sagen, was passiert ist und wie Sie sich fühlen.",
+    "ja": "短い日常会話ができます。あいさつ、注文、買い物、道をたずねること、約束、そして起きたことや気持ちを伝えられます。"
+  },
+  "labels": [
+    "practiceScenario",
+    "notYetChecked"
+  ],
+  "rows": [
+    {
+      "n": 1,
+      "file": "row-01.json",
+      "title": {
+        "en": "Hello and goodbye",
+        "ko": "안녕하세요, 안녕히 가세요",
+        "fr": "Bonjour et au revoir",
+        "de": "Hallo und Auf Wiedersehen",
+        "ja": "こんにちはとさようなら"
+      },
+      "after": {
+        "en": "You can greet people, give your name, say thank you and sorry, and say you did not understand.",
+        "ko": "인사를 하고, 이름을 말하고, 감사와 사과를 전하고, 이해하지 못했다고 말할 수 있어요.",
+        "fr": "Vous savez saluer, dire votre prénom, remercier, vous excuser et dire que vous n'avez pas compris.",
+        "de": "Sie können Menschen begrüßen, Ihren Namen sagen, sich bedanken, sich entschuldigen und sagen, dass Sie etwas nicht verstanden haben.",
+        "ja": "あいさつをし、名前を言い、お礼やおわびを伝え、わからないと言うことができます。"
+      }
+    },
+    {
+      "n": 2,
+      "file": "row-02.json",
+      "title": {
+        "en": "About me",
+        "ko": "나에 대해",
+        "fr": "Parler de moi",
+        "de": "Über mich",
+        "ja": "自己紹介"
+      },
+      "after": {
+        "en": "You can say where you are from and what you do, talk about your family, and use numbers up to 100.",
+        "ko": "어디에서 왔는지와 무슨 일을 하는지 말하고, 가족 이야기를 하고, 100까지의 숫자를 쓸 수 있어요.",
+        "fr": "Vous savez dire d'où vous venez et ce que vous faites, parler de votre famille et utiliser les nombres jusqu'à 100.",
+        "de": "Sie können sagen, woher Sie kommen und was Sie beruflich machen, über Ihre Familie sprechen und Zahlen bis 100 benutzen.",
+        "ja": "出身や仕事を話し、家族について話し、100までの数を使うことができます。"
+      }
+    },
+    {
+      "n": 3,
+      "file": "row-03.json",
+      "title": {
+        "en": "Food and drink",
+        "ko": "음식과 음료",
+        "fr": "Boire et manger",
+        "de": "Essen und Trinken",
+        "ja": "食べ物と飲み物"
+      },
+      "after": {
+        "en": "You can order at a café or restaurant, ask the price, pay, and say what you like.",
+        "ko": "카페나 식당에서 주문하고, 가격을 묻고, 계산하고, 좋아하는 것을 말할 수 있어요.",
+        "fr": "Vous savez commander dans un café ou un restaurant, demander le prix, payer et dire ce que vous aimez.",
+        "de": "Sie können in einem Café oder Restaurant bestellen, nach dem Preis fragen, bezahlen und sagen, was Sie mögen.",
+        "ja": "カフェやレストランで注文し、値段を聞き、支払い、好きなものを伝えることができます。"
+      }
+    },
+    {
+      "n": 4,
+      "file": "row-04.json",
+      "title": {
+        "en": "Shopping",
+        "ko": "쇼핑",
+        "fr": "Les achats",
+        "de": "Einkaufen",
+        "ja": "買い物"
+      },
+      "after": {
+        "en": "You can ask for a thing, a size, a color and the price, say it is too expensive, and bring something back.",
+        "ko": "물건, 사이즈, 색, 가격을 묻고, 너무 비싸다고 말하고, 물건을 반품할 수 있어요.",
+        "fr": "Vous savez demander un article, une taille, une couleur et le prix, dire que c'est trop cher et rapporter un article.",
+        "de": "Sie können nach einem Artikel, einer Größe, einer Farbe und dem Preis fragen, sagen, dass etwas zu teuer ist, und etwas zurückbringen.",
+        "ja": "品物、サイズ、色、値段をたずね、高すぎると伝え、返品することができます。"
+      }
+    },
+    {
+      "n": 5,
+      "file": "row-05.json",
+      "title": {
+        "en": "Getting around",
+        "ko": "길 찾기와 이동",
+        "fr": "Se déplacer",
+        "de": "Unterwegs",
+        "ja": "移動"
+      },
+      "after": {
+        "en": "You can ask the way, take a bus, train or taxi, buy a ticket, and ask when it leaves.",
+        "ko": "길을 묻고, 버스, 기차, 택시를 타고, 표를 사고, 몇 시에 출발하는지 물을 수 있어요.",
+        "fr": "Vous savez demander votre chemin, prendre un bus, un train ou un taxi, acheter un billet et demander quand il part.",
+        "de": "Sie können nach dem Weg fragen, Bus, Zug oder Taxi nehmen, eine Fahrkarte kaufen und fragen, wann es abfährt.",
+        "ja": "道をたずね、バス、電車、タクシーに乗り、切符を買い、出発時刻を聞くことができます。"
+      }
+    },
+    {
+      "n": 6,
+      "file": "row-06.json",
+      "title": {
+        "en": "Time and plans",
+        "ko": "시간과 약속",
+        "fr": "L'heure et les projets",
+        "de": "Zeit und Pläne",
+        "ja": "時間と予定"
+      },
+      "after": {
+        "en": "You can say days and clock times, make, move or cancel a plan, invite someone, and say yes or no kindly.",
+        "ko": "요일과 시각을 말하고, 약속을 잡고, 바꾸고, 취소하고, 사람을 초대하고, 정중하게 수락하거나 거절할 수 있어요.",
+        "fr": "Vous savez dire les jours et les heures, faire, déplacer ou annuler un rendez-vous, inviter quelqu'un et dire oui ou non gentiment.",
+        "de": "Sie können Wochentage und Uhrzeiten nennen, eine Verabredung treffen, verschieben oder absagen, jemanden einladen und freundlich Ja oder Nein sagen.",
+        "ja": "曜日と時刻を言い、約束をして、変更やキャンセルをし、人を誘い、感じよく「はい」「いいえ」を伝えることができます。"
+      }
+    },
+    {
+      "n": 7,
+      "file": "row-07.json",
+      "title": {
+        "en": "Home and daily life",
+        "ko": "집과 일상",
+        "fr": "La maison et le quotidien",
+        "de": "Zuhause und Alltag",
+        "ja": "家と毎日の生活"
+      },
+      "after": {
+        "en": "You can talk about your day, your home, your neighbors, a phone call, and something that is broken.",
+        "ko": "하루, 집, 이웃, 전화 통화, 고장 난 물건에 대해 이야기할 수 있어요.",
+        "fr": "Vous savez parler de votre journée, de votre logement, de vos voisins, d'un appel téléphonique et de quelque chose qui est en panne.",
+        "de": "Sie können über Ihren Tag, Ihre Wohnung, Ihre Nachbarn, ein Telefongespräch und etwas Kaputtes sprechen.",
+        "ja": "一日の過ごし方、家、近所の人、電話、壊れたものについて話すことができます。"
+      }
+    },
+    {
+      "n": 8,
+      "file": "row-08.json",
+      "title": {
+        "en": "Work and school",
+        "ko": "일과 학교",
+        "fr": "Travail et école",
+        "de": "Arbeit und Schule",
+        "ja": "仕事と学校"
+      },
+      "after": {
+        "en": "You can say what your job is, ask for help, and follow simple talk in a class or a meeting.",
+        "ko": "직업을 말하고, 도움을 청하고, 수업이나 회의의 간단한 대화를 따라갈 수 있어요.",
+        "fr": "Vous savez dire quel est votre métier, demander de l'aide et suivre une conversation simple en classe ou en réunion.",
+        "de": "Sie können sagen, was Sie beruflich machen, um Hilfe bitten und einfachen Gesprächen im Unterricht oder in einer Besprechung folgen.",
+        "ja": "仕事を伝え、助けを頼み、授業や会議の簡単な話についていくことができます。"
+      }
+    },
+    {
+      "n": 9,
+      "file": "row-09.json",
+      "title": {
+        "en": "Health and help",
+        "ko": "건강과 도움",
+        "fr": "Santé et aide",
+        "de": "Gesundheit und Hilfe",
+        "ja": "健康と助け"
+      },
+      "after": {
+        "en": "You can say what hurts, use a pharmacy, see a doctor, and call for help.",
+        "ko": "어디가 아픈지 말하고, 약국을 이용하고, 진료를 받고, 도움을 요청할 수 있어요.",
+        "fr": "Vous savez dire ce qui vous fait mal, aller à la pharmacie, consulter un médecin et appeler à l'aide.",
+        "de": "Sie können sagen, was wehtut, eine Apotheke nutzen, zum Arzt gehen und Hilfe rufen.",
+        "ja": "どこが痛いかを伝え、薬局を利用し、医者に診てもらい、助けを呼ぶことができます。"
+      }
+    },
+    {
+      "n": 10,
+      "file": "row-10.json",
+      "title": {
+        "en": "Talking it over",
+        "ko": "생각과 이야기 나누기",
+        "fr": "En discuter",
+        "de": "Darüber sprechen",
+        "ja": "じっくり話し合う"
+      },
+      "after": {
+        "en": "You can say what happened, what you will do, and what you think and feel, and agree or disagree politely.",
+        "ko": "있었던 일, 앞으로 할 일, 생각과 기분을 말하고, 정중하게 동의하거나 다른 의견을 말할 수 있어요.",
+        "fr": "Vous savez raconter ce qui s'est passé, dire ce que vous allez faire, ce que vous pensez et ressentez, et être d'accord ou non poliment.",
+        "de": "Sie können sagen, was passiert ist, was Sie tun werden, was Sie denken und fühlen, und höflich zustimmen oder widersprechen.",
+        "ja": "何があったか、これから何をするか、考えや気持ちを話し、ていねいに賛成や反対を伝えることができます。"
+      }
+    }
+  ]
+}

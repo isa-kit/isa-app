@@ -1,0 +1,52 @@
+{
+  "tables": [
+    {
+      "name": "messages",
+      "label": "Messages",
+      "icon": "forum",
+      "description": "One row per chat message: who sent it, the original text, its translation, and the sender's language."
+    },
+    {
+      "name": "participants",
+      "label": "Participants",
+      "icon": "people",
+      "description": "One row per person in the room (keyed by their device id): the language they read and write in. Synced so each device knows what language to translate the other person's messages into."
+    },
+    {
+      "name": "phrases",
+      "label": "Phrases",
+      "icon": "bookmark",
+      "description": "One row per phrase saved from chat (via the message's \"Save phrase\" swipe action): the original text, its translation, and both languages, for the Learn screen's phrasebook + practice cards. Also carries spaced-repetition scheduling state (dueAt/intervalDays/reps, updated by the practice cards' \"Got it\"/\"Again\" swipe actions; dueAt is also pulled slightly earlier when you open a card's origin peek, at most once an hour, recorded in lastPeekedAt) plus a few reconciler-derived columns (due/dueRank/reviewedToday) that drive the due-only practice queue and stats."
+    },
+    {
+      "name": "texts",
+      "label": "Saved texts",
+      "icon": "article",
+      "description": "One row per thing you saved to read and learn from: a pasted or typed text, a snippet (a part saved from one of your texts, linked by parentId; its words also go into Phrases so they get drilled), or a short note. Each row keeps its language and a plain-text source line (your own text, or a page address written as plain text — never opened as a link). Stays on this device unless you sign in; signed in, it syncs like Parley's other tables."
+    },
+    {
+      "name": "planruns",
+      "label": "100-day plan runs",
+      "icon": "calendar_today",
+      "description": "One row per 100-day plan you started, per language you learn (id <plan>.<language>): the language the help lines are in, the pace (own pace or one day per date), and when you last opened it. Stays on this device unless you sign in; never shared into a chat room."
+    },
+    {
+      "name": "plandays",
+      "label": "100-day plan days",
+      "icon": "grid_on",
+      "description": "One row per plan day you did or skipped (id <plan>.<language>.day-NNN): done or skipped, the date it was done, and which key lines you reviewed that day. Stays on this device unless you sign in; never shared into a chat room."
+    },
+    {
+      "name": "plancards",
+      "label": "100-day plan card",
+      "icon": "event_note",
+      "description": "One row per device: the words the Drill place's 100 days card shows (today's day and its two steps), worked out from your plan progress. Stays on this device unless you sign in; never shared into a chat room."
+    },
+    {
+      "name": "planphrases",
+      "label": "100-day plan cards",
+      "icon": "school",
+      "description": "One row per key line of a 100-day plan you drilled, per language pair (id plan.<line id>.<learning>-<help>): the line, its help line, and the same review timing as Phrases (when it is due again, how often you got it). Kept apart from Phrases so plan lines never enter a chat room and never mix with what you saved yourself. Stays on this device unless you sign in."
+    }
+  ]
+}

@@ -1,0 +1,1051 @@
+{
+  "plan": "conv-everyday",
+  "row": 5,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Where is the station?",
+        "ko": "역이 어디예요?",
+        "fr": "Où est la gare ?",
+        "de": "Wo ist der Bahnhof?",
+        "ja": "駅はどこ？"
+      },
+      "setting": {
+        "en": "You ask a passer-by where the station is.",
+        "ko": "지나가는 사람에게 역이 어디 있는지 물어봐요.",
+        "fr": "Vous demandez à un passant où est la gare.",
+        "de": "Sie fragen einen Passanten, wo der Bahnhof ist.",
+        "ja": "通りがかりの人に駅の場所を聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Passer-by",
+          "ko": "행인",
+          "fr": "Passant",
+          "de": "Passant",
+          "ja": "通りがかりの人"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-01-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Excuse me, where is the station?",
+            "ko": "실례합니다, 역이 어디예요?",
+            "fr": "Excusez-moi, où est la gare ?",
+            "de": "Entschuldigung, wo ist der Bahnhof?",
+            "ja": "すみません、駅はどこですか？"
+          }
+        },
+        {
+          "id": "conv-05-01-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "The station is near here.",
+            "ko": "역은 이 근처예요.",
+            "fr": "La gare est près d'ici.",
+            "de": "Der Bahnhof ist hier in der Nähe.",
+            "ja": "駅はこの近くです。"
+          }
+        },
+        {
+          "id": "conv-05-01-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Is it far?",
+            "ko": "먼가요?",
+            "fr": "C'est loin ?",
+            "de": "Ist es weit?",
+            "ja": "遠いですか？"
+          }
+        },
+        {
+          "id": "conv-05-01-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "No, it isn't far.",
+            "ko": "아니요, 멀지 않아요.",
+            "fr": "Non, ce n'est pas loin.",
+            "de": "Nein, es ist nicht weit.",
+            "ja": "いいえ、遠くありません。"
+          }
+        },
+        {
+          "id": "conv-05-01-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you very much.",
+            "ko": "정말 감사합니다.",
+            "fr": "Merci beaucoup.",
+            "de": "Vielen Dank.",
+            "ja": "どうもありがとうございます。"
+          }
+        },
+        {
+          "id": "conv-05-01-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "You're welcome.",
+            "ko": "천만에요.",
+            "fr": "Je vous en prie.",
+            "de": "Gern geschehen.",
+            "ja": "どういたしまして。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "Left, right, straight",
+        "ko": "왼쪽, 오른쪽, 직진",
+        "fr": "Gauche, droite, tout droit",
+        "de": "Links, rechts, geradeaus",
+        "ja": "左、右、まっすぐ"
+      },
+      "setting": {
+        "en": "A passer-by tells you the way to the station.",
+        "ko": "지나가는 사람이 역으로 가는 길을 알려 줘요.",
+        "fr": "Un passant vous indique le chemin de la gare.",
+        "de": "Ein Passant erklärt Ihnen den Weg zum Bahnhof.",
+        "ja": "通りがかりの人が駅までの道を教えてくれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Passer-by",
+          "ko": "행인",
+          "fr": "Passant",
+          "de": "Passant",
+          "ja": "通りがかりの人"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-02-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How do I get to the station?",
+            "ko": "역에는 어떻게 가요?",
+            "fr": "Comment aller à la gare ?",
+            "de": "Wie komme ich zum Bahnhof?",
+            "ja": "駅にはどう行けばいいですか？"
+          }
+        },
+        {
+          "id": "conv-05-02-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Go straight, then turn left.",
+            "ko": "쭉 가서 왼쪽으로 도세요.",
+            "fr": "Allez tout droit, puis tournez à gauche.",
+            "de": "Gehen Sie geradeaus und biegen Sie dann links ab.",
+            "ja": "まっすぐ行って、左に曲がってください。"
+          }
+        },
+        {
+          "id": "conv-05-02-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Left at the traffic light?",
+            "ko": "신호등에서 왼쪽인가요?",
+            "fr": "À gauche au feu ?",
+            "de": "Links an der Ampel?",
+            "ja": "信号を左ですか？"
+          }
+        },
+        {
+          "id": "conv-05-02-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Yes. Then it's on the right.",
+            "ko": "네. 그다음엔 오른쪽에 있어요.",
+            "fr": "Oui. Ensuite, c'est sur la droite.",
+            "de": "Ja. Dann ist er rechts.",
+            "ja": "はい。その先の右側にあります。"
+          }
+        },
+        {
+          "id": "conv-05-02-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Straight, left, then right.",
+            "ko": "직진, 왼쪽, 그다음 오른쪽이네요.",
+            "fr": "Tout droit, à gauche, puis à droite.",
+            "de": "Geradeaus, links, dann rechts.",
+            "ja": "まっすぐ、左、それから右ですね。"
+          }
+        },
+        {
+          "id": "conv-05-02-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "That's right.",
+            "ko": "맞아요.",
+            "fr": "C'est ça.",
+            "de": "Genau.",
+            "ja": "そうです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "How far, how long",
+        "ko": "얼마나 멀어요?",
+        "fr": "À quelle distance ?",
+        "de": "Wie weit, wie lange?",
+        "ja": "どのくらい？"
+      },
+      "setting": {
+        "en": "You ask how far the station is and how long it takes.",
+        "ko": "역이 얼마나 먼지, 얼마나 걸리는지 물어봐요.",
+        "fr": "Vous demandez à quelle distance est la gare et combien de temps il faut.",
+        "de": "Sie fragen, wie weit der Bahnhof ist und wie lange es dauert.",
+        "ja": "駅までの距離と時間を聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Passer-by",
+          "ko": "행인",
+          "fr": "Passant",
+          "de": "Passant",
+          "ja": "通りがかりの人"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-03-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How far is it from here?",
+            "ko": "여기서 얼마나 멀어요?",
+            "fr": "C'est à quelle distance d'ici ?",
+            "de": "Wie weit ist es von hier?",
+            "ja": "ここからどのくらいですか？"
+          }
+        },
+        {
+          "id": "conv-05-03-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It's about ten minutes on foot.",
+            "ko": "걸어서 십 분쯤 걸려요.",
+            "fr": "C'est à environ dix minutes à pied.",
+            "de": "Zu Fuß sind es etwa zehn Minuten.",
+            "ja": "歩いて10分くらいです。"
+          }
+        },
+        {
+          "id": "conv-05-03-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Is there a bus?",
+            "ko": "버스가 있어요?",
+            "fr": "Il y a un bus ?",
+            "de": "Gibt es einen Bus?",
+            "ja": "バスはありますか？"
+          }
+        },
+        {
+          "id": "conv-05-03-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Yes, the bus is faster.",
+            "ko": "네, 버스가 더 빨라요.",
+            "fr": "Oui, le bus est plus rapide.",
+            "de": "Ja, der Bus ist schneller.",
+            "ja": "はい、バスのほうが速いです。"
+          }
+        },
+        {
+          "id": "conv-05-03-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How long by bus?",
+            "ko": "버스로는 얼마나 걸려요?",
+            "fr": "Combien de temps en bus ?",
+            "de": "Wie lange dauert es mit dem Bus?",
+            "ja": "バスでどのくらいかかりますか？"
+          }
+        },
+        {
+          "id": "conv-05-03-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Only three minutes.",
+            "ko": "삼 분밖에 안 걸려요.",
+            "fr": "Seulement trois minutes.",
+            "de": "Nur drei Minuten.",
+            "ja": "たった3分です。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "On the bus",
+        "ko": "버스에서",
+        "fr": "Dans le bus",
+        "de": "Im Bus",
+        "ja": "バスの中で"
+      },
+      "setting": {
+        "en": "You get on a bus and ask the driver for help.",
+        "ko": "버스를 타고 기사님께 도움을 청해요.",
+        "fr": "Vous montez dans un bus et demandez de l'aide au chauffeur.",
+        "de": "Sie steigen in einen Bus und bitten den Fahrer um Hilfe.",
+        "ja": "バスに乗って、運転手さんに助けを頼みます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Driver",
+          "ko": "운전기사",
+          "fr": "Chauffeur",
+          "de": "Fahrer",
+          "ja": "運転手"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-04-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Does this bus go to the center?",
+            "ko": "이 버스는 시내에 가요?",
+            "fr": "Ce bus va au centre-ville ?",
+            "de": "Fährt dieser Bus ins Zentrum?",
+            "ja": "このバスは市内に行きますか？"
+          }
+        },
+        {
+          "id": "conv-05-04-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, it does. Please get on.",
+            "ko": "네, 가요. 타세요.",
+            "fr": "Oui. Montez, s'il vous plaît.",
+            "de": "Ja, tut er. Steigen Sie bitte ein.",
+            "ja": "はい、行きます。どうぞ乗ってください。"
+          }
+        },
+        {
+          "id": "conv-05-04-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "How much is a ticket?",
+            "ko": "표는 얼마예요?",
+            "fr": "Un billet coûte combien ?",
+            "de": "Was kostet eine Fahrkarte?",
+            "ja": "切符はいくらですか？"
+          }
+        },
+        {
+          "id": "conv-05-04-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It's 2 dollars.",
+            "ko": "2달러예요.",
+            "fr": "C'est 2 dollars.",
+            "de": "Sie kostet 2 Dollar.",
+            "ja": "2ドルです。"
+          }
+        },
+        {
+          "id": "conv-05-04-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can you tell me when we arrive?",
+            "ko": "도착하면 알려 주시겠어요?",
+            "fr": "Pouvez-vous me prévenir à l'arrivée ?",
+            "de": "Können Sie mir sagen, wenn wir ankommen?",
+            "ja": "着いたら教えていただけますか？"
+          }
+        },
+        {
+          "id": "conv-05-04-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Of course. It's the fifth stop.",
+            "ko": "물론이죠. 다섯 번째 정류장이에요.",
+            "fr": "Bien sûr. C'est le cinquième arrêt.",
+            "de": "Natürlich. Es ist die fünfte Haltestelle.",
+            "ja": "もちろんです。5つ目の停留所です。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "A train ticket",
+        "ko": "기차표",
+        "fr": "Un billet de train",
+        "de": "Eine Fahrkarte",
+        "ja": "電車の切符"
+      },
+      "setting": {
+        "en": "You buy a return train ticket.",
+        "ko": "기차 왕복표를 사요.",
+        "fr": "Vous achetez un billet de train aller-retour.",
+        "de": "Sie kaufen eine Fahrkarte hin und zurück.",
+        "ja": "電車の往復切符を買います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Clerk",
+          "ko": "직원",
+          "fr": "Employé",
+          "de": "Angestellter",
+          "ja": "係員"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-06-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "A ticket to the city, please.",
+            "ko": "시내 가는 표 한 장 주세요.",
+            "fr": "Un billet pour la ville, s'il vous plaît.",
+            "de": "Eine Fahrkarte in die Stadt, bitte.",
+            "ja": "市内までの切符を1枚お願いします。"
+          }
+        },
+        {
+          "id": "conv-05-06-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "One way or return?",
+            "ko": "편도예요, 왕복이에요?",
+            "fr": "Aller simple ou aller-retour ?",
+            "de": "Einfach oder hin und zurück?",
+            "ja": "片道ですか、往復ですか？"
+          }
+        },
+        {
+          "id": "conv-05-06-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Return, please.",
+            "ko": "왕복으로 주세요.",
+            "fr": "Un aller-retour, s'il vous plaît.",
+            "de": "Hin und zurück, bitte.",
+            "ja": "往復でお願いします。"
+          }
+        },
+        {
+          "id": "conv-05-06-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "That's 12 dollars.",
+            "ko": "12달러예요.",
+            "fr": "Ça fait 12 dollars.",
+            "de": "Das macht 12 Dollar.",
+            "ja": "12ドルです。"
+          }
+        },
+        {
+          "id": "conv-05-06-5",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Here you are.",
+            "ko": "여기 있어요.",
+            "fr": "Voilà.",
+            "de": "Bitte sehr.",
+            "ja": "どうぞ。"
+          }
+        },
+        {
+          "id": "conv-05-06-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Thank you. Here is your ticket.",
+            "ko": "감사합니다. 표 여기 있어요.",
+            "fr": "Merci. Voici votre billet.",
+            "de": "Danke. Hier ist Ihre Fahrkarte.",
+            "ja": "ありがとうございます。切符です。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "A taxi",
+        "ko": "택시",
+        "fr": "Un taxi",
+        "de": "Ein Taxi",
+        "ja": "タクシー"
+      },
+      "setting": {
+        "en": "You take a taxi to the station.",
+        "ko": "택시를 타고 역으로 가요.",
+        "fr": "Vous prenez un taxi pour aller à la gare.",
+        "de": "Sie nehmen ein Taxi zum Bahnhof.",
+        "ja": "タクシーで駅に行きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Driver",
+          "ko": "운전기사",
+          "fr": "Chauffeur",
+          "de": "Fahrer",
+          "ja": "運転手"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-07-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "To the station, please.",
+            "ko": "역으로 가 주세요.",
+            "fr": "À la gare, s'il vous plaît.",
+            "de": "Zum Bahnhof, bitte.",
+            "ja": "駅までお願いします。"
+          }
+        },
+        {
+          "id": "conv-05-07-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Of course. Please get in.",
+            "ko": "네. 타세요.",
+            "fr": "Bien sûr. Montez, s'il vous plaît.",
+            "de": "Gern. Steigen Sie bitte ein.",
+            "ja": "はい。どうぞお乗りください。"
+          }
+        },
+        {
+          "id": "conv-05-07-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "How long does it take?",
+            "ko": "얼마나 걸려요?",
+            "fr": "Ça prend combien de temps ?",
+            "de": "Wie lange dauert es?",
+            "ja": "どのくらいかかりますか？"
+          }
+        },
+        {
+          "id": "conv-05-07-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "About fifteen minutes.",
+            "ko": "십오 분쯤 걸려요.",
+            "fr": "Environ quinze minutes.",
+            "de": "Ungefähr fünfzehn Minuten.",
+            "ja": "15分くらいです。"
+          }
+        },
+        {
+          "id": "conv-05-07-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Stop here, please.",
+            "ko": "여기서 세워 주세요.",
+            "fr": "Arrêtez-vous ici, s'il vous plaît.",
+            "de": "Halten Sie hier bitte an.",
+            "ja": "ここで止めてください。"
+          }
+        },
+        {
+          "id": "conv-05-07-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "That's 15 dollars.",
+            "ko": "15달러예요.",
+            "fr": "Ça fait 15 dollars.",
+            "de": "Das macht 15 Dollar.",
+            "ja": "15ドルです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "When does it leave?",
+        "ko": "몇 시에 출발해요?",
+        "fr": "Quand part-il ?",
+        "de": "Wann fährt er ab?",
+        "ja": "何時に出ますか？"
+      },
+      "setting": {
+        "en": "You ask when the next train leaves and arrives.",
+        "ko": "다음 기차가 몇 시에 출발하고 도착하는지 물어봐요.",
+        "fr": "Vous demandez quand le prochain train part et arrive.",
+        "de": "Sie fragen, wann der nächste Zug abfährt und ankommt.",
+        "ja": "次の電車の出発と到着の時刻を聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Clerk",
+          "ko": "직원",
+          "fr": "Employé",
+          "de": "Angestellter",
+          "ja": "係員"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-08-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "When does the next train leave?",
+            "ko": "다음 기차는 몇 시에 출발해요?",
+            "fr": "Quand part le prochain train ?",
+            "de": "Wann fährt der nächste Zug?",
+            "ja": "次の電車は何時に出ますか？"
+          }
+        },
+        {
+          "id": "conv-05-08-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "It leaves at nine o'clock.",
+            "ko": "아홉 시에 출발해요.",
+            "fr": "Il part à neuf heures.",
+            "de": "Er fährt um neun Uhr.",
+            "ja": "9時に出ます。"
+          }
+        },
+        {
+          "id": "conv-05-08-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "And when does it arrive?",
+            "ko": "그럼 몇 시에 도착해요?",
+            "fr": "Et il arrive à quelle heure ?",
+            "de": "Und wann kommt er an?",
+            "ja": "何時に着きますか？"
+          }
+        },
+        {
+          "id": "conv-05-08-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It arrives at ten o'clock.",
+            "ko": "열 시에 도착해요.",
+            "fr": "Il arrive à dix heures.",
+            "de": "Er kommt um zehn Uhr an.",
+            "ja": "10時に着きます。"
+          }
+        },
+        {
+          "id": "conv-05-08-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. Is it on time?",
+            "ko": "감사합니다. 정시에 출발하나요?",
+            "fr": "Merci. Il est à l'heure ?",
+            "de": "Danke. Ist er pünktlich?",
+            "ja": "ありがとうございます。時間どおりですか？"
+          }
+        },
+        {
+          "id": "conv-05-08-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Yes, it's on time.",
+            "ko": "네, 정시예요.",
+            "fr": "Oui, il est à l'heure.",
+            "de": "Ja, er ist pünktlich.",
+            "ja": "はい、時間どおりです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Which platform?",
+        "ko": "몇 번 승강장?",
+        "fr": "Quel quai ?",
+        "de": "Welcher Bahnsteig?",
+        "ja": "何番線？"
+      },
+      "setting": {
+        "en": "You ask which platform your train leaves from.",
+        "ko": "기차가 어느 승강장에서 출발하는지 물어봐요.",
+        "fr": "Vous demandez de quel quai part votre train.",
+        "de": "Sie fragen, von welchem Bahnsteig Ihr Zug fährt.",
+        "ja": "電車が何番線から出るか聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Clerk",
+          "ko": "직원",
+          "fr": "Employé",
+          "de": "Angestellter",
+          "ja": "係員"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-09-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Which platform for the city train?",
+            "ko": "시내행 기차는 몇 번 승강장이에요?",
+            "fr": "Quel quai pour le train de la ville ?",
+            "de": "Welcher Bahnsteig für den Zug in die Stadt?",
+            "ja": "市内行きの電車は何番線ですか？"
+          }
+        },
+        {
+          "id": "conv-05-09-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Platform three, on the left.",
+            "ko": "삼 번 승강장, 왼쪽이에요.",
+            "fr": "Quai trois, à gauche.",
+            "de": "Gleis drei, links.",
+            "ja": "3番線です。左側です。"
+          }
+        },
+        {
+          "id": "conv-05-09-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Do I need to change trains?",
+            "ko": "갈아타야 해요?",
+            "fr": "Je dois changer de train ?",
+            "de": "Muss ich umsteigen?",
+            "ja": "乗り換えは必要ですか？"
+          }
+        },
+        {
+          "id": "conv-05-09-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "No, it's direct.",
+            "ko": "아니요, 직행이에요.",
+            "fr": "Non, c'est direct.",
+            "de": "Nein, er fährt direkt.",
+            "ja": "いいえ、直通です。"
+          }
+        },
+        {
+          "id": "conv-05-09-5",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Great, thank you. I'm in a hurry.",
+            "ko": "좋아요, 감사합니다. 서둘러야 해요.",
+            "fr": "Très bien, merci. Je dois me dépêcher.",
+            "de": "Gut, danke. Ich habe es eilig.",
+            "ja": "わかりました、ありがとうございます。急いでいます。"
+          }
+        },
+        {
+          "id": "conv-05-09-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Then go quickly. Have a good trip!",
+            "ko": "그럼 서두르세요. 좋은 여행 되세요!",
+            "fr": "Alors allez vite. Bon voyage !",
+            "de": "Dann beeilen Sie sich. Gute Reise!",
+            "ja": "では急いでください。良いご旅行を！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "A trip to the city",
+        "ko": "시내로 가는 여행",
+        "fr": "Un voyage en ville",
+        "de": "Eine Fahrt in die Stadt",
+        "ja": "市内への移動"
+      },
+      "setting": {
+        "en": "You buy a ticket, ask when the train leaves and find the platform.",
+        "ko": "표를 사고 기차 출발 시간을 묻고 승강장을 찾아요.",
+        "fr": "Vous achetez un billet, demandez l'heure du départ et trouvez le quai.",
+        "de": "Sie kaufen eine Fahrkarte, fragen nach der Abfahrt und finden den Bahnsteig.",
+        "ja": "切符を買って、出発時刻を聞き、ホームを探します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Clerk",
+          "ko": "직원",
+          "fr": "Employé",
+          "de": "Angestellter",
+          "ja": "係員"
+        },
+        "B": {
+          "en": "Traveler",
+          "ko": "여행객",
+          "fr": "Voyageur",
+          "de": "Reisender",
+          "ja": "旅行者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-05-10-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "A ticket to the city, please.",
+            "ko": "시내 가는 표 한 장 주세요.",
+            "fr": "Un billet pour la ville, s'il vous plaît.",
+            "de": "Eine Fahrkarte in die Stadt, bitte.",
+            "ja": "市内までの切符を1枚お願いします。"
+          }
+        },
+        {
+          "id": "conv-05-10-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "One way or return?",
+            "ko": "편도예요, 왕복이에요?",
+            "fr": "Aller simple ou aller-retour ?",
+            "de": "Einfach oder hin und zurück?",
+            "ja": "片道ですか、往復ですか？"
+          }
+        },
+        {
+          "id": "conv-05-10-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Return, please.",
+            "ko": "왕복으로 주세요.",
+            "fr": "Un aller-retour, s'il vous plaît.",
+            "de": "Hin und zurück, bitte.",
+            "ja": "往復でお願いします。"
+          }
+        },
+        {
+          "id": "conv-05-10-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "That's 12 dollars.",
+            "ko": "12달러예요.",
+            "fr": "Ça fait 12 dollars.",
+            "de": "Das macht 12 Dollar.",
+            "ja": "12ドルです。"
+          }
+        },
+        {
+          "id": "conv-05-10-5",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Here you are. When does the next train leave?",
+            "ko": "여기 있어요. 다음 기차는 몇 시에 출발해요?",
+            "fr": "Voilà. Quand part le prochain train ?",
+            "de": "Bitte sehr. Wann fährt der nächste Zug?",
+            "ja": "どうぞ。次の電車は何時に出ますか？"
+          }
+        },
+        {
+          "id": "conv-05-10-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "It leaves at nine o'clock.",
+            "ko": "아홉 시에 출발해요.",
+            "fr": "Il part à neuf heures.",
+            "de": "Er fährt um neun Uhr.",
+            "ja": "9時に出ます。"
+          }
+        },
+        {
+          "id": "conv-05-10-7",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Which platform for the city train?",
+            "ko": "시내행 기차는 몇 번 승강장이에요?",
+            "fr": "Quel quai pour le train de la ville ?",
+            "de": "Welcher Bahnsteig für den Zug in die Stadt?",
+            "ja": "市内行きの電車は何番線ですか？"
+          }
+        },
+        {
+          "id": "conv-05-10-8",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Platform three, on the left.",
+            "ko": "삼 번 승강장, 왼쪽이에요.",
+            "fr": "Quai trois, à gauche.",
+            "de": "Gleis drei, links.",
+            "ja": "3番線です。左側です。"
+          }
+        },
+        {
+          "id": "conv-05-10-9",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Do I need to change trains?",
+            "ko": "갈아타야 해요?",
+            "fr": "Je dois changer de train ?",
+            "de": "Muss ich umsteigen?",
+            "ja": "乗り換えは必要ですか？"
+          }
+        },
+        {
+          "id": "conv-05-10-10",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "No, it's direct. Have a good trip!",
+            "ko": "아니요, 직행이에요. 좋은 여행 되세요!",
+            "fr": "Non, c'est direct. Bon voyage !",
+            "de": "Nein, er fährt direkt. Gute Reise!",
+            "ja": "いいえ、直通です。良いご旅行を！"
+          }
+        },
+        {
+          "id": "conv-05-10-11",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you very much.",
+            "ko": "정말 감사합니다.",
+            "fr": "Merci beaucoup.",
+            "de": "Vielen Dank.",
+            "ja": "どうもありがとうございます。"
+          }
+        }
+      ]
+    }
+  ]
+}

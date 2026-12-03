@@ -1,0 +1,28 @@
+/* Bundled TEXT fonts as CSS fonts (textfont-1201).
+ *
+ * Flutter web paints text with CanvasKit using the fonts bundled under
+ * pubspec.yaml `flutter: fonts:`, but the browser's hidden editing textarea
+ * (flt-text-editing) does arrow-key caret movement and native selection using
+ * CSS font-family names. Without these rules "Inter" is unknown to CSS, the
+ * textarea lays out in the system font, wraps at different places than the
+ * painted text, and Up/Down land several characters off with "ghost" text.
+ *
+ * Same-origin stylesheet (CSP: style-src 'self', font-src 'self'). URLs are
+ * relative to this file, i.e. the document <base href>, so they resolve on
+ * /isa/ and on standalone /<id>/ pages alike. Keep in step with pubspec.yaml
+ * (test/web_fonts_css_test.dart fails on drift). Icon and music-notation
+ * fonts are not text fonts and are deliberately absent. */
+@font-face { font-family: 'Inter'; font-weight: 400; font-style: normal; font-display: swap; src: url('assets/fonts/Inter-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Inter'; font-weight: 500; font-style: normal; font-display: swap; src: url('assets/fonts/Inter-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Inter'; font-weight: 600; font-style: normal; font-display: swap; src: url('assets/fonts/Inter-SemiBold.ttf') format('truetype'); }
+@font-face { font-family: 'Inter'; font-weight: 700; font-style: normal; font-display: swap; src: url('assets/fonts/Inter-Bold.ttf') format('truetype'); }
+@font-face { font-family: 'Lora'; font-weight: 400; font-style: normal; font-display: swap; src: url('assets/fonts/Lora-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Lora'; font-weight: 400; font-style: italic; font-display: swap; src: url('assets/fonts/Lora-Italic.ttf') format('truetype'); }
+@font-face { font-family: 'Lora'; font-weight: 600; font-style: normal; font-display: swap; src: url('assets/fonts/Lora-SemiBold.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 400; font-style: normal; font-display: swap; src: url('assets/fonts/SpaceGrotesk-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 500; font-style: normal; font-display: swap; src: url('assets/fonts/SpaceGrotesk-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 700; font-style: normal; font-display: swap; src: url('assets/fonts/SpaceGrotesk-Bold.ttf') format('truetype'); }
+@font-face { font-family: 'Rye'; font-weight: 400; font-style: normal; font-display: swap; src: url('assets/fonts/Rye-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'IM Fell English'; font-weight: 400; font-style: normal; font-display: swap; src: url('assets/fonts/IMFellEnglish-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'IM Fell English'; font-weight: 400; font-style: italic; font-display: swap; src: url('assets/fonts/IMFellEnglish-Italic.ttf') format('truetype'); }
+@font-face { font-family: 'Special Elite'; font-weight: 400; font-style: normal; font-display: swap; src: url('assets/fonts/SpecialElite-Regular.ttf') format('truetype'); }
