@@ -1,0 +1,22 @@
+{
+  "tables": [
+    {
+      "name": "parts",
+      "label": "Parts",
+      "icon": "extension",
+      "description": "The PARTS table: one small piece of a lesson each (a rule, a worked step, a story, a drill), with its number slots and answer rule. The rows here are drafts."
+    },
+    {
+      "name": "lessons",
+      "label": "Lessons",
+      "icon": "menu_book",
+      "description": "The LESSONS table: each lesson is an ordered list of parts on a course string that can fork. The rows here are drafts."
+    },
+    {
+      "name": "tries",
+      "label": "Your tries",
+      "icon": "history",
+      "description": "Your record: one row per try at a part (when, which part and lesson, how it went). Local to this device, never synced."
+    }
+  ]
+}

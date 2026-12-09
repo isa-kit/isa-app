@@ -1,0 +1,151 @@
+{
+  "app": {
+    "title": {
+      "en": "Math Learn",
+      "ko": "Math Learn",
+      "zh": "Math Learn",
+      "hi": "Math Learn",
+      "es": "Math Learn",
+      "fr": "Math Learn",
+      "ar": "Math Learn",
+      "pt": "Math Learn",
+      "ru": "Math Learn",
+      "de": "Math Learn",
+      "ja": "Math Learn",
+      "tr": "Math Learn",
+      "vi": "Math Learn",
+      "it": "Math Learn",
+      "fa": "Math Learn",
+      "pl": "Math Learn",
+      "uk": "Math Learn",
+      "nl": "Math Learn",
+      "sv": "Math Learn",
+      "cs": "Math Learn",
+      "el": "Math Learn"
+    },
+    "primaryColor": "#3559C7",
+    "theme": "minimal",
+    "translatable": true,
+    "languages": [
+      "en",
+      "ko",
+      "zh",
+      "hi",
+      "es",
+      "fr",
+      "ar",
+      "pt",
+      "ru",
+      "de",
+      "ja",
+      "tr",
+      "vi",
+      "it",
+      "fa",
+      "pl",
+      "uk",
+      "nl",
+      "sv",
+      "cs",
+      "el"
+    ],
+    "appDataTools": true,
+    "sync": {
+      "pocketbase": false,
+      "drive": false,
+      "room": false,
+      "mesh": false
+    },
+    "intro": {
+      "purpose": {
+        "en": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "ko": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "zh": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "hi": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "es": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "fr": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "ar": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "pt": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "ru": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "de": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "ja": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "tr": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "vi": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "it": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "fa": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "pl": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "uk": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "nl": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "sv": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "cs": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere.",
+        "el": "Math Learn: learn applied math from Algebra 1 to the first two college years, a few minutes a day. Each lesson is a short rule, a worked step, a story with fresh numbers and a drill you type the answer to; answers are checked by rule, and a common mistake gets its explanation. Every lesson opens, nothing is locked. The lessons here are drafts, not yet checked. Nothing is sent anywhere."
+      }
+    }
+  },
+  "nav": [
+    {
+      "id": "home",
+      "label": {
+        "en": "Math Learn",
+        "ko": "Math Learn",
+        "zh": "Math Learn",
+        "hi": "Math Learn",
+        "es": "Math Learn",
+        "fr": "Math Learn",
+        "ar": "Math Learn",
+        "pt": "Math Learn",
+        "ru": "Math Learn",
+        "de": "Math Learn",
+        "ja": "Math Learn",
+        "tr": "Math Learn",
+        "vi": "Math Learn",
+        "it": "Math Learn",
+        "fa": "Math Learn",
+        "pl": "Math Learn",
+        "uk": "Math Learn",
+        "nl": "Math Learn",
+        "sv": "Math Learn",
+        "cs": "Math Learn",
+        "el": "Math Learn"
+      },
+      "icon": "functions",
+      "screen": "home"
+    }
+  ],
+  "screens": {
+    "home": {
+      "title": {
+        "en": "Math Learn",
+        "ko": "Math Learn",
+        "zh": "Math Learn",
+        "hi": "Math Learn",
+        "es": "Math Learn",
+        "fr": "Math Learn",
+        "ar": "Math Learn",
+        "pt": "Math Learn",
+        "ru": "Math Learn",
+        "de": "Math Learn",
+        "ja": "Math Learn",
+        "tr": "Math Learn",
+        "vi": "Math Learn",
+        "it": "Math Learn",
+        "fa": "Math Learn",
+        "pl": "Math Learn",
+        "uk": "Math Learn",
+        "nl": "Math Learn",
+        "sv": "Math Learn",
+        "cs": "Math Learn",
+        "el": "Math Learn"
+      },
+      "body": {
+        "type": "lessonpath",
+        "subject": "math",
+        "checker": "math",
+        "partsTable": "parts",
+        "lessonsTable": "lessons",
+        "triesTable": "tries",
+        "fillPhone": true
+      }
+    }
+  }
+}

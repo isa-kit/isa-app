@@ -1,0 +1,1063 @@
+{
+  "plan": "conv-everyday",
+  "row": 8,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "My job",
+        "ko": "내 직업",
+        "fr": "Mon métier",
+        "de": "Mein Beruf",
+        "ja": "私の仕事"
+      },
+      "setting": {
+        "en": "A colleague asks what your job is and when you work.",
+        "ko": "동료가 직업과 근무 시간을 물어봐요.",
+        "fr": "Un collègue vous demande votre métier et vos horaires.",
+        "de": "Ein Kollege fragt nach Ihrem Beruf und Ihren Arbeitszeiten.",
+        "ja": "同僚に仕事と勤務時間を聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Colleague",
+          "ko": "동료",
+          "fr": "Collègue",
+          "de": "Kollege",
+          "ja": "同僚"
+        },
+        "B": {
+          "en": "New colleague",
+          "ko": "새 동료",
+          "fr": "Nouveau collègue",
+          "de": "Neuer Kollege",
+          "ja": "新しい同僚"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-01-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What is your job?",
+            "ko": "직업이 뭐예요?",
+            "fr": "Quel est votre métier ?",
+            "de": "Was ist Ihr Beruf?",
+            "ja": "お仕事は何ですか？"
+          }
+        },
+        {
+          "id": "conv-08-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I work in the kitchen of a restaurant.",
+            "ko": "식당 주방에서 일해요.",
+            "fr": "Je travaille en cuisine, dans un restaurant.",
+            "de": "Ich arbeite in der Küche eines Restaurants.",
+            "ja": "レストランの厨房で働いています。"
+          }
+        },
+        {
+          "id": "conv-08-01-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Do you like it?",
+            "ko": "마음에 들어요?",
+            "fr": "Ça vous plaît ?",
+            "de": "Gefällt es Ihnen?",
+            "ja": "気に入っていますか？"
+          }
+        },
+        {
+          "id": "conv-08-01-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, but the work is very busy.",
+            "ko": "네, 그런데 일이 많이 바빠요.",
+            "fr": "Oui, mais le travail est très chargé.",
+            "de": "Ja, aber die Arbeit ist sehr anstrengend.",
+            "ja": "はい、でも仕事はとても忙しいです。"
+          }
+        },
+        {
+          "id": "conv-08-01-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What time do you start?",
+            "ko": "몇 시에 시작해요?",
+            "fr": "Vous commencez à quelle heure ?",
+            "de": "Wann fangen Sie an?",
+            "ja": "何時に始まりますか？"
+          }
+        },
+        {
+          "id": "conv-08-01-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I start at eight o'clock and finish at five.",
+            "ko": "여덟 시에 시작해서 다섯 시에 끝나요.",
+            "fr": "Je commence à huit heures et je finis à dix-sept heures.",
+            "de": "Ich fange um acht Uhr an und höre um siebzehn Uhr auf.",
+            "ja": "8時に始まって5時に終わります。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "The first day",
+        "ko": "첫 출근 날",
+        "fr": "Le premier jour",
+        "de": "Der erste Tag",
+        "ja": "初出勤の日"
+      },
+      "setting": {
+        "en": "You start a new job and ask your manager where things are.",
+        "ko": "새 직장에서 첫날, 상사에게 물건이 어디 있는지 물어봐요.",
+        "fr": "Vous commencez un nouveau travail et demandez à votre responsable où ranger vos affaires.",
+        "de": "Sie beginnen einen neuen Job und fragen Ihren Vorgesetzten, wo alles ist.",
+        "ja": "新しい仕事の初日、上司に物の場所を聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Manager",
+          "ko": "상사",
+          "fr": "Responsable",
+          "de": "Vorgesetzter",
+          "ja": "上司"
+        },
+        "B": {
+          "en": "New colleague",
+          "ko": "새 동료",
+          "fr": "Nouveau collègue",
+          "de": "Neuer Kollege",
+          "ja": "新しい同僚"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-02-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Welcome! Today is your first day.",
+            "ko": "환영해요! 오늘이 첫 출근 날이죠.",
+            "fr": "Bienvenue ! C'est votre premier jour.",
+            "de": "Willkommen! Heute ist Ihr erster Tag.",
+            "ja": "ようこそ。今日が初日ですね。"
+          }
+        },
+        {
+          "id": "conv-08-02-2",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Yes. I'm happy to be here.",
+            "ko": "네. 함께하게 되어 기뻐요.",
+            "fr": "Oui. Ça me fait plaisir d'être ici.",
+            "de": "Ja. Ich freue mich, hier zu sein.",
+            "ja": "はい。ここで働けてうれしいです。"
+          }
+        },
+        {
+          "id": "conv-08-02-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Here is your desk.",
+            "ko": "여기가 책상이에요.",
+            "fr": "Voici votre bureau.",
+            "de": "Hier ist Ihr Schreibtisch.",
+            "ja": "こちらがお席です。"
+          }
+        },
+        {
+          "id": "conv-08-02-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Where can I put my bag?",
+            "ko": "가방은 어디에 두면 돼요?",
+            "fr": "Où puis-je poser mon sac ?",
+            "de": "Wo kann ich meine Tasche hinlegen?",
+            "ja": "かばんはどこに置けばいいですか？"
+          }
+        },
+        {
+          "id": "conv-08-02-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "In the cupboard, on the left.",
+            "ko": "왼쪽 사물함에 두세요.",
+            "fr": "Dans le placard, à gauche.",
+            "de": "Im Schrank, links.",
+            "ja": "左のロッカーに置いてください。"
+          }
+        },
+        {
+          "id": "conv-08-02-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. What do I do first?",
+            "ko": "감사합니다. 먼저 뭘 하면 돼요?",
+            "fr": "Merci. Que dois-je faire d'abord ?",
+            "de": "Danke. Was mache ich zuerst?",
+            "ja": "ありがとうございます。まず何をすればいいですか？"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "Asking for help",
+        "ko": "도움 청하기",
+        "fr": "Demander de l'aide",
+        "de": "Um Hilfe bitten",
+        "ja": "助けを頼む"
+      },
+      "setting": {
+        "en": "You ask a colleague to help you with a machine.",
+        "ko": "동료에게 기계 사용법을 도와 달라고 해요.",
+        "fr": "Vous demandez à un collègue de vous aider avec une machine.",
+        "de": "Sie bitten einen Kollegen um Hilfe mit einer Maschine.",
+        "ja": "同僚に機械の使い方を手伝ってもらいます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Colleague",
+          "ko": "동료",
+          "fr": "Collègue",
+          "de": "Kollege",
+          "ja": "同僚"
+        },
+        "B": {
+          "en": "New colleague",
+          "ko": "새 동료",
+          "fr": "Nouveau collègue",
+          "de": "Neuer Kollege",
+          "ja": "新しい同僚"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-03-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Excuse me, can you help me?",
+            "ko": "실례합니다, 도와주실 수 있어요?",
+            "fr": "Excusez-moi, pouvez-vous m'aider ?",
+            "de": "Entschuldigung, können Sie mir helfen?",
+            "ja": "すみません、手伝っていただけますか？"
+          }
+        },
+        {
+          "id": "conv-08-03-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Of course. What is it?",
+            "ko": "물론이죠. 뭔데요?",
+            "fr": "Bien sûr. De quoi s'agit-il ?",
+            "de": "Natürlich. Worum geht es?",
+            "ja": "もちろん。どうしましたか？"
+          }
+        },
+        {
+          "id": "conv-08-03-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I don't know how to use this machine.",
+            "ko": "이 기계를 어떻게 쓰는지 몰라요.",
+            "fr": "Je ne sais pas comment utiliser cette machine.",
+            "de": "Ich weiß nicht, wie man diese Maschine benutzt.",
+            "ja": "この機械の使い方がわかりません。"
+          }
+        },
+        {
+          "id": "conv-08-03-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Press this button, then wait.",
+            "ko": "이 버튼을 누르고 기다리세요.",
+            "fr": "Appuyez sur ce bouton, puis attendez.",
+            "de": "Drücken Sie diesen Knopf und warten Sie dann.",
+            "ja": "このボタンを押して、少し待ってください。"
+          }
+        },
+        {
+          "id": "conv-08-03-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Like this?",
+            "ko": "이렇게요?",
+            "fr": "Comme ça ?",
+            "de": "So?",
+            "ja": "こうですか？"
+          }
+        },
+        {
+          "id": "conv-08-03-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Yes, that's right. Well done!",
+            "ko": "네, 맞아요. 잘했어요!",
+            "fr": "Oui, c'est ça. Bravo !",
+            "de": "Ja, genau. Gut gemacht!",
+            "ja": "はい、そうです。よくできました！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "What does it mean?",
+        "ko": "무슨 뜻이에요?",
+        "fr": "Que veut dire ce mot ?",
+        "de": "Was bedeutet das?",
+        "ja": "どういう意味？"
+      },
+      "setting": {
+        "en": "You ask a colleague what a word means.",
+        "ko": "동료에게 단어의 뜻을 물어봐요.",
+        "fr": "Vous demandez à un collègue le sens d'un mot.",
+        "de": "Sie fragen einen Kollegen, was ein Wort bedeutet.",
+        "ja": "同僚に言葉の意味を聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Colleague",
+          "ko": "동료",
+          "fr": "Collègue",
+          "de": "Kollege",
+          "ja": "同僚"
+        },
+        "B": {
+          "en": "New colleague",
+          "ko": "새 동료",
+          "fr": "Nouveau collègue",
+          "de": "Neuer Kollege",
+          "ja": "新しい同僚"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-04-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Sorry, what does this word mean?",
+            "ko": "죄송해요, 이 단어는 무슨 뜻이에요?",
+            "fr": "Pardon, que veut dire ce mot ?",
+            "de": "Entschuldigung, was bedeutet dieses Wort?",
+            "ja": "すみません、この言葉はどういう意味ですか？"
+          }
+        },
+        {
+          "id": "conv-08-04-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It means to send.",
+            "ko": "보낸다는 뜻이에요.",
+            "fr": "Ça veut dire envoyer.",
+            "de": "Es bedeutet senden.",
+            "ja": "送る、という意味です。"
+          }
+        },
+        {
+          "id": "conv-08-04-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can you say it more slowly, please?",
+            "ko": "좀 더 천천히 말해 주시겠어요?",
+            "fr": "Pouvez-vous parler plus lentement, s'il vous plaît ?",
+            "de": "Können Sie bitte langsamer sprechen?",
+            "ja": "もう少しゆっくり話していただけますか？"
+          }
+        },
+        {
+          "id": "conv-08-04-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Of course. We send the letter today.",
+            "ko": "물론이죠. 오늘 편지를 보내요.",
+            "fr": "Bien sûr. Nous envoyons la lettre aujourd'hui.",
+            "de": "Natürlich. Wir schicken den Brief heute.",
+            "ja": "もちろん。今日、手紙を送ります。"
+          }
+        },
+        {
+          "id": "conv-08-04-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Now I understand. Thank you.",
+            "ko": "이제 이해했어요. 감사합니다.",
+            "fr": "Maintenant je comprends. Merci.",
+            "de": "Jetzt verstehe ich. Danke.",
+            "ja": "今わかりました。ありがとうございます。"
+          }
+        },
+        {
+          "id": "conv-08-04-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "You're welcome. Ask me anytime.",
+            "ko": "천만에요. 언제든 물어보세요.",
+            "fr": "Je vous en prie. Demandez-moi à tout moment.",
+            "de": "Gern geschehen. Fragen Sie mich jederzeit.",
+            "ja": "どういたしまして。いつでも聞いてください。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "In class",
+        "ko": "수업 시간",
+        "fr": "En classe",
+        "de": "Im Unterricht",
+        "ja": "授業で"
+      },
+      "setting": {
+        "en": "The teacher asks you to open your book and you ask for the page.",
+        "ko": "선생님이 책을 펴라고 해서 몇 쪽인지 물어봐요.",
+        "fr": "Le professeur demande d'ouvrir le livre et vous demandez la page.",
+        "de": "Der Lehrer bittet Sie, das Buch aufzuschlagen, und Sie fragen nach der Seite.",
+        "ja": "先生に本を開くように言われ、ページを聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Teacher",
+          "ko": "선생님",
+          "fr": "Professeur",
+          "de": "Lehrer",
+          "ja": "先生"
+        },
+        "B": {
+          "en": "Student",
+          "ko": "학생",
+          "fr": "Élève",
+          "de": "Schüler",
+          "ja": "生徒"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-06-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Good morning, everyone. Please open your books.",
+            "ko": "여러분, 안녕하세요. 책을 펴세요.",
+            "fr": "Bonjour à tous. Ouvrez vos livres, s'il vous plaît.",
+            "de": "Guten Morgen zusammen. Bitte schlagen Sie Ihre Bücher auf.",
+            "ja": "みなさん、おはようございます。本を開いてください。"
+          }
+        },
+        {
+          "id": "conv-08-06-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Which page, please?",
+            "ko": "몇 쪽이에요?",
+            "fr": "Quelle page, s'il vous plaît ?",
+            "de": "Welche Seite, bitte?",
+            "ja": "何ページですか？"
+          }
+        },
+        {
+          "id": "conv-08-06-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Page ten. Read the first line.",
+            "ko": "십 쪽이에요. 첫 줄을 읽으세요.",
+            "fr": "Page dix. Lisez la première ligne.",
+            "de": "Seite zehn. Lesen Sie die erste Zeile.",
+            "ja": "10ページです。最初の行を読んでください。"
+          }
+        },
+        {
+          "id": "conv-08-06-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Sorry, I didn't hear. Can you repeat?",
+            "ko": "죄송해요, 못 들었어요. 다시 말해 주시겠어요?",
+            "fr": "Pardon, je n'ai pas entendu. Pouvez-vous répéter ?",
+            "de": "Entschuldigung, ich habe es nicht gehört. Können Sie es wiederholen?",
+            "ja": "すみません、聞こえませんでした。もう一度お願いします。"
+          }
+        },
+        {
+          "id": "conv-08-06-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Page ten, the first line.",
+            "ko": "십 쪽, 첫 줄이에요.",
+            "fr": "Page dix, la première ligne.",
+            "de": "Seite zehn, die erste Zeile.",
+            "ja": "10ページの最初の行です。"
+          }
+        },
+        {
+          "id": "conv-08-06-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. I understand.",
+            "ko": "감사합니다. 알겠어요.",
+            "fr": "Merci. J'ai compris.",
+            "de": "Danke. Ich habe verstanden.",
+            "ja": "ありがとうございます。わかりました。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "A question in class",
+        "ko": "수업 중 질문",
+        "fr": "Une question en classe",
+        "de": "Eine Frage im Unterricht",
+        "ja": "授業中の質問"
+      },
+      "setting": {
+        "en": "You ask the teacher about the homework.",
+        "ko": "선생님에게 숙제에 대해 질문해요.",
+        "fr": "Vous posez une question au professeur sur les devoirs.",
+        "de": "Sie fragen den Lehrer nach den Hausaufgaben.",
+        "ja": "先生に宿題について質問します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Teacher",
+          "ko": "선생님",
+          "fr": "Professeur",
+          "de": "Lehrer",
+          "ja": "先生"
+        },
+        "B": {
+          "en": "Student",
+          "ko": "학생",
+          "fr": "Élève",
+          "de": "Schüler",
+          "ja": "生徒"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-07-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you have any questions?",
+            "ko": "질문 있어요?",
+            "fr": "Avez-vous des questions ?",
+            "de": "Haben Sie Fragen?",
+            "ja": "質問はありますか？"
+          }
+        },
+        {
+          "id": "conv-08-07-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes. I have a question.",
+            "ko": "네, 질문이 있어요.",
+            "fr": "Oui, j'ai une question.",
+            "de": "Ja, ich habe eine Frage.",
+            "ja": "はい、質問があります。"
+          }
+        },
+        {
+          "id": "conv-08-07-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Go ahead.",
+            "ko": "말해 보세요.",
+            "fr": "Allez-y.",
+            "de": "Bitte.",
+            "ja": "どうぞ。"
+          }
+        },
+        {
+          "id": "conv-08-07-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Is the homework for tomorrow?",
+            "ko": "숙제는 내일까지예요?",
+            "fr": "Les devoirs sont pour demain ?",
+            "de": "Sind die Hausaufgaben für morgen?",
+            "ja": "宿題は明日までですか？"
+          }
+        },
+        {
+          "id": "conv-08-07-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "No, it's for Friday.",
+            "ko": "아니요, 금요일까지예요.",
+            "fr": "Non, c'est pour vendredi.",
+            "de": "Nein, sie sind für Freitag.",
+            "ja": "いいえ、金曜日までです。"
+          }
+        },
+        {
+          "id": "conv-08-07-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. See you tomorrow.",
+            "ko": "감사합니다. 내일 봬요.",
+            "fr": "Merci. À demain.",
+            "de": "Danke. Bis morgen.",
+            "ja": "ありがとうございます。また明日。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "A meeting",
+        "ko": "회의",
+        "fr": "Une réunion",
+        "de": "Eine Besprechung",
+        "ja": "会議"
+      },
+      "setting": {
+        "en": "You follow a short meeting and write things down.",
+        "ko": "짧은 회의를 듣고 내용을 적어요.",
+        "fr": "Vous suivez une courte réunion et prenez des notes.",
+        "de": "Sie folgen einer kurzen Besprechung und machen Notizen.",
+        "ja": "短い会議を聞いて、メモを取ります。"
+      },
+      "roles": {
+        "A": {
+          "en": "Manager",
+          "ko": "상사",
+          "fr": "Responsable",
+          "de": "Vorgesetzter",
+          "ja": "上司"
+        },
+        "B": {
+          "en": "New colleague",
+          "ko": "새 동료",
+          "fr": "Nouveau collègue",
+          "de": "Neuer Kollege",
+          "ja": "新しい同僚"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-08-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Good morning. Let's start the meeting.",
+            "ko": "좋은 아침이에요. 회의를 시작할게요.",
+            "fr": "Bonjour. Commençons la réunion.",
+            "de": "Guten Morgen. Fangen wir mit der Besprechung an.",
+            "ja": "おはようございます。会議を始めましょう。"
+          }
+        },
+        {
+          "id": "conv-08-08-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good morning. May I ask a question?",
+            "ko": "안녕하세요. 질문해도 될까요?",
+            "fr": "Bonjour. Puis-je poser une question ?",
+            "de": "Guten Morgen. Darf ich eine Frage stellen?",
+            "ja": "おはようございます。質問してもいいですか？"
+          }
+        },
+        {
+          "id": "conv-08-08-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "First, listen. Then ask.",
+            "ko": "먼저 들어 보세요. 질문은 그다음에요.",
+            "fr": "D'abord, écoutez. Ensuite, posez vos questions.",
+            "de": "Hören Sie zuerst zu. Danach können Sie fragen.",
+            "ja": "まず聞いてください。質問はそのあとで。"
+          }
+        },
+        {
+          "id": "conv-08-08-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Okay. Sorry.",
+            "ko": "알겠습니다. 죄송해요.",
+            "fr": "D'accord. Pardon.",
+            "de": "In Ordnung. Entschuldigung.",
+            "ja": "わかりました。すみません。"
+          }
+        },
+        {
+          "id": "conv-08-08-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Today we talk about next week.",
+            "ko": "오늘은 다음 주 일정을 이야기해요.",
+            "fr": "Aujourd'hui, nous parlons de la semaine prochaine.",
+            "de": "Heute sprechen wir über nächste Woche.",
+            "ja": "今日は来週の予定について話します。"
+          }
+        },
+        {
+          "id": "conv-08-08-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I understand. I'll write it down.",
+            "ko": "알겠습니다. 적어 둘게요.",
+            "fr": "J'ai compris. Je le note.",
+            "de": "Verstanden. Ich schreibe es auf.",
+            "ja": "わかりました。メモします。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Finishing the work",
+        "ko": "일 마무리",
+        "fr": "Terminer le travail",
+        "de": "Die Arbeit abschließen",
+        "ja": "仕事を終える"
+      },
+      "setting": {
+        "en": "Your manager asks if your work is finished.",
+        "ko": "상사가 일이 끝났는지 물어봐요.",
+        "fr": "Votre responsable demande si votre travail est terminé.",
+        "de": "Ihr Vorgesetzter fragt, ob Ihre Arbeit fertig ist.",
+        "ja": "上司に仕事が終わったか聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Manager",
+          "ko": "상사",
+          "fr": "Responsable",
+          "de": "Vorgesetzter",
+          "ja": "上司"
+        },
+        "B": {
+          "en": "New colleague",
+          "ko": "새 동료",
+          "fr": "Nouveau collègue",
+          "de": "Neuer Kollege",
+          "ja": "新しい同僚"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-09-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Is the work finished?",
+            "ko": "일은 끝났어요?",
+            "fr": "Le travail est terminé ?",
+            "de": "Ist die Arbeit fertig?",
+            "ja": "仕事は終わりましたか？"
+          }
+        },
+        {
+          "id": "conv-08-09-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Not yet. I need one more hour.",
+            "ko": "아직이에요. 한 시간 더 필요해요.",
+            "fr": "Pas encore. Il me faut une heure de plus.",
+            "de": "Noch nicht. Ich brauche noch eine Stunde.",
+            "ja": "まだです。あと1時間必要です。"
+          }
+        },
+        {
+          "id": "conv-08-09-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "That's fine. Can you send it today?",
+            "ko": "괜찮아요. 오늘 보내 줄 수 있어요?",
+            "fr": "Très bien. Pouvez-vous l'envoyer aujourd'hui ?",
+            "de": "Das ist in Ordnung. Können Sie es heute schicken?",
+            "ja": "大丈夫です。今日送ってもらえますか？"
+          }
+        },
+        {
+          "id": "conv-08-09-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'll send it at four o'clock.",
+            "ko": "네, 네 시에 보낼게요.",
+            "fr": "Oui, je l'envoie à quatre heures.",
+            "de": "Ja, ich schicke es um vier Uhr.",
+            "ja": "はい、4時に送ります。"
+          }
+        },
+        {
+          "id": "conv-08-09-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Thank you. Can you help me tomorrow too?",
+            "ko": "고마워요. 내일도 도와줄 수 있어요?",
+            "fr": "Merci. Vous pouvez m'aider demain aussi ?",
+            "de": "Danke. Können Sie mir morgen auch helfen?",
+            "ja": "ありがとう。明日も手伝ってもらえますか？"
+          }
+        },
+        {
+          "id": "conv-08-09-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Of course. Just ask me.",
+            "ko": "물론이죠. 언제든 말씀하세요.",
+            "fr": "Bien sûr. Dites-moi simplement.",
+            "de": "Natürlich. Sagen Sie mir einfach Bescheid.",
+            "ja": "もちろんです。いつでも言ってください。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "A new job",
+        "ko": "새 직장",
+        "fr": "Un nouveau travail",
+        "de": "Ein neuer Job",
+        "ja": "新しい仕事"
+      },
+      "setting": {
+        "en": "On your first day you ask for help and follow a short meeting.",
+        "ko": "첫 출근 날 도움을 청하고 짧은 회의를 따라가요.",
+        "fr": "Pour votre premier jour, vous demandez de l'aide et suivez une courte réunion.",
+        "de": "An Ihrem ersten Tag bitten Sie um Hilfe und folgen einer kurzen Besprechung.",
+        "ja": "初日に助けを頼み、短い会議についていきます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Manager",
+          "ko": "상사",
+          "fr": "Responsable",
+          "de": "Vorgesetzter",
+          "ja": "上司"
+        },
+        "B": {
+          "en": "New colleague",
+          "ko": "새 동료",
+          "fr": "Nouveau collègue",
+          "de": "Neuer Kollege",
+          "ja": "新しい同僚"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-08-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Welcome! Today is your first day.",
+            "ko": "환영해요! 오늘이 첫 출근 날이죠.",
+            "fr": "Bienvenue ! C'est votre premier jour.",
+            "de": "Willkommen! Heute ist Ihr erster Tag.",
+            "ja": "ようこそ。今日が初日ですね。"
+          }
+        },
+        {
+          "id": "conv-08-10-2",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Yes. I'm happy to be here.",
+            "ko": "네. 함께하게 되어 기뻐요.",
+            "fr": "Oui. Ça me fait plaisir d'être ici.",
+            "de": "Ja. Ich freue mich, hier zu sein.",
+            "ja": "はい。ここで働けてうれしいです。"
+          }
+        },
+        {
+          "id": "conv-08-10-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Here is your desk.",
+            "ko": "여기가 책상이에요.",
+            "fr": "Voici votre bureau.",
+            "de": "Hier ist Ihr Schreibtisch.",
+            "ja": "こちらがお席です。"
+          }
+        },
+        {
+          "id": "conv-08-10-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Where can I put my bag?",
+            "ko": "가방은 어디에 두면 돼요?",
+            "fr": "Où puis-je poser mon sac ?",
+            "de": "Wo kann ich meine Tasche hinlegen?",
+            "ja": "かばんはどこに置けばいいですか？"
+          }
+        },
+        {
+          "id": "conv-08-10-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "In the cupboard, on the left.",
+            "ko": "왼쪽 사물함에 두세요.",
+            "fr": "Dans le placard, à gauche.",
+            "de": "Im Schrank, links.",
+            "ja": "左のロッカーに置いてください。"
+          }
+        },
+        {
+          "id": "conv-08-10-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. Excuse me, can you help me?",
+            "ko": "감사합니다. 실례지만, 도와주실 수 있어요?",
+            "fr": "Merci. Excusez-moi, pouvez-vous m'aider ?",
+            "de": "Danke. Entschuldigung, können Sie mir helfen?",
+            "ja": "ありがとうございます。すみません、手伝っていただけますか？"
+          }
+        },
+        {
+          "id": "conv-08-10-7",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Of course. What is it?",
+            "ko": "물론이죠. 뭔데요?",
+            "fr": "Bien sûr. De quoi s'agit-il ?",
+            "de": "Natürlich. Worum geht es?",
+            "ja": "もちろん。どうしましたか？"
+          }
+        },
+        {
+          "id": "conv-08-10-8",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I don't know how to use this machine.",
+            "ko": "이 기계를 어떻게 쓰는지 몰라요.",
+            "fr": "Je ne sais pas comment utiliser cette machine.",
+            "de": "Ich weiß nicht, wie man diese Maschine benutzt.",
+            "ja": "この機械の使い方がわかりません。"
+          }
+        },
+        {
+          "id": "conv-08-10-9",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Press this button, then wait. Then we start the meeting.",
+            "ko": "이 버튼을 누르고 기다리세요. 그다음에 회의를 시작해요.",
+            "fr": "Appuyez sur ce bouton, puis attendez. Ensuite, nous commençons la réunion.",
+            "de": "Drücken Sie diesen Knopf und warten Sie. Danach fangen wir mit der Besprechung an.",
+            "ja": "このボタンを押して、少し待ってください。そのあと会議を始めます。"
+          }
+        },
+        {
+          "id": "conv-08-10-10",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Sorry, what does this word mean?",
+            "ko": "죄송해요, 이 단어는 무슨 뜻이에요?",
+            "fr": "Pardon, que veut dire ce mot ?",
+            "de": "Entschuldigung, was bedeutet dieses Wort?",
+            "ja": "すみません、この言葉はどういう意味ですか？"
+          }
+        },
+        {
+          "id": "conv-08-10-11",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It means to send. First, listen. Then ask.",
+            "ko": "보낸다는 뜻이에요. 먼저 들어 보세요. 질문은 그다음에요.",
+            "fr": "Ça veut dire envoyer. D'abord, écoutez. Ensuite, posez vos questions.",
+            "de": "Es bedeutet senden. Hören Sie zuerst zu. Danach können Sie fragen.",
+            "ja": "送る、という意味です。まず聞いてください。質問はそのあとで。"
+          }
+        },
+        {
+          "id": "conv-08-10-12",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Now I understand. I'll write it down.",
+            "ko": "이제 이해했어요. 적어 둘게요.",
+            "fr": "Maintenant je comprends. Je le note.",
+            "de": "Jetzt verstehe ich. Ich schreibe es auf.",
+            "ja": "今わかりました。メモします。"
+          }
+        }
+      ]
+    }
+  ]
+}

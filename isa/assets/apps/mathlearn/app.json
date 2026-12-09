@@ -1,0 +1,13 @@
+{
+  "id": "mathlearn",
+  "name": "Math Learn",
+  "category": "Reference",
+  "description": "Applied math from Algebra 1 to early college, in short lessons: a rule, a worked step, a story with fresh numbers and a typed drill checked by rule. Draft lessons, not yet checked.",
+  "icon": "functions",
+  "color": "#3559C7",
+  "store": {
+    "type": "sqflite",
+    "namespace": "isan_mathlearn"
+  },
+  "seedVersion": "2026-12-07.mathlearn.1"
+}

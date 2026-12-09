@@ -1,0 +1,1063 @@
+{
+  "plan": "conv-everyday",
+  "row": 4,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Looking for something",
+        "ko": "물건 찾기",
+        "fr": "Chercher quelque chose",
+        "de": "Etwas suchen",
+        "ja": "探しもの"
+      },
+      "setting": {
+        "en": "You ask a seller where to find a jacket and a bag.",
+        "ko": "판매원에게 재킷과 가방이 어디 있는지 물어봐요.",
+        "fr": "Vous demandez au vendeur où trouver une veste et un sac.",
+        "de": "Sie fragen den Verkäufer, wo Jacken und Taschen sind.",
+        "ja": "店員さんにジャケットとかばんの場所を聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-01-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello! Can I help you?",
+            "ko": "안녕하세요! 도와 드릴까요?",
+            "fr": "Bonjour ! Je peux vous aider ?",
+            "de": "Hallo! Kann ich Ihnen helfen?",
+            "ja": "いらっしゃいませ。何かお探しですか？"
+          }
+        },
+        {
+          "id": "conv-04-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'm looking for a jacket.",
+            "ko": "네, 재킷을 찾고 있어요.",
+            "fr": "Oui, je cherche une veste.",
+            "de": "Ja, ich suche eine Jacke.",
+            "ja": "はい、ジャケットを探しています。"
+          }
+        },
+        {
+          "id": "conv-04-01-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "They are over there, on the left.",
+            "ko": "저쪽 왼쪽에 있어요.",
+            "fr": "Elles sont là-bas, à gauche.",
+            "de": "Die sind dort drüben, links.",
+            "ja": "あちらの左側にあります。"
+          }
+        },
+        {
+          "id": "conv-04-01-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. Do you have bags too?",
+            "ko": "감사합니다. 가방도 있어요?",
+            "fr": "Merci. Vous avez aussi des sacs ?",
+            "de": "Danke. Haben Sie auch Taschen?",
+            "ja": "ありがとうございます。かばんもありますか？"
+          }
+        },
+        {
+          "id": "conv-04-01-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, the bags are at the back.",
+            "ko": "네, 가방은 안쪽에 있어요.",
+            "fr": "Oui, les sacs sont au fond.",
+            "de": "Ja, die Taschen sind hinten.",
+            "ja": "はい、かばんは奥にあります。"
+          }
+        },
+        {
+          "id": "conv-04-01-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Great. I'll look first.",
+            "ko": "좋아요. 먼저 둘러볼게요.",
+            "fr": "Très bien. Je vais d'abord regarder.",
+            "de": "Gut. Ich schaue mich erst um.",
+            "ja": "わかりました。まず見てみます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "The right size",
+        "ko": "맞는 사이즈",
+        "fr": "La bonne taille",
+        "de": "Die richtige Größe",
+        "ja": "ちょうどいいサイズ"
+      },
+      "setting": {
+        "en": "You ask for a size and try the jacket on.",
+        "ko": "사이즈를 묻고 재킷을 입어 봐요.",
+        "fr": "Vous demandez une taille et essayez la veste.",
+        "de": "Sie fragen nach einer Größe und probieren die Jacke an.",
+        "ja": "サイズを聞いて、ジャケットを試着します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-02-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Do you have this in medium?",
+            "ko": "이거 M 사이즈 있어요?",
+            "fr": "Vous avez ça en taille M ?",
+            "de": "Haben Sie das in Größe M?",
+            "ja": "これのMサイズはありますか？"
+          }
+        },
+        {
+          "id": "conv-04-02-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Let me check. Yes, here you are.",
+            "ko": "확인해 볼게요. 네, 여기 있어요.",
+            "fr": "Je regarde. Oui, voici.",
+            "de": "Ich schaue nach. Ja, bitte sehr.",
+            "ja": "確認しますね。はい、どうぞ。"
+          }
+        },
+        {
+          "id": "conv-04-02-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can I try it on?",
+            "ko": "입어 봐도 돼요?",
+            "fr": "Je peux l'essayer ?",
+            "de": "Kann ich es anprobieren?",
+            "ja": "試着してもいいですか？"
+          }
+        },
+        {
+          "id": "conv-04-02-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Of course. The fitting room is there.",
+            "ko": "물론이죠. 탈의실은 저쪽이에요.",
+            "fr": "Bien sûr. Les cabines sont là-bas.",
+            "de": "Natürlich. Die Umkleide ist dort.",
+            "ja": "もちろんです。試着室はあちらです。"
+          }
+        },
+        {
+          "id": "conv-04-02-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "It's too small. Do you have a bigger one?",
+            "ko": "너무 작아요. 더 큰 사이즈 있어요?",
+            "fr": "C'est trop petit. Vous avez plus grand ?",
+            "de": "Es ist zu klein. Haben Sie etwas Größeres?",
+            "ja": "小さすぎます。もっと大きいサイズはありますか？"
+          }
+        },
+        {
+          "id": "conv-04-02-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, here is a large.",
+            "ko": "네, L 사이즈 여기 있어요.",
+            "fr": "Oui, voici une taille L.",
+            "de": "Ja, hier ist Größe L.",
+            "ja": "はい、Lサイズです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "Which color?",
+        "ko": "무슨 색?",
+        "fr": "Quelle couleur ?",
+        "de": "Welche Farbe?",
+        "ja": "何色？"
+      },
+      "setting": {
+        "en": "You ask for the jacket in another color.",
+        "ko": "다른 색 재킷이 있는지 물어봐요.",
+        "fr": "Vous demandez la veste dans une autre couleur.",
+        "de": "Sie fragen nach der Jacke in einer anderen Farbe.",
+        "ja": "別の色のジャケットがあるか聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-03-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Do you have it in blue?",
+            "ko": "파란색도 있어요?",
+            "fr": "Vous l'avez en bleu ?",
+            "de": "Haben Sie es in Blau?",
+            "ja": "青はありますか？"
+          }
+        },
+        {
+          "id": "conv-04-03-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, we have blue, black and red.",
+            "ko": "네, 파란색, 검은색, 빨간색이 있어요.",
+            "fr": "Oui, nous avons du bleu, du noir et du rouge.",
+            "de": "Ja, wir haben Blau, Schwarz und Rot.",
+            "ja": "はい、青と黒と赤があります。"
+          }
+        },
+        {
+          "id": "conv-04-03-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "I like black. Can I see it?",
+            "ko": "검은색이 좋아요. 볼 수 있어요?",
+            "fr": "J'aime le noir. Je peux le voir ?",
+            "de": "Ich mag Schwarz. Kann ich es sehen?",
+            "ja": "黒がいいです。見せてもらえますか？"
+          }
+        },
+        {
+          "id": "conv-04-03-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Sure. Here is the black one.",
+            "ko": "그럼요. 검은색 여기 있어요.",
+            "fr": "Bien sûr. Voici le noir.",
+            "de": "Gern. Hier ist das schwarze.",
+            "ja": "もちろん。こちらが黒です。"
+          }
+        },
+        {
+          "id": "conv-04-03-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "It's very nice. I like this color.",
+            "ko": "아주 예뻐요. 이 색이 마음에 들어요.",
+            "fr": "Il est très joli. J'aime cette couleur.",
+            "de": "Es ist sehr schön. Mir gefällt diese Farbe.",
+            "ja": "とてもすてきです。この色が気に入りました。"
+          }
+        },
+        {
+          "id": "conv-04-03-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I'm glad.",
+            "ko": "다행이네요.",
+            "fr": "Tant mieux.",
+            "de": "Das freut mich.",
+            "ja": "よかったです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "The price",
+        "ko": "가격",
+        "fr": "Le prix",
+        "de": "Der Preis",
+        "ja": "値段"
+      },
+      "setting": {
+        "en": "You ask the price of the jacket and the bag.",
+        "ko": "재킷과 가방의 가격을 물어봐요.",
+        "fr": "Vous demandez le prix de la veste et du sac.",
+        "de": "Sie fragen nach dem Preis von Jacke und Tasche.",
+        "ja": "ジャケットとかばんの値段を聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-04-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How much is this jacket?",
+            "ko": "이 재킷은 얼마예요?",
+            "fr": "Combien coûte cette veste ?",
+            "de": "Wie viel kostet diese Jacke?",
+            "ja": "このジャケットはいくらですか？"
+          }
+        },
+        {
+          "id": "conv-04-04-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "It's 60 dollars.",
+            "ko": "60달러예요.",
+            "fr": "Elle coûte 60 dollars.",
+            "de": "Sie kostet 60 Dollar.",
+            "ja": "60ドルです。"
+          }
+        },
+        {
+          "id": "conv-04-04-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "And the bag?",
+            "ko": "가방은요?",
+            "fr": "Et le sac ?",
+            "de": "Und die Tasche?",
+            "ja": "かばんは？"
+          }
+        },
+        {
+          "id": "conv-04-04-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "The bag is 25 dollars.",
+            "ko": "가방은 25달러예요.",
+            "fr": "Le sac coûte 25 dollars.",
+            "de": "Die Tasche kostet 25 Dollar.",
+            "ja": "かばんは25ドルです。"
+          }
+        },
+        {
+          "id": "conv-04-04-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "So together, it's 85 dollars?",
+            "ko": "그럼 합쳐서 85달러예요?",
+            "fr": "Donc, en tout, ça fait 85 dollars ?",
+            "de": "Zusammen sind es also 85 Dollar?",
+            "ja": "では、合わせて85ドルですか？"
+          }
+        },
+        {
+          "id": "conv-04-04-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, that's right.",
+            "ko": "네, 맞아요.",
+            "fr": "Oui, c'est ça.",
+            "de": "Ja, genau.",
+            "ja": "はい、そのとおりです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "Too expensive",
+        "ko": "너무 비싸요",
+        "fr": "Trop cher",
+        "de": "Zu teuer",
+        "ja": "高すぎます"
+      },
+      "setting": {
+        "en": "The jacket costs too much, so you ask for a cheaper one.",
+        "ko": "재킷이 너무 비싸서 더 싼 것을 찾아요.",
+        "fr": "La veste est trop chère, vous demandez moins cher.",
+        "de": "Die Jacke ist zu teuer, Sie fragen nach einer günstigeren.",
+        "ja": "ジャケットが高いので、安いものを聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-06-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "That's too expensive for me.",
+            "ko": "저한테는 너무 비싸요.",
+            "fr": "C'est trop cher pour moi.",
+            "de": "Das ist mir zu teuer.",
+            "ja": "私には高すぎます。"
+          }
+        },
+        {
+          "id": "conv-04-06-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I understand.",
+            "ko": "그렇군요.",
+            "fr": "Je comprends.",
+            "de": "Das verstehe ich.",
+            "ja": "わかります。"
+          }
+        },
+        {
+          "id": "conv-04-06-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Do you have a cheaper one?",
+            "ko": "더 싼 건 없어요?",
+            "fr": "Vous avez moins cher ?",
+            "de": "Haben Sie etwas Günstigeres?",
+            "ja": "もっと安いものはありますか？"
+          }
+        },
+        {
+          "id": "conv-04-06-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "This one is 40 dollars.",
+            "ko": "이건 40달러예요.",
+            "fr": "Celle-ci coûte 40 dollars.",
+            "de": "Diese kostet 40 Dollar.",
+            "ja": "こちらは40ドルです。"
+          }
+        },
+        {
+          "id": "conv-04-06-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "That's better. Thank you.",
+            "ko": "그게 낫네요. 감사합니다.",
+            "fr": "C'est mieux. Merci.",
+            "de": "Das ist besser. Danke.",
+            "ja": "それなら大丈夫です。ありがとうございます。"
+          }
+        },
+        {
+          "id": "conv-04-06-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "You're welcome.",
+            "ko": "천만에요.",
+            "fr": "Je vous en prie.",
+            "de": "Gern geschehen.",
+            "ja": "どういたしまして。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "I'll take it",
+        "ko": "이걸로 할게요",
+        "fr": "Je le prends",
+        "de": "Ich nehme es",
+        "ja": "これにします"
+      },
+      "setting": {
+        "en": "You decide to buy the jacket and pay.",
+        "ko": "재킷을 사기로 하고 계산해요.",
+        "fr": "Vous décidez d'acheter la veste et vous payez.",
+        "de": "Sie entscheiden sich für die Jacke und bezahlen.",
+        "ja": "ジャケットを買うことにして、支払います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-07-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'll take this one.",
+            "ko": "이걸로 할게요.",
+            "fr": "Je prends celle-ci.",
+            "de": "Ich nehme diese.",
+            "ja": "これにします。"
+          }
+        },
+        {
+          "id": "conv-04-07-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Great. Would you like a bag?",
+            "ko": "좋아요. 봉투 필요하세요?",
+            "fr": "Très bien. Vous voulez un sac ?",
+            "de": "Gut. Möchten Sie eine Tüte?",
+            "ja": "ありがとうございます。袋は必要ですか？"
+          }
+        },
+        {
+          "id": "conv-04-07-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Yes, please. Can I pay by card?",
+            "ko": "네, 주세요. 카드로 계산할 수 있어요?",
+            "fr": "Oui, s'il vous plaît. Je peux payer par carte ?",
+            "de": "Ja, bitte. Kann ich mit Karte zahlen?",
+            "ja": "はい、お願いします。カードで払えますか？"
+          }
+        },
+        {
+          "id": "conv-04-07-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes. That's 40 dollars.",
+            "ko": "네. 40달러예요.",
+            "fr": "Oui. Ça fait 40 dollars.",
+            "de": "Ja. Das macht 40 Dollar.",
+            "ja": "はい。40ドルです。"
+          }
+        },
+        {
+          "id": "conv-04-07-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Here is my card.",
+            "ko": "여기 카드 있어요.",
+            "fr": "Voici ma carte.",
+            "de": "Hier ist meine Karte.",
+            "ja": "カードです。"
+          }
+        },
+        {
+          "id": "conv-04-07-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Thank you. Here is your receipt.",
+            "ko": "감사합니다. 영수증 여기 있어요.",
+            "fr": "Merci. Voici votre ticket de caisse.",
+            "de": "Danke. Hier ist Ihr Kassenbon.",
+            "ja": "ありがとうございます。レシートです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "Bringing it back",
+        "ko": "반품하기",
+        "fr": "Rapporter un article",
+        "de": "Etwas zurückbringen",
+        "ja": "返品"
+      },
+      "setting": {
+        "en": "The jacket is too small, so you bring it back.",
+        "ko": "재킷이 작아서 가게에 가져가요.",
+        "fr": "La veste est trop petite, vous la rapportez au magasin.",
+        "de": "Die Jacke ist zu klein, Sie bringen sie zurück.",
+        "ja": "ジャケットが小さいので、お店に持っていきます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-08-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Hello. I'd like to return this jacket.",
+            "ko": "안녕하세요. 이 재킷을 반품하고 싶어요.",
+            "fr": "Bonjour. Je voudrais rapporter cette veste.",
+            "de": "Hallo. Ich möchte diese Jacke zurückgeben.",
+            "ja": "こんにちは。このジャケットを返品したいのですが。"
+          }
+        },
+        {
+          "id": "conv-04-08-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Of course. What's the problem?",
+            "ko": "그럼요. 무슨 문제가 있어요?",
+            "fr": "Bien sûr. Quel est le problème ?",
+            "de": "Natürlich. Was ist das Problem?",
+            "ja": "かしこまりました。何か問題がありましたか？"
+          }
+        },
+        {
+          "id": "conv-04-08-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "It's too small for me.",
+            "ko": "저한테 너무 작아요.",
+            "fr": "Elle est trop petite pour moi.",
+            "de": "Sie ist mir zu klein.",
+            "ja": "私には小さすぎます。"
+          }
+        },
+        {
+          "id": "conv-04-08-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you have the receipt?",
+            "ko": "영수증 있으세요?",
+            "fr": "Vous avez le ticket de caisse ?",
+            "de": "Haben Sie den Kassenbon?",
+            "ja": "レシートはお持ちですか？"
+          }
+        },
+        {
+          "id": "conv-04-08-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, here it is.",
+            "ko": "네, 여기 있어요.",
+            "fr": "Oui, le voici.",
+            "de": "Ja, hier ist er.",
+            "ja": "はい、これです。"
+          }
+        },
+        {
+          "id": "conv-04-08-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Thank you. I'll give you your money back.",
+            "ko": "감사합니다. 환불해 드릴게요.",
+            "fr": "Merci. Je vous rembourse.",
+            "de": "Danke. Ich erstatte Ihnen das Geld.",
+            "ja": "ありがとうございます。返金しますね。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "A different size",
+        "ko": "다른 사이즈로",
+        "fr": "Une autre taille",
+        "de": "Eine andere Größe",
+        "ja": "別のサイズに"
+      },
+      "setting": {
+        "en": "You exchange the jacket for a bigger one.",
+        "ko": "재킷을 더 큰 사이즈로 바꿔요.",
+        "fr": "Vous échangez la veste contre une plus grande.",
+        "de": "Sie tauschen die Jacke gegen eine größere.",
+        "ja": "ジャケットをもっと大きいサイズに交換します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-09-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can I exchange it for a bigger one?",
+            "ko": "더 큰 걸로 바꿀 수 있어요?",
+            "fr": "Je peux l'échanger contre une plus grande ?",
+            "de": "Kann ich sie gegen eine größere tauschen?",
+            "ja": "もっと大きいものと交換できますか？"
+          }
+        },
+        {
+          "id": "conv-04-09-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes. Which size would you like?",
+            "ko": "네. 어떤 사이즈로 드릴까요?",
+            "fr": "Oui. Quelle taille voulez-vous ?",
+            "de": "Ja. Welche Größe möchten Sie?",
+            "ja": "はい。サイズはいくつがよろしいですか？"
+          }
+        },
+        {
+          "id": "conv-04-09-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "A large, please.",
+            "ko": "L 사이즈로 주세요.",
+            "fr": "Une taille L, s'il vous plaît.",
+            "de": "Größe L, bitte.",
+            "ja": "Lサイズをお願いします。"
+          }
+        },
+        {
+          "id": "conv-04-09-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Here it is. It's the same price.",
+            "ko": "여기 있어요. 가격은 같아요.",
+            "fr": "Voici. C'est le même prix.",
+            "de": "Hier ist sie. Der Preis ist gleich.",
+            "ja": "こちらです。値段は同じです。"
+          }
+        },
+        {
+          "id": "conv-04-09-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Perfect. Thank you for your help.",
+            "ko": "딱 좋아요. 도와주셔서 감사합니다.",
+            "fr": "Parfait. Merci de votre aide.",
+            "de": "Perfekt. Danke für Ihre Hilfe.",
+            "ja": "ぴったりです。助かりました。ありがとうございます。"
+          }
+        },
+        {
+          "id": "conv-04-09-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "My pleasure. Have a nice day!",
+            "ko": "별말씀을요. 좋은 하루 보내세요!",
+            "fr": "Avec plaisir. Bonne journée !",
+            "de": "Gern geschehen. Einen schönen Tag noch!",
+            "ja": "いえいえ。良い一日を！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "Buying a jacket",
+        "ko": "재킷 사기",
+        "fr": "Acheter une veste",
+        "de": "Eine Jacke kaufen",
+        "ja": "ジャケットを買う"
+      },
+      "setting": {
+        "en": "You look for a jacket, ask about size and price, and decide.",
+        "ko": "재킷을 찾고 사이즈와 가격을 물어보고 결정해요.",
+        "fr": "Vous cherchez une veste, demandez la taille et le prix, puis vous décidez.",
+        "de": "Sie suchen eine Jacke, fragen nach Größe und Preis und entscheiden sich.",
+        "ja": "ジャケットを探して、サイズと値段を聞いて、決めます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Seller",
+          "ko": "판매원",
+          "fr": "Vendeur",
+          "de": "Verkäufer",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-04-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello! Can I help you?",
+            "ko": "안녕하세요! 도와 드릴까요?",
+            "fr": "Bonjour ! Je peux vous aider ?",
+            "de": "Hallo! Kann ich Ihnen helfen?",
+            "ja": "いらっしゃいませ。何かお探しですか？"
+          }
+        },
+        {
+          "id": "conv-04-10-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'm looking for a jacket.",
+            "ko": "네, 재킷을 찾고 있어요.",
+            "fr": "Oui, je cherche une veste.",
+            "de": "Ja, ich suche eine Jacke.",
+            "ja": "はい、ジャケットを探しています。"
+          }
+        },
+        {
+          "id": "conv-04-10-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "They are over there, on the left.",
+            "ko": "저쪽 왼쪽에 있어요.",
+            "fr": "Elles sont là-bas, à gauche.",
+            "de": "Die sind dort drüben, links.",
+            "ja": "あちらの左側にあります。"
+          }
+        },
+        {
+          "id": "conv-04-10-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Do you have this in medium?",
+            "ko": "이거 M 사이즈 있어요?",
+            "fr": "Vous avez ça en taille M ?",
+            "de": "Haben Sie das in Größe M?",
+            "ja": "これのMサイズはありますか？"
+          }
+        },
+        {
+          "id": "conv-04-10-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Yes. We have blue, black and red.",
+            "ko": "네. 파란색, 검은색, 빨간색이 있어요.",
+            "fr": "Oui. Nous avons du bleu, du noir et du rouge.",
+            "de": "Ja. Wir haben Blau, Schwarz und Rot.",
+            "ja": "はい。青と黒と赤があります。"
+          }
+        },
+        {
+          "id": "conv-04-10-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I like blue. Can I try it on?",
+            "ko": "파란색이 좋아요. 입어 봐도 돼요?",
+            "fr": "J'aime le bleu. Je peux l'essayer ?",
+            "de": "Ich mag Blau. Kann ich es anprobieren?",
+            "ja": "青がいいです。試着してもいいですか？"
+          }
+        },
+        {
+          "id": "conv-04-10-7",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Of course. The fitting room is there.",
+            "ko": "물론이죠. 탈의실은 저쪽이에요.",
+            "fr": "Bien sûr. Les cabines sont là-bas.",
+            "de": "Natürlich. Die Umkleide ist dort.",
+            "ja": "もちろんです。試着室はあちらです。"
+          }
+        },
+        {
+          "id": "conv-04-10-8",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How much is this jacket?",
+            "ko": "이 재킷은 얼마예요?",
+            "fr": "Combien coûte cette veste ?",
+            "de": "Wie viel kostet diese Jacke?",
+            "ja": "このジャケットはいくらですか？"
+          }
+        },
+        {
+          "id": "conv-04-10-9",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It's 60 dollars.",
+            "ko": "60달러예요.",
+            "fr": "Elle coûte 60 dollars.",
+            "de": "Sie kostet 60 Dollar.",
+            "ja": "60ドルです。"
+          }
+        },
+        {
+          "id": "conv-04-10-10",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "That's too expensive for me. Do you have a cheaper one?",
+            "ko": "저한테는 너무 비싸요. 더 싼 건 없어요?",
+            "fr": "C'est trop cher pour moi. Vous avez moins cher ?",
+            "de": "Das ist mir zu teuer. Haben Sie etwas Günstigeres?",
+            "ja": "私には高すぎます。もっと安いものはありますか？"
+          }
+        },
+        {
+          "id": "conv-04-10-11",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "This one is 40 dollars.",
+            "ko": "이건 40달러예요.",
+            "fr": "Celle-ci coûte 40 dollars.",
+            "de": "Diese kostet 40 Dollar.",
+            "ja": "こちらは40ドルです。"
+          }
+        },
+        {
+          "id": "conv-04-10-12",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'll take this one.",
+            "ko": "이걸로 할게요.",
+            "fr": "Je prends celle-ci.",
+            "de": "Ich nehme diese.",
+            "ja": "これにします。"
+          }
+        }
+      ]
+    }
+  ]
+}

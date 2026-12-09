@@ -1,0 +1,116 @@
+{
+  "parts": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "part_id",
+      "type": "text"
+    },
+    {
+      "name": "subject",
+      "type": "text"
+    },
+    {
+      "name": "kind",
+      "type": "text"
+    },
+    {
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "text",
+      "type": "text"
+    },
+    {
+      "name": "slots",
+      "type": "text"
+    },
+    {
+      "name": "answer_rule",
+      "type": "text"
+    },
+    {
+      "name": "refuse",
+      "type": "text"
+    },
+    {
+      "name": "minutes",
+      "type": "number"
+    },
+    {
+      "name": "status",
+      "type": "text"
+    }
+  ],
+  "lessons": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "lesson_id",
+      "type": "text"
+    },
+    {
+      "name": "subject",
+      "type": "text"
+    },
+    {
+      "name": "title",
+      "type": "text"
+    },
+    {
+      "name": "string",
+      "type": "text"
+    },
+    {
+      "name": "after",
+      "type": "text"
+    },
+    {
+      "name": "fork",
+      "type": "text"
+    },
+    {
+      "name": "level",
+      "type": "number"
+    },
+    {
+      "name": "parts",
+      "type": "text"
+    },
+    {
+      "name": "status",
+      "type": "text"
+    }
+  ],
+  "tries": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "statement",
+      "type": "text"
+    },
+    {
+      "name": "part",
+      "type": "text"
+    },
+    {
+      "name": "lesson",
+      "type": "text"
+    },
+    {
+      "name": "date",
+      "type": "text"
+    },
+    {
+      "name": "outcome",
+      "type": "text"
+    }
+  ]
+}

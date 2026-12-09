@@ -1,0 +1,1997 @@
+{
+  "plan": "read-levels",
+  "row": 6,
+  "level": 3,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Grandmother's garden",
+        "ko": "할머니의 정원",
+        "fr": "Le jardin de grand-mère",
+        "de": "Omas Garten",
+        "ja": "祖母の庭"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-01-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Mina's grandmother had a small garden behind her house.",
+            "ko": "미나의 할머니 집 뒤에는 작은 정원이 있었다.",
+            "fr": "La grand-mère de Mina avait un petit jardin derrière sa maison.",
+            "de": "Minas Oma hatte hinter ihrem Haus einen kleinen Garten.",
+            "ja": "ミナの祖母は、家の裏に小さな庭を持っていました。"
+          }
+        },
+        {
+          "id": "read-06-01-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Every spring she planted flowers and vegetables.",
+            "ko": "봄마다 꽃과 채소를 심었다.",
+            "fr": "Chaque printemps, elle plantait des fleurs et des légumes.",
+            "de": "Jeden Frühling pflanzte sie Blumen und Gemüse.",
+            "ja": "毎年春になると、花や野菜を植えました。"
+          }
+        },
+        {
+          "id": "read-06-01-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She worked in the garden every morning.",
+            "ko": "매일 아침 정원에서 일했다.",
+            "fr": "Elle travaillait au jardin tous les matins.",
+            "de": "Jeden Morgen arbeitete sie im Garten.",
+            "ja": "毎朝、庭で働いていました。"
+          }
+        },
+        {
+          "id": "read-06-01-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "In summer, the tomatoes were ready.",
+            "ko": "여름이면 토마토가 익었다.",
+            "fr": "En été, les tomates étaient mûres.",
+            "de": "Im Sommer waren die Tomaten reif.",
+            "ja": "夏には、トマトが熟しました。"
+          }
+        },
+        {
+          "id": "read-06-01-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She gave some to her neighbors.",
+            "ko": "이웃에게도 나눠 주었다.",
+            "fr": "Elle en donnait à ses voisins.",
+            "de": "Einige gab sie ihren Nachbarn.",
+            "ja": "近所の人にも分けていました。"
+          }
+        },
+        {
+          "id": "read-06-01-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Mina came to help her on weekends.",
+            "ko": "미나는 주말마다 도우러 갔다.",
+            "fr": "Mina venait l'aider le week-end.",
+            "de": "Mina kam am Wochenende, um ihr zu helfen.",
+            "ja": "ミナは週末に手伝いに来ました。"
+          }
+        },
+        {
+          "id": "read-06-01-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Together they picked beans and washed them.",
+            "ko": "둘은 함께 콩을 따서 씻었다.",
+            "fr": "Ensemble, elles cueillaient des haricots et les lavaient.",
+            "de": "Gemeinsam pflückten sie Bohnen und wuschen sie.",
+            "ja": "二人で豆を摘んで、洗いました。"
+          }
+        },
+        {
+          "id": "read-06-01-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Mina learned the names of all the plants.",
+            "ko": "미나는 식물 이름을 모두 배웠다.",
+            "fr": "Mina a appris le nom de toutes les plantes.",
+            "de": "Mina lernte die Namen aller Pflanzen.",
+            "ja": "ミナはすべての植物の名前を覚えました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-01-q1",
+          "q": {
+            "en": "What did the grandmother plant every spring?",
+            "ko": "할머니는 봄마다 무엇을 심었나요?",
+            "fr": "Que plantait la grand-mère chaque printemps ?",
+            "de": "Was pflanzte die Oma jeden Frühling?",
+            "ja": "祖母は毎年春に何を植えましたか。"
+          },
+          "options": [
+            {
+              "en": "Trees and grass",
+              "ko": "나무와 풀",
+              "fr": "Des arbres et de l'herbe",
+              "de": "Bäume und Gras",
+              "ja": "木と草"
+            },
+            {
+              "en": "Flowers and vegetables",
+              "ko": "꽃과 채소",
+              "fr": "Des fleurs et des légumes",
+              "de": "Blumen und Gemüse",
+              "ja": "花と野菜"
+            },
+            {
+              "en": "Rice and beans",
+              "ko": "쌀과 콩",
+              "fr": "Du riz et des haricots",
+              "de": "Reis und Bohnen",
+              "ja": "お米と豆"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-06-01-q2",
+          "q": {
+            "en": "Why did Mina go to the garden on weekends?",
+            "ko": "미나는 왜 주말에 정원에 갔나요?",
+            "fr": "Pourquoi Mina allait-elle au jardin le week-end ?",
+            "de": "Warum ging Mina am Wochenende in den Garten?",
+            "ja": "ミナはなぜ週末に庭へ行きましたか。"
+          },
+          "options": [
+            {
+              "en": "To play ball",
+              "ko": "공놀이를 하려고",
+              "fr": "Pour jouer au ballon",
+              "de": "Um Ball zu spielen",
+              "ja": "ボール遊びをするため"
+            },
+            {
+              "en": "To read a book",
+              "ko": "책을 읽으려고",
+              "fr": "Pour lire un livre",
+              "de": "Um ein Buch zu lesen",
+              "ja": "本を読むため"
+            },
+            {
+              "en": "To help her grandmother",
+              "ko": "할머니를 도우려고",
+              "fr": "Pour aider sa grand-mère",
+              "de": "Um ihrer Oma zu helfen",
+              "ja": "祖母を手伝うため"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-06-01-q3",
+          "q": {
+            "en": "What did Mina learn?",
+            "ko": "미나는 무엇을 배웠나요?",
+            "fr": "Qu'a appris Mina ?",
+            "de": "Was lernte Mina?",
+            "ja": "ミナは何を覚えましたか。"
+          },
+          "options": [
+            {
+              "en": "The names of the plants",
+              "ko": "식물 이름",
+              "fr": "Le nom des plantes",
+              "de": "Die Namen der Pflanzen",
+              "ja": "植物の名前"
+            },
+            {
+              "en": "How to cook",
+              "ko": "요리하는 법",
+              "fr": "À cuisiner",
+              "de": "Wie man kocht",
+              "ja": "料理の仕方"
+            },
+            {
+              "en": "How to swim",
+              "ko": "수영하는 법",
+              "fr": "À nager",
+              "de": "Wie man schwimmt",
+              "ja": "泳ぎ方"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "The old library",
+        "ko": "오래된 도서관",
+        "fr": "La vieille bibliothèque",
+        "de": "Die alte Bibliothek",
+        "ja": "古い図書館"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-02-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "There was an old library at the end of our street.",
+            "ko": "우리 동네 길 끝에 오래된 도서관이 있었다.",
+            "fr": "Il y avait une vieille bibliothèque au bout de notre rue.",
+            "de": "Am Ende unserer Straße gab es eine alte Bibliothek.",
+            "ja": "私たちの通りの端に、古い図書館がありました。"
+          }
+        },
+        {
+          "id": "read-06-02-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It had high windows and wooden tables.",
+            "ko": "높은 창문과 나무 탁자가 있었다.",
+            "fr": "Elle avait de hautes fenêtres et des tables en bois.",
+            "de": "Sie hatte hohe Fenster und Holztische.",
+            "ja": "高い窓と木のテーブルがありました。"
+          }
+        },
+        {
+          "id": "read-06-02-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Many children went there after school.",
+            "ko": "많은 아이들이 방과 후에 그곳에 갔다.",
+            "fr": "Beaucoup d'enfants y allaient après l'école.",
+            "de": "Viele Kinder gingen nach der Schule dorthin.",
+            "ja": "多くの子どもが学校のあとに通っていました。"
+          }
+        },
+        {
+          "id": "read-06-02-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "One year, the roof leaked, so the library closed.",
+            "ko": "어느 해 지붕이 새서 도서관이 문을 닫았다.",
+            "fr": "Une année, le toit a fui, alors la bibliothèque a fermé.",
+            "de": "In einem Jahr war das Dach undicht, deshalb schloss die Bibliothek.",
+            "ja": "ある年、屋根から水がもれて、図書館は閉まりました。"
+          }
+        },
+        {
+          "id": "read-06-02-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The neighbors collected money to fix it.",
+            "ko": "이웃들이 수리비를 모았다.",
+            "fr": "Les voisins ont collecté de l'argent pour la réparer.",
+            "de": "Die Nachbarn sammelten Geld für die Reparatur.",
+            "ja": "近所の人たちは修理のためにお金を集めました。"
+          }
+        },
+        {
+          "id": "read-06-02-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The work took three months.",
+            "ko": "공사는 석 달이 걸렸다.",
+            "fr": "Les travaux ont duré trois mois.",
+            "de": "Die Arbeiten dauerten drei Monate.",
+            "ja": "工事には3か月かかりました。"
+          }
+        },
+        {
+          "id": "read-06-02-7",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "When it opened again, there was a party.",
+            "ko": "다시 문을 열 때 파티가 열렸다.",
+            "fr": "À la réouverture, il y a eu une fête.",
+            "de": "Bei der Wiedereröffnung gab es ein Fest.",
+            "ja": "再開したとき、パーティーが開かれました。"
+          }
+        },
+        {
+          "id": "read-06-02-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Everyone brought a book to give.",
+            "ko": "모두 선물로 줄 책을 한 권씩 가져왔다.",
+            "fr": "Chacun a apporté un livre à offrir.",
+            "de": "Jeder brachte ein Buch zum Verschenken mit.",
+            "ja": "みんなが贈るための本を1冊ずつ持ってきました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-02-q1",
+          "q": {
+            "en": "Why did the library close?",
+            "ko": "도서관은 왜 문을 닫았나요?",
+            "fr": "Pourquoi la bibliothèque a-t-elle fermé ?",
+            "de": "Warum schloss die Bibliothek?",
+            "ja": "図書館はなぜ閉まりましたか。"
+          },
+          "options": [
+            {
+              "en": "The roof leaked",
+              "ko": "지붕이 새서",
+              "fr": "Le toit fuyait",
+              "de": "Das Dach war undicht",
+              "ja": "屋根から水がもれたから"
+            },
+            {
+              "en": "There were no children",
+              "ko": "아이들이 없어서",
+              "fr": "Il n'y avait plus d'enfants",
+              "de": "Es gab keine Kinder mehr",
+              "ja": "子どもがいなくなったから"
+            },
+            {
+              "en": "The books were old",
+              "ko": "책이 낡아서",
+              "fr": "Les livres étaient vieux",
+              "de": "Die Bücher waren alt",
+              "ja": "本が古かったから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-06-02-q2",
+          "q": {
+            "en": "What did the neighbors do?",
+            "ko": "이웃들은 무엇을 했나요?",
+            "fr": "Qu'ont fait les voisins ?",
+            "de": "Was taten die Nachbarn?",
+            "ja": "近所の人たちは何をしましたか。"
+          },
+          "options": [
+            {
+              "en": "They built a new one",
+              "ko": "새로 지었다",
+              "fr": "Ils en ont construit une nouvelle",
+              "de": "Sie bauten eine neue",
+              "ja": "新しく建てた"
+            },
+            {
+              "en": "They collected money",
+              "ko": "돈을 모았다",
+              "fr": "Ils ont collecté de l'argent",
+              "de": "Sie sammelten Geld",
+              "ja": "お金を集めた"
+            },
+            {
+              "en": "They moved away",
+              "ko": "이사를 갔다",
+              "fr": "Ils ont déménagé",
+              "de": "Sie zogen weg",
+              "ja": "引っ越した"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-06-02-q3",
+          "q": {
+            "en": "What did everyone bring to the party?",
+            "ko": "모두 파티에 무엇을 가져왔나요?",
+            "fr": "Qu'a apporté chacun à la fête ?",
+            "de": "Was brachte jeder zum Fest mit?",
+            "ja": "みんなはパーティーに何を持ってきましたか。"
+          },
+          "options": [
+            {
+              "en": "A cake",
+              "ko": "케이크",
+              "fr": "Un gâteau",
+              "de": "Einen Kuchen",
+              "ja": "ケーキ"
+            },
+            {
+              "en": "Some flowers",
+              "ko": "꽃",
+              "fr": "Des fleurs",
+              "de": "Blumen",
+              "ja": "花"
+            },
+            {
+              "en": "A book",
+              "ko": "책",
+              "fr": "Un livre",
+              "de": "Ein Buch",
+              "ja": "本"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "The baker",
+        "ko": "빵 만드는 삼촌",
+        "fr": "Le boulanger",
+        "de": "Der Bäcker",
+        "ja": "パン屋のおじさん"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-03-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Leo's uncle was a baker.",
+            "ko": "레오의 삼촌은 제빵사였다.",
+            "fr": "L'oncle de Léo était boulanger.",
+            "de": "Leos Onkel war Bäcker.",
+            "ja": "レオのおじさんはパン屋でした。"
+          }
+        },
+        {
+          "id": "read-06-03-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "He got up at 4:00 every morning.",
+            "ko": "삼촌은 매일 아침 4시에 일어났다.",
+            "fr": "Il se levait à 4 h tous les matins.",
+            "de": "Er stand jeden Morgen um 4 Uhr auf.",
+            "ja": "毎朝4時に起きていました。"
+          }
+        },
+        {
+          "id": "read-06-03-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "He made bread, rolls and small cakes.",
+            "ko": "빵과 롤과 작은 케이크를 만들었다.",
+            "fr": "Il faisait du pain, des petits pains et des petits gâteaux.",
+            "de": "Er backte Brot, Brötchen und kleine Kuchen.",
+            "ja": "パンやロールパンや小さなケーキを作っていました。"
+          }
+        },
+        {
+          "id": "read-06-03-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The shop opened at 7:00.",
+            "ko": "가게는 7시에 문을 열었다.",
+            "fr": "Le magasin ouvrait à 7 h.",
+            "de": "Der Laden öffnete um 7 Uhr.",
+            "ja": "店は7時に開きました。"
+          }
+        },
+        {
+          "id": "read-06-03-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "People waited outside because the bread smelled so good.",
+            "ko": "빵 냄새가 너무 좋아서 사람들이 밖에서 기다렸다.",
+            "fr": "Les gens attendaient dehors, car le pain sentait si bon.",
+            "de": "Die Leute warteten draußen, weil das Brot so gut roch.",
+            "ja": "パンのにおいがとてもよくて、人々は外で待っていました。"
+          }
+        },
+        {
+          "id": "read-06-03-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "At noon, all the bread was gone.",
+            "ko": "정오가 되면 빵이 다 팔렸다.",
+            "fr": "À midi, il n'y avait plus de pain.",
+            "de": "Mittags war das ganze Brot weg.",
+            "ja": "正午にはパンがすべてなくなりました。"
+          }
+        },
+        {
+          "id": "read-06-03-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Then he cleaned the shop and went home to rest.",
+            "ko": "그다음 가게를 청소하고 쉬러 집에 갔다.",
+            "fr": "Ensuite, il nettoyait le magasin et rentrait se reposer.",
+            "de": "Dann putzte er den Laden und ging nach Hause, um sich auszuruhen.",
+            "ja": "そのあと店を掃除して、休みに家へ帰りました。"
+          }
+        },
+        {
+          "id": "read-06-03-8",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "He said, \"I love my work.\"",
+            "ko": "삼촌은 \"나는 내 일이 좋아.\"라고 말했다.",
+            "fr": "Il disait : \"J'aime mon travail.\"",
+            "de": "Er sagte: \"Ich liebe meine Arbeit.\"",
+            "ja": "「私はこの仕事が好きです」と言っていました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-03-q1",
+          "q": {
+            "en": "Why did people wait outside the shop?",
+            "ko": "사람들은 왜 가게 밖에서 기다렸나요?",
+            "fr": "Pourquoi les gens attendaient-ils devant le magasin ?",
+            "de": "Warum warteten die Leute vor dem Laden?",
+            "ja": "人々はなぜ店の外で待っていましたか。"
+          },
+          "options": [
+            {
+              "en": "The bread smelled good",
+              "ko": "빵 냄새가 좋아서",
+              "fr": "Le pain sentait bon",
+              "de": "Das Brot roch gut",
+              "ja": "パンのにおいがよかったから"
+            },
+            {
+              "en": "The shop was closed",
+              "ko": "가게가 닫혀 있어서",
+              "fr": "Le magasin était fermé",
+              "de": "Der Laden war zu",
+              "ja": "店が閉まっていたから"
+            },
+            {
+              "en": "It was raining",
+              "ko": "비가 와서",
+              "fr": "Il pleuvait",
+              "de": "Es regnete",
+              "ja": "雨が降っていたから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-06-03-q2",
+          "q": {
+            "en": "What time did he get up?",
+            "ko": "삼촌은 몇 시에 일어났나요?",
+            "fr": "À quelle heure se levait-il ?",
+            "de": "Um wie viel Uhr stand er auf?",
+            "ja": "おじさんは何時に起きましたか。"
+          },
+          "options": [
+            {
+              "en": "At 7:00",
+              "ko": "7시",
+              "fr": "À 7 h",
+              "de": "Um 7 Uhr",
+              "ja": "7時"
+            },
+            {
+              "en": "At 4:00",
+              "ko": "4시",
+              "fr": "À 4 h",
+              "de": "Um 4 Uhr",
+              "ja": "4時"
+            },
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-06-03-q3",
+          "q": {
+            "en": "What happened at noon?",
+            "ko": "정오에 무슨 일이 있었나요?",
+            "fr": "Que se passait-il à midi ?",
+            "de": "Was geschah mittags?",
+            "ja": "正午には何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "The shop opened",
+              "ko": "가게가 문을 열었다",
+              "fr": "Le magasin ouvrait",
+              "de": "Der Laden öffnete",
+              "ja": "店が開いた"
+            },
+            {
+              "en": "He made new bread",
+              "ko": "새 빵을 만들었다",
+              "fr": "Il faisait du pain neuf",
+              "de": "Er backte neues Brot",
+              "ja": "新しいパンを焼いた"
+            },
+            {
+              "en": "All the bread was gone",
+              "ko": "빵이 다 팔렸다",
+              "fr": "Il n'y avait plus de pain",
+              "de": "Das ganze Brot war weg",
+              "ja": "パンがすべてなくなった"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "A small town",
+        "ko": "작은 마을",
+        "fr": "Une petite ville",
+        "de": "Eine kleine Stadt",
+        "ja": "小さな町"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-04-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Mina grew up in a small town by the sea.",
+            "ko": "미나는 바닷가의 작은 마을에서 자랐다.",
+            "fr": "Mina a grandi dans une petite ville au bord de la mer.",
+            "de": "Mina wuchs in einer kleinen Stadt am Meer auf.",
+            "ja": "ミナは海辺の小さな町で育ちました。"
+          }
+        },
+        {
+          "id": "read-06-04-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "There was one school and one market.",
+            "ko": "학교도 시장도 하나뿐이었다.",
+            "fr": "Il y avait une seule école et un seul marché.",
+            "de": "Es gab nur eine Schule und einen Markt.",
+            "ja": "学校も市場も1つだけでした。"
+          }
+        },
+        {
+          "id": "read-06-04-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Everyone knew everyone.",
+            "ko": "모두가 서로를 알았다.",
+            "fr": "Tout le monde se connaissait.",
+            "de": "Jeder kannte jeden.",
+            "ja": "みんなが知り合いでした。"
+          }
+        },
+        {
+          "id": "read-06-04-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Every morning, the fishermen brought fish to the market.",
+            "ko": "아침마다 어부들이 시장에 생선을 가져왔다.",
+            "fr": "Chaque matin, les pêcheurs apportaient du poisson au marché.",
+            "de": "Jeden Morgen brachten die Fischer Fisch auf den Markt.",
+            "ja": "毎朝、漁師たちが市場に魚を運んできました。"
+          }
+        },
+        {
+          "id": "read-06-04-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The children walked to school along the beach.",
+            "ko": "아이들은 해변을 따라 걸어서 학교에 갔다.",
+            "fr": "Les enfants allaient à l'école à pied le long de la plage.",
+            "de": "Die Kinder gingen am Strand entlang zur Schule.",
+            "ja": "子どもたちは浜辺に沿って歩いて学校へ通いました。"
+          }
+        },
+        {
+          "id": "read-06-04-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "In winter, the sea was cold and the town was quiet.",
+            "ko": "겨울에는 바다가 차갑고 마을이 조용했다.",
+            "fr": "En hiver, la mer était froide et la ville était calme.",
+            "de": "Im Winter war das Meer kalt und die Stadt still.",
+            "ja": "冬は海が冷たく、町は静かでした。"
+          }
+        },
+        {
+          "id": "read-06-04-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Mina left the town at eighteen.",
+            "ko": "미나는 열여덟 살에 마을을 떠났다.",
+            "fr": "Mina a quitté la ville à dix-huit ans.",
+            "de": "Mina verließ die Stadt mit achtzehn.",
+            "ja": "ミナは18歳で町を出ました。"
+          }
+        },
+        {
+          "id": "read-06-04-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "She still visits her family every summer.",
+            "ko": "지금도 여름마다 가족을 만나러 간다.",
+            "fr": "Elle rend toujours visite à sa famille chaque été.",
+            "de": "Jeden Sommer besucht sie noch ihre Familie.",
+            "ja": "今でも毎年夏に家族を訪ねています。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-04-q1",
+          "q": {
+            "en": "Where did Mina grow up?",
+            "ko": "미나는 어디에서 자랐나요?",
+            "fr": "Où Mina a-t-elle grandi ?",
+            "de": "Wo wuchs Mina auf?",
+            "ja": "ミナはどこで育ちましたか。"
+          },
+          "options": [
+            {
+              "en": "In a big city",
+              "ko": "큰 도시",
+              "fr": "Dans une grande ville",
+              "de": "In einer großen Stadt",
+              "ja": "大きな都市"
+            },
+            {
+              "en": "In the mountains",
+              "ko": "산속",
+              "fr": "À la montagne",
+              "de": "In den Bergen",
+              "ja": "山の中"
+            },
+            {
+              "en": "In a small town by the sea",
+              "ko": "바닷가의 작은 마을",
+              "fr": "Dans une petite ville au bord de la mer",
+              "de": "In einer kleinen Stadt am Meer",
+              "ja": "海辺の小さな町"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-06-04-q2",
+          "q": {
+            "en": "What happened at the market every morning?",
+            "ko": "아침마다 시장에서 무슨 일이 있었나요?",
+            "fr": "Que se passait-il au marché chaque matin ?",
+            "de": "Was geschah jeden Morgen auf dem Markt?",
+            "ja": "毎朝、市場では何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "Children played games",
+              "ko": "아이들이 놀았다",
+              "fr": "Les enfants jouaient",
+              "de": "Kinder spielten",
+              "ja": "子どもたちが遊んだ"
+            },
+            {
+              "en": "Fishermen brought fish",
+              "ko": "어부들이 생선을 가져왔다",
+              "fr": "Les pêcheurs apportaient du poisson",
+              "de": "Fischer brachten Fisch",
+              "ja": "漁師が魚を運んできた"
+            },
+            {
+              "en": "Farmers sold flowers",
+              "ko": "농부들이 꽃을 팔았다",
+              "fr": "Des fermiers vendaient des fleurs",
+              "de": "Bauern verkauften Blumen",
+              "ja": "農家が花を売った"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-06-04-q3",
+          "q": {
+            "en": "How was the town in winter?",
+            "ko": "겨울의 마을은 어땠나요?",
+            "fr": "Comment était la ville en hiver ?",
+            "de": "Wie war die Stadt im Winter?",
+            "ja": "冬の町はどうでしたか。"
+          },
+          "options": [
+            {
+              "en": "Quiet",
+              "ko": "조용했다",
+              "fr": "Calme",
+              "de": "Still",
+              "ja": "静かだった"
+            },
+            {
+              "en": "Busy",
+              "ko": "붐볐다",
+              "fr": "Animée",
+              "de": "Voll",
+              "ja": "にぎやかだった"
+            },
+            {
+              "en": "Hot",
+              "ko": "더웠다",
+              "fr": "Chaude",
+              "de": "Heiß",
+              "ja": "暑かった"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "A kind teacher",
+        "ko": "친절한 선생님",
+        "fr": "Une gentille maîtresse",
+        "de": "Eine freundliche Lehrerin",
+        "ja": "やさしい先生"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-06-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Mina's first teacher was a tall woman with a soft voice.",
+            "ko": "미나의 첫 선생님은 목소리가 부드러운 키 큰 여자였다.",
+            "fr": "La première maîtresse de Mina était une grande femme à la voix douce.",
+            "de": "Minas erste Lehrerin war eine große Frau mit sanfter Stimme.",
+            "ja": "ミナの最初の先生は、やさしい声の背の高い女の人でした。"
+          }
+        },
+        {
+          "id": "read-06-06-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She never shouted.",
+            "ko": "그 선생님은 절대 소리치지 않았다.",
+            "fr": "Elle ne criait jamais.",
+            "de": "Sie schrie nie.",
+            "ja": "大声を出すことはありませんでした。"
+          }
+        },
+        {
+          "id": "read-06-06-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "When a child made a mistake, she smiled.",
+            "ko": "아이가 틀리면 선생님은 미소를 지었다.",
+            "fr": "Quand un enfant se trompait, elle souriait.",
+            "de": "Wenn ein Kind einen Fehler machte, lächelte sie.",
+            "ja": "子どもが間違えると、先生は笑顔になりました。"
+          }
+        },
+        {
+          "id": "read-06-06-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "\"Try again,\" she said.",
+            "ko": "\"다시 해 보렴.\" 하고 말했다.",
+            "fr": "\"Essaie encore\", disait-elle.",
+            "de": "\"Versuch es noch einmal\", sagte sie.",
+            "ja": "「もう一度やってごらん」と言いました。"
+          }
+        },
+        {
+          "id": "read-06-06-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "One day Mina forgot her book.",
+            "ko": "어느 날 미나는 책을 잊고 왔다.",
+            "fr": "Un jour, Mina a oublié son livre.",
+            "de": "Eines Tages vergaß Mina ihr Buch.",
+            "ja": "ある日、ミナは本を忘れました。"
+          }
+        },
+        {
+          "id": "read-06-06-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The teacher gave her a copy and said nothing.",
+            "ko": "선생님은 말없이 책 한 권을 건네주었다.",
+            "fr": "La maîtresse lui a donné un exemplaire sans rien dire.",
+            "de": "Die Lehrerin gab ihr ein Exemplar und sagte nichts.",
+            "ja": "先生は何も言わずに、1冊貸してくれました。"
+          }
+        },
+        {
+          "id": "read-06-06-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "After class, Mina thanked her.",
+            "ko": "수업이 끝나고 미나는 감사 인사를 했다.",
+            "fr": "Après le cours, Mina l'a remerciée.",
+            "de": "Nach dem Unterricht bedankte sich Mina.",
+            "ja": "授業のあと、ミナはお礼を言いました。"
+          }
+        },
+        {
+          "id": "read-06-06-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "She still remembers that day.",
+            "ko": "미나는 지금도 그날을 기억한다.",
+            "fr": "Elle se souvient encore de ce jour.",
+            "de": "Sie erinnert sich noch an diesen Tag.",
+            "ja": "ミナは今でもその日を覚えています。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-06-q1",
+          "q": {
+            "en": "How did the teacher speak?",
+            "ko": "선생님은 어떻게 말했나요?",
+            "fr": "Comment la maîtresse parlait-elle ?",
+            "de": "Wie sprach die Lehrerin?",
+            "ja": "先生はどんな話し方をしましたか。"
+          },
+          "options": [
+            {
+              "en": "Loudly",
+              "ko": "큰 소리로",
+              "fr": "Fort",
+              "de": "Laut",
+              "ja": "大きな声で"
+            },
+            {
+              "en": "Softly",
+              "ko": "부드럽게",
+              "fr": "Doucement",
+              "de": "Sanft",
+              "ja": "やさしく"
+            },
+            {
+              "en": "Very fast",
+              "ko": "아주 빠르게",
+              "fr": "Très vite",
+              "de": "Sehr schnell",
+              "ja": "とても速く"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-06-06-q2",
+          "q": {
+            "en": "What happened when Mina forgot her book?",
+            "ko": "미나가 책을 잊었을 때 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé quand Mina a oublié son livre ?",
+            "de": "Was geschah, als Mina ihr Buch vergaß?",
+            "ja": "ミナが本を忘れたとき、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "The teacher was angry",
+              "ko": "선생님이 화를 냈다",
+              "fr": "La maîtresse s'est fâchée",
+              "de": "Die Lehrerin war wütend",
+              "ja": "先生は怒った"
+            },
+            {
+              "en": "Mina went home",
+              "ko": "미나는 집에 갔다",
+              "fr": "Mina est rentrée",
+              "de": "Mina ging nach Hause",
+              "ja": "ミナは家に帰った"
+            },
+            {
+              "en": "The teacher gave her a copy",
+              "ko": "선생님이 책을 건네주었다",
+              "fr": "La maîtresse lui a donné un exemplaire",
+              "de": "Die Lehrerin gab ihr ein Exemplar",
+              "ja": "先生が本を貸してくれた"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-06-06-q3",
+          "q": {
+            "en": "Why did Mina thank her teacher?",
+            "ko": "미나는 왜 선생님께 감사했나요?",
+            "fr": "Pourquoi Mina a-t-elle remercié sa maîtresse ?",
+            "de": "Warum bedankte sich Mina bei ihrer Lehrerin?",
+            "ja": "ミナはなぜ先生にお礼を言いましたか。"
+          },
+          "options": [
+            {
+              "en": "The teacher helped her without a word",
+              "ko": "선생님이 말없이 도와주어서",
+              "fr": "La maîtresse l'avait aidée sans un mot",
+              "de": "Die Lehrerin half ihr wortlos",
+              "ja": "先生が何も言わずに助けてくれたから"
+            },
+            {
+              "en": "She got a good mark",
+              "ko": "좋은 점수를 받아서",
+              "fr": "Elle avait eu une bonne note",
+              "de": "Sie bekam eine gute Note",
+              "ja": "よい点をもらったから"
+            },
+            {
+              "en": "It was the last day",
+              "ko": "마지막 날이어서",
+              "fr": "C'était le dernier jour",
+              "de": "Es war der letzte Tag",
+              "ja": "最後の日だったから"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "The bus driver",
+        "ko": "버스 기사",
+        "fr": "Le chauffeur de bus",
+        "de": "Der Busfahrer",
+        "ja": "バスの運転手"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-07-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Every morning, the same driver drove bus 12.",
+            "ko": "매일 아침 같은 기사가 12번 버스를 몰았다.",
+            "fr": "Chaque matin, le même chauffeur conduisait le bus 12.",
+            "de": "Jeden Morgen fuhr derselbe Fahrer den Bus 12.",
+            "ja": "毎朝、同じ運転手が12番バスを運転していました。"
+          }
+        },
+        {
+          "id": "read-06-07-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "He knew the names of many passengers.",
+            "ko": "기사는 많은 승객의 이름을 알았다.",
+            "fr": "Il connaissait le nom de beaucoup de passagers.",
+            "de": "Er kannte die Namen vieler Fahrgäste.",
+            "ja": "たくさんの乗客の名前を知っていました。"
+          }
+        },
+        {
+          "id": "read-06-07-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "He always said, \"Good morning!\"",
+            "ko": "늘 \"좋은 아침이에요!\" 하고 인사했다.",
+            "fr": "Il disait toujours : \"Bonjour !\"",
+            "de": "Er sagte immer: \"Guten Morgen!\"",
+            "ja": "いつも「おはようございます！」と言っていました。"
+          }
+        },
+        {
+          "id": "read-06-07-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "One day, an old woman forgot her bag on the bus.",
+            "ko": "어느 날 한 할머니가 버스에 가방을 두고 내렸다.",
+            "fr": "Un jour, une vieille dame a oublié son sac dans le bus.",
+            "de": "Eines Tages vergaß eine alte Frau ihre Tasche im Bus.",
+            "ja": "ある日、おばあさんがバスにかばんを忘れました。"
+          }
+        },
+        {
+          "id": "read-06-07-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The driver saw it and kept it.",
+            "ko": "기사는 그것을 보고 보관했다.",
+            "fr": "Le chauffeur l'a vu et l'a gardé.",
+            "de": "Der Fahrer sah sie und bewahrte sie auf.",
+            "ja": "運転手はそれに気づいて、預かっておきました。"
+          }
+        },
+        {
+          "id": "read-06-07-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "In the evening, he brought it to her house.",
+            "ko": "저녁에 그는 가방을 할머니 집으로 가져갔다.",
+            "fr": "Le soir, il l'a apporté chez elle.",
+            "de": "Am Abend brachte er sie zu ihr nach Hause.",
+            "ja": "夕方、おばあさんの家まで届けました。"
+          }
+        },
+        {
+          "id": "read-06-07-7",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "She was very surprised.",
+            "ko": "할머니는 깜짝 놀랐다.",
+            "fr": "Elle a été très surprise.",
+            "de": "Sie war sehr überrascht.",
+            "ja": "おばあさんはとても驚きました。"
+          }
+        },
+        {
+          "id": "read-06-07-8",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The next day, she gave him a cake.",
+            "ko": "다음 날 할머니는 기사에게 케이크를 주었다.",
+            "fr": "Le lendemain, elle lui a donné un gâteau.",
+            "de": "Am nächsten Tag schenkte sie ihm einen Kuchen.",
+            "ja": "次の日、おばあさんは運転手にケーキをあげました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-07-q1",
+          "q": {
+            "en": "What did the old woman forget?",
+            "ko": "할머니는 무엇을 두고 내렸나요?",
+            "fr": "Qu'a oublié la vieille dame ?",
+            "de": "Was vergaß die alte Frau?",
+            "ja": "おばあさんは何を忘れましたか。"
+          },
+          "options": [
+            {
+              "en": "Her umbrella",
+              "ko": "우산",
+              "fr": "Son parapluie",
+              "de": "Ihren Regenschirm",
+              "ja": "傘"
+            },
+            {
+              "en": "Her book",
+              "ko": "책",
+              "fr": "Son livre",
+              "de": "Ihr Buch",
+              "ja": "本"
+            },
+            {
+              "en": "Her bag",
+              "ko": "가방",
+              "fr": "Son sac",
+              "de": "Ihre Tasche",
+              "ja": "かばん"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-06-07-q2",
+          "q": {
+            "en": "Why was the old woman surprised?",
+            "ko": "할머니는 왜 놀랐나요?",
+            "fr": "Pourquoi la vieille dame a-t-elle été surprise ?",
+            "de": "Warum war die alte Frau überrascht?",
+            "ja": "おばあさんはなぜ驚きましたか。"
+          },
+          "options": [
+            {
+              "en": "The bus was late",
+              "ko": "버스가 늦어서",
+              "fr": "Le bus était en retard",
+              "de": "Der Bus hatte Verspätung",
+              "ja": "バスが遅れたから"
+            },
+            {
+              "en": "The driver brought the bag to her house",
+              "ko": "기사가 가방을 집까지 가져다주어서",
+              "fr": "Le chauffeur a apporté le sac chez elle",
+              "de": "Der Fahrer brachte die Tasche zu ihr nach Hause",
+              "ja": "運転手がかばんを家まで届けてくれたから"
+            },
+            {
+              "en": "Someone gave her flowers",
+              "ko": "누가 꽃을 주어서",
+              "fr": "Quelqu'un lui a offert des fleurs",
+              "de": "Jemand schenkte ihr Blumen",
+              "ja": "誰かが花をくれたから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-06-07-q3",
+          "q": {
+            "en": "What did she give the driver the next day?",
+            "ko": "할머니는 다음 날 기사에게 무엇을 주었나요?",
+            "fr": "Que lui a-t-elle donné le lendemain ?",
+            "de": "Was schenkte sie dem Fahrer am nächsten Tag?",
+            "ja": "おばあさんは次の日、運転手に何をあげましたか。"
+          },
+          "options": [
+            {
+              "en": "A cake",
+              "ko": "케이크",
+              "fr": "Un gâteau",
+              "de": "Einen Kuchen",
+              "ja": "ケーキ"
+            },
+            {
+              "en": "Some tea",
+              "ko": "차",
+              "fr": "Du thé",
+              "de": "Tee",
+              "ja": "お茶"
+            },
+            {
+              "en": "A book",
+              "ko": "책",
+              "fr": "Un livre",
+              "de": "Ein Buch",
+              "ja": "本"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "The new park",
+        "ko": "새 공원",
+        "fr": "Le nouveau parc",
+        "de": "Der neue Park",
+        "ja": "新しい公園"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-08-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Last year, the town built a new park near the school.",
+            "ko": "작년에 마을은 학교 근처에 새 공원을 만들었다.",
+            "fr": "L'année dernière, la ville a construit un nouveau parc près de l'école.",
+            "de": "Letztes Jahr baute die Stadt einen neuen Park in der Nähe der Schule.",
+            "ja": "去年、町は学校の近くに新しい公園を作りました。"
+          }
+        },
+        {
+          "id": "read-06-08-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "At first, there was only grass and a few trees.",
+            "ko": "처음에는 풀과 나무 몇 그루뿐이었다.",
+            "fr": "Au début, il n'y avait que de l'herbe et quelques arbres.",
+            "de": "Anfangs gab es nur Gras und ein paar Bäume.",
+            "ja": "最初は、草と数本の木があるだけでした。"
+          }
+        },
+        {
+          "id": "read-06-08-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Then people planted flowers.",
+            "ko": "그러자 사람들이 꽃을 심었다.",
+            "fr": "Ensuite, les gens ont planté des fleurs.",
+            "de": "Dann pflanzten die Leute Blumen.",
+            "ja": "それから、人々が花を植えました。"
+          }
+        },
+        {
+          "id": "read-06-08-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The children made a small garden.",
+            "ko": "아이들은 작은 정원을 만들었다.",
+            "fr": "Les enfants ont fait un petit jardin.",
+            "de": "Die Kinder legten einen kleinen Garten an.",
+            "ja": "子どもたちは小さな花だんを作りました。"
+          }
+        },
+        {
+          "id": "read-06-08-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "A man built benches from old wood.",
+            "ko": "한 남자가 낡은 나무로 벤치를 만들었다.",
+            "fr": "Un homme a construit des bancs avec du vieux bois.",
+            "de": "Ein Mann baute Bänke aus altem Holz.",
+            "ja": "一人の男の人が古い木でベンチを作りました。"
+          }
+        },
+        {
+          "id": "read-06-08-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "In spring, the park was full of color.",
+            "ko": "봄에는 공원이 색색으로 가득했다.",
+            "fr": "Au printemps, le parc était plein de couleurs.",
+            "de": "Im Frühling war der Park voller Farben.",
+            "ja": "春には、公園は色であふれました。"
+          }
+        },
+        {
+          "id": "read-06-08-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Families came for picnics on Sundays.",
+            "ko": "일요일마다 가족들이 소풍을 왔다.",
+            "fr": "Le dimanche, des familles venaient pique-niquer.",
+            "de": "Sonntags kamen Familien zum Picknick.",
+            "ja": "日曜日には、家族がピクニックに来ました。"
+          }
+        },
+        {
+          "id": "read-06-08-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Now it is the favorite place of many people.",
+            "ko": "지금은 많은 사람이 가장 좋아하는 곳이 되었다.",
+            "fr": "Aujourd'hui, c'est l'endroit préféré de beaucoup de gens.",
+            "de": "Heute ist er für viele Menschen der liebste Ort.",
+            "ja": "今では、多くの人のお気に入りの場所です。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-08-q1",
+          "q": {
+            "en": "Where did the town build the park?",
+            "ko": "마을은 공원을 어디에 만들었나요?",
+            "fr": "Où la ville a-t-elle construit le parc ?",
+            "de": "Wo baute die Stadt den Park?",
+            "ja": "町は公園をどこに作りましたか。"
+          },
+          "options": [
+            {
+              "en": "Near the school",
+              "ko": "학교 근처",
+              "fr": "Près de l'école",
+              "de": "In der Nähe der Schule",
+              "ja": "学校の近く"
+            },
+            {
+              "en": "Near the market",
+              "ko": "시장 근처",
+              "fr": "Près du marché",
+              "de": "In der Nähe des Marktes",
+              "ja": "市場の近く"
+            },
+            {
+              "en": "Near the river",
+              "ko": "강 근처",
+              "fr": "Près de la rivière",
+              "de": "In der Nähe des Flusses",
+              "ja": "川の近く"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-06-08-q2",
+          "q": {
+            "en": "What did the man build?",
+            "ko": "남자는 무엇을 만들었나요?",
+            "fr": "Qu'a construit l'homme ?",
+            "de": "Was baute der Mann?",
+            "ja": "男の人は何を作りましたか。"
+          },
+          "options": [
+            {
+              "en": "A small boat",
+              "ko": "작은 배",
+              "fr": "Un petit bateau",
+              "de": "Ein kleines Boot",
+              "ja": "小さな舟"
+            },
+            {
+              "en": "A garden",
+              "ko": "정원",
+              "fr": "Un jardin",
+              "de": "Einen Garten",
+              "ja": "花だん"
+            },
+            {
+              "en": "Benches",
+              "ko": "벤치",
+              "fr": "Des bancs",
+              "de": "Bänke",
+              "ja": "ベンチ"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-06-08-q3",
+          "q": {
+            "en": "Why was the park full of color in spring?",
+            "ko": "봄에 공원은 왜 색색으로 가득했나요?",
+            "fr": "Pourquoi le parc était-il plein de couleurs au printemps ?",
+            "de": "Warum war der Park im Frühling voller Farben?",
+            "ja": "春になぜ公園は色であふれましたか。"
+          },
+          "options": [
+            {
+              "en": "The children painted it",
+              "ko": "아이들이 칠해서",
+              "fr": "Les enfants l'avaient peint",
+              "de": "Die Kinder hatten ihn angemalt",
+              "ja": "子どもたちが色をぬったから"
+            },
+            {
+              "en": "People had planted flowers",
+              "ko": "사람들이 꽃을 심어서",
+              "fr": "Les gens avaient planté des fleurs",
+              "de": "Die Leute hatten Blumen gepflanzt",
+              "ja": "人々が花を植えたから"
+            },
+            {
+              "en": "Many families came",
+              "ko": "많은 가족이 와서",
+              "fr": "Beaucoup de familles étaient venues",
+              "de": "Viele Familien kamen",
+              "ja": "多くの家族が来たから"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Two friends",
+        "ko": "두 친구",
+        "fr": "Deux amis",
+        "de": "Zwei Freunde",
+        "ja": "二人の友だち"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-09-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Mina and Leo met at school when they were ten.",
+            "ko": "미나와 레오는 열 살 때 학교에서 만났다.",
+            "fr": "Mina et Léo se sont rencontrés à l'école à dix ans.",
+            "de": "Mina und Leo lernten sich mit zehn in der Schule kennen.",
+            "ja": "ミナとレオは10歳のとき、学校で出会いました。"
+          }
+        },
+        {
+          "id": "read-06-09-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Mina was shy, but Leo liked to talk.",
+            "ko": "미나는 수줍음이 많았고 레오는 말하기를 좋아했다.",
+            "fr": "Mina était timide, mais Léo aimait parler.",
+            "de": "Mina war schüchtern, aber Leo redete gern.",
+            "ja": "ミナは恥ずかしがり屋でしたが、レオは話すのが好きでした。"
+          }
+        },
+        {
+          "id": "read-06-09-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "He asked her to play ball at lunch.",
+            "ko": "레오는 점심시간에 같이 공놀이를 하자고 했다.",
+            "fr": "Il lui a proposé de jouer au ballon à midi.",
+            "de": "Er fragte sie, ob sie mittags Ball spielen wolle.",
+            "ja": "レオは昼休みに一緒にボールで遊ぼうと誘いました。"
+          }
+        },
+        {
+          "id": "read-06-09-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She said no at first.",
+            "ko": "미나는 처음에는 싫다고 했다.",
+            "fr": "Au début, elle a dit non.",
+            "de": "Zuerst sagte sie nein.",
+            "ja": "ミナは最初、断りました。"
+          }
+        },
+        {
+          "id": "read-06-09-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The next day, she said yes.",
+            "ko": "다음 날에는 좋다고 했다.",
+            "fr": "Le lendemain, elle a dit oui.",
+            "de": "Am nächsten Tag sagte sie ja.",
+            "ja": "次の日には、「いいよ」と答えました。"
+          }
+        },
+        {
+          "id": "read-06-09-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "They played together every day.",
+            "ko": "둘은 매일 함께 놀았다.",
+            "fr": "Ils jouaient ensemble tous les jours.",
+            "de": "Sie spielten jeden Tag zusammen.",
+            "ja": "二人は毎日一緒に遊びました。"
+          }
+        },
+        {
+          "id": "read-06-09-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Years later, they still meet every Saturday.",
+            "ko": "몇 년이 지난 지금도 매주 토요일에 만난다.",
+            "fr": "Des années plus tard, ils se retrouvent toujours chaque samedi.",
+            "de": "Jahre später treffen sie sich noch jeden Samstag.",
+            "ja": "何年もたった今でも、毎週土曜日に会っています。"
+          }
+        },
+        {
+          "id": "read-06-09-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "They say they are best friends.",
+            "ko": "둘은 서로 가장 친한 친구라고 말한다.",
+            "fr": "Ils disent qu'ils sont les meilleurs amis.",
+            "de": "Sie sagen, dass sie beste Freunde sind.",
+            "ja": "二人は親友だと言っています。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-09-q1",
+          "q": {
+            "en": "How old were Mina and Leo when they met?",
+            "ko": "미나와 레오는 몇 살에 만났나요?",
+            "fr": "Quel âge avaient Mina et Léo quand ils se sont rencontrés ?",
+            "de": "Wie alt waren Mina und Leo, als sie sich kennenlernten?",
+            "ja": "ミナとレオは何歳のときに出会いましたか。"
+          },
+          "options": [
+            {
+              "en": "Five",
+              "ko": "다섯 살",
+              "fr": "Cinq ans",
+              "de": "Fünf",
+              "ja": "5歳"
+            },
+            {
+              "en": "Eighteen",
+              "ko": "열여덟 살",
+              "fr": "Dix-huit ans",
+              "de": "Achtzehn",
+              "ja": "18歳"
+            },
+            {
+              "en": "Ten",
+              "ko": "열 살",
+              "fr": "Dix ans",
+              "de": "Zehn",
+              "ja": "10歳"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-06-09-q2",
+          "q": {
+            "en": "What happened the next day?",
+            "ko": "다음 날 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé le lendemain ?",
+            "de": "Was geschah am nächsten Tag?",
+            "ja": "次の日、何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "Mina said yes",
+              "ko": "미나가 좋다고 했다",
+              "fr": "Mina a dit oui",
+              "de": "Mina sagte ja",
+              "ja": "ミナが「いいよ」と答えた"
+            },
+            {
+              "en": "Leo moved away",
+              "ko": "레오가 이사를 갔다",
+              "fr": "Léo a déménagé",
+              "de": "Leo zog weg",
+              "ja": "レオが引っ越した"
+            },
+            {
+              "en": "They had a fight",
+              "ko": "둘이 다퉜다",
+              "fr": "Ils se sont disputés",
+              "de": "Sie stritten sich",
+              "ja": "二人はけんかした"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-06-09-q3",
+          "q": {
+            "en": "When do they meet now?",
+            "ko": "지금은 언제 만나나요?",
+            "fr": "Quand se retrouvent-ils maintenant ?",
+            "de": "Wann treffen sie sich jetzt?",
+            "ja": "今はいつ会っていますか。"
+          },
+          "options": [
+            {
+              "en": "Every Sunday",
+              "ko": "매주 일요일",
+              "fr": "Chaque dimanche",
+              "de": "Jeden Sonntag",
+              "ja": "毎週日曜日"
+            },
+            {
+              "en": "Every Saturday",
+              "ko": "매주 토요일",
+              "fr": "Chaque samedi",
+              "de": "Jeden Samstag",
+              "ja": "毎週土曜日"
+            },
+            {
+              "en": "Every day",
+              "ko": "매일",
+              "fr": "Tous les jours",
+              "de": "Jeden Tag",
+              "ja": "毎日"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "The bakery",
+        "ko": "빵집",
+        "fr": "La boulangerie",
+        "de": "Die Bäckerei",
+        "ja": "パン屋"
+      },
+      "form": "story",
+      "sentences": [
+        {
+          "id": "read-06-10-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Leo's uncle was a baker.",
+            "ko": "레오의 삼촌은 제빵사였다.",
+            "fr": "L'oncle de Léo était boulanger.",
+            "de": "Leos Onkel war Bäcker.",
+            "ja": "レオのおじさんはパン屋でした。"
+          }
+        },
+        {
+          "id": "read-06-10-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "He got up at 4:00 every morning.",
+            "ko": "삼촌은 매일 아침 4시에 일어났다.",
+            "fr": "Il se levait à 4 h tous les matins.",
+            "de": "Er stand jeden Morgen um 4 Uhr auf.",
+            "ja": "毎朝4時に起きていました。"
+          }
+        },
+        {
+          "id": "read-06-10-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "He made bread, rolls and small cakes.",
+            "ko": "빵과 롤과 작은 케이크를 만들었다.",
+            "fr": "Il faisait du pain, des petits pains et des petits gâteaux.",
+            "de": "Er backte Brot, Brötchen und kleine Kuchen.",
+            "ja": "パンやロールパンや小さなケーキを作っていました。"
+          }
+        },
+        {
+          "id": "read-06-10-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The shop opened at 7:00.",
+            "ko": "가게는 7시에 문을 열었다.",
+            "fr": "Le magasin ouvrait à 7 h.",
+            "de": "Der Laden öffnete um 7 Uhr.",
+            "ja": "店は7時に開きました。"
+          }
+        },
+        {
+          "id": "read-06-10-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "People waited outside because the bread smelled so good.",
+            "ko": "빵 냄새가 너무 좋아서 사람들이 밖에서 기다렸다.",
+            "fr": "Les gens attendaient dehors, car le pain sentait si bon.",
+            "de": "Die Leute warteten draußen, weil das Brot so gut roch.",
+            "ja": "パンのにおいがとてもよくて、人々は外で待っていました。"
+          }
+        },
+        {
+          "id": "read-06-10-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "At noon, all the bread was gone.",
+            "ko": "정오가 되면 빵이 다 팔렸다.",
+            "fr": "À midi, il n'y avait plus de pain.",
+            "de": "Mittags war das ganze Brot weg.",
+            "ja": "正午にはパンがすべてなくなりました。"
+          }
+        },
+        {
+          "id": "read-06-10-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "On Saturdays, Mina came to help him.",
+            "ko": "토요일마다 미나가 삼촌을 도우러 왔다.",
+            "fr": "Le samedi, Mina venait l'aider.",
+            "de": "Samstags kam Mina, um ihm zu helfen.",
+            "ja": "土曜日には、ミナが手伝いに来ました。"
+          }
+        },
+        {
+          "id": "read-06-10-8",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She washed the trays and put the bread in bags.",
+            "ko": "미나는 쟁반을 씻고 빵을 봉지에 담았다.",
+            "fr": "Elle lavait les plateaux et mettait le pain dans des sacs.",
+            "de": "Sie wusch die Bleche und packte das Brot in Tüten.",
+            "ja": "ミナはトレーを洗って、パンを袋に入れました。"
+          }
+        },
+        {
+          "id": "read-06-10-9",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "One day, a child forgot his bag in the shop.",
+            "ko": "어느 날 한 아이가 가게에 가방을 두고 갔다.",
+            "fr": "Un jour, un enfant a oublié son sac dans le magasin.",
+            "de": "Eines Tages vergaß ein Kind seine Tasche im Laden.",
+            "ja": "ある日、子どもが店にかばんを忘れました。"
+          }
+        },
+        {
+          "id": "read-06-10-10",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Leo's uncle kept it until the evening.",
+            "ko": "삼촌은 저녁까지 가방을 보관했다.",
+            "fr": "L'oncle de Léo l'a gardé jusqu'au soir.",
+            "de": "Leos Onkel bewahrte sie bis zum Abend auf.",
+            "ja": "レオのおじさんは夕方までそれを預かりました。"
+          }
+        },
+        {
+          "id": "read-06-10-11",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "In the evening, the child's mother came to get it.",
+            "ko": "저녁에 아이의 어머니가 가방을 가지러 왔다.",
+            "fr": "Le soir, la mère de l'enfant est venue le chercher.",
+            "de": "Am Abend kam die Mutter des Kindes, um sie zu holen.",
+            "ja": "夕方、その子の母親が取りに来ました。"
+          }
+        },
+        {
+          "id": "read-06-10-12",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "She said thank you and bought a cake.",
+            "ko": "어머니는 고맙다고 하며 케이크를 샀다.",
+            "fr": "Elle a dit merci et a acheté un gâteau.",
+            "de": "Sie bedankte sich und kaufte einen Kuchen.",
+            "ja": "その人はお礼を言って、ケーキを買いました。"
+          }
+        },
+        {
+          "id": "read-06-10-13",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Leo's uncle smiled and said, \"See you tomorrow.\"",
+            "ko": "삼촌은 웃으며 \"내일 또 봐요.\" 하고 말했다.",
+            "fr": "L'oncle de Léo a souri et a dit : \"À demain.\"",
+            "de": "Leos Onkel lächelte und sagte: \"Bis morgen.\"",
+            "ja": "おじさんは笑って、「また明日」と言いました。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-06-10-q1",
+          "q": {
+            "en": "Why did people wait outside the shop?",
+            "ko": "사람들은 왜 가게 밖에서 기다렸나요?",
+            "fr": "Pourquoi les gens attendaient-ils devant le magasin ?",
+            "de": "Warum warteten die Leute vor dem Laden?",
+            "ja": "人々はなぜ店の外で待っていましたか。"
+          },
+          "options": [
+            {
+              "en": "The shop was closed",
+              "ko": "가게가 닫혀 있어서",
+              "fr": "Le magasin était fermé",
+              "de": "Der Laden war zu",
+              "ja": "店が閉まっていたから"
+            },
+            {
+              "en": "It was raining",
+              "ko": "비가 와서",
+              "fr": "Il pleuvait",
+              "de": "Es regnete",
+              "ja": "雨が降っていたから"
+            },
+            {
+              "en": "The bread smelled good",
+              "ko": "빵 냄새가 좋아서",
+              "fr": "Le pain sentait bon",
+              "de": "Das Brot roch gut",
+              "ja": "パンのにおいがよかったから"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-06-10-q2",
+          "q": {
+            "en": "What did Mina do on Saturdays?",
+            "ko": "미나는 토요일마다 무엇을 했나요?",
+            "fr": "Que faisait Mina le samedi ?",
+            "de": "Was tat Mina samstags?",
+            "ja": "ミナは土曜日に何をしましたか。"
+          },
+          "options": [
+            {
+              "en": "She helped in the shop",
+              "ko": "가게를 도왔다",
+              "fr": "Elle aidait au magasin",
+              "de": "Sie half im Laden",
+              "ja": "店を手伝った"
+            },
+            {
+              "en": "She baked cakes",
+              "ko": "케이크를 구웠다",
+              "fr": "Elle faisait des gâteaux",
+              "de": "Sie backte Kuchen",
+              "ja": "ケーキを焼いた"
+            },
+            {
+              "en": "She sold flowers",
+              "ko": "꽃을 팔았다",
+              "fr": "Elle vendait des fleurs",
+              "de": "Sie verkaufte Blumen",
+              "ja": "花を売った"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-06-10-q3",
+          "q": {
+            "en": "What did Leo's uncle do with the forgotten bag?",
+            "ko": "레오의 삼촌은 잊고 간 가방을 어떻게 했나요?",
+            "fr": "Que fit l'oncle de Léo du sac oublié ?",
+            "de": "Was machte Leos Onkel mit der vergessenen Tasche?",
+            "ja": "レオのおじさんは忘れられたかばんをどうしましたか。"
+          },
+          "options": [
+            {
+              "en": "He threw it away",
+              "ko": "버렸다",
+              "fr": "Il l'a jeté",
+              "de": "Er warf sie weg",
+              "ja": "捨てた"
+            },
+            {
+              "en": "He gave it to Mina",
+              "ko": "미나에게 주었다",
+              "fr": "Il l'a donné à Mina",
+              "de": "Er gab sie Mina",
+              "ja": "ミナにあげた"
+            },
+            {
+              "en": "He kept it until evening",
+              "ko": "저녁까지 보관했다",
+              "fr": "Il l'a gardé jusqu'au soir",
+              "de": "Er bewahrte sie bis zum Abend auf",
+              "ja": "夕方まで預かった"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
