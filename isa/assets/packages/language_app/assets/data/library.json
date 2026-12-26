@@ -1,0 +1,5201 @@
+[
+ {
+  "id": "lib-w-001",
+  "type": "word",
+  "added_by": "app",
+  "en": "hi",
+  "ko": "안녕",
+  "sound": "annyeong",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "casual",
+  "use": {
+   "en": "Say this to greet or part from a close friend.",
+   "ko": "친한 친구를 만나거나 헤어질 때 가볍게 인사하는 말이에요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 安寧, joining 安 (peaceful) and 寧 (calm repose).",
+    "ko": "한자 安寧(평안할 안, 편안할 녕)에서 온 한자어로 평안하고 무탈하다는 뜻을 담고 있어요."
+   },
+   "source": "in/korean-words.json: 안녕",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "hello (polite)",
+    "ko": "안녕하세요"
+   },
+   {
+    "en": "goodbye (to one leaving)",
+    "ko": "안녕히 가세요"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "Only use bare 안녕 with close friends or children; add -하세요 with adults you do not know well."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "bye",
+    "peace"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-002",
+  "type": "word",
+  "added_by": "app",
+  "en": "gratitude",
+  "ko": "감사",
+  "sound": "gamsa",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "formal",
+  "use": {
+   "en": "Combine this noun with 합니다 to thank clerks, strangers, or elders.",
+   "ko": "합니다를 붙여 점원이나 낯선 사람에게 정중히 고마움을 전할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "Recorded as Sino-Korean 感謝, meaning to feel and express thanks.",
+    "ko": "한자 感謝에서 온 말로 고마움을 느끼고 표현한다는 뜻이에요."
+   },
+   "source": "in/korean-words.json: 감사",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "thank you (formal)",
+    "ko": "감사합니다"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "By itself 감사 is a noun ('gratitude'), so say 감사합니다 rather than 감사 alone to thank someone politely."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "thanks"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-003",
+  "type": "word",
+  "added_by": "app",
+  "en": "to be thankful",
+  "ko": "고맙다",
+  "sound": "gomapda",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Conjugate as 고마워요 for warm everyday thanks.",
+   "ko": "일상에서 고마워요 형태로 바꿔 따뜻하게 고마움을 말할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean adjective recorded in 1517 Middle Korean texts as 고맙다.",
+    "ko": "1517년 중세 국어 문헌에 고맙다 형태로 나타나는 고유어 형용사예요."
+   },
+   "source": "in/korean-words.json: 고맙다",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "thanks (polite)",
+    "ko": "고마워요"
+   },
+   {
+    "en": "thank you (formal)",
+    "ko": "고맙습니다"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "The ㅂ changes to ㅜ/ㅗ before a vowel, turning 고맙- into 고마워요 rather than 고맙어요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-004",
+  "type": "word",
+  "added_by": "app",
+  "en": "apology",
+  "ko": "사과",
+  "sound": "sagwa",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Pair with 하다 when offering an apology for a mistake.",
+   "ko": "실수를 했을 때 하다를 붙여 미안한 마음을 전하는 말이에요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 謝過, combining 謝 (apologize) and 過 (fault or slip).",
+    "ko": "한자 謝過(사례할 사, 허물 과)에서 왔으며 잘못을 빌고 사과한다는 뜻이에요."
+   },
+   "source": "in/korean-words.json: 사과",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "to apologize",
+    "ko": "사과하다"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "A homonym 사과 names the orchard fruit; verbs like 사과하다 ('apologize') vs 먹다 ('eat') tell them apart."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-005",
+  "type": "word",
+  "added_by": "app",
+  "en": "morning",
+  "ko": "아침",
+  "sound": "achim",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Use this for both the morning hours and your morning meal.",
+   "ko": "오전 시간대를 가리키거나 아침 식사를 말할 때 모두 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Recorded in the 1103 Jilin leishi (계림유사) as Late Old Korean 阿慘.",
+    "ko": "1103년 계림유사에 후기 고대 국어 阿慘으로 기록된 고유어예요."
+   },
+   "source": "in/korean-words.json: 아침",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "morning greeting",
+    "ko": "아침 인사"
+   },
+   {
+    "en": "breakfast",
+    "ko": "아침 식사"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "아침을 먹어요 means 'I eat breakfast', so you do not need a separate word for meal."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "breakfast"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-006",
+  "type": "word",
+  "added_by": "app",
+  "en": "one day",
+  "ko": "하루",
+  "sound": "haru",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Say 좋은 하루 보내세요 to wish someone a pleasant day.",
+   "ko": "좋은 하루 보내세요처럼 하루 동안 좋은 시간을 보내라고 인사할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean word traced to 1447 Middle Korean ᄒᆞᄅᆞ.",
+    "ko": "1447년 중세 국어 ᄒᆞᄅᆞ에서 이어진 고유어 명사예요."
+   },
+   "source": "in/korean-words.json: 하루",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "all day long",
+    "ko": "하루 종일"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-007",
+  "type": "word",
+  "added_by": "app",
+  "en": "seat",
+  "ko": "자리",
+  "sound": "jari",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Point to a chair and ask 이 자리 비어 있어요? before sitting down.",
+   "ko": "카페나 열차에서 이 자리 비어 있어요?라고 빈 좌석을 확인할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean word attested in 1449 Middle Korean texts as 자리.",
+    "ko": "1449년 중세 국어 문헌부터 쓰인 고유어예요."
+   },
+   "source": "in/korean-words.json: 자리",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "empty seat",
+    "ko": "빈자리"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "spot"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-008",
+  "type": "word",
+  "added_by": "app",
+  "en": "to sit",
+  "ko": "앉다",
+  "sound": "anda",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Say 앉으세요 to offer someone a chair politely.",
+   "ko": "앉으세요 형태로 손님이나 상대방에게 자리를 권할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean verb attested in 1103 Late Old Korean records.",
+    "ko": "1103년 국어 기록부터 이어져 내려온 고유어 동사예요."
+   },
+   "source": "in/korean-words.json: 앉다",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": {
+   "for": "en>ko",
+   "text": "In 앉으세요, the ㅈ links to the next syllable while ㄴ stays: pronounce it an-jeu-se-yo."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-009",
+  "type": "word",
+  "added_by": "app",
+  "en": "coffee",
+  "ko": "커피",
+  "sound": "keopi",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Order at a cafe counter with 커피 한 잔 주세요.",
+   "ko": "카페 계산대에서 커피 한 잔 주세요라고 주문할 때 써요."
+  },
+  "origin": {
+   "kind": "loanword",
+   "text": {
+    "en": "Borrowed from English coffee, which traces back to Arabic qahwa.",
+    "ko": "영어 coffee를 빌려 온 외래어로 아랍어 qahwa까지 거슬러 올라가는 말이에요."
+   },
+   "source": "in/korean-words.json: 커피",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "coffee shop",
+    "ko": "커피숍"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "Korean has no f sound, so coffee uses ㅍ (p) and an open 어 (eo): keo-pi."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-010",
+  "type": "word",
+  "added_by": "app",
+  "en": "water",
+  "ko": "물",
+  "sound": "mul",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Ask for drinking water at a restaurant with 물 주세요.",
+   "ko": "식당에서 마실 물을 달라고 할 때 물 주세요라고 말해요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean word recorded in 1103 Late Old Korean records and earlier Old Korean sources.",
+    "ko": "1103년 기록과 고대 국어 자료에도 나타나는 기본 고유어예요."
+   },
+   "source": "in/korean-words.json: 물",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "cold water",
+    "ko": "찬물"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-011",
+  "type": "word",
+  "added_by": "app",
+  "en": "cow's milk",
+  "ko": "우유",
+  "sound": "uyu",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Name milk on its own or in drinks like 우유 넣은 커피.",
+   "ko": "우유를 따로 마시거나 우유 넣은 커피를 주문할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 牛乳, joining 牛 (cow) and 乳 (milk).",
+    "ko": "한자 牛乳(소 우, 젖 유)에서 온 말로 소의 젖을 뜻해요."
+   },
+   "source": "in/korean-words.json: 우유",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "soy milk",
+    "ko": "두유"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-012",
+  "type": "word",
+  "added_by": "app",
+  "en": "sugar",
+  "ko": "설탕",
+  "sound": "seoltang",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Say 설탕은 안 좋아해요 when you prefer unsweetened tea or coffee.",
+   "ko": "음료에 단맛을 넣고 싶지 않을 때 설탕은 안 좋아해요처럼 말해요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "Korean-made Sino-Korean word from 雪糖, pairing 雪 (snow) and 糖 (sugar).",
+    "ko": "한자 雪(눈)과 糖(설탕)을 합쳐 한국에서 만든 한자어 雪糖이에요."
+   },
+   "source": "in/korean-words.json: 설탕",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "candy / sweets",
+    "ko": "사탕"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-013",
+  "type": "word",
+  "added_by": "app",
+  "en": "restaurant",
+  "ko": "식당",
+  "sound": "sikdang",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Use this for an everyday place to sit down for a meal.",
+   "ko": "식사를 파는 일반 음식점이나 구내식당을 말할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 食堂, meaning restaurant.",
+    "ko": "식당을 뜻하는 한자어 食堂에서 온 말이에요."
+   },
+   "source": "in/korean-words.json: 식당",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "food and drink",
+    "ko": "음식"
+   },
+   {
+    "en": "meal",
+    "ko": "식사"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-014",
+  "type": "word",
+  "added_by": "app",
+  "en": "lunch",
+  "ko": "점심",
+  "sound": "jeomsim",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a coworker 점심 먹었어요? around noon.",
+   "ko": "낮 시간대에 점심 식사를 했는지 묻거나 점심 약속을 잡을 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 點心, originally meaning snack.",
+    "ko": "간식을 뜻하던 한자어 點心에서 온 말이에요."
+   },
+   "source": "in/korean-words.json: 점심",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "lunchtime",
+    "ko": "점심시간"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "midday"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-015",
+  "type": "word",
+  "added_by": "app",
+  "en": "evening",
+  "ko": "저녁",
+  "sound": "jeonyeok",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Use this for both evening hours and dinner, as in 저녁 먹으러 올래요?.",
+   "ko": "해 질 무렵 시간대나 저녁 식사를 가리킬 때 모두 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean noun recorded in 1511 Middle Korean texts as 져녁.",
+    "ko": "1511년 중세 국어 문헌에 져녁 형태로 실려 있는 고유어예요."
+   },
+   "source": "in/korean-words.json: 저녁",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "dinner meal",
+    "ko": "저녁 식사"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "dinner"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-016",
+  "type": "word",
+  "added_by": "app",
+  "en": "cooked rice",
+  "ko": "밥",
+  "sound": "bap",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Use this for steamed rice or for a meal in general.",
+   "ko": "지은 쌀밥을 뜻하기도 하고 끼니 식사 전체를 가리킬 때도 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean word recorded in the 1446 Hunminjeongeum Haerye as 밥.",
+    "ko": "1446년 훈민정음해례부터 밥 형태로 기록된 고유어예요."
+   },
+   "source": "in/korean-words.json: 밥",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "rice bowl",
+    "ko": "밥그릇"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "Uncooked rice grains are 쌀 (ssal), whereas cooked rice in a bowl is 밥 (bap)."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "meal"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-017",
+  "type": "word",
+  "added_by": "app",
+  "en": "to drink",
+  "ko": "마시다",
+  "sound": "masida",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Say 물을 마셔요 or 커피를 마셔요 for drinking beverages.",
+   "ko": "물이나 차, 커피 같은 음료를 마실 때 마셔요 형태로 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Recorded in the 1103 Jilin leishi (계림유사) as Late Old Korean 麻蛇.",
+    "ko": "1103년 계림유사에 후기 고대 국어 麻蛇로 기록된 고유어 동사예요."
+   },
+   "source": "in/korean-words.json: 마시다",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-018",
+  "type": "word",
+  "added_by": "app",
+  "en": "to eat",
+  "ko": "먹다",
+  "sound": "meokda",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Pair with an object and 먹어요 to talk about eating a meal.",
+   "ko": "아침을 먹어요처럼 음식을 먹는 동작을 말할 때 두루 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean verb attested in 1449 Middle Korean texts as 먹다.",
+    "ko": "1449년 중세 국어 문헌부터 같은 모양으로 쓰인 고유어 동사예요."
+   },
+   "source": "in/korean-words.json: 먹다",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "food items",
+    "ko": "먹거리"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "When asking an elder if they have eaten, switch from 먹다 to the honorific verb 드시다 (드셨어요?)."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-019",
+  "type": "word",
+  "added_by": "app",
+  "en": "payment",
+  "ko": "계산",
+  "sound": "gyesan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Use 카드로 계산해도 돼요? when paying at checkout.",
+   "ko": "식당이나 가게에서 값을 치르거나 카드로 계산할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 計算, meaning to calculate.",
+    "ko": "계산하다는 뜻의 한자어 計算에서 온 말이에요."
+   },
+   "source": "in/korean-words.json: 계산",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "the bill / check",
+    "ko": "계산서"
+   },
+   {
+    "en": "checkout counter",
+    "ko": "계산대"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "calculation"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-020",
+  "type": "word",
+  "added_by": "app",
+  "en": "card",
+  "ko": "카드",
+  "sound": "kadeu",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Say 카드로 계산해도 돼요? when paying with a credit or debit card.",
+   "ko": "신용카드나 교통카드로 결제할 때 카드로라고 말해요."
+  },
+  "origin": {
+   "kind": "loanword",
+   "text": {
+    "en": "Borrowed directly from English card.",
+    "ko": "영어 card를 소리 나는 대로 받아들인 외래어예요."
+   },
+   "source": "in/korean-words.json: 카드",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "credit card",
+    "ko": "신용카드"
+   },
+   {
+    "en": "transit card",
+    "ko": "교통카드"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-021",
+  "type": "word",
+  "added_by": "app",
+  "en": "money",
+  "ko": "돈",
+  "sound": "don",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Use this everyday word for cash or money in general.",
+   "ko": "물건값이나 현금을 일상적으로 말할 때 쓰는 말이에요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Recorded in 1447 Middle Korean texts as 돈.",
+    "ko": "1447년 중세 국어 문헌에 돈으로 기록되어 있어요."
+   },
+   "source": "in/korean-words.json: 돈",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "change (money back)",
+    "ko": "거스름돈"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-022",
+  "type": "word",
+  "added_by": "app",
+  "en": "to buy",
+  "ko": "사다",
+  "sound": "sada",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Conjugate as 사요 in the present or 샀어요 in the past when shopping.",
+   "ko": "가게에서 물건을 구입할 때 사요 또는 샀어요 형태로 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean verb attested in 1447 Middle Korean as 사다.",
+    "ko": "1447년 중세 국어 자료부터 사다 형태로 쓰인 고유어 동사예요."
+   },
+   "source": "in/korean-words.json: 사다",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": {
+   "for": "en>ko",
+   "text": "Do not mix up single ㅅ 사요 ('buy') with double ㅆ 싸요 ('is cheap' or 'wrap')."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-023",
+  "type": "word",
+  "added_by": "app",
+  "en": "clothes",
+  "ko": "옷",
+  "sound": "ot",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Use this general noun when browsing or trying on clothing.",
+   "ko": "입는 의류를 통틀어 말하거나 옷 가게에서 옷을 고를 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean noun recorded in the 1446 Hunminjeongeum Haerye as 옷.",
+    "ko": "1446년 훈민정음해례에 옷으로 실린 고유어 명사예요."
+   },
+   "source": "in/korean-words.json: 옷",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "clothing store",
+    "ko": "옷가게"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "Final ㅅ sounds like an unreleased t at the end of 옷 (ot), and links as s before a vowel in 옷이 (o-si)."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-024",
+  "type": "word",
+  "added_by": "app",
+  "en": "bag",
+  "ko": "가방",
+  "sound": "gabang",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Ask 가방도 있어요? when shopping for a backpack or handbag.",
+   "ko": "가게에서 가방을 찾거나 들고 다니는 가방을 말할 때 써요."
+  },
+  "origin": {
+   "kind": "loanword",
+   "text": {
+    "en": "not sure: Entered Korean via Japanese kaban (鞄), whose deeper Chinese origin is uncertain.",
+    "ko": "확실하지 않아요: 일본어 카반(鞄)을 거쳐 들어왔으나 그 이전의 한자 어원은 분명하지 않아요."
+   },
+   "source": "in/korean-words.json: 가방",
+   "sure": "not sure",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "book bag",
+    "ko": "책가방"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-025",
+  "type": "word",
+  "added_by": "app",
+  "en": "gift",
+  "ko": "선물",
+  "sound": "seonmul",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Use this when picking out a birthday or thank-you gift.",
+   "ko": "누군가에게 줄 기념품이나 선물을 고를 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 膳物, combining 膳 (gift) and 物 (thing).",
+    "ko": "한자 膳物에서 온 말로, 膳(선물)과 物(물건)이 합쳐졌어요."
+   },
+   "source": "in/korean-words.json: 선물",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "to give a gift",
+    "ko": "선물하다"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "present"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-026",
+  "type": "word",
+  "added_by": "app",
+  "en": "to be big",
+  "ko": "크다",
+  "sound": "keuda",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Say 더 큰 사이즈 있어요? when a jacket or shirt feels tight.",
+   "ko": "옷이나 신발 치수가 큰지 말하거나 더 큰 것을 찾을 때 써요."
+  },
+  "origin": null,
+  "family": [],
+  "mistake": {
+   "for": "en>ko",
+   "text": "으 drops before 어요, so 크다 conjugates to 커요 (keo-yo), not 크어요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "large"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-027",
+  "type": "word",
+  "added_by": "app",
+  "en": "train or subway station",
+  "ko": "역",
+  "sound": "yeok",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Ask 역이 어디예요? when looking for the nearest rail or subway stop.",
+   "ko": "기차역이나 지하철역 위치를 물을 때 역이 어디예요?처럼 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "subway station",
+    "ko": "지하철역"
+   },
+   {
+    "en": "train station",
+    "ko": "기차역"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-028",
+  "type": "word",
+  "added_by": "app",
+  "en": "nearby area",
+  "ko": "근처",
+  "sound": "geuncheo",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Say 역은 이 근처예요 when something is just a short walk away.",
+   "ko": "찾는 장소가 아주 가까운 주변에 있을 때 이 근처예요라고 말해요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 近處, combining 近 (near) and 處 (place).",
+    "ko": "한자 近處(가까울 근, 곳 처)에서 온 말로 가까운 곳을 뜻해요."
+   },
+   "source": "in/korean-words.json: 근처",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "vicinity"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-029",
+  "type": "word",
+  "added_by": "app",
+  "en": "left side",
+  "ko": "왼쪽",
+  "sound": "oenjjok",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Say 왼쪽으로 도세요 to tell someone to turn left at a corner or light.",
+   "ko": "길을 안내할 때 왼쪽으로 도세요처럼 좌측 방향을 가리키는 말이에요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Built from native Korean 왼 (left) plus 쪽 (side or direction).",
+    "ko": "고유어 왼에 방향을 뜻하는 쪽이 결합해 만들어진 말이에요."
+   },
+   "source": "in/korean-words.json: 왼쪽",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "left hand",
+    "ko": "왼손"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-030",
+  "type": "word",
+  "added_by": "app",
+  "en": "right side",
+  "ko": "오른쪽",
+  "sound": "oreunjjok",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Say 오른쪽에 있어요 to point out a building on the right.",
+   "ko": "건물이나 출구가 우측에 있을 때 오른쪽에 있어요라고 안내해요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Formed from native Korean 오른 (right) plus 쪽 (side).",
+    "ko": "고유어 오른에 방향을 나타내는 쪽이 붙어 만들어진 말이에요."
+   },
+   "source": "in/korean-words.json: 오른쪽",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "right hand",
+    "ko": "오른손"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-031",
+  "type": "word",
+  "added_by": "app",
+  "en": "bus",
+  "ko": "버스",
+  "sound": "beoseu",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Ask 이 버스는 시내에 가요? before boarding at a stop.",
+   "ko": "정류장에서 이 버스는 시내에 가요?라고 노선을 확인할 때 써요."
+  },
+  "origin": {
+   "kind": "loanword",
+   "text": {
+    "en": "Borrowed from English bus.",
+    "ko": "영어 bus를 빌려 온 외래어예요."
+   },
+   "source": "in/korean-words.json: 버스",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "bus stop",
+    "ko": "버스 정류장"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-032",
+  "type": "word",
+  "added_by": "app",
+  "en": "train",
+  "ko": "기차",
+  "sound": "gicha",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Ask 다음 기차는 몇 시에 출발해요? at a rail station.",
+   "ko": "역에서 다음 기차는 몇 시에 출발해요?라고 열차 시각을 물을 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "Sino-Korean word from 汽車.",
+    "ko": "한자 汽車에서 온 한자어예요."
+   },
+   "source": "in/korean-words.json: 기차",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "train ticket",
+    "ko": "기차표"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-033",
+  "type": "word",
+  "added_by": "app",
+  "en": "park",
+  "ko": "공원",
+  "sound": "gongwon",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Suggest a walk outdoors with 공원에 가요.",
+   "ko": "산책하거나 쉬러 갈 때 공원에 가요처럼 자주 쓰는 장소 단어예요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 公園, meaning park.",
+    "ko": "공원을 뜻하는 한자어 公園에서 온 말이에요."
+   },
+   "source": "in/korean-words.json: 공원",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-034",
+  "type": "word",
+  "added_by": "app",
+  "en": "to come",
+  "ko": "오다",
+  "sound": "oda",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Hear 어서 오세요! when stepping into a cafe or shop.",
+   "ko": "상대방이 내가 있는 쪽으로 올 때나 어서 오세요!라고 맞이할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "not sure: Attested in the 1103 Jilin leishi (계림유사) as Late Old Korean 烏; the rest of the origin note in the word list is cut off.",
+    "ko": "확실하지 않아요: 1103년 계림유사에 후기 고대 국어 烏로 기록되어 있으나 단어 목록의 뒷부분 설명이 잘려 있어요."
+   },
+   "source": "in/korean-words.json: 오다",
+   "sure": "not sure",
+   "checked": false
+  },
+  "family": [],
+  "mistake": {
+   "for": "en>ko",
+   "text": "Korean picks 가다 vs 오다 from the speaker's current spot: if a friend invites you over, say 갈게요 ('I will go'), not 올게요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-035",
+  "type": "word",
+  "added_by": "app",
+  "en": "today",
+  "ko": "오늘",
+  "sound": "oneul",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Start questions about the day or mood with 오늘.",
+   "ko": "오늘 무슨 요일이에요?나 오늘 기분이 어때요?처럼 현재 날짜를 말할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Recorded in the 1103 Jilin leishi (계림유사) as Late Old Korean 烏捺.",
+    "ko": "1103년 계림유사에 후기 고대 국어 烏捺로 기록된 고유어예요."
+   },
+   "source": "in/korean-words.json: 오늘",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-036",
+  "type": "word",
+  "added_by": "app",
+  "en": "tomorrow",
+  "ko": "내일",
+  "sound": "naeil",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Say 내일은 화요일이에요 or 내일 봐요 when making plans for the next day.",
+   "ko": "다음 날 일정을 말하거나 내일 만나자고 인사할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 來日, pairing 來 (coming) and 日 (day).",
+    "ko": "한자 來日(올 래, 날 일)에서 온 말로 다가오는 다음 날을 뜻해요."
+   },
+   "source": "in/korean-words.json: 내일",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-037",
+  "type": "word",
+  "added_by": "app",
+  "en": "yesterday",
+  "ko": "어제",
+  "sound": "eoje",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Pair with past-tense verbs as in 어제 뭐 했어요?.",
+   "ko": "어제 뭐 했어요?처럼 지나간 바로 전날의 일을 말할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean noun recorded in 1447 Middle Korean texts as 어제.",
+    "ko": "1447년 중세 국어 문헌에 어제로 적힌 고유어예요."
+   },
+   "source": "in/korean-words.json: 어제",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-038",
+  "type": "word",
+  "added_by": "app",
+  "en": "Monday",
+  "ko": "월요일",
+  "sound": "woryoil",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Answer 오늘은 월요일이에요 when naming the start of the workweek.",
+   "ko": "한 주의 시작인 월요일을 말할 때 오늘은 월요일이에요처럼 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 月曜日, pairing 月曜 (moon) and 日 (day), calqued from Latin dies lunae (moon's day).",
+    "ko": "한자 月曜日(月曜 달 + 日 날)에서 온 말로, 라틴어 dies lunae에서 유래했어요."
+   },
+   "source": "in/korean-words.json: 월요일",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "Friday",
+    "ko": "금요일"
+   },
+   {
+    "en": "Saturday",
+    "ko": "토요일"
+   },
+   {
+    "en": "Sunday",
+    "ko": "일요일"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-039",
+  "type": "word",
+  "added_by": "app",
+  "en": "Saturday",
+  "ko": "토요일",
+  "sound": "toyoil",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Ask 토요일에 시간 있어요? when planning a weekend outing.",
+   "ko": "주말 나들이 약속을 잡을 때 토요일에 시간 있어요?라고 물어요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 土曜日, pairing 土曜 (Saturn) and 日 (day), linked to Latin dies Saturni.",
+    "ko": "한자 土曜日(土曜 토성 + 日 날)에서 온 말로, 라틴어 dies Saturni와 이어져요."
+   },
+   "source": "in/korean-words.json: 토요일",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "Monday",
+    "ko": "월요일"
+   },
+   {
+    "en": "Sunday",
+    "ko": "일요일"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-040",
+  "type": "word",
+  "added_by": "app",
+  "en": "time",
+  "ko": "시간",
+  "sound": "sigan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Say 시간 있어요? to ask if someone is free, or 시간을 바꿀 수 있을까요? to reschedule.",
+   "ko": "시간 있어요?로 여유를 묻거나 약속 시각을 바꿀 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 時間, combining 時 (time) and 間 (span).",
+    "ko": "한자 時間(때 시, 사이 간)에서 온 말로 때의 흐름이나 동안을 뜻해요."
+   },
+   "source": "in/korean-words.json: 시간",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "lunchtime",
+    "ko": "점심시간"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "Tell o'clock hours with 시 (세 시, three o'clock) and duration with 시간 (세 시간, three hours)."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "hour"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-041",
+  "type": "word",
+  "added_by": "app",
+  "en": "plan",
+  "ko": "약속",
+  "sound": "yaksok",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Use 약속이 있어요 when you already have plans with someone.",
+   "ko": "만나기로 한 일정이나 다짐을 말할 때 약속이 있어요처럼 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 約束, pairing 約 (agreement) and 束 (bind).",
+    "ko": "한자 約束(맺을 약, 묶을 속)에서 온 말로 서로 말을 맺어 정한다는 뜻이에요."
+   },
+   "source": "in/korean-words.json: 약속",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "to make a promise / plan",
+    "ko": "약속하다"
+   }
+  ],
+  "mistake": {
+   "for": "en>ko",
+   "text": "약속 covers casual social plans with friends as well as formal promises."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "appointment",
+    "promise"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-042",
+  "type": "word",
+  "added_by": "app",
+  "en": "invitation",
+  "ko": "초대",
+  "sound": "chodae",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Thank a host after dinner with 초대해 줘서 고마워요.",
+   "ko": "식사나 모임에 불러 준 사람에게 초대해 줘서 고마워요라고 인사할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "Sino-Korean word from 招待.",
+    "ko": "한자 招待에서 온 한자어예요."
+   },
+   "source": "in/korean-words.json: 초대",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "to invite",
+    "ko": "초대하다"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-043",
+  "type": "word",
+  "added_by": "app",
+  "en": "together",
+  "ko": "같이",
+  "sound": "gachi",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Say 같이 가요 to invite someone to walk or head home with you.",
+   "ko": "같이 가요처럼 누군가와 함께 행동하자고 제안할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean adverb attested in 1449 Middle Korean as ᄀᆞ티.",
+    "ko": "1449년 중세 국어 문헌에 ᄀᆞ티로 기록된 고유어 부사예요."
+   },
+   "source": "in/korean-words.json: 같이",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": {
+   "for": "en>ko",
+   "text": "Final ㅌ before 이 palatalizes to ch, so 같이 is pronounced ga-chi, not gat-i."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-044",
+  "type": "word",
+  "added_by": "app",
+  "en": "home",
+  "ko": "집",
+  "sound": "jip",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Say 네 시 반에 집에 가요 when talking about heading home.",
+   "ko": "집에 가요나 우리 집처럼 사는 곳을 가리킬 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean noun recorded in 1103 Late Old Korean word lists.",
+    "ko": "1103년 계림유사 기록에도 실려 있는 기본 고유어 명사예요."
+   },
+   "source": "in/korean-words.json: 집",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "housewarming",
+    "ko": "집들이"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "house"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-045",
+  "type": "word",
+  "added_by": "app",
+  "en": "door",
+  "ko": "문",
+  "sound": "mun",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Use this for a room door, shop entrance, or gate.",
+   "ko": "방문이나 가게 출입문을 열고 닫을 때 쓰는 말이에요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 門, meaning door.",
+    "ko": "문을 뜻하는 한자어 門에서 온 말이에요."
+   },
+   "source": "in/korean-words.json: 문",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "window",
+    "ko": "창문"
+   },
+   {
+    "en": "front gate",
+    "ko": "정문"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-046",
+  "type": "word",
+  "added_by": "app",
+  "en": "window",
+  "ko": "창문",
+  "sound": "changmun",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Ask 창문을 열어 주실 수 있나요? when a room feels stuffy.",
+   "ko": "방 안의 공기를 환기하려고 창문을 열거나 닫을 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "Sino-Korean word from 窓門.",
+    "ko": "한자 窓門에서 온 한자어예요."
+   },
+   "source": "in/korean-words.json: 창문",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "door",
+    "ko": "문"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-047",
+  "type": "word",
+  "added_by": "app",
+  "en": "kitchen",
+  "ko": "부엌",
+  "sound": "bueok",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Ask 부엌은 있어요? when talking about an apartment layout.",
+   "ko": "집 안에서 음식을 조리하는 공간을 말할 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean noun recorded in the 1446 Hunminjeongeum Haerye as 브ᅀᅥᆸ.",
+    "ko": "1446년 훈민정음해례에 브ᅀᅥᆸ으로 기록된 고유어 명사예요."
+   },
+   "source": "in/korean-words.json: 부엌",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-048",
+  "type": "word",
+  "added_by": "app",
+  "en": "younger sister",
+  "ko": "여동생",
+  "sound": "yeodongsaeng",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Say 여동생과 공원에 갔어요 when talking about family outings.",
+   "ko": "나보다 나이가 적은 여자 형제를 소개하거나 이야기할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 女同生, adding 女 (female) to 同生 (younger sibling).",
+    "ko": "한자 女(계집 녀)와 同生(한가지 동, 날 생)이 합쳐져 손아래 누이를 뜻해요."
+   },
+   "source": "in/korean-words.json: 여동생",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "younger sibling",
+    "ko": "동생"
+   },
+   {
+    "en": "younger brother",
+    "ko": "남동생"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-049",
+  "type": "word",
+  "added_by": "app",
+  "en": "to sleep",
+  "ko": "자다",
+  "sound": "jada",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Say 일찍 잤어요 to mention going to sleep early.",
+   "ko": "밤에 잠자리에 들었거나 잠을 잔 일을 말할 때 자요, 잤어요로 써요."
+  },
+  "origin": null,
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-050",
+  "type": "word",
+  "added_by": "app",
+  "en": "school",
+  "ko": "학교",
+  "sound": "hakgyo",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Say 저는 학교에서 일해요 or 학교에 가요 for work or classes at a school.",
+   "ko": "학생이 다니거나 교직원이 일하는 배움터를 말할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 學校, combining 學 (learn) and 校 (schoolhouse).",
+    "ko": "한자 學校(배울 학, 학교 교)에서 온 말로 배우고 가르치는 곳을 뜻해요."
+   },
+   "source": "in/korean-words.json: 학교",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "student",
+    "ko": "학생"
+   },
+   {
+    "en": "semester",
+    "ko": "학기"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-051",
+  "type": "word",
+  "added_by": "app",
+  "en": "nurse",
+  "ko": "간호사",
+  "sound": "ganhosa",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Introduce your profession with 저는 간호사예요.",
+   "ko": "병원이나 보건 현장에서 환자를 돌보는 직업을 소개할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 看護師, meaning nurse.",
+    "ko": "간호사를 뜻하는 한자어 看護師에서 온 말이에요."
+   },
+   "source": "in/korean-words.json: 간호사",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-052",
+  "type": "word",
+  "added_by": "app",
+  "en": "machine",
+  "ko": "기계",
+  "sound": "gigye",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Say 이 기계를 어떻게 쓰는지 몰라요 when asking how office or ticket gear works.",
+   "ko": "복사기나 발매기 같은 장치 사용법을 물을 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 機械, pairing 機 (mechanism) and 械 (instrument).",
+    "ko": "한자 機械(틀 기, 기계 계)에서 온 말로 여러 부품이 움직이는 장치를 뜻해요."
+   },
+   "source": "in/korean-words.json: 기계",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-053",
+  "type": "word",
+  "added_by": "app",
+  "en": "button",
+  "ko": "버튼",
+  "sound": "beoteun",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Follow instructions like 이 버튼을 누르고 기다리세요 on an appliance or kiosk.",
+   "ko": "기계나 승강기의 단추를 누르라고 안내할 때 써요."
+  },
+  "origin": {
+   "kind": "loanword",
+   "text": {
+    "en": "Borrowed directly from English button.",
+    "ko": "영어 button을 빌려 온 외래어예요."
+   },
+   "source": "in/korean-words.json: 버튼",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-054",
+  "type": "word",
+  "added_by": "app",
+  "en": "word",
+  "ko": "단어",
+  "sound": "daneo",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Point to unfamiliar text and ask 이 단어는 무슨 뜻이에요?.",
+   "ko": "모르는 낱말을 가리키며 이 단어는 무슨 뜻이에요?라고 물을 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 單語, combining 單 (single) and 語 (speech or word).",
+    "ko": "한자 單語(홑 단, 말씀 어)에서 온 말로 뜻을 가진 낱말 하나하나를 뜻해요."
+   },
+   "source": "in/korean-words.json: 단어",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "foreign language",
+    "ko": "외국어"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-055",
+  "type": "word",
+  "added_by": "app",
+  "en": "meaning",
+  "ko": "뜻",
+  "sound": "tteut",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Ask 무슨 뜻이에요? whenever you want a word or sentence explained.",
+   "ko": "단어나 문장이 무엇을 가리키는지 무슨 뜻이에요?라고 물을 때 써요."
+  },
+  "origin": {
+   "kind": "native_korean",
+   "text": {
+    "en": "Native Korean noun attested in 1447 Middle Korean as ᄠᅳᆮ.",
+    "ko": "1447년 용비어천가에 ᄠᅳᆮ으로 적힌 고유어 명사예요."
+   },
+   "source": "in/korean-words.json: 뜻",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "meaningful",
+    "ko": "뜻깊다"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-056",
+  "type": "word",
+  "added_by": "app",
+  "en": "test",
+  "ko": "시험",
+  "sound": "siheom",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Say 시험에 합격했어요 when sharing good exam news.",
+   "ko": "학교나 자격 평가를 치르거나 시험에 합격했어요라고 말할 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "Sino-Korean word from 試驗.",
+    "ko": "한자 試驗에서 온 한자어예요."
+   },
+   "source": "in/korean-words.json: 시험",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "exam"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-057",
+  "type": "word",
+  "added_by": "app",
+  "en": "mood",
+  "ko": "기분",
+  "sound": "gibun",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a friend 오늘 기분이 어때요? to check how they are feeling.",
+   "ko": "오늘 기분이 어때요?처럼 마음 상태나 컨디션을 물을 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 氣分, combining 氣 (atmosphere) and 分 (sharing).",
+    "ko": "한자 氣分에서 온 말로, 氣(분위기)와 分(나눔)이 합쳐졌어요."
+   },
+   "source": "in/korean-words.json: 기분",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "feeling"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-058",
+  "type": "word",
+  "added_by": "app",
+  "en": "nervousness",
+  "ko": "긴장",
+  "sound": "ginjang",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Say 어제는 긴장했어요 when looking back on a big exam or talk.",
+   "ko": "시험이나 발표 앞에서 마음이 조마조마할 때 긴장했어요라고 말해요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 緊張, meaning tension, nervousness, or strain.",
+    "ko": "긴장이나 초조함을 뜻하는 한자어 緊張에서 온 말이에요."
+   },
+   "source": "in/korean-words.json: 긴장",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "to feel nervous",
+    "ko": "긴장하다"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "tension"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-059",
+  "type": "word",
+  "added_by": "app",
+  "en": "congratulations",
+  "ko": "축하",
+  "sound": "chuka",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Say 축하해요! to celebrate someone passing a test or starting a new job.",
+   "ko": "좋은 일이 생긴 친구에게 축하해요!라고 기쁨을 함께 나눌 때 써요."
+  },
+  "origin": {
+   "kind": "sino_korean",
+   "text": {
+    "en": "From Sino-Korean 祝賀, combining 祝 (wish well) and 賀 (celebrate).",
+    "ko": "한자 祝賀(빌 축, 하례할 하)에서 온 말로 좋은 일을 기뻐하며 복을 빈다는 뜻이에요."
+   },
+   "source": "in/korean-words.json: 축하",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "to congratulate",
+    "ko": "축하하다"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-060",
+  "type": "word",
+  "added_by": "app",
+  "en": "worry",
+  "ko": "걱정",
+  "sound": "geokjeong",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Say 걱정하지 마세요 to reassure a friend before a test.",
+   "ko": "시험이나 일을 앞두고 걱정하지 마세요라고 안심시킬 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "to worry",
+    "ko": "걱정하다"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [
+    "concern"
+   ],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-061",
+  "type": "word",
+  "added_by": "app",
+  "en": "neighbor",
+  "ko": "이웃 사람",
+  "sound": "iut saram",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Use this for someone who lives next door or on your street.",
+   "ko": "옆집이나 같은 동네에 사는 사람을 가리킬 때 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "Traced from memory to Old English roots meaning near-dweller (nigh + boor).",
+    "ko": "가까이(near) 사는 사람이라는 뜻의 옛 영어 어근들이 합쳐진 말로 알려져 있어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "neighborhood",
+    "ko": "동네"
+   },
+   {
+    "en": "neighborly",
+    "ko": "이웃다운"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "미국식 철자는 u 없이 neighbor로 적어요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-062",
+  "type": "word",
+  "added_by": "app",
+  "en": "excuse",
+  "ko": "양해를 구하다",
+  "sound": "yanghaereul guhada",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Say Excuse me! to get a stranger's attention or pass by in an aisle.",
+   "ko": "낯선 사람에게 말을 걸거나 좁은 길을 지나갈 때 Excuse me!로 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "From memory, linked to Latin ex- (out) + causa (charge), asking to be let off from blame.",
+    "ko": "라틴어 ex-(밖으로)와 causa(책임)가 만나 허물을 덜어 달라는 뜻에서 온 것으로 기억해요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "excuse (noun)",
+    "ko": "변명"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "동사 excuse는 끝소리가 /z/로 나고, 명사 excuse(변명)는 /s/로 소리 나요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-063",
+  "type": "word",
+  "added_by": "app",
+  "en": "you're welcome",
+  "ko": "천만에요",
+  "sound": "cheonmaneyo",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Say You're welcome after someone thanks you.",
+   "ko": "상대방이 Thank you라고 했을 때 You're welcome으로 답해요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "not sure: Remembered as coming from an Old English word closer to a guest whose coming is a pleasure, later reshaped by the word well.",
+    "ko": "확실하지 않아요: 원래는 오는 것이 반가운 손님이라는 뜻의 옛 영어 말에서 왔고, 나중에 well의 영향을 받아 지금 모양이 된 것으로 기억해요."
+   },
+   "source": "from memory",
+   "sure": "not sure",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "welcoming",
+    "ko": "환영하는"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "Your welcome이 아니라 You are의 줄임말인 You're welcome으로 써야 해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-064",
+  "type": "word",
+  "added_by": "app",
+  "en": "stranger",
+  "ko": "모르는 사람",
+  "sound": "moreuneun saram",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Use this for someone you have not met before.",
+   "ko": "처음 보거나 아직 서로 알지 못하는 사람을 뜻할 때 써요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Shares a root with strange, from an older French word meaning from outside.",
+    "ko": "바깥에서 왔다는 뜻의 옛 프랑스어 어근을 strange와 함께 나누고 있어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "strange",
+    "ko": "낯선"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "strange는 형용사이고 사람을 가리킬 때는 꼭 -r을 붙여 stranger라고 해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-065",
+  "type": "word",
+  "added_by": "app",
+  "en": "anytime",
+  "ko": "언제든 편할 때",
+  "sound": "eonjedeun pyeonhal ttae",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "casual",
+  "use": {
+   "en": "Say Ask me anytime to tell a coworker you are always happy to help.",
+   "ko": "Ask me anytime처럼 언제든 편하게 물어보라고 말할 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "anywhere",
+    "ko": "어디든지"
+   },
+   {
+    "en": "anyone",
+    "ko": "누구든지"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-066",
+  "type": "word",
+  "added_by": "app",
+  "en": "bill",
+  "ko": "계산서",
+  "sound": "gyesanseo",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a server for The bill, please at the end of a meal.",
+   "ko": "식사를 마치고 The bill, please라고 계산서를 요청할 때 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "not sure: Remembered as coming from a medieval word for a sealed written note, later used for an itemized charge.",
+    "ko": "확실하지 않아요: 봉인한 문서나 쪽지를 뜻하던 중세 어휘에서 계산서 뜻으로 넓어진 것으로 기억해요."
+   },
+   "source": "from memory",
+   "sure": "not sure",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "dollar bill",
+    "ko": "달러 지폐"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "미국 식당에서는 The bill, please와 The check, please를 둘 다 자주 써요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-067",
+  "type": "word",
+  "added_by": "app",
+  "en": "menu",
+  "ko": "메뉴판",
+  "sound": "menyupan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Ask Could I see the menu, please? when sitting down at a cafe or diner.",
+   "ko": "식당 자리에 앉아 차림표를 보고 싶을 때 써요."
+  },
+  "origin": {
+   "kind": "false_friend",
+   "text": {
+    "en": "In English menu means the printed list of dishes, whereas Korean 메뉴 often names an individual dish item too.",
+    "ko": "영어 menu는 음식 목록표를 뜻하고, 한국어에서처럼 개별 요리 하나를 가리키지는 않아요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": {
+   "for": "ko>en",
+   "text": "'이 메뉴 맛있어요'를 영어로 말할 때는 this menu 대신 this dish라고 해야 자연스러워요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-068",
+  "type": "word",
+  "added_by": "app",
+  "en": "recommend",
+  "ko": "추천하다",
+  "sound": "chucheonhada",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a server What do you recommend? when choosing food.",
+   "ko": "식당에서 What do you recommend?라고 추천 음식을 물을 때 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "From memory, joins re- + commend (entrust or praise as worthy).",
+    "ko": "칭찬해 맡긴다는 뜻의 commend에 강세 접두사 re-가 붙은 말로 알려져 있어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "recommendation",
+    "ko": "추천"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "c가 한 개, m이 두 개(recommend)인 철자와 강세 위치를 주의하세요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-069",
+  "type": "word",
+  "added_by": "app",
+  "en": "iced",
+  "ko": "얼음을 넣은",
+  "sound": "eoreumeul neoeun",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Say Can I have it iced, please? to order a cold drink.",
+   "ko": "차가운 음료를 주문할 때 iced tea나 iced coffee처럼 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "ice",
+    "ko": "얼음"
+   },
+   {
+    "en": "icy",
+    "ko": "얼음처럼 찬"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "한국어 카페 메뉴에서는 '아이스 커피'라고 하지만 영어에서는 끝에 -ed를 붙인 형용사형 iced coffee로 말해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-070",
+  "type": "word",
+  "added_by": "app",
+  "en": "altogether",
+  "ko": "전부 합쳐서",
+  "sound": "jeonbu hapchyeoseo",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Ask How much is this altogether? when paying for several items.",
+   "ko": "여러 개를 한꺼번에 계산하며 총액이 얼마인지 물을 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "together",
+    "ko": "함께"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "한 단어로 쓴 altogether는 '전부 합쳐', 두 단어 all together는 '모두 다 함께'라는 뜻이에요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-071",
+  "type": "word",
+  "added_by": "app",
+  "en": "receipt",
+  "ko": "영수증",
+  "sound": "yeongsujeung",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Ask May I have a receipt, please? after paying by card or cash.",
+   "ko": "결제한 뒤 May I have a receipt, please?로 영수증을 요청할 때 써요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Related from memory to receive, originally marking an acknowledgment of money received.",
+    "ko": "받다라는 뜻의 receive와 같은 뿌리에서 나와 돈을 받았다는 증표를 뜻해요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "receive",
+    "ko": "받다"
+   },
+   {
+    "en": "reception",
+    "ko": "접수처"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "철자에 p가 들어가지만 p는 묵음이라 '리싯(/rɪˈsiːt/)'처럼 발음해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-072",
+  "type": "word",
+  "added_by": "app",
+  "en": "expensive",
+  "ko": "값이 비싼",
+  "sound": "gapsi bissan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Say That's too expensive for me when looking for a lower price.",
+   "ko": "가격이 예산보다 높을 때 That's too expensive for me처럼 말해요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Shares its root with spend and expense, from an older root meaning to weigh out money.",
+    "ko": "돈을 달아 내어 쓰다는 어근을 spend, expense와 함께 나누고 있어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "expense",
+    "ko": "비용"
+   },
+   {
+    "en": "inexpensive",
+    "ko": "저렴한"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "'가격이 비싸다'고 할 때 The price is expensive보다는 It is expensive나 The price is high라고 해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-073",
+  "type": "word",
+  "added_by": "app",
+  "en": "cheaper",
+  "ko": "더 저렴한",
+  "sound": "deo jeoryeomhan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Ask Do you have a cheaper one? when comparing prices in a shop.",
+   "ko": "가게에서 더 낮은 가격의 물건이 있는지 물을 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "cheap",
+    "ko": "값싼"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-074",
+  "type": "word",
+  "added_by": "app",
+  "en": "medium",
+  "ko": "중간 치수",
+  "sound": "junggan chisu",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Ask Do you have this in medium? when trying on a shirt or jacket.",
+   "ko": "옷 가게에서 중간 사이즈가 있는지 물을 때 in medium으로 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "Remembered from Latin medius, meaning middle.",
+    "ko": "가운데를 뜻하는 라틴어 medius에서 온 말로 기억해요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "middle",
+    "ko": "한가운데"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "한국어에서처럼 'M 사이즈'라고만 하기보다 a medium 또는 in medium이라고 말해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "M"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-075",
+  "type": "word",
+  "added_by": "app",
+  "en": "jacket",
+  "ko": "재킷",
+  "sound": "jaekit",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Say I'm looking for a jacket when shopping for outerwear.",
+   "ko": "가벼운 겉옷을 찾거나 살 때 I'm looking for a jacket처럼 써요."
+  },
+  "origin": null,
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-076",
+  "type": "word",
+  "added_by": "app",
+  "en": "straight",
+  "ko": "곧장",
+  "sound": "gotjang",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Tell someone Go straight, then turn left when giving street directions.",
+   "ko": "길 안내에서 Go straight처럼 꺾지 않고 쭉 가라고 할 때 써요."
+  },
+  "origin": null,
+  "family": [],
+  "mistake": {
+   "for": "ko>en",
+   "text": "gh는 소리가 나지 않아 한 음절처럼 '스트레이트(/streɪt/)'로 발음해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "직진으로"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-077",
+  "type": "word",
+  "added_by": "app",
+  "en": "corner",
+  "ko": "길모퉁이",
+  "sound": "gilmotungi",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Say Turn left at the corner to mark where to make a turn.",
+   "ko": "Turn left at the corner처럼 골목이나 사거리 모퉁이를 가리킬 때 써요."
+  },
+  "origin": null,
+  "family": [],
+  "mistake": {
+   "for": "ko>en",
+   "text": "모퉁이에서 돌 때는 전치사 at을 붙여 at the corner라고 말해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-078",
+  "type": "word",
+  "added_by": "app",
+  "en": "traffic light",
+  "ko": "신호등",
+  "sound": "sinhodeung",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Check a landmark by asking Left at the traffic light?.",
+   "ko": "교차로 신호등을 기준으로 회전 위치를 확인할 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "traffic",
+    "ko": "교통량"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "한국어의 '사인'이나 '시그널' 대신 일상 길 안내에서는 traffic light를 가장 많이 써요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-079",
+  "type": "word",
+  "added_by": "app",
+  "en": "platform",
+  "ko": "승강장",
+  "sound": "seunggangjang",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Ask Which platform? before boarding an intercity train.",
+   "ko": "기차역에서 몇 번 타는 곳으로 가야 하는지 물을 때 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "From memory, formed from French plat (flat) + forme (shape) for a raised flat surface.",
+    "ko": "평평하다는 뜻의 plat와 형태를 뜻하는 forme가 합쳐져 높여 만든 평평한 바닥을 뜻해요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-080",
+  "type": "word",
+  "added_by": "app",
+  "en": "return",
+  "ko": "왕복표",
+  "sound": "wangbokpyo",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Answer Return, please when buying a two-way train ticket.",
+   "ko": "기차표를 살 때 왕복으로 달라고 하거나 되돌아온다는 뜻으로 써요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Combines re- (back) + turn, meaning to turn back to where you started.",
+    "ko": "다시(re-) 돈다(turn)는 뜻이 합쳐져 원래 자리로 돌아간다는 말이 되었어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "turn",
+    "ko": "돌다"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "미국에서는 왕복표를 round-trip ticket이라고도 자주 말해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "돌아오다"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-081",
+  "type": "word",
+  "added_by": "app",
+  "en": "free",
+  "ko": "시간이 비는",
+  "sound": "sigani bineun",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Ask Are you free on Saturday? to check someone's schedule.",
+   "ko": "Are you free on Saturday?처럼 약속 없는 빈 시간이 있는지 물을 때 써요."
+  },
+  "origin": {
+   "kind": "false_friend",
+   "text": {
+    "en": "Korean 프리 often means freelance or casual dress, while Are you free? asks whether your schedule is open.",
+    "ko": "한국어에서 '프리하다'는 자유분방하다는 뜻으로 쓰이지만, 영어 Are you free?는 일정이 비어 있는지 물어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "freedom",
+    "ko": "자유"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "'시간 있어요?'를 Do you have time? 외에 Are you free?로 물으면 아주 자연스러워요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-082",
+  "type": "word",
+  "added_by": "app",
+  "en": "invite",
+  "ko": "초대하다",
+  "sound": "chodaehada",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Say Thank you for inviting me when visiting someone for dinner.",
+   "ko": "Thank you for inviting me처럼 식사나 모임에 불러 준 것에 감사할 때 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "From memory, borrowed through French from Latin invitare, meaning to ask or summon someone as a guest.",
+    "ko": "손님으로 부르거나 청한다는 뜻의 라틴어 invitare가 프랑스어를 거쳐 영어로 들어온 것으로 기억해요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "invitation",
+    "ko": "초대장"
+   },
+   {
+    "en": "inviting",
+    "ko": "매력적인"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "전치사 for 뒤에는 동사 원형 대신 -ing형(for inviting me)을 써요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-083",
+  "type": "word",
+  "added_by": "app",
+  "en": "already",
+  "ko": "이미",
+  "sound": "imi",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Ask Is it already three? when time passes faster than expected.",
+   "ko": "생각보다 시간이 빨리 지나가 Is it already three?라고 놀랄 때 써요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Grew from memory out of the two words all + ready.",
+    "ko": "모두(all) 준비된(ready)이라는 두 낱말이 하나로 굳어진 말로 알려져 있어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "ready",
+    "ko": "준비된"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "l을 한 개만 적는 already이며, all ready와는 쓰임이 달라요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "벌써"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-084",
+  "type": "word",
+  "added_by": "app",
+  "en": "half past",
+  "ko": "30분",
+  "sound": "samsip-bun",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Say I go home at half past four to mean 4:30.",
+   "ko": "네 시 반(half past four)처럼 정각에서 30분이 지난 시각을 말할 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "half",
+    "ko": "절반"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "half의 l은 묵음이고, half past four는 four thirty(4:30)와 같은 시각이에요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-085",
+  "type": "word",
+  "added_by": "app",
+  "en": "cancel",
+  "ko": "취소하다",
+  "sound": "chwisohada",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Use this when you have to call off a meeting or reservation.",
+   "ko": "잡아 둔 약속이나 예약을 부득이하게 없던 일로 할 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "cancellation",
+    "ko": "취소"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "미국식 영어 과거형은 l을 한 번만 써서 canceled로 적어요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-086",
+  "type": "word",
+  "added_by": "app",
+  "en": "apartment",
+  "ko": "아파트",
+  "sound": "apateu",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Say I have a small apartment with three rooms when describing where you live.",
+   "ko": "방이 몇 개 있는 공동주택에 산다고 집을 소개할 때 써요."
+  },
+  "origin": {
+   "kind": "false_friend",
+   "text": {
+    "en": "Korean 아파트 usually implies a high-rise complex, while US English apartment covers any rented unit in a small or tall building.",
+    "ko": "한국어 '아파트'는 대단지 고층 건물을 떠올리지만 영어 apartment는 저층 건물의 임대 세대도 모두 포함해요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "apart",
+    "ko": "떨어져"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "줄여서 apt라고 적기도 하지만 말할 때는 네 음절 apartment로 다 발음해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-087",
+  "type": "word",
+  "added_by": "app",
+  "en": "bright",
+  "ko": "채광이 밝은",
+  "sound": "chaegwangi balgeun",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Ask Is it bright? when asking whether a room gets plenty of daylight.",
+   "ko": "방이나 거실에 햇빛이 잘 들어 환한지 물을 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "brighten",
+    "ko": "밝게 하다"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-088",
+  "type": "word",
+  "added_by": "app",
+  "en": "broken",
+  "ko": "고장 난",
+  "sound": "gojang nan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Use this adjective when a lamp, lock, or home appliance stops working.",
+   "ko": "집 안의 전등이나 기기가 작동하지 않을 때 써요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Past participle of break, used as an everyday adjective for things out of order.",
+    "ko": "동사 break의 과거분사형으로 물건이 망가지거나 고장 난 상태를 나타내요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "break",
+    "ko": "깨다; 고장 내다"
+   }
+  ],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-089",
+  "type": "word",
+  "added_by": "app",
+  "en": "dinner",
+  "ko": "저녁 식사",
+  "sound": "jeonyeok siksa",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Say I cooked dinner and went to bed early when talking about your evening.",
+   "ko": "집에서 저녁밥을 짓거나 친구를 저녁 식사에 초대할 때 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "not sure: Traced from memory to an old French verb meaning to break one's fast, though mealtime shifted from midday to evening.",
+    "ko": "확실하지 않아요: 단식을 깬다는 옛 프랑스어에서 왔으나 시대에 따라 낮 식사에서 저녁 식사로 뜻이 옮겨 간 것으로 기억해요."
+   },
+   "source": "from memory",
+   "sure": "not sure",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "dine",
+    "ko": "식사하다"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "I cooked dinner처럼 일반적인 끼니 이름 앞에는 관사 a나 the를 붙이지 않아요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-090",
+  "type": "word",
+  "added_by": "app",
+  "en": "living room",
+  "ko": "거실",
+  "sound": "geosil",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "List rooms in your home with a kitchen, a bedroom and a living room.",
+   "ko": "집 구조를 설명하며 가족이 모이는 거실을 말할 때 써요."
+  },
+  "origin": null,
+  "family": [],
+  "mistake": null,
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-091",
+  "type": "word",
+  "added_by": "app",
+  "en": "colleague",
+  "ko": "직장 동료",
+  "sound": "jikjang dongnyo",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Use this for someone you work alongside at a school, clinic, or office.",
+   "ko": "같은 직장이나 부서에서 함께 일하는 동료를 정중히 부를 때 써요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "From memory, joins col- (together) + a root meaning chosen for a shared duty.",
+    "ko": "함께(col-) 직무를 맡도록 뽑힌 사람이라는 라틴어 어근에서 온 말로 알려져 있어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "coworker",
+    "ko": "함께 일하는 동료"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "대학을 뜻하는 college(/ˈkɑːlɪdʒ/)와 철자·발음이 다르니 끝의 -gue(/ˈkɑːliːɡ/)를 확인하세요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-092",
+  "type": "word",
+  "added_by": "app",
+  "en": "press",
+  "ko": "누르다",
+  "sound": "nureuda",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Tell a coworker Press this button, then wait when showing how equipment works.",
+   "ko": "Press this button, then wait처럼 기계 버튼을 누르라고 안내할 때 써요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Shares its root with pressure and express, centered on pushing firmly.",
+    "ko": "힘주어 누른다는 뿌리를 pressure(압력)와 함께 나누는 단어예요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "pressure",
+    "ko": "압력"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "버튼을 누를 때는 push도 쓰지만 안내문에서는 Press this button을 특히 자주 써요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-093",
+  "type": "word",
+  "added_by": "app",
+  "en": "understand",
+  "ko": "이해하다",
+  "sound": "ihaehada",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Say Now I understand. Thank you once an explanation makes sense.",
+   "ko": "단어 뜻이나 설명을 알아들었을 때 Now I understand라고 말해요."
+  },
+  "origin": {
+   "kind": "english_root",
+   "text": {
+    "en": "not sure: Old English compound of under + stand, where under probably meant 'among' or 'close to' rather than 'beneath'.",
+    "ko": "확실하지 않아요: 옛 영어 under와 stand가 합쳐졌으며 여기서 under는 '아래'보다 '가까이 사이에'라는 뜻이었던 것으로 추정해요."
+   },
+   "source": "from memory",
+   "sure": "not sure",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "understanding",
+    "ko": "이해심"
+   },
+   {
+    "en": "misunderstand",
+    "ko": "오해하다"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "상태 동사라 I am understanding 대신 현재형 I understand로 말해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-094",
+  "type": "word",
+  "added_by": "app",
+  "en": "slowly",
+  "ko": "천천히",
+  "sound": "cheoncheonhi",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Ask Can you say it more slowly, please? when someone speaks too fast.",
+   "ko": "상대방의 말이 빠를 때 Can you say it more slowly, please?로 부탁해요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "slow",
+    "ko": "느린"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "비교급으로 '더 천천히'라고 할 때는 slower보다 more slowly가 정중하고 자연스러워요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "느리게"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-095",
+  "type": "word",
+  "added_by": "app",
+  "en": "send",
+  "ko": "보내다",
+  "sound": "bonaeda",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Use this verb in We send the letter today or when mailing a message.",
+   "ko": "편지나 메시지를 부치거나 전달할 때 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "sender",
+    "ko": "보내는 사람"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "과거형은 sended가 아니라 d를 t로 바꾼 sent예요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "발송하다"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-096",
+  "type": "word",
+  "added_by": "app",
+  "en": "nervous",
+  "ko": "긴장한",
+  "sound": "ginjanghan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Say Yesterday I was nervous when talking about how you felt before a test.",
+   "ko": "시험이나 면접 전에 마음이 떨렸다고 말할 때 I was nervous처럼 써요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "nerve",
+    "ko": "신경; 용기"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "한국어 '신경질적인'과 달리 영어 nervous는 시험 전 떨리고 긴장된다는 자연스러운 말이며, I was tension이 아니라 형용사 I was nervous로 써요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "초조한"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-097",
+  "type": "word",
+  "added_by": "app",
+  "en": "relaxed",
+  "ko": "마음이 편안한",
+  "sound": "maeumi pyeonanhan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Say I feel relaxed now once an exam or busy day is behind you.",
+   "ko": "시험이 끝나 긴장이 풀렸을 때 I feel relaxed now라고 말해요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Built from re- + lax (loose), describing tension loosening up.",
+    "ko": "느슨하다는 뜻의 lax에 re-가 붙어 팽팽하던 긴장이 풀린 상태를 뜻해요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "relax",
+    "ko": "쉬다; 긴장을 풀다"
+   },
+   {
+    "en": "relaxing",
+    "ko": "편안하게 해 주는"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "사람이 편안함을 느끼는 상태는 -ed를 붙인 I feel relaxed로 말해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-w-098",
+  "type": "word",
+  "added_by": "app",
+  "en": "wonderful",
+  "ko": "정말 멋진",
+  "sound": "jeongmal meotjin",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Exclaim Congratulations! That's wonderful! when a friend shares good news.",
+   "ko": "친구의 합격이나 기쁜 소식에 That's wonderful!이라고 함께 기뻐할 때 써요."
+  },
+  "origin": {
+   "kind": "word_family",
+   "text": {
+    "en": "Combines wonder + -ful, literally full of wonder and delight.",
+    "ko": "놀라움(wonder)이 가득하다(-ful)는 뜻이 합쳐져 아주 훌륭하다는 말이 되었어요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "wonder",
+    "ko": "경이로움; 궁금해하다"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "끝의 -ful은 l을 한 개만 적어요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "훌륭한"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-099",
+  "type": "word",
+  "added_by": "app",
+  "en": "pass",
+  "ko": "합격하다",
+  "sound": "hapgyeokada",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Say I passed my test to share that you succeeded on an exam.",
+   "ko": "시험에 붙었다고 말할 때 I passed my test처럼 목적어를 바로 붙여 써요."
+  },
+  "origin": {
+   "kind": "false_friend",
+   "text": {
+    "en": "Korean 패스하다 is used both for passing an exam and for skipping a turn, while English I passed my test means succeeding on the exam (and I'll pass skips a turn).",
+    "ko": "한국어 '패스하다'는 시험 합격과 차례를 건너뛰는 뜻에 둘 다 쓰이지만, 영어 I passed my test는 시험 합격을 뜻하고 건너뛸 때는 I'll pass라고 해요."
+   },
+   "source": "from memory",
+   "sure": "fairly",
+   "checked": false
+  },
+  "family": [
+   {
+    "en": "passing",
+    "ko": "통과; 합격"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "'차례를 건너뛸게요'라고 할 때는 I'll pass, '시험에 합격했어요'는 전치사 없이 I passed my test라고 해요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": [
+    "통과하다"
+   ]
+  }
+ },
+ {
+  "id": "lib-w-100",
+  "type": "word",
+  "added_by": "app",
+  "en": "tired",
+  "ko": "피곤한",
+  "sound": "pigonhan",
+  "line_id": null,
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Say I'm a little tired at the end of a long workday.",
+   "ko": "하루 일과를 마치고 몸이 지쳤을 때 I'm a little tired라고 말해요."
+  },
+  "origin": null,
+  "family": [
+   {
+    "en": "tiring",
+    "ko": "피곤하게 만드는"
+   }
+  ],
+  "mistake": {
+   "for": "ko>en",
+   "text": "내가 피곤할 때는 I'm tired를 쓰고, I'm tiring이라고 하면 '내가 남을 피곤하게 만든다'는 뜻이 돼요."
+  },
+  "status": "DRAFT",
+  "other": {
+   "en": [],
+   "ko": []
+  }
+ },
+ {
+  "id": "lib-p-001",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Good morning! How are you?",
+  "ko": "안녕하세요! 잘 지내세요?",
+  "sound": "annyeonghaseyo! jal jinaeseyo?",
+  "line_id": "conv-01-01-2",
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Greet a neighbor or coworker in the morning and check how they are.",
+   "ko": "아침에 이웃이나 동료를 만나 인사와 안부를 함께 건넬 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": {
+   "for": "en>ko",
+   "text": "안녕하세요 already works for morning, afternoon, and evening greetings."
+  },
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-002",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I'm fine, thank you. And you?",
+  "ko": "네, 잘 지내요. 감사합니다. 어떠세요?",
+  "sound": "ne, jal jinaeyo. gamsahamnida. eotteoseyo?",
+  "line_id": "conv-01-01-3",
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Reply politely when someone asks how you are and return the question.",
+   "ko": "안부 인사에 잘 지낸다고 답하면서 상대방의 안부도 되물을 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-003",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Have a nice day!",
+  "ko": "좋은 하루 보내세요!",
+  "sound": "joeun haru bonaeseyo!",
+  "line_id": "conv-01-01-5",
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Wish a neighbor, clerk, or friend a pleasant day as you part.",
+   "ko": "헤어질 때 상대방에게 기분 좋은 하루를 보내라고 인사할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-004",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Thank you very much!",
+  "ko": "정말 감사합니다!",
+  "sound": "jeongmal gamsahamnida!",
+  "line_id": "conv-01-04-2",
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "formal",
+  "use": {
+   "en": "Express warm, emphatic thanks when someone helps or serves you.",
+   "ko": "도움이나 친절을 받았을 때 정중하고 힘 있게 감사 인사를 전해요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-005",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "No problem.",
+  "ko": "별말씀을요.",
+  "sound": "byeolmalsseumeulyo.",
+  "line_id": "conv-01-04-5",
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Brush off thanks modestly after doing someone a small favor.",
+   "ko": "고맙다는 인사를 들었을 때 별말씀을요라며 겸손하게 답할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-006",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Is this seat free, please?",
+  "ko": "이 자리 비어 있어요?",
+  "sound": "i jari bieo isseoyo?",
+  "line_id": "conv-01-07-3",
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Check whether an empty chair at a cafe or waiting room is taken.",
+   "ko": "카페나 대기실에서 비어 보이는 의자에 앉아도 되는지 물을 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-007",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I'm very sorry.",
+  "ko": "정말 죄송합니다.",
+  "sound": "jeongmal joesonghamnida.",
+  "line_id": "conv-01-06-3",
+  "talk_id": null,
+  "topic": "greetings",
+  "manner": "formal",
+  "use": {
+   "en": "Apologize sincerely after bumping into someone or making a slip.",
+   "ko": "실수를 했거나 부딪혔을 때 진심으로 미안함을 전할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-008",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Hello! What would you like?",
+  "ko": "어서 오세요! 뭘 드릴까요?",
+  "sound": "eoseo oseyo! mwol deurilkkayo?",
+  "line_id": "conv-03-01-1",
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Hear this welcome from counter staff when you walk into a cafe.",
+   "ko": "카페나 식당에 들어섰을 때 직원이 반갑게 주문을 받으며 하는 말이에요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-009",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "A coffee, please.",
+  "ko": "커피 한 잔 주세요.",
+  "sound": "keopi han jan juseyo.",
+  "line_id": "conv-03-01-2",
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Order a single cup of coffee cleanly at a counter.",
+   "ko": "카페 계산대에서 커피 한 잔을 정중하게 주문할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": {
+   "for": "en>ko",
+   "text": "Use native counter 한 잔 (one cup) after 커피 and before 주세요."
+  },
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-010",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "No, that's all. Thank you.",
+  "ko": "아니요, 그게 다예요. 감사합니다.",
+  "sound": "aniyo, geuge dayeyo. gamsahamnida.",
+  "line_id": "conv-03-01-4",
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Let the cashier know you have finished ordering.",
+   "ko": "더 시킬 것이 있는지 물을 때 주문이 끝났다고 정중히 답해요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-011",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "What do you recommend?",
+  "ko": "뭘 추천하세요?",
+  "sound": "mwol chucheonhaseyo?",
+  "line_id": "conv-03-03-1",
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a server for their favorite dish on the menu.",
+   "ko": "처음 간 식당에서 어떤 음식이 맛있는지 추천을 부탁할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-012",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "The bill, please.",
+  "ko": "계산서 주세요.",
+  "sound": "gyesanseo juseyo.",
+  "line_id": "conv-03-06-1",
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Ask the server to bring the check after finishing your meal.",
+   "ko": "식사를 마친 뒤 자리나 계산대에서 계산서를 요청할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-013",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I like tea. And you?",
+  "ko": "저는 차를 좋아해요. 그쪽은요?",
+  "sound": "jeoneun chareul joahaeyo. geujjogeunyo?",
+  "line_id": "conv-03-07-2",
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Share what you enjoy drinking and ask your friend's preference.",
+   "ko": "차를 좋아한다고 말하면서 상대방의 취향도 자연스럽게 되물어요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-014",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I like coffee with milk.",
+  "ko": "저는 우유 넣은 커피를 좋아해요.",
+  "sound": "jeoneun uyu neoeun keopireul joahaeyo.",
+  "line_id": "conv-03-07-3",
+  "talk_id": null,
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Specify that you prefer your coffee with milk.",
+   "ko": "블랙커피 대신 우유를 넣은 커피를 좋아한다고 말할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-015",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Can I pay by card?",
+  "ko": "카드로 계산해도 돼요?",
+  "sound": "kadeuro gyesanhaedo dwaeyo?",
+  "line_id": "conv-03-06-3",
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Check at the register whether card payment is accepted.",
+   "ko": "계산대에서 현금 대신 카드로 결제할 수 있는지 확인할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-016",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Yes, I'm looking for a jacket.",
+  "ko": "네, 재킷을 찾고 있어요.",
+  "sound": "ne, jaekiseul chatgo isseoyo.",
+  "line_id": "conv-04-01-2",
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Tell a shop clerk which item you are browsing for.",
+   "ko": "매장 직원이 찾는 물건을 물었을 때 재킷을 찾는다고 답해요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-017",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Do you have this in medium?",
+  "ko": "이거 M 사이즈 있어요?",
+  "sound": "igeo em saijeu isseoyo?",
+  "line_id": "conv-04-02-1",
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Ask whether a piece of clothing comes in a medium size.",
+   "ko": "마음에 드는 옷의 중간 치수(M) 재고가 있는지 물어볼 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": {
+   "for": "ko>en",
+   "text": "치수 앞에는 전치사 in을 붙여 in medium, in large처럼 말해요."
+  },
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-018",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Can I try it on?",
+  "ko": "입어 봐도 돼요?",
+  "sound": "ibeo bwado dwaeyo?",
+  "line_id": "conv-04-02-3",
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Ask permission to test the fit in a dressing room.",
+   "ko": "옷이나 신발을 사기 전에 직접 착용해 봐도 되는지 물을 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-019",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Do you have a cheaper one?",
+  "ko": "더 싼 건 없어요?",
+  "sound": "deo ssan geon eopseoyo?",
+  "line_id": "conv-04-06-3",
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Ask if the shop carries a lower-priced option.",
+   "ko": "보여 준 상품이 비쌀 때 더 저렴한 다른 제품이 있는지 물어요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-020",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I'll take this one.",
+  "ko": "이걸로 할게요.",
+  "sound": "igeollo halgeyo.",
+  "line_id": "conv-04-07-1",
+  "talk_id": null,
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Tell the clerk you have decided to buy the item in front of you.",
+   "ko": "마음에 드는 물건을 고른 뒤 이것으로 사겠다고 결정해 말해요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": {
+   "for": "ko>en",
+   "text": "구매 결정을 말할 때는 I'll buy보다 I'll take this one을 훨씬 자주 써요."
+  },
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-021",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Excuse me, where is the station?",
+  "ko": "실례합니다, 역이 어디예요?",
+  "sound": "sillyehamnida, yeogi eodiyeyo?",
+  "line_id": "conv-05-01-1",
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Stop a passer-by politely to ask where the rail or subway station is.",
+   "ko": "길에서 행인에게 정중히 말을 걸어 역의 위치를 물어볼 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-022",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "No, it isn't far.",
+  "ko": "아니요, 멀지 않아요.",
+  "sound": "aniyo, meolji anayo.",
+  "line_id": "conv-05-01-4",
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Reassure someone on foot that their destination is close by.",
+   "ko": "목적지가 걸어가기에 멀지 않다고 안심시키며 알려 줄 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-023",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "How do I get to the station?",
+  "ko": "역에는 어떻게 가요?",
+  "sound": "yeogeneun eotteoke gayo?",
+  "line_id": "conv-05-02-1",
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Ask for step-by-step route directions to the station.",
+   "ko": "역까지 어떤 길로 가야 하는지 구체적인 경로를 물을 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-024",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Go straight, then turn left.",
+  "ko": "쭉 가서 왼쪽으로 도세요.",
+  "sound": "jjuk gaseo oenjjogeuro doseyo.",
+  "line_id": "conv-05-02-2",
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Give a clear two-step walking direction.",
+   "ko": "곧장 가다가 왼쪽으로 돌라고 간단명료하게 길을 알려 줄 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-025",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Does this bus go to the center?",
+  "ko": "이 버스는 시내에 가요?",
+  "sound": "i beoseuneun sinaee gayo?",
+  "line_id": "conv-05-04-1",
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Double-check with the driver before stepping onto a city bus.",
+   "ko": "버스를 타기 전에 시내 중심가로 가는 노선이 맞는지 확인해요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-026",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "When does the next train leave?",
+  "ko": "다음 기차는 몇 시에 출발해요?",
+  "sound": "daeum gichaneun myeot sie chulbalhaeyo?",
+  "line_id": "conv-05-08-1",
+  "talk_id": null,
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Ask at a station counter for the next train departure time.",
+   "ko": "기차역에서 바로 다음 열차가 몇 시에 떠나는지 물어볼 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-027",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "What day is it today?",
+  "ko": "오늘 무슨 요일이에요?",
+  "sound": "oneul museun yoirieyo?",
+  "line_id": "conv-06-01-1",
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Check which day of the week today is.",
+   "ko": "오늘이 무슨 요일인지 가볍게 확인할 때 쓰는 질문이에요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-028",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "What time is it?",
+  "ko": "지금 몇 시예요?",
+  "sound": "jigeum myeot siyeyo?",
+  "line_id": "conv-06-02-1",
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Ask the current time of day.",
+   "ko": "지금 몇 시인지 현재 시각을 물을 때 가장 널리 쓰는 표현이에요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-029",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Yes. I go home at half past four.",
+  "ko": "네. 저는 네 시 반에 집에 가요.",
+  "sound": "ne. jeoneun ne si bane jibe gayo.",
+  "line_id": "conv-06-02-4",
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Tell a friend or coworker what time you head home.",
+   "ko": "네 시 반에 집으로 돌아간다고 퇴근·하교 시각을 알릴 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-030",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Are you free on Saturday?",
+  "ko": "토요일에 시간 있어요?",
+  "sound": "toyoire sigan isseoyo?",
+  "line_id": "conv-06-04-1",
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Check whether a friend has open time this Saturday.",
+   "ko": "토요일에 약속을 잡기 전에 상대방의 시간이 비는지 먼저 물어요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-031",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Would you like to come to dinner?",
+  "ko": "저녁 먹으러 올래요?",
+  "sound": "jeonyeok meogeureo ollaeyo?",
+  "line_id": "conv-06-06-1",
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Invite a friend over for an evening meal.",
+   "ko": "친구를 저녁 식사 자리에 정중하고 따뜻하게 초대할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-032",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Thank you, but I can't on Sunday.",
+  "ko": "고맙지만 일요일은 안 돼요.",
+  "sound": "gomapjiman iryoireun an dwaeyo.",
+  "line_id": "conv-06-07-2",
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Decline an invitation gently while thanking the person for asking.",
+   "ko": "고마운 마음을 먼저 전하면서 그날은 참석하기 어렵다고 정중히 거절해요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-033",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Can we change the time?",
+  "ko": "시간을 바꿀 수 있을까요?",
+  "sound": "siganeul bakkul su isseulkkayo?",
+  "line_id": "conv-06-08-1",
+  "talk_id": null,
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Ask to move an existing appointment to another hour.",
+   "ko": "갑자기 일정이 생겨 잡아 둔 약속 시각을 조정하고 싶을 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-034",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "What time do you get up?",
+  "ko": "몇 시에 일어나요?",
+  "sound": "myeot sie ireonayo?",
+  "line_id": "conv-07-01-1",
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Ask someone what time they wake up in the morning.",
+   "ko": "아침에 보통 몇 시에 잠에서 깨어 일어나는지 일과를 물을 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-035",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I drink coffee and eat breakfast.",
+  "ko": "커피를 마시고 아침을 먹어요.",
+  "sound": "keopireul masigo achimeul meogeoyo.",
+  "line_id": "conv-07-01-4",
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Describe a simple morning routine at home.",
+   "ko": "아침에 일어나 커피를 마시고 식사하는 일상을 말할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-036",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I have a small apartment with three rooms.",
+  "ko": "방이 세 개인 작은 아파트에 살아요.",
+  "sound": "bangi se gaein jageun apateue sarayo.",
+  "line_id": "conv-07-03-2",
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Describe the size and room count of your apartment.",
+   "ko": "방이 세 개 있는 아담한 집에 산다고 주거 공간을 소개할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-037",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Hello, it's me. Can you talk now?",
+  "ko": "여보세요, 저예요. 지금 통화할 수 있어요?",
+  "sound": "yeoboseyo, jeoyeyo. jigeum tonghwahal su isseoyo?",
+  "line_id": "conv-07-06-2",
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Check at the start of a phone call whether the other person has a moment.",
+   "ko": "전화를 걸어 지금 잠시 통화할 여유가 있는지 먼저 배려하며 물어요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-038",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Hello. The light in my kitchen doesn't work.",
+  "ko": "안녕하세요. 부엌 전등이 안 켜져요.",
+  "sound": "annyeonghaseyo. bueok jeondeungi an kyeojyeoyo.",
+  "line_id": "conv-07-08-1",
+  "talk_id": null,
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Report a broken light fixture in your kitchen.",
+   "ko": "집 부엌 전등이 켜지지 않는다고 수리 담당자에게 알릴 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-039",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I work at a school. And you?",
+  "ko": "저는 학교에서 일해요. 그쪽은요?",
+  "sound": "jeoneun hakgyoeseo ilhaeyo. geujjogeunyo?",
+  "line_id": "conv-02-02-2",
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Tell someone where you work and ask about their work in return.",
+   "ko": "학교에서 일한다고 소개하면서 상대방은 무슨 일을 하는지 되물어요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-040",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Excuse me, can you help me?",
+  "ko": "실례합니다, 도와주실 수 있어요?",
+  "sound": "sillyehamnida, dowajusil su isseoyo?",
+  "line_id": "conv-08-03-1",
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a coworker politely for a hand.",
+   "ko": "직장 동료나 주변 사람에게 정중히 도움을 요청할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-041",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I don't know how to use this machine.",
+  "ko": "이 기계를 어떻게 쓰는지 몰라요.",
+  "sound": "i gigyereul eotteoke sseuneunji mollayo.",
+  "line_id": "conv-08-03-3",
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Explain straightforwardly that you are unfamiliar with a piece of equipment.",
+   "ko": "기계 작동법을 몰라 배워야 할 때 솔직하고 분명하게 말해요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-042",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Press this button, then wait.",
+  "ko": "이 버튼을 누르고 기다리세요.",
+  "sound": "i beoteuneul nureugo gidariseyo.",
+  "line_id": "conv-08-03-4",
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Give a coworker a simple one-button instruction.",
+   "ko": "이 버튼을 누른 뒤 잠시 기다리라고 차근차근 안내할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-043",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Sorry, what does this word mean?",
+  "ko": "죄송해요, 이 단어는 무슨 뜻이에요?",
+  "sound": "joesonghaeyo, i daneoneun museun tteusieyo?",
+  "line_id": "conv-08-04-1",
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a colleague or teacher to explain an unfamiliar word.",
+   "ko": "모르는 단어를 가리키며 무슨 뜻인지 정중하게 질문할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-044",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Can you say it more slowly, please?",
+  "ko": "좀 더 천천히 말해 주시겠어요?",
+  "sound": "jom deo cheoncheonhi malhae jusigesseoyo?",
+  "line_id": "conv-08-04-3",
+  "talk_id": null,
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Ask someone to repeat an explanation at a slower pace.",
+   "ko": "말이 빨라 놓쳤을 때 조금 더 천천히 말해 달라고 부탁해요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-045",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I'm a little tired.",
+  "ko": "조금 피곤해요.",
+  "sound": "jogeum pigonhaeyo.",
+  "line_id": "conv-01-02-3",
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Let a friend know you are feeling a bit worn out.",
+   "ko": "저녁에 조금 피곤한 상태라고 솔직하게 컨디션을 말할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-046",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Yes, we walked and talked a lot.",
+  "ko": "네, 걸으면서 이야기를 많이 했어요.",
+  "sound": "ne, georeumyeonseo iyagireul mani haesseoyo.",
+  "line_id": "conv-10-01-4",
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Look back fondly on a long walk and chat with someone close.",
+   "ko": "함께 걸으며 이야기를 많이 나누어 좋았다고 어제 일을 들려줘요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-047",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "How do you feel today?",
+  "ko": "오늘 기분이 어때요?",
+  "sound": "oneul gibuni eottaeyo?",
+  "line_id": "conv-10-07-1",
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Check in on a friend's mood today.",
+   "ko": "친구의 오늘 기분이나 마음 상태가 어떤지 다정하게 물어볼 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-048",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "I feel happy. I passed my test.",
+  "ko": "기뻐요. 시험에 합격했어요.",
+  "sound": "gippeoyo. siheome hapgyeokaesseoyo.",
+  "line_id": "conv-10-07-2",
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Share happy news right after passing an exam.",
+   "ko": "시험에 합격해 기쁘다고 좋은 소식과 감정을 함께 전할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-049",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Congratulations! That's wonderful!",
+  "ko": "축하해요! 정말 잘됐어요!",
+  "sound": "chukahaeyo! jeongmal jaldwaesseoyo!",
+  "line_id": "conv-10-07-3",
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Celebrate a friend's good news wholeheartedly.",
+   "ko": "합격이나 좋은 소식을 들었을 때 진심으로 축하하며 기뻐해 주는 말이에요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-p-050",
+  "type": "phrase",
+  "added_by": "app",
+  "en": "Yes. I feel relaxed now.",
+  "ko": "네, 이제 마음이 편해요.",
+  "sound": "ne, ije maeumi pyeonhaeyo.",
+  "line_id": "conv-10-07-6",
+  "talk_id": null,
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Express relief once a stressful test or task is over.",
+   "ko": "긴장되던 일을 마치고 이제 마음이 한결 놓인다고 말할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-001",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Good morning",
+  "ko": "아침 인사",
+  "sound": "achim insa",
+  "line_id": null,
+  "talk_id": "talk-01-01",
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Practice a full morning greeting and farewell with a neighbor.",
+   "ko": "아침에 이웃과 인사를 나누고 헤어지기까지의 흐름을 연습할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-002",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Thank you",
+  "ko": "감사 인사",
+  "sound": "gamsa insa",
+  "line_id": null,
+  "talk_id": "talk-01-04",
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Practice thanking a server warmly and responding to thanks.",
+   "ko": "점원에게 고마움을 전하고 답례 인사를 주고받는 대화를 익힐 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-003",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Excuse me",
+  "ko": "실례합니다",
+  "sound": "sillyehamnida",
+  "line_id": null,
+  "talk_id": "talk-01-07",
+  "topic": "greetings",
+  "manner": "polite",
+  "use": {
+   "en": "Practice getting a stranger's attention to ask for an open seat.",
+   "ko": "낯선 사람에게 빈자리에 앉아도 되는지 정중히 묻는 상황에 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-004",
+  "type": "talk",
+  "added_by": "app",
+  "en": "At the café",
+  "ko": "카페에서",
+  "sound": "kapeeseo",
+  "line_id": null,
+  "talk_id": "talk-03-01",
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Walk through ordering a single coffee and closing the order at a cafe.",
+   "ko": "카페에서 커피를 주문하고 주문을 마무리하는 기본 대화예요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-005",
+  "type": "talk",
+  "added_by": "app",
+  "en": "The bill",
+  "ko": "계산서",
+  "sound": "gyesanseo",
+  "line_id": null,
+  "talk_id": "talk-03-06",
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Walk through asking for the check and paying by card after eating.",
+   "ko": "식사를 마친 뒤 계산서를 달라고 하고 카드로 결제할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-006",
+  "type": "talk",
+  "added_by": "app",
+  "en": "What I like",
+  "ko": "좋아하는 것",
+  "sound": "joahaneun geot",
+  "line_id": null,
+  "talk_id": "talk-03-07",
+  "topic": "food",
+  "manner": "polite",
+  "use": {
+   "en": "Compare drink preferences such as tea, milk, and sugar with a friend.",
+   "ko": "친구와 차, 우유, 설탕 같은 음료 취향을 주고받을 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-007",
+  "type": "talk",
+  "added_by": "app",
+  "en": "The right size",
+  "ko": "맞는 사이즈",
+  "sound": "manneun saijeu",
+  "line_id": null,
+  "talk_id": "talk-04-02",
+  "topic": "shopping",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a clerk for sizes, try on an item, and switch to a larger size.",
+   "ko": "옷 가게에서 치수를 묻고 입어 본 뒤 더 큰 사이즈로 바꿀 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-008",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Where is the station?",
+  "ko": "역이 어디예요?",
+  "sound": "yeogi eodiyeyo?",
+  "line_id": null,
+  "talk_id": "talk-05-01",
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a passer-by where the station is and whether it is close.",
+   "ko": "길에서 역의 위치와 가까운 거리인지 확인하는 짧은 대화예요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-009",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Left, right, straight",
+  "ko": "왼쪽, 오른쪽, 직진",
+  "sound": "oenjjok, oreunjjok, jikjin",
+  "line_id": null,
+  "talk_id": "talk-05-02",
+  "topic": "getting_around",
+  "manner": "polite",
+  "use": {
+   "en": "Follow and repeat back straight, left, and right walking directions.",
+   "ko": "직진과 좌회전, 우회전 길 안내를 듣고 되짚어 확인할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-010",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Days of the week",
+  "ko": "요일",
+  "sound": "yoil",
+  "line_id": null,
+  "talk_id": "talk-06-01",
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Name days of the week and settle on Wednesday to meet.",
+   "ko": "요일을 확인하고 수요일에 만나기로 약속을 정하는 대화예요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-011",
+  "type": "talk",
+  "added_by": "app",
+  "en": "What time is it?",
+  "ko": "지금 몇 시예요?",
+  "sound": "jigeum myeot siyeyo?",
+  "line_id": null,
+  "talk_id": "talk-06-02",
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Check the current hour and agree to head home together at 4:30.",
+   "ko": "현재 시각을 묻고 네 시 반에 함께 집에 가기로 정할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-012",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Making a plan",
+  "ko": "약속 잡기",
+  "sound": "yaksok japgi",
+  "line_id": null,
+  "talk_id": "talk-06-04",
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Suggest a Saturday park outing and pick a meeting hour.",
+   "ko": "토요일에 공원에 가자고 제안하고 만날 시각을 정할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-013",
+  "type": "talk",
+  "added_by": "app",
+  "en": "An invitation",
+  "ko": "초대",
+  "sound": "chodae",
+  "line_id": null,
+  "talk_id": "talk-06-06",
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Invite a friend to Friday dinner and check what food they enjoy.",
+   "ko": "금요일 저녁 식사에 친구를 초대하고 좋아하는 메뉴를 물을 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-014",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Changing the time",
+  "ko": "시간 바꾸기",
+  "sound": "sigan bakkugi",
+  "line_id": null,
+  "talk_id": "talk-06-08",
+  "topic": "time_and_plans",
+  "manner": "polite",
+  "use": {
+   "en": "Move a meeting to a later hour politely when work comes up.",
+   "ko": "일이 생겨 약속 시각을 오후로 정중히 옮길 때 쓰는 대화예요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-015",
+  "type": "talk",
+  "added_by": "app",
+  "en": "My home",
+  "ko": "우리 집",
+  "sound": "uri jip",
+  "line_id": null,
+  "talk_id": "talk-07-03",
+  "topic": "home",
+  "manner": "polite",
+  "use": {
+   "en": "Describe the rooms and daylight in your apartment to a friend.",
+   "ko": "살고 있는 집의 방 개수와 밝은 분위기를 소개할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-016",
+  "type": "talk",
+  "added_by": "app",
+  "en": "What do you do?",
+  "ko": "무슨 일을 하세요?",
+  "sound": "museun ireul haseyo?",
+  "line_id": null,
+  "talk_id": "talk-02-02",
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Exchange what you do for a living and how you feel about your work.",
+   "ko": "서로 어떤 일을 하는지 묻고 일에 대한 생각을 나눌 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-017",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Asking for help",
+  "ko": "도움 청하기",
+  "sound": "doum cheonghagi",
+  "line_id": null,
+  "talk_id": "talk-08-03",
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Ask a coworker to show you how an unfamiliar machine works.",
+   "ko": "동료에게 기계 작동법을 배우고 맞게 눌렀는지 확인할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-018",
+  "type": "talk",
+  "added_by": "app",
+  "en": "What does it mean?",
+  "ko": "무슨 뜻이에요?",
+  "sound": "museun tteusieyo?",
+  "line_id": null,
+  "talk_id": "talk-08-04",
+  "topic": "work_and_study",
+  "manner": "polite",
+  "use": {
+   "en": "Ask what a word means, request slower speech, and hear an example.",
+   "ko": "모르는 단어의 뜻과 예문을 천천히 다시 들어 이해할 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-019",
+  "type": "talk",
+  "added_by": "app",
+  "en": "Yesterday",
+  "ko": "어제",
+  "sound": "eoje",
+  "line_id": null,
+  "talk_id": "talk-10-01",
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Tell a friend about a pleasant park walk and quiet evening yesterday.",
+   "ko": "어제 공원을 산책하고 저녁을 보낸 이야기를 차분히 들려줄 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ },
+ {
+  "id": "lib-t-020",
+  "type": "talk",
+  "added_by": "app",
+  "en": "How I feel",
+  "ko": "내 기분",
+  "sound": "nae gibun",
+  "line_id": null,
+  "talk_id": "talk-10-07",
+  "topic": "feelings",
+  "manner": "polite",
+  "use": {
+   "en": "Share relief and happiness with a friend after passing an exam.",
+   "ko": "시험 합격 후 기쁨과 홀가분한 마음을 친구와 나눌 때 써요."
+  },
+  "origin": null,
+  "family": null,
+  "mistake": null,
+  "status": "DRAFT"
+ }
+]

@@ -1,0 +1,74 @@
+{
+ "what": "The only fingerings you may state. Fingers: 1 thumb to 5 little finger. Anything not listed here gets no finger number.",
+ "five_finger_position": {
+  "right": "finger = scale step 1 to 5 (C=1 D=2 E=3 F=4 G=5 in the C position)",
+  "left": "finger = 6 minus the step (C=5 D=4 E=3 F=2 G=1 in the C position)"
+ },
+ "one_octave_major_scale": {
+  "keys": [
+   "C",
+   "G",
+   "D",
+   "A",
+   "E"
+  ],
+  "right": [
+   1,
+   2,
+   3,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "left": [
+   5,
+   4,
+   3,
+   2,
+   1,
+   3,
+   2,
+   1
+  ],
+  "note": "Listed from the key note up to the octave; the same fingers coming down."
+ },
+ "two_octave_C_major": {
+  "right": [
+   1,
+   2,
+   3,
+   1,
+   2,
+   3,
+   4,
+   1,
+   2,
+   3,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "left": [
+   5,
+   4,
+   3,
+   2,
+   1,
+   3,
+   2,
+   1,
+   4,
+   3,
+   2,
+   1,
+   3,
+   2,
+   1
+  ]
+ },
+ "none": "F, B flat and E flat major, and every minor scale: no finger numbers."
+}

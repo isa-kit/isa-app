@@ -1,0 +1,1721 @@
+{
+  "plan": "read-levels",
+  "row": 3,
+  "level": 2,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "A message from a friend",
+        "ko": "친구에게서 온 메시지",
+        "fr": "Un message d'un ami",
+        "de": "Eine Nachricht von einem Freund",
+        "ja": "友だちからのメッセージ"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-01-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hi Mina!",
+            "ko": "미나, 안녕!",
+            "fr": "Salut Mina !",
+            "de": "Hallo Mina!",
+            "ja": "ミナ、こんにちは！"
+          }
+        },
+        {
+          "id": "read-03-01-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Are you free on Saturday?",
+            "ko": "토요일에 시간 있어요?",
+            "fr": "Es-tu libre samedi ?",
+            "de": "Hast du am Samstag Zeit?",
+            "ja": "土曜日は空いていますか。"
+          }
+        },
+        {
+          "id": "read-03-01-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Can we meet at the park?",
+            "ko": "공원에서 만날까요?",
+            "fr": "On peut se retrouver au parc ?",
+            "de": "Können wir uns im Park treffen?",
+            "ja": "公園で会えますか。"
+          }
+        },
+        {
+          "id": "read-03-01-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I will be there at 3:00.",
+            "ko": "3시에 거기 있을게요.",
+            "fr": "J'y serai à 15 h.",
+            "de": "Ich bin um 15 Uhr dort.",
+            "ja": "私は3時にそこにいます。"
+          }
+        },
+        {
+          "id": "read-03-01-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Can you bring your bike?",
+            "ko": "자전거 가져올 수 있어요?",
+            "fr": "Peux-tu apporter ton vélo ?",
+            "de": "Kannst du dein Fahrrad mitbringen?",
+            "ja": "自転車を持ってこられますか。"
+          }
+        },
+        {
+          "id": "read-03-01-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "See you soon!",
+            "ko": "곧 만나요!",
+            "fr": "À bientôt !",
+            "de": "Bis bald!",
+            "ja": "またすぐ会いましょう！"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-01-q1",
+          "q": {
+            "en": "What day does Leo ask about?",
+            "ko": "레오는 무슨 요일에 대해 묻나요?",
+            "fr": "De quel jour Léo parle-t-il ?",
+            "de": "Nach welchem Tag fragt Leo?",
+            "ja": "レオは何曜日について聞いていますか。"
+          },
+          "options": [
+            {
+              "en": "Sunday",
+              "ko": "일요일",
+              "fr": "Dimanche",
+              "de": "Sonntag",
+              "ja": "日曜日"
+            },
+            {
+              "en": "Saturday",
+              "ko": "토요일",
+              "fr": "Samedi",
+              "de": "Samstag",
+              "ja": "土曜日"
+            },
+            {
+              "en": "Monday",
+              "ko": "월요일",
+              "fr": "Lundi",
+              "de": "Montag",
+              "ja": "月曜日"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-03-01-q2",
+          "q": {
+            "en": "Where do they want to meet?",
+            "ko": "두 사람은 어디에서 만나고 싶어 하나요?",
+            "fr": "Où veulent-ils se retrouver ?",
+            "de": "Wo wollen sie sich treffen?",
+            "ja": "二人はどこで会いたいですか。"
+          },
+          "options": [
+            {
+              "en": "At school",
+              "ko": "학교",
+              "fr": "À l'école",
+              "de": "In der Schule",
+              "ja": "学校"
+            },
+            {
+              "en": "At a shop",
+              "ko": "가게",
+              "fr": "Dans un magasin",
+              "de": "In einem Laden",
+              "ja": "店"
+            },
+            {
+              "en": "At the park",
+              "ko": "공원",
+              "fr": "Au parc",
+              "de": "Im Park",
+              "ja": "公園"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-03-01-q3",
+          "q": {
+            "en": "What does Leo ask Mina to bring?",
+            "ko": "레오는 미나에게 무엇을 가져오라고 하나요?",
+            "fr": "Que Léo demande-t-il à Mina d'apporter ?",
+            "de": "Was soll Mina laut Leo mitbringen?",
+            "ja": "レオはミナに何を持ってくるように言っていますか。"
+          },
+          "options": [
+            {
+              "en": "Her bike",
+              "ko": "자전거",
+              "fr": "Son vélo",
+              "de": "Ihr Fahrrad",
+              "ja": "自転車"
+            },
+            {
+              "en": "A ball",
+              "ko": "공",
+              "fr": "Un ballon",
+              "de": "Einen Ball",
+              "ja": "ボール"
+            },
+            {
+              "en": "Some soup",
+              "ko": "수프",
+              "fr": "De la soupe",
+              "de": "Suppe",
+              "ja": "スープ"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "A message from a shop",
+        "ko": "가게에서 온 메시지",
+        "fr": "Un message d'un magasin",
+        "de": "Eine Nachricht von einem Laden",
+        "ja": "店からのメッセージ"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-02-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hello!",
+            "ko": "안녕하세요!",
+            "fr": "Bonjour !",
+            "de": "Guten Tag!",
+            "ja": "こんにちは。"
+          }
+        },
+        {
+          "id": "read-03-02-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Your order is ready.",
+            "ko": "주문하신 물건이 준비되었습니다.",
+            "fr": "Votre commande est prête.",
+            "de": "Ihre Bestellung ist fertig.",
+            "ja": "ご注文の品の準備ができました。"
+          }
+        },
+        {
+          "id": "read-03-02-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "You can pick it up today.",
+            "ko": "오늘 받아 가실 수 있습니다.",
+            "fr": "Vous pouvez la retirer aujourd'hui.",
+            "de": "Sie können sie heute abholen.",
+            "ja": "今日、受け取れます。"
+          }
+        },
+        {
+          "id": "read-03-02-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The shop is open until 6:00 p.m.",
+            "ko": "가게는 오후 6시까지 엽니다.",
+            "fr": "Le magasin est ouvert jusqu'à 18 h.",
+            "de": "Der Laden ist bis 18 Uhr geöffnet.",
+            "ja": "店は午後6時まで開いています。"
+          }
+        },
+        {
+          "id": "read-03-02-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Please bring this message.",
+            "ko": "이 메시지를 가져오세요.",
+            "fr": "Veuillez apporter ce message.",
+            "de": "Bitte bringen Sie diese Nachricht mit.",
+            "ja": "このメッセージを持ってきてください。"
+          }
+        },
+        {
+          "id": "read-03-02-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you!",
+            "ko": "감사합니다!",
+            "fr": "Merci !",
+            "de": "Vielen Dank!",
+            "ja": "ありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-02-q1",
+          "q": {
+            "en": "What is ready?",
+            "ko": "무엇이 준비되었나요?",
+            "fr": "Qu'est-ce qui est prêt ?",
+            "de": "Was ist fertig?",
+            "ja": "何の準備ができましたか。"
+          },
+          "options": [
+            {
+              "en": "The order",
+              "ko": "주문한 물건",
+              "fr": "La commande",
+              "de": "Die Bestellung",
+              "ja": "注文の品"
+            },
+            {
+              "en": "A bus",
+              "ko": "버스",
+              "fr": "Un bus",
+              "de": "Ein Bus",
+              "ja": "バス"
+            },
+            {
+              "en": "A table",
+              "ko": "식탁",
+              "fr": "Une table",
+              "de": "Ein Tisch",
+              "ja": "テーブル"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-03-02-q2",
+          "q": {
+            "en": "Until what time is the shop open?",
+            "ko": "가게는 몇 시까지 여나요?",
+            "fr": "Jusqu'à quelle heure le magasin est-il ouvert ?",
+            "de": "Bis wann ist der Laden geöffnet?",
+            "ja": "店は何時まで開いていますか。"
+          },
+          "options": [
+            {
+              "en": "Until 9:00 a.m.",
+              "ko": "오전 9시",
+              "fr": "Jusqu'à 9 h",
+              "de": "Bis 9 Uhr",
+              "ja": "午前9時"
+            },
+            {
+              "en": "Until 6:00 p.m.",
+              "ko": "오후 6시",
+              "fr": "Jusqu'à 18 h",
+              "de": "Bis 18 Uhr",
+              "ja": "午後6時"
+            },
+            {
+              "en": "Until 12:00",
+              "ko": "12시",
+              "fr": "Jusqu'à 12 h",
+              "de": "Bis 12 Uhr",
+              "ja": "12時"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-03-02-q3",
+          "q": {
+            "en": "What should you bring to the shop?",
+            "ko": "가게에 무엇을 가져가야 하나요?",
+            "fr": "Que faut-il apporter au magasin ?",
+            "de": "Was soll man in den Laden mitbringen?",
+            "ja": "店に何を持っていきますか。"
+          },
+          "options": [
+            {
+              "en": "A pen",
+              "ko": "펜",
+              "fr": "Un stylo",
+              "de": "Einen Stift",
+              "ja": "ペン"
+            },
+            {
+              "en": "A bag",
+              "ko": "가방",
+              "fr": "Un sac",
+              "de": "Eine Tasche",
+              "ja": "かばん"
+            },
+            {
+              "en": "This message",
+              "ko": "이 메시지",
+              "fr": "Ce message",
+              "de": "Diese Nachricht",
+              "ja": "このメッセージ"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "A message about lunch",
+        "ko": "점심 약속 메시지",
+        "fr": "Un message pour le déjeuner",
+        "de": "Eine Nachricht zum Mittagessen",
+        "ja": "昼ごはんのメッセージ"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-03-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hi Leo!",
+            "ko": "레오, 안녕!",
+            "fr": "Salut Léo !",
+            "de": "Hallo Leo!",
+            "ja": "レオ、こんにちは！"
+          }
+        },
+        {
+          "id": "read-03-03-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Can you come for lunch on Sunday?",
+            "ko": "일요일 점심 먹으러 올 수 있어요?",
+            "fr": "Peux-tu venir déjeuner dimanche ?",
+            "de": "Kannst du am Sonntag zum Mittagessen kommen?",
+            "ja": "日曜日に昼ごはんを食べに来られますか。"
+          }
+        },
+        {
+          "id": "read-03-03-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "We will eat at 12:30.",
+            "ko": "12시 30분에 먹을 거예요.",
+            "fr": "On mangera à 12 h 30.",
+            "de": "Wir essen um 12:30 Uhr.",
+            "ja": "12時30分に食べます。"
+          }
+        },
+        {
+          "id": "read-03-03-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I will make rice and soup.",
+            "ko": "제가 밥이랑 수프를 만들게요.",
+            "fr": "Je ferai du riz et de la soupe.",
+            "de": "Ich koche Reis und Suppe.",
+            "ja": "私がご飯とスープを作ります。"
+          }
+        },
+        {
+          "id": "read-03-03-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Can you bring some fruit?",
+            "ko": "과일 좀 가져올 수 있어요?",
+            "fr": "Peux-tu apporter des fruits ?",
+            "de": "Kannst du etwas Obst mitbringen?",
+            "ja": "果物を持ってきてくれますか。"
+          }
+        },
+        {
+          "id": "read-03-03-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Please write back.",
+            "ko": "답장해 주세요.",
+            "fr": "Réponds-moi, s'il te plaît.",
+            "de": "Schreib bitte zurück.",
+            "ja": "返事をください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-03-q1",
+          "q": {
+            "en": "What day is the lunch?",
+            "ko": "점심은 무슨 요일인가요?",
+            "fr": "Quel jour a lieu le déjeuner ?",
+            "de": "An welchem Tag ist das Mittagessen?",
+            "ja": "昼ごはんは何曜日ですか。"
+          },
+          "options": [
+            {
+              "en": "Saturday",
+              "ko": "토요일",
+              "fr": "Samedi",
+              "de": "Samstag",
+              "ja": "土曜日"
+            },
+            {
+              "en": "Sunday",
+              "ko": "일요일",
+              "fr": "Dimanche",
+              "de": "Sonntag",
+              "ja": "日曜日"
+            },
+            {
+              "en": "Friday",
+              "ko": "금요일",
+              "fr": "Vendredi",
+              "de": "Freitag",
+              "ja": "金曜日"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-03-03-q2",
+          "q": {
+            "en": "What will the writer make?",
+            "ko": "쓴 사람은 무엇을 만들 건가요?",
+            "fr": "Que va préparer la personne ?",
+            "de": "Was kocht die Person?",
+            "ja": "書いた人は何を作りますか。"
+          },
+          "options": [
+            {
+              "en": "Bread and milk",
+              "ko": "빵과 우유",
+              "fr": "Du pain et du lait",
+              "de": "Brot und Milch",
+              "ja": "パンと牛乳"
+            },
+            {
+              "en": "Fruit and tea",
+              "ko": "과일과 차",
+              "fr": "Des fruits et du thé",
+              "de": "Obst und Tee",
+              "ja": "果物とお茶"
+            },
+            {
+              "en": "Rice and soup",
+              "ko": "밥과 수프",
+              "fr": "Du riz et de la soupe",
+              "de": "Reis und Suppe",
+              "ja": "ご飯とスープ"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-03-03-q3",
+          "q": {
+            "en": "What time will they eat?",
+            "ko": "몇 시에 먹나요?",
+            "fr": "À quelle heure mangeront-ils ?",
+            "de": "Wann essen sie?",
+            "ja": "何時に食べますか。"
+          },
+          "options": [
+            {
+              "en": "At 12:30",
+              "ko": "12시 30분",
+              "fr": "À 12 h 30",
+              "de": "Um 12:30 Uhr",
+              "ja": "12時30分"
+            },
+            {
+              "en": "At 1:30",
+              "ko": "1시 30분",
+              "fr": "À 13 h 30",
+              "de": "Um 13:30 Uhr",
+              "ja": "1時30分"
+            },
+            {
+              "en": "At 11:30",
+              "ko": "11시 30분",
+              "fr": "À 11 h 30",
+              "de": "Um 11:30 Uhr",
+              "ja": "11時30分"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "A late bus",
+        "ko": "늦는 버스",
+        "fr": "Un bus en retard",
+        "de": "Ein verspäteter Bus",
+        "ja": "遅れているバス"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-04-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hi Mina!",
+            "ko": "미나, 안녕!",
+            "fr": "Salut Mina !",
+            "de": "Hallo Mina!",
+            "ja": "ミナ、こんにちは！"
+          }
+        },
+        {
+          "id": "read-03-04-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "My bus is late.",
+            "ko": "버스가 늦어요.",
+            "fr": "Mon bus est en retard.",
+            "de": "Mein Bus hat Verspätung.",
+            "ja": "バスが遅れています。"
+          }
+        },
+        {
+          "id": "read-03-04-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I will be ten minutes late.",
+            "ko": "십 분 늦을 거예요.",
+            "fr": "J'aurai dix minutes de retard.",
+            "de": "Ich komme zehn Minuten später.",
+            "ja": "10分遅れます。"
+          }
+        },
+        {
+          "id": "read-03-04-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Can you wait at the door?",
+            "ko": "문 앞에서 기다려 줄 수 있어요?",
+            "fr": "Peux-tu m'attendre à la porte ?",
+            "de": "Kannst du an der Tür warten?",
+            "ja": "ドアの前で待っていてくれますか。"
+          }
+        },
+        {
+          "id": "read-03-04-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I'm sorry!",
+            "ko": "미안해요!",
+            "fr": "Pardon !",
+            "de": "Es tut mir leid!",
+            "ja": "ごめんなさい！"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-04-q1",
+          "q": {
+            "en": "Why will the writer be late?",
+            "ko": "쓴 사람은 왜 늦나요?",
+            "fr": "Pourquoi la personne sera-t-elle en retard ?",
+            "de": "Warum kommt die Person zu spät?",
+            "ja": "書いた人はなぜ遅れますか。"
+          },
+          "options": [
+            {
+              "en": "The bus is late",
+              "ko": "버스가 늦어서",
+              "fr": "Le bus est en retard",
+              "de": "Der Bus hat Verspätung",
+              "ja": "バスが遅れているから"
+            },
+            {
+              "en": "Her bag is lost",
+              "ko": "가방을 잃어버려서",
+              "fr": "Son sac est perdu",
+              "de": "Die Tasche ist weg",
+              "ja": "かばんをなくしたから"
+            },
+            {
+              "en": "The shop is closed",
+              "ko": "가게가 문을 닫아서",
+              "fr": "Le magasin est fermé",
+              "de": "Der Laden ist zu",
+              "ja": "店が閉まっているから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-03-04-q2",
+          "q": {
+            "en": "How late will the writer be?",
+            "ko": "얼마나 늦나요?",
+            "fr": "De combien de retard ?",
+            "de": "Wie viel später kommt die Person?",
+            "ja": "どれくらい遅れますか。"
+          },
+          "options": [
+            {
+              "en": "Five minutes",
+              "ko": "오 분",
+              "fr": "Cinq minutes",
+              "de": "Fünf Minuten",
+              "ja": "5分"
+            },
+            {
+              "en": "One hour",
+              "ko": "한 시간",
+              "fr": "Une heure",
+              "de": "Eine Stunde",
+              "ja": "1時間"
+            },
+            {
+              "en": "Ten minutes",
+              "ko": "십 분",
+              "fr": "Dix minutes",
+              "de": "Zehn Minuten",
+              "ja": "10分"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-03-04-q3",
+          "q": {
+            "en": "Where should Mina wait?",
+            "ko": "미나는 어디에서 기다려야 하나요?",
+            "fr": "Où Mina doit-elle attendre ?",
+            "de": "Wo soll Mina warten?",
+            "ja": "ミナはどこで待ちますか。"
+          },
+          "options": [
+            {
+              "en": "At the park",
+              "ko": "공원",
+              "fr": "Au parc",
+              "de": "Im Park",
+              "ja": "公園"
+            },
+            {
+              "en": "At the door",
+              "ko": "문 앞",
+              "fr": "À la porte",
+              "de": "An der Tür",
+              "ja": "ドアの前"
+            },
+            {
+              "en": "At the bus stop",
+              "ko": "버스 정류장",
+              "fr": "À l'arrêt de bus",
+              "de": "An der Bushaltestelle",
+              "ja": "バス停"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "A message from school",
+        "ko": "학교에서 온 메시지",
+        "fr": "Un message de l'école",
+        "de": "Eine Nachricht von der Schule",
+        "ja": "学校からのメッセージ"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-06-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hello!",
+            "ko": "안녕하세요!",
+            "fr": "Bonjour !",
+            "de": "Guten Tag!",
+            "ja": "こんにちは。"
+          }
+        },
+        {
+          "id": "read-03-06-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "There is no class on Friday.",
+            "ko": "금요일에는 수업이 없습니다.",
+            "fr": "Il n'y a pas de cours vendredi.",
+            "de": "Am Freitag gibt es keinen Unterricht.",
+            "ja": "金曜日は授業がありません。"
+          }
+        },
+        {
+          "id": "read-03-06-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Class will start again on Monday.",
+            "ko": "수업은 월요일에 다시 시작합니다.",
+            "fr": "Les cours reprendront lundi.",
+            "de": "Der Unterricht beginnt am Montag wieder.",
+            "ja": "授業は月曜日にまた始まります。"
+          }
+        },
+        {
+          "id": "read-03-06-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please read page ten.",
+            "ko": "열 쪽을 읽어 오세요.",
+            "fr": "Veuillez lire la page dix.",
+            "de": "Bitte lesen Sie Seite zehn.",
+            "ja": "10ページを読んでください。"
+          }
+        },
+        {
+          "id": "read-03-06-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "You can write to me with a question.",
+            "ko": "질문이 있으면 저에게 메시지를 보내 주세요.",
+            "fr": "Vous pouvez m'écrire si vous avez une question.",
+            "de": "Bei Fragen können Sie mir schreiben.",
+            "ja": "質問があれば、私にメッセージをください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-06-q1",
+          "q": {
+            "en": "Which day is there no class?",
+            "ko": "어느 날 수업이 없나요?",
+            "fr": "Quel jour n'y a-t-il pas de cours ?",
+            "de": "An welchem Tag gibt es keinen Unterricht?",
+            "ja": "何曜日に授業がありませんか。"
+          },
+          "options": [
+            {
+              "en": "Monday",
+              "ko": "월요일",
+              "fr": "Lundi",
+              "de": "Montag",
+              "ja": "月曜日"
+            },
+            {
+              "en": "Sunday",
+              "ko": "일요일",
+              "fr": "Dimanche",
+              "de": "Sonntag",
+              "ja": "日曜日"
+            },
+            {
+              "en": "Friday",
+              "ko": "금요일",
+              "fr": "Vendredi",
+              "de": "Freitag",
+              "ja": "金曜日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-03-06-q2",
+          "q": {
+            "en": "When will class start again?",
+            "ko": "수업은 언제 다시 시작하나요?",
+            "fr": "Quand les cours reprendront-ils ?",
+            "de": "Wann beginnt der Unterricht wieder?",
+            "ja": "授業はいつまた始まりますか。"
+          },
+          "options": [
+            {
+              "en": "On Monday",
+              "ko": "월요일",
+              "fr": "Lundi",
+              "de": "Am Montag",
+              "ja": "月曜日"
+            },
+            {
+              "en": "On Friday",
+              "ko": "금요일",
+              "fr": "Vendredi",
+              "de": "Am Freitag",
+              "ja": "金曜日"
+            },
+            {
+              "en": "On Saturday",
+              "ko": "토요일",
+              "fr": "Samedi",
+              "de": "Am Samstag",
+              "ja": "土曜日"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-03-06-q3",
+          "q": {
+            "en": "What should you read?",
+            "ko": "무엇을 읽어야 하나요?",
+            "fr": "Que faut-il lire ?",
+            "de": "Was soll man lesen?",
+            "ja": "何を読みますか。"
+          },
+          "options": [
+            {
+              "en": "A letter",
+              "ko": "편지",
+              "fr": "Une lettre",
+              "de": "Einen Brief",
+              "ja": "手紙"
+            },
+            {
+              "en": "Page two",
+              "ko": "두 쪽",
+              "fr": "La page deux",
+              "de": "Seite zwei",
+              "ja": "2ページ"
+            },
+            {
+              "en": "Page ten",
+              "ko": "열 쪽",
+              "fr": "La page dix",
+              "de": "Seite zehn",
+              "ja": "10ページ"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "A message from a neighbor",
+        "ko": "이웃에게서 온 메시지",
+        "fr": "Un message d'un voisin",
+        "de": "Eine Nachricht vom Nachbarn",
+        "ja": "近所の人からのメッセージ"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-07-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hello!",
+            "ko": "안녕하세요!",
+            "fr": "Bonjour !",
+            "de": "Hallo!",
+            "ja": "こんにちは。"
+          }
+        },
+        {
+          "id": "read-03-07-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Can you water my plants this week?",
+            "ko": "이번 주에 제 화분에 물을 줄 수 있나요?",
+            "fr": "Pouvez-vous arroser mes plantes cette semaine ?",
+            "de": "Können Sie diese Woche meine Pflanzen gießen?",
+            "ja": "今週、私の植物に水をやってもらえますか。"
+          }
+        },
+        {
+          "id": "read-03-07-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I will be away until Friday.",
+            "ko": "저는 금요일까지 집에 없어요.",
+            "fr": "Je ne serai pas là jusqu'à vendredi.",
+            "de": "Ich bin bis Freitag weg.",
+            "ja": "私は金曜日までいません。"
+          }
+        },
+        {
+          "id": "read-03-07-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The key is under the pot.",
+            "ko": "열쇠는 화분 밑에 있어요.",
+            "fr": "La clé est sous le pot.",
+            "de": "Der Schlüssel liegt unter dem Topf.",
+            "ja": "鍵は植木鉢の下にあります。"
+          }
+        },
+        {
+          "id": "read-03-07-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "You can use the water in the kitchen.",
+            "ko": "부엌의 물을 쓰세요.",
+            "fr": "Vous pouvez prendre l'eau dans la cuisine.",
+            "de": "Sie können das Wasser in der Küche nehmen.",
+            "ja": "台所の水を使ってください。"
+          }
+        },
+        {
+          "id": "read-03-07-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you very much!",
+            "ko": "정말 감사합니다!",
+            "fr": "Merci beaucoup !",
+            "de": "Vielen Dank!",
+            "ja": "どうもありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-07-q1",
+          "q": {
+            "en": "What does the neighbor ask?",
+            "ko": "이웃은 무엇을 부탁하나요?",
+            "fr": "Que demande le voisin ?",
+            "de": "Worum bittet der Nachbar?",
+            "ja": "近所の人は何をお願いしていますか。"
+          },
+          "options": [
+            {
+              "en": "To water the plants",
+              "ko": "화분에 물을 주라고",
+              "fr": "D'arroser les plantes",
+              "de": "Die Pflanzen zu gießen",
+              "ja": "植物に水をやること"
+            },
+            {
+              "en": "To cook dinner",
+              "ko": "저녁을 해 달라고",
+              "fr": "De cuisiner",
+              "de": "Zu kochen",
+              "ja": "夕食を作ること"
+            },
+            {
+              "en": "To buy milk",
+              "ko": "우유를 사 달라고",
+              "fr": "D'acheter du lait",
+              "de": "Milch zu kaufen",
+              "ja": "牛乳を買うこと"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-03-07-q2",
+          "q": {
+            "en": "How long will the neighbor be away?",
+            "ko": "이웃은 얼마나 집을 비우나요?",
+            "fr": "Combien de temps le voisin sera-t-il absent ?",
+            "de": "Wie lange ist der Nachbar weg?",
+            "ja": "近所の人はいつまでいませんか。"
+          },
+          "options": [
+            {
+              "en": "Until Monday",
+              "ko": "월요일까지",
+              "fr": "Jusqu'à lundi",
+              "de": "Bis Montag",
+              "ja": "月曜日まで"
+            },
+            {
+              "en": "Until Sunday",
+              "ko": "일요일까지",
+              "fr": "Jusqu'à dimanche",
+              "de": "Bis Sonntag",
+              "ja": "日曜日まで"
+            },
+            {
+              "en": "Until Friday",
+              "ko": "금요일까지",
+              "fr": "Jusqu'à vendredi",
+              "de": "Bis Freitag",
+              "ja": "金曜日まで"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-03-07-q3",
+          "q": {
+            "en": "Where is the key?",
+            "ko": "열쇠는 어디에 있나요?",
+            "fr": "Où est la clé ?",
+            "de": "Wo liegt der Schlüssel?",
+            "ja": "鍵はどこにありますか。"
+          },
+          "options": [
+            {
+              "en": "In the kitchen",
+              "ko": "부엌",
+              "fr": "Dans la cuisine",
+              "de": "In der Küche",
+              "ja": "台所"
+            },
+            {
+              "en": "Under the pot",
+              "ko": "화분 밑",
+              "fr": "Sous le pot",
+              "de": "Unter dem Topf",
+              "ja": "植木鉢の下"
+            },
+            {
+              "en": "In the bag",
+              "ko": "가방 안",
+              "fr": "Dans le sac",
+              "de": "In der Tasche",
+              "ja": "かばんの中"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "A message about a package",
+        "ko": "택배 메시지",
+        "fr": "Un message sur un colis",
+        "de": "Eine Nachricht über ein Paket",
+        "ja": "荷物のメッセージ"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-08-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hello!",
+            "ko": "안녕하세요!",
+            "fr": "Bonjour !",
+            "de": "Guten Tag!",
+            "ja": "こんにちは。"
+          }
+        },
+        {
+          "id": "read-03-08-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Your package is at the front desk.",
+            "ko": "택배가 안내 데스크에 있습니다.",
+            "fr": "Votre colis est à l'accueil.",
+            "de": "Ihr Paket liegt an der Rezeption.",
+            "ja": "お荷物は受付にあります。"
+          }
+        },
+        {
+          "id": "read-03-08-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "You can get it today or tomorrow.",
+            "ko": "오늘이나 내일 찾아가실 수 있습니다.",
+            "fr": "Vous pouvez le retirer aujourd'hui ou demain.",
+            "de": "Sie können es heute oder morgen abholen.",
+            "ja": "今日か明日、受け取れます。"
+          }
+        },
+        {
+          "id": "read-03-08-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The desk is open from 8:00 to 4:00.",
+            "ko": "데스크는 8시부터 4시까지 엽니다.",
+            "fr": "L'accueil est ouvert de 8 h à 16 h.",
+            "de": "Die Rezeption ist von 8 bis 16 Uhr geöffnet.",
+            "ja": "受付は午前8時から午後4時まで開いています。"
+          }
+        },
+        {
+          "id": "read-03-08-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Please show your card.",
+            "ko": "카드를 보여 주세요.",
+            "fr": "Veuillez présenter votre carte.",
+            "de": "Bitte zeigen Sie Ihre Karte.",
+            "ja": "カードを見せてください。"
+          }
+        },
+        {
+          "id": "read-03-08-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you.",
+            "ko": "감사합니다.",
+            "fr": "Merci.",
+            "de": "Danke.",
+            "ja": "ありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-08-q1",
+          "q": {
+            "en": "Where is the package?",
+            "ko": "택배는 어디에 있나요?",
+            "fr": "Où est le colis ?",
+            "de": "Wo liegt das Paket?",
+            "ja": "荷物はどこにありますか。"
+          },
+          "options": [
+            {
+              "en": "At the shop",
+              "ko": "가게",
+              "fr": "Au magasin",
+              "de": "Im Laden",
+              "ja": "店"
+            },
+            {
+              "en": "At the front desk",
+              "ko": "안내 데스크",
+              "fr": "À l'accueil",
+              "de": "An der Rezeption",
+              "ja": "受付"
+            },
+            {
+              "en": "At the park",
+              "ko": "공원",
+              "fr": "Au parc",
+              "de": "Im Park",
+              "ja": "公園"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-03-08-q2",
+          "q": {
+            "en": "When can you get it?",
+            "ko": "언제 찾아갈 수 있나요?",
+            "fr": "Quand peut-on le retirer ?",
+            "de": "Wann kann man es abholen?",
+            "ja": "いつ受け取れますか。"
+          },
+          "options": [
+            {
+              "en": "Only on Sunday",
+              "ko": "일요일에만",
+              "fr": "Seulement le dimanche",
+              "de": "Nur sonntags",
+              "ja": "日曜日だけ"
+            },
+            {
+              "en": "Next week",
+              "ko": "다음 주",
+              "fr": "La semaine prochaine",
+              "de": "Nächste Woche",
+              "ja": "来週"
+            },
+            {
+              "en": "Today or tomorrow",
+              "ko": "오늘이나 내일",
+              "fr": "Aujourd'hui ou demain",
+              "de": "Heute oder morgen",
+              "ja": "今日か明日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-03-08-q3",
+          "q": {
+            "en": "What should you show?",
+            "ko": "무엇을 보여 줘야 하나요?",
+            "fr": "Que faut-il présenter ?",
+            "de": "Was soll man zeigen?",
+            "ja": "何を見せますか。"
+          },
+          "options": [
+            {
+              "en": "Your card",
+              "ko": "카드",
+              "fr": "Votre carte",
+              "de": "Ihre Karte",
+              "ja": "カード"
+            },
+            {
+              "en": "Your key",
+              "ko": "열쇠",
+              "fr": "Votre clé",
+              "de": "Ihren Schlüssel",
+              "ja": "鍵"
+            },
+            {
+              "en": "Your bag",
+              "ko": "가방",
+              "fr": "Votre sac",
+              "de": "Ihre Tasche",
+              "ja": "かばん"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "A thank-you message",
+        "ko": "감사 메시지",
+        "fr": "Un message de remerciement",
+        "de": "Eine Dankesnachricht",
+        "ja": "お礼のメッセージ"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-09-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hi Leo!",
+            "ko": "레오, 안녕!",
+            "fr": "Salut Léo !",
+            "de": "Hallo Leo!",
+            "ja": "レオ、こんにちは！"
+          }
+        },
+        {
+          "id": "read-03-09-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Thank you for the book.",
+            "ko": "책 고마워요.",
+            "fr": "Merci pour le livre.",
+            "de": "Danke für das Buch.",
+            "ja": "本をありがとう。"
+          }
+        },
+        {
+          "id": "read-03-09-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I will read it this weekend.",
+            "ko": "이번 주말에 읽을게요.",
+            "fr": "Je le lirai ce week-end.",
+            "de": "Ich lese es dieses Wochenende.",
+            "ja": "今週末に読みます。"
+          }
+        },
+        {
+          "id": "read-03-09-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Can I give it back on Monday?",
+            "ko": "월요일에 돌려줘도 돼요?",
+            "fr": "Je peux te le rendre lundi ?",
+            "de": "Kann ich es am Montag zurückgeben?",
+            "ja": "月曜日に返してもいいですか。"
+          }
+        },
+        {
+          "id": "read-03-09-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It looks very good.",
+            "ko": "아주 재미있어 보여요.",
+            "fr": "Il a l'air très intéressant.",
+            "de": "Es sieht sehr gut aus.",
+            "ja": "とてもおもしろそうです。"
+          }
+        },
+        {
+          "id": "read-03-09-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "See you soon!",
+            "ko": "곧 만나요!",
+            "fr": "À bientôt !",
+            "de": "Bis bald!",
+            "ja": "またすぐ会いましょう！"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-09-q1",
+          "q": {
+            "en": "What does Mina thank Leo for?",
+            "ko": "미나는 레오에게 무엇에 대해 고마워하나요?",
+            "fr": "Pourquoi Mina remercie-t-elle Léo ?",
+            "de": "Wofür dankt Mina Leo?",
+            "ja": "ミナは何についてレオにお礼を言っていますか。"
+          },
+          "options": [
+            {
+              "en": "A lunch",
+              "ko": "점심",
+              "fr": "Un déjeuner",
+              "de": "Ein Mittagessen",
+              "ja": "昼ごはん"
+            },
+            {
+              "en": "A bike",
+              "ko": "자전거",
+              "fr": "Un vélo",
+              "de": "Ein Fahrrad",
+              "ja": "自転車"
+            },
+            {
+              "en": "A book",
+              "ko": "책",
+              "fr": "Un livre",
+              "de": "Ein Buch",
+              "ja": "本"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-03-09-q2",
+          "q": {
+            "en": "When will Mina read it?",
+            "ko": "미나는 언제 읽을 건가요?",
+            "fr": "Quand Mina le lira-t-elle ?",
+            "de": "Wann liest Mina es?",
+            "ja": "ミナはいつ読みますか。"
+          },
+          "options": [
+            {
+              "en": "This weekend",
+              "ko": "이번 주말",
+              "fr": "Ce week-end",
+              "de": "Dieses Wochenende",
+              "ja": "今週末"
+            },
+            {
+              "en": "Tomorrow morning",
+              "ko": "내일 아침",
+              "fr": "Demain matin",
+              "de": "Morgen früh",
+              "ja": "明日の朝"
+            },
+            {
+              "en": "Next year",
+              "ko": "내년",
+              "fr": "L'année prochaine",
+              "de": "Nächstes Jahr",
+              "ja": "来年"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-03-09-q3",
+          "q": {
+            "en": "When does Mina want to give it back?",
+            "ko": "미나는 언제 돌려주고 싶어 하나요?",
+            "fr": "Quand Mina veut-elle le rendre ?",
+            "de": "Wann will Mina es zurückgeben?",
+            "ja": "ミナはいつ返したいですか。"
+          },
+          "options": [
+            {
+              "en": "On Friday",
+              "ko": "금요일",
+              "fr": "Vendredi",
+              "de": "Am Freitag",
+              "ja": "金曜日"
+            },
+            {
+              "en": "On Sunday",
+              "ko": "일요일",
+              "fr": "Dimanche",
+              "de": "Am Sonntag",
+              "ja": "日曜日"
+            },
+            {
+              "en": "On Monday",
+              "ko": "월요일",
+              "fr": "Lundi",
+              "de": "Am Montag",
+              "ja": "月曜日"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "A message to a friend",
+        "ko": "친구에게 보내는 메시지",
+        "fr": "Un message à un ami",
+        "de": "Eine Nachricht an einen Freund",
+        "ja": "友だちへのメッセージ"
+      },
+      "form": "message",
+      "sentences": [
+        {
+          "id": "read-03-10-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hi Leo!",
+            "ko": "레오, 안녕!",
+            "fr": "Salut Léo !",
+            "de": "Hallo Leo!",
+            "ja": "レオ、こんにちは！"
+          }
+        },
+        {
+          "id": "read-03-10-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Yes, I'm free on Saturday.",
+            "ko": "네, 토요일에 시간 있어요.",
+            "fr": "Oui, je suis libre samedi.",
+            "de": "Ja, am Samstag habe ich Zeit.",
+            "ja": "はい、土曜日は空いています。"
+          }
+        },
+        {
+          "id": "read-03-10-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Can we meet at the park?",
+            "ko": "공원에서 만날까요?",
+            "fr": "On peut se retrouver au parc ?",
+            "de": "Können wir uns im Park treffen?",
+            "ja": "公園で会えますか。"
+          }
+        },
+        {
+          "id": "read-03-10-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I will bring my bike.",
+            "ko": "제 자전거를 가져갈게요.",
+            "fr": "J'apporterai mon vélo.",
+            "de": "Ich bringe mein Fahrrad mit.",
+            "ja": "自転車を持っていきます。"
+          }
+        },
+        {
+          "id": "read-03-10-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Can you bring some water?",
+            "ko": "물 좀 가져올 수 있어요?",
+            "fr": "Peux-tu apporter de l'eau ?",
+            "de": "Kannst du Wasser mitbringen?",
+            "ja": "水を持ってきてくれますか。"
+          }
+        },
+        {
+          "id": "read-03-10-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I will make rice for lunch.",
+            "ko": "점심으로 밥을 만들게요.",
+            "fr": "Je ferai du riz pour le déjeuner.",
+            "de": "Ich koche Reis zum Mittagessen.",
+            "ja": "昼ごはんにご飯を作ります。"
+          }
+        },
+        {
+          "id": "read-03-10-7",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I will be there at 12:30.",
+            "ko": "12시 30분에 거기 있을게요.",
+            "fr": "J'y serai à 12 h 30.",
+            "de": "Ich bin um 12:30 Uhr dort.",
+            "ja": "私は12時30分にそこにいます。"
+          }
+        },
+        {
+          "id": "read-03-10-8",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "See you soon!",
+            "ko": "곧 만나요!",
+            "fr": "À bientôt !",
+            "de": "Bis bald!",
+            "ja": "またすぐ会いましょう！"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-03-10-q1",
+          "q": {
+            "en": "What day is Mina free?",
+            "ko": "미나는 무슨 요일에 시간이 있나요?",
+            "fr": "Quel jour Mina est-elle libre ?",
+            "de": "An welchem Tag hat Mina Zeit?",
+            "ja": "ミナは何曜日が空いていますか。"
+          },
+          "options": [
+            {
+              "en": "Sunday",
+              "ko": "일요일",
+              "fr": "Dimanche",
+              "de": "Sonntag",
+              "ja": "日曜日"
+            },
+            {
+              "en": "Friday",
+              "ko": "금요일",
+              "fr": "Vendredi",
+              "de": "Freitag",
+              "ja": "金曜日"
+            },
+            {
+              "en": "Saturday",
+              "ko": "토요일",
+              "fr": "Samedi",
+              "de": "Samstag",
+              "ja": "土曜日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-03-10-q2",
+          "q": {
+            "en": "What will Mina bring?",
+            "ko": "미나는 무엇을 가져올 건가요?",
+            "fr": "Qu'apportera Mina ?",
+            "de": "Was bringt Mina mit?",
+            "ja": "ミナは何を持ってきますか。"
+          },
+          "options": [
+            {
+              "en": "Her bike",
+              "ko": "자전거",
+              "fr": "Son vélo",
+              "de": "Ihr Fahrrad",
+              "ja": "自転車"
+            },
+            {
+              "en": "A ball",
+              "ko": "공",
+              "fr": "Un ballon",
+              "de": "Einen Ball",
+              "ja": "ボール"
+            },
+            {
+              "en": "Some fruit",
+              "ko": "과일",
+              "fr": "Des fruits",
+              "de": "Obst",
+              "ja": "果物"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-03-10-q3",
+          "q": {
+            "en": "What time will Mina be at the park?",
+            "ko": "미나는 몇 시에 공원에 있나요?",
+            "fr": "À quelle heure Mina sera-t-elle au parc ?",
+            "de": "Wann ist Mina im Park?",
+            "ja": "ミナは何時に公園にいますか。"
+          },
+          "options": [
+            {
+              "en": "At 3:00",
+              "ko": "3시",
+              "fr": "À 15 h",
+              "de": "Um 15 Uhr",
+              "ja": "3時"
+            },
+            {
+              "en": "At 6:00",
+              "ko": "6시",
+              "fr": "À 18 h",
+              "de": "Um 18 Uhr",
+              "ja": "6時"
+            },
+            {
+              "en": "At 12:30",
+              "ko": "12시 30분",
+              "fr": "À 12 h 30",
+              "de": "Um 12:30 Uhr",
+              "ja": "12時30分"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

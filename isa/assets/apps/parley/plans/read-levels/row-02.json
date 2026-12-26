@@ -1,0 +1,1505 @@
+{
+  "plan": "read-levels",
+  "row": 2,
+  "level": 1,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "On the fridge",
+        "ko": "냉장고 쪽지",
+        "fr": "Sur le frigo",
+        "de": "Am Kühlschrank",
+        "ja": "冷蔵庫のメモ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-01-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hi Mina!",
+            "ko": "미나, 안녕!",
+            "fr": "Coucou Mina !",
+            "de": "Hallo Mina!",
+            "ja": "ミナ、こんにちは！"
+          }
+        },
+        {
+          "id": "read-02-01-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "There is soup in the fridge.",
+            "ko": "냉장고에 수프가 있어요.",
+            "fr": "Il y a de la soupe dans le frigo.",
+            "de": "Im Kühlschrank ist Suppe.",
+            "ja": "冷蔵庫にスープがあります。"
+          }
+        },
+        {
+          "id": "read-02-01-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please eat it today.",
+            "ko": "오늘 드세요.",
+            "fr": "Mange-la aujourd'hui, s'il te plaît.",
+            "de": "Iss sie bitte heute.",
+            "ja": "今日食べてください。"
+          }
+        },
+        {
+          "id": "read-02-01-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Leo",
+            "ko": "레오",
+            "fr": "Léo",
+            "de": "Leo",
+            "ja": "レオ"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-01-q1",
+          "q": {
+            "en": "Where is the soup?",
+            "ko": "수프는 어디에 있나요?",
+            "fr": "Où est la soupe ?",
+            "de": "Wo ist die Suppe?",
+            "ja": "スープはどこにありますか。"
+          },
+          "options": [
+            {
+              "en": "In the fridge",
+              "ko": "냉장고 안",
+              "fr": "Dans le frigo",
+              "de": "Im Kühlschrank",
+              "ja": "冷蔵庫の中"
+            },
+            {
+              "en": "On the table",
+              "ko": "식탁 위",
+              "fr": "Sur la table",
+              "de": "Auf dem Tisch",
+              "ja": "テーブルの上"
+            },
+            {
+              "en": "In the bag",
+              "ko": "가방 안",
+              "fr": "Dans le sac",
+              "de": "In der Tasche",
+              "ja": "かばんの中"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-02-01-q2",
+          "q": {
+            "en": "When should Mina eat it?",
+            "ko": "미나는 언제 먹어야 하나요?",
+            "fr": "Quand Mina doit-elle la manger ?",
+            "de": "Wann soll Mina sie essen?",
+            "ja": "ミナはいつ食べますか。"
+          },
+          "options": [
+            {
+              "en": "Tomorrow",
+              "ko": "내일",
+              "fr": "Demain",
+              "de": "Morgen",
+              "ja": "明日"
+            },
+            {
+              "en": "At night",
+              "ko": "밤에",
+              "fr": "Le soir",
+              "de": "Am Abend",
+              "ja": "夜"
+            },
+            {
+              "en": "Today",
+              "ko": "오늘",
+              "fr": "Aujourd'hui",
+              "de": "Heute",
+              "ja": "今日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-02-01-q3",
+          "q": {
+            "en": "Who wrote the note?",
+            "ko": "쪽지는 누가 썼나요?",
+            "fr": "Qui a écrit le mot ?",
+            "de": "Wer hat den Zettel geschrieben?",
+            "ja": "メモを書いたのは誰ですか。"
+          },
+          "options": [
+            {
+              "en": "Mina",
+              "ko": "미나",
+              "fr": "Mina",
+              "de": "Mina",
+              "ja": "ミナ"
+            },
+            {
+              "en": "Leo",
+              "ko": "레오",
+              "fr": "Léo",
+              "de": "Leo",
+              "ja": "レオ"
+            },
+            {
+              "en": "The neighbor",
+              "ko": "이웃",
+              "fr": "Le voisin",
+              "de": "Der Nachbar",
+              "ja": "近所の人"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "For the neighbor",
+        "ko": "이웃에게",
+        "fr": "Pour le voisin",
+        "de": "Für den Nachbarn",
+        "ja": "近所の人へ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-02-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hello!",
+            "ko": "안녕하세요!",
+            "fr": "Bonjour !",
+            "de": "Hallo!",
+            "ja": "こんにちは。"
+          }
+        },
+        {
+          "id": "read-02-02-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please keep this package for me.",
+            "ko": "이 택배를 맡아 주세요.",
+            "fr": "Gardez ce colis pour moi, s'il vous plaît.",
+            "de": "Bitte nehmen Sie dieses Paket für mich an.",
+            "ja": "この荷物を預かってください。"
+          }
+        },
+        {
+          "id": "read-02-02-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I'm home at 6:00.",
+            "ko": "저는 6시에 집에 와요.",
+            "fr": "Je suis à la maison à 18 h.",
+            "de": "Um 18 Uhr bin ich zu Hause.",
+            "ja": "6時に家に帰ります。"
+          }
+        },
+        {
+          "id": "read-02-02-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you!",
+            "ko": "감사합니다!",
+            "fr": "Merci !",
+            "de": "Danke!",
+            "ja": "ありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-02-q1",
+          "q": {
+            "en": "What should the neighbor keep?",
+            "ko": "이웃은 무엇을 맡아야 하나요?",
+            "fr": "Que doit garder le voisin ?",
+            "de": "Was soll der Nachbar annehmen?",
+            "ja": "近所の人は何を預かりますか。"
+          },
+          "options": [
+            {
+              "en": "The key",
+              "ko": "열쇠",
+              "fr": "La clé",
+              "de": "Den Schlüssel",
+              "ja": "鍵"
+            },
+            {
+              "en": "The package",
+              "ko": "택배",
+              "fr": "Le colis",
+              "de": "Das Paket",
+              "ja": "荷物"
+            },
+            {
+              "en": "The bag",
+              "ko": "가방",
+              "fr": "Le sac",
+              "de": "Die Tasche",
+              "ja": "かばん"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-02-02-q2",
+          "q": {
+            "en": "When is the writer home?",
+            "ko": "쓴 사람은 언제 집에 오나요?",
+            "fr": "À quelle heure la personne est-elle chez elle ?",
+            "de": "Wann ist die Person zu Hause?",
+            "ja": "書いた人は何時に家に帰りますか。"
+          },
+          "options": [
+            {
+              "en": "At 6:00",
+              "ko": "6시",
+              "fr": "À 18 h",
+              "de": "Um 18 Uhr",
+              "ja": "6時"
+            },
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            },
+            {
+              "en": "At 4:00",
+              "ko": "4시",
+              "fr": "À 16 h",
+              "de": "Um 16 Uhr",
+              "ja": "4時"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-02-02-q3",
+          "q": {
+            "en": "What does the writer say at the end?",
+            "ko": "쓴 사람은 마지막에 무엇이라고 하나요?",
+            "fr": "Que dit la personne à la fin ?",
+            "de": "Was schreibt die Person am Ende?",
+            "ja": "書いた人は最後に何と言っていますか。"
+          },
+          "options": [
+            {
+              "en": "Goodbye!",
+              "ko": "안녕히 계세요!",
+              "fr": "Au revoir !",
+              "de": "Auf Wiedersehen!",
+              "ja": "さようなら。"
+            },
+            {
+              "en": "Sorry!",
+              "ko": "죄송합니다!",
+              "fr": "Désolé !",
+              "de": "Entschuldigung!",
+              "ja": "すみません。"
+            },
+            {
+              "en": "Thank you!",
+              "ko": "감사합니다!",
+              "fr": "Merci !",
+              "de": "Danke!",
+              "ja": "ありがとうございます。"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "On a desk",
+        "ko": "책상 위 쪽지",
+        "fr": "Sur un bureau",
+        "de": "Auf einem Schreibtisch",
+        "ja": "机の上のメモ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-03-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Back in ten minutes.",
+            "ko": "십 분 뒤에 돌아와요.",
+            "fr": "De retour dans dix minutes.",
+            "de": "Bin in zehn Minuten zurück.",
+            "ja": "10分で戻ります。"
+          }
+        },
+        {
+          "id": "read-02-03-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please wait here.",
+            "ko": "여기서 기다려 주세요.",
+            "fr": "Veuillez attendre ici.",
+            "de": "Bitte warten Sie hier.",
+            "ja": "ここでお待ちください。"
+          }
+        },
+        {
+          "id": "read-02-03-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you!",
+            "ko": "감사합니다!",
+            "fr": "Merci !",
+            "de": "Danke!",
+            "ja": "ありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-03-q1",
+          "q": {
+            "en": "How long will the writer be away?",
+            "ko": "쓴 사람은 얼마나 자리를 비우나요?",
+            "fr": "Combien de temps la personne sera-t-elle absente ?",
+            "de": "Wie lange ist die Person weg?",
+            "ja": "書いた人はどれくらい席を外しますか。"
+          },
+          "options": [
+            {
+              "en": "Five minutes",
+              "ko": "오 분",
+              "fr": "Cinq minutes",
+              "de": "Fünf Minuten",
+              "ja": "5分"
+            },
+            {
+              "en": "Ten minutes",
+              "ko": "십 분",
+              "fr": "Dix minutes",
+              "de": "Zehn Minuten",
+              "ja": "10分"
+            },
+            {
+              "en": "Twenty minutes",
+              "ko": "이십 분",
+              "fr": "Vingt minutes",
+              "de": "Zwanzig Minuten",
+              "ja": "20分"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-02-03-q2",
+          "q": {
+            "en": "What should you do?",
+            "ko": "무엇을 해야 하나요?",
+            "fr": "Que faut-il faire ?",
+            "de": "Was soll man tun?",
+            "ja": "何をしますか。"
+          },
+          "options": [
+            {
+              "en": "Wait here",
+              "ko": "여기서 기다려요",
+              "fr": "Attendre ici",
+              "de": "Hier warten",
+              "ja": "ここで待ちます"
+            },
+            {
+              "en": "Go home",
+              "ko": "집에 가요",
+              "fr": "Rentrer chez soi",
+              "de": "Nach Hause gehen",
+              "ja": "家に帰ります"
+            },
+            {
+              "en": "Call the writer",
+              "ko": "쓴 사람에게 전화해요",
+              "fr": "Appeler la personne",
+              "de": "Die Person anrufen",
+              "ja": "書いた人に電話します"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-02-03-q3",
+          "q": {
+            "en": "Is the writer here now?",
+            "ko": "쓴 사람은 지금 여기에 있나요?",
+            "fr": "La personne est-elle là maintenant ?",
+            "de": "Ist die Person jetzt hier?",
+            "ja": "書いた人は今ここにいますか。"
+          },
+          "options": [
+            {
+              "en": "Yes",
+              "ko": "네",
+              "fr": "Oui",
+              "de": "Ja",
+              "ja": "はい"
+            },
+            {
+              "en": "Only on Sunday",
+              "ko": "일요일만",
+              "fr": "Seulement le dimanche",
+              "de": "Nur sonntags",
+              "ja": "日曜日だけ"
+            },
+            {
+              "en": "No",
+              "ko": "아니요",
+              "fr": "Non",
+              "de": "Nein",
+              "ja": "いいえ"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "A shopping note",
+        "ko": "장보기 쪽지",
+        "fr": "Une note de courses",
+        "de": "Ein Einkaufszettel",
+        "ja": "買い物のメモ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-04-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please buy milk.",
+            "ko": "우유를 사 주세요.",
+            "fr": "Achète du lait, s'il te plaît.",
+            "de": "Kauf bitte Milch.",
+            "ja": "牛乳を買ってください。"
+          }
+        },
+        {
+          "id": "read-02-04-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "We need two bottles.",
+            "ko": "두 병이 필요해요.",
+            "fr": "Il nous faut deux bouteilles.",
+            "de": "Wir brauchen zwei Flaschen.",
+            "ja": "2本必要です。"
+          }
+        },
+        {
+          "id": "read-02-04-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I'm at work.",
+            "ko": "저는 일하는 중이에요.",
+            "fr": "Je suis au travail.",
+            "de": "Ich bin bei der Arbeit.",
+            "ja": "私は仕事中です。"
+          }
+        },
+        {
+          "id": "read-02-04-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you!",
+            "ko": "고마워요!",
+            "fr": "Merci !",
+            "de": "Danke!",
+            "ja": "ありがとう！"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-04-q1",
+          "q": {
+            "en": "What should you buy?",
+            "ko": "무엇을 사야 하나요?",
+            "fr": "Que faut-il acheter ?",
+            "de": "Was soll man kaufen?",
+            "ja": "何を買いますか。"
+          },
+          "options": [
+            {
+              "en": "Rice",
+              "ko": "쌀",
+              "fr": "Du riz",
+              "de": "Reis",
+              "ja": "お米"
+            },
+            {
+              "en": "Soup",
+              "ko": "수프",
+              "fr": "De la soupe",
+              "de": "Suppe",
+              "ja": "スープ"
+            },
+            {
+              "en": "Milk",
+              "ko": "우유",
+              "fr": "Du lait",
+              "de": "Milch",
+              "ja": "牛乳"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-02-04-q2",
+          "q": {
+            "en": "How many bottles do we need?",
+            "ko": "몇 병이 필요한가요?",
+            "fr": "De combien de bouteilles a-t-on besoin ?",
+            "de": "Wie viele Flaschen brauchen wir?",
+            "ja": "何本必要ですか。"
+          },
+          "options": [
+            {
+              "en": "One",
+              "ko": "한 병",
+              "fr": "Une",
+              "de": "Eine",
+              "ja": "1本"
+            },
+            {
+              "en": "Two",
+              "ko": "두 병",
+              "fr": "Deux",
+              "de": "Zwei",
+              "ja": "2本"
+            },
+            {
+              "en": "Ten",
+              "ko": "열 병",
+              "fr": "Dix",
+              "de": "Zehn",
+              "ja": "10本"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-02-04-q3",
+          "q": {
+            "en": "Where is the writer?",
+            "ko": "쓴 사람은 어디에 있나요?",
+            "fr": "Où est la personne ?",
+            "de": "Wo ist die Person?",
+            "ja": "書いた人はどこにいますか。"
+          },
+          "options": [
+            {
+              "en": "At work",
+              "ko": "직장",
+              "fr": "Au travail",
+              "de": "Bei der Arbeit",
+              "ja": "仕事先"
+            },
+            {
+              "en": "At home",
+              "ko": "집",
+              "fr": "À la maison",
+              "de": "Zu Hause",
+              "ja": "家"
+            },
+            {
+              "en": "At the park",
+              "ko": "공원",
+              "fr": "Au parc",
+              "de": "Im Park",
+              "ja": "公園"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "A note for Leo",
+        "ko": "레오에게 쓴 쪽지",
+        "fr": "Un mot pour Léo",
+        "de": "Ein Zettel für Leo",
+        "ja": "レオへのメモ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-06-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Leo, I'm at the park.",
+            "ko": "레오, 나 공원에 있어요.",
+            "fr": "Léo, je suis au parc.",
+            "de": "Leo, ich bin im Park.",
+            "ja": "レオ、私は公園にいます。"
+          }
+        },
+        {
+          "id": "read-02-06-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Come at 4:00.",
+            "ko": "4시에 와요.",
+            "fr": "Viens à 16 h.",
+            "de": "Komm um 16 Uhr.",
+            "ja": "4時に来てください。"
+          }
+        },
+        {
+          "id": "read-02-06-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Bring a ball.",
+            "ko": "공을 가져와요.",
+            "fr": "Apporte un ballon.",
+            "de": "Bring einen Ball mit.",
+            "ja": "ボールを持ってきてください。"
+          }
+        },
+        {
+          "id": "read-02-06-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "See you!",
+            "ko": "이따 봐요!",
+            "fr": "À tout à l'heure !",
+            "de": "Bis gleich!",
+            "ja": "またあとで！"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-06-q1",
+          "q": {
+            "en": "Where is the writer?",
+            "ko": "쓴 사람은 어디에 있나요?",
+            "fr": "Où est la personne ?",
+            "de": "Wo ist die Person?",
+            "ja": "書いた人はどこにいますか。"
+          },
+          "options": [
+            {
+              "en": "At school",
+              "ko": "학교",
+              "fr": "À l'école",
+              "de": "In der Schule",
+              "ja": "学校"
+            },
+            {
+              "en": "At home",
+              "ko": "집",
+              "fr": "À la maison",
+              "de": "Zu Hause",
+              "ja": "家"
+            },
+            {
+              "en": "At the park",
+              "ko": "공원",
+              "fr": "Au parc",
+              "de": "Im Park",
+              "ja": "公園"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-02-06-q2",
+          "q": {
+            "en": "What time should Leo come?",
+            "ko": "레오는 몇 시에 와야 하나요?",
+            "fr": "À quelle heure Léo doit-il venir ?",
+            "de": "Wann soll Leo kommen?",
+            "ja": "レオは何時に来ますか。"
+          },
+          "options": [
+            {
+              "en": "At 4:00",
+              "ko": "4시",
+              "fr": "À 16 h",
+              "de": "Um 16 Uhr",
+              "ja": "4時"
+            },
+            {
+              "en": "At 6:00",
+              "ko": "6시",
+              "fr": "À 18 h",
+              "de": "Um 18 Uhr",
+              "ja": "6時"
+            },
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-02-06-q3",
+          "q": {
+            "en": "What should Leo bring?",
+            "ko": "레오는 무엇을 가져와야 하나요?",
+            "fr": "Qu'est-ce que Léo doit apporter ?",
+            "de": "Was soll Leo mitbringen?",
+            "ja": "レオは何を持ってきますか。"
+          },
+          "options": [
+            {
+              "en": "A book",
+              "ko": "책",
+              "fr": "Un livre",
+              "de": "Ein Buch",
+              "ja": "本"
+            },
+            {
+              "en": "A bag",
+              "ko": "가방",
+              "fr": "Un sac",
+              "de": "Eine Tasche",
+              "ja": "かばん"
+            },
+            {
+              "en": "A ball",
+              "ko": "공",
+              "fr": "Un ballon",
+              "de": "Einen Ball",
+              "ja": "ボール"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "A note from school",
+        "ko": "학교에서 온 쪽지",
+        "fr": "Un mot de l'école",
+        "de": "Ein Zettel von der Schule",
+        "ja": "学校からのメモ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-07-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Class is at 9:00.",
+            "ko": "수업은 9시예요.",
+            "fr": "Le cours est à 9 h.",
+            "de": "Der Unterricht ist um 9 Uhr.",
+            "ja": "授業は9時です。"
+          }
+        },
+        {
+          "id": "read-02-07-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please bring a pen.",
+            "ko": "펜을 가져오세요.",
+            "fr": "Apportez un stylo, s'il vous plaît.",
+            "de": "Bringen Sie bitte einen Stift mit.",
+            "ja": "ペンを持ってきてください。"
+          }
+        },
+        {
+          "id": "read-02-07-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Please bring a book.",
+            "ko": "책도 가져오세요.",
+            "fr": "Apportez aussi un livre.",
+            "de": "Bringen Sie auch ein Buch mit.",
+            "ja": "本も持ってきてください。"
+          }
+        },
+        {
+          "id": "read-02-07-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you.",
+            "ko": "감사합니다.",
+            "fr": "Merci.",
+            "de": "Danke.",
+            "ja": "ありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-07-q1",
+          "q": {
+            "en": "What time is class?",
+            "ko": "수업은 몇 시인가요?",
+            "fr": "À quelle heure est le cours ?",
+            "de": "Wann ist der Unterricht?",
+            "ja": "授業は何時ですか。"
+          },
+          "options": [
+            {
+              "en": "At 4:00",
+              "ko": "4시",
+              "fr": "À 16 h",
+              "de": "Um 16 Uhr",
+              "ja": "4時"
+            },
+            {
+              "en": "At 10:00",
+              "ko": "10시",
+              "fr": "À 10 h",
+              "de": "Um 10 Uhr",
+              "ja": "10時"
+            },
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-02-07-q2",
+          "q": {
+            "en": "What should you bring?",
+            "ko": "무엇을 가져와야 하나요?",
+            "fr": "Que faut-il apporter ?",
+            "de": "Was soll man mitbringen?",
+            "ja": "何を持ってきますか。"
+          },
+          "options": [
+            {
+              "en": "A pen and a book",
+              "ko": "펜과 책",
+              "fr": "Un stylo et un livre",
+              "de": "Einen Stift und ein Buch",
+              "ja": "ペンと本"
+            },
+            {
+              "en": "A ball and a bag",
+              "ko": "공과 가방",
+              "fr": "Un ballon et un sac",
+              "de": "Einen Ball und eine Tasche",
+              "ja": "ボールとかばん"
+            },
+            {
+              "en": "Only a pen",
+              "ko": "펜만",
+              "fr": "Seulement un stylo",
+              "de": "Nur einen Stift",
+              "ja": "ペンだけ"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-02-07-q3",
+          "q": {
+            "en": "Is the note for a class or a party?",
+            "ko": "쪽지는 수업에 대한 것인가요, 파티에 대한 것인가요?",
+            "fr": "Le mot concerne-t-il un cours ou une fête ?",
+            "de": "Geht es in dem Zettel um einen Unterricht oder um eine Feier?",
+            "ja": "メモは授業のものですか、パーティーのものですか。"
+          },
+          "options": [
+            {
+              "en": "A party",
+              "ko": "파티",
+              "fr": "Une fête",
+              "de": "Eine Feier",
+              "ja": "パーティー"
+            },
+            {
+              "en": "A meeting",
+              "ko": "회의",
+              "fr": "Une réunion",
+              "de": "Ein Treffen",
+              "ja": "会議"
+            },
+            {
+              "en": "A class",
+              "ko": "수업",
+              "fr": "Un cours",
+              "de": "Einen Unterricht",
+              "ja": "授業"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "On the door at home",
+        "ko": "집 문 앞 쪽지",
+        "fr": "Sur la porte de la maison",
+        "de": "An der Haustür",
+        "ja": "家のドアのメモ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-08-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please take off your shoes.",
+            "ko": "신발을 벗어 주세요.",
+            "fr": "Veuillez enlever vos chaussures.",
+            "de": "Bitte ziehen Sie Ihre Schuhe aus.",
+            "ja": "くつをぬいでください。"
+          }
+        },
+        {
+          "id": "read-02-08-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The key is under the plant.",
+            "ko": "열쇠는 화분 밑에 있어요.",
+            "fr": "La clé est sous la plante.",
+            "de": "Der Schlüssel liegt unter der Pflanze.",
+            "ja": "鍵は植木鉢の下にあります。"
+          }
+        },
+        {
+          "id": "read-02-08-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Come in!",
+            "ko": "들어오세요!",
+            "fr": "Entrez !",
+            "de": "Kommen Sie herein!",
+            "ja": "どうぞ入ってください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-08-q1",
+          "q": {
+            "en": "Where is the key?",
+            "ko": "열쇠는 어디에 있나요?",
+            "fr": "Où est la clé ?",
+            "de": "Wo liegt der Schlüssel?",
+            "ja": "鍵はどこにありますか。"
+          },
+          "options": [
+            {
+              "en": "In the bag",
+              "ko": "가방 안",
+              "fr": "Dans le sac",
+              "de": "In der Tasche",
+              "ja": "かばんの中"
+            },
+            {
+              "en": "On the door",
+              "ko": "문 위",
+              "fr": "Sur la porte",
+              "de": "An der Tür",
+              "ja": "ドアの上"
+            },
+            {
+              "en": "Under the plant",
+              "ko": "화분 밑",
+              "fr": "Sous la plante",
+              "de": "Unter der Pflanze",
+              "ja": "植木鉢の下"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-02-08-q2",
+          "q": {
+            "en": "What should you take off?",
+            "ko": "무엇을 벗어야 하나요?",
+            "fr": "Que faut-il enlever ?",
+            "de": "Was soll man ausziehen?",
+            "ja": "何をぬぎますか。"
+          },
+          "options": [
+            {
+              "en": "Your hat",
+              "ko": "모자",
+              "fr": "Votre chapeau",
+              "de": "Ihren Hut",
+              "ja": "帽子"
+            },
+            {
+              "en": "Your coat",
+              "ko": "외투",
+              "fr": "Votre manteau",
+              "de": "Ihren Mantel",
+              "ja": "コート"
+            },
+            {
+              "en": "Your shoes",
+              "ko": "신발",
+              "fr": "Vos chaussures",
+              "de": "Ihre Schuhe",
+              "ja": "くつ"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-02-08-q3",
+          "q": {
+            "en": "What does the note say you can do?",
+            "ko": "쪽지에 따르면 무엇을 할 수 있나요?",
+            "fr": "Que peut-on faire d'après le mot ?",
+            "de": "Was darf man laut Zettel tun?",
+            "ja": "メモによると何ができますか。"
+          },
+          "options": [
+            {
+              "en": "Come in",
+              "ko": "들어가요",
+              "fr": "Entrer",
+              "de": "Hereinkommen",
+              "ja": "中に入る"
+            },
+            {
+              "en": "Wait outside",
+              "ko": "밖에서 기다려요",
+              "fr": "Attendre dehors",
+              "de": "Draußen warten",
+              "ja": "外で待つ"
+            },
+            {
+              "en": "Call the writer",
+              "ko": "쓴 사람에게 전화해요",
+              "fr": "Appeler la personne",
+              "de": "Die Person anrufen",
+              "ja": "書いた人に電話する"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "On a gift",
+        "ko": "선물 쪽지",
+        "fr": "Sur un cadeau",
+        "de": "Auf einem Geschenk",
+        "ja": "プレゼントのメモ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-09-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Happy birthday, Mina!",
+            "ko": "미나, 생일 축하해요!",
+            "fr": "Joyeux anniversaire, Mina !",
+            "de": "Alles Gute zum Geburtstag, Mina!",
+            "ja": "ミナ、お誕生日おめでとう！"
+          }
+        },
+        {
+          "id": "read-02-09-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "This is for you.",
+            "ko": "이건 미나를 위한 선물이에요.",
+            "fr": "C'est pour toi.",
+            "de": "Das ist für dich.",
+            "ja": "これはあなたへのプレゼントです。"
+          }
+        },
+        {
+          "id": "read-02-09-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I hope you like it.",
+            "ko": "마음에 들면 좋겠어요.",
+            "fr": "J'espère que ça te plaît.",
+            "de": "Ich hoffe, es gefällt dir.",
+            "ja": "気に入ってくれるといいです。"
+          }
+        },
+        {
+          "id": "read-02-09-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Leo",
+            "ko": "레오",
+            "fr": "Léo",
+            "de": "Leo",
+            "ja": "レオ"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-09-q1",
+          "q": {
+            "en": "Whose birthday is it?",
+            "ko": "누구의 생일인가요?",
+            "fr": "C'est l'anniversaire de qui ?",
+            "de": "Wer hat Geburtstag?",
+            "ja": "誰の誕生日ですか。"
+          },
+          "options": [
+            {
+              "en": "Mina's",
+              "ko": "미나의 생일",
+              "fr": "Celui de Mina",
+              "de": "Minas Geburtstag",
+              "ja": "ミナの誕生日"
+            },
+            {
+              "en": "Leo's",
+              "ko": "레오의 생일",
+              "fr": "Celui de Léo",
+              "de": "Leos Geburtstag",
+              "ja": "レオの誕生日"
+            },
+            {
+              "en": "The neighbor's",
+              "ko": "이웃의 생일",
+              "fr": "Celui du voisin",
+              "de": "Der des Nachbarn",
+              "ja": "近所の人の誕生日"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-02-09-q2",
+          "q": {
+            "en": "What does the writer hope?",
+            "ko": "쓴 사람은 무엇을 바라나요?",
+            "fr": "Qu'espère la personne ?",
+            "de": "Was hofft die Person?",
+            "ja": "書いた人は何を望んでいますか。"
+          },
+          "options": [
+            {
+              "en": "That it is sunny",
+              "ko": "날씨가 맑기를",
+              "fr": "Qu'il fasse beau",
+              "de": "Dass es sonnig ist",
+              "ja": "晴れること"
+            },
+            {
+              "en": "That Mina likes it",
+              "ko": "미나가 마음에 들어 하기를",
+              "fr": "Que ça plaise à Mina",
+              "de": "Dass es Mina gefällt",
+              "ja": "ミナが気に入ること"
+            },
+            {
+              "en": "That Mina is home",
+              "ko": "미나가 집에 있기를",
+              "fr": "Que Mina soit chez elle",
+              "de": "Dass Mina zu Hause ist",
+              "ja": "ミナが家にいること"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-02-09-q3",
+          "q": {
+            "en": "Who wrote the note?",
+            "ko": "쪽지는 누가 썼나요?",
+            "fr": "Qui a écrit le mot ?",
+            "de": "Wer hat den Zettel geschrieben?",
+            "ja": "メモを書いたのは誰ですか。"
+          },
+          "options": [
+            {
+              "en": "Mina",
+              "ko": "미나",
+              "fr": "Mina",
+              "de": "Mina",
+              "ja": "ミナ"
+            },
+            {
+              "en": "The neighbor",
+              "ko": "이웃",
+              "fr": "Le voisin",
+              "de": "Der Nachbar",
+              "ja": "近所の人"
+            },
+            {
+              "en": "Leo",
+              "ko": "레오",
+              "fr": "Léo",
+              "de": "Leo",
+              "ja": "レオ"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "A note to Mina",
+        "ko": "미나에게 쓴 쪽지",
+        "fr": "Un mot pour Mina",
+        "de": "Ein Zettel für Mina",
+        "ja": "ミナへのメモ"
+      },
+      "form": "note",
+      "sentences": [
+        {
+          "id": "read-02-10-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Hi Mina!",
+            "ko": "미나, 안녕!",
+            "fr": "Coucou Mina !",
+            "de": "Hallo Mina!",
+            "ja": "ミナ、こんにちは！"
+          }
+        },
+        {
+          "id": "read-02-10-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I'm at the park.",
+            "ko": "나는 공원에 있어요.",
+            "fr": "Je suis au parc.",
+            "de": "Ich bin im Park.",
+            "ja": "私は公園にいます。"
+          }
+        },
+        {
+          "id": "read-02-10-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "There is soup in the fridge.",
+            "ko": "냉장고에 수프가 있어요.",
+            "fr": "Il y a de la soupe dans le frigo.",
+            "de": "Im Kühlschrank ist Suppe.",
+            "ja": "冷蔵庫にスープがあります。"
+          }
+        },
+        {
+          "id": "read-02-10-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please eat it today.",
+            "ko": "오늘 드세요.",
+            "fr": "Mange-la aujourd'hui, s'il te plaît.",
+            "de": "Iss sie bitte heute.",
+            "ja": "今日食べてください。"
+          }
+        },
+        {
+          "id": "read-02-10-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Come at 4:00.",
+            "ko": "4시에 와요.",
+            "fr": "Viens à 16 h.",
+            "de": "Komm um 16 Uhr.",
+            "ja": "4時に来てください。"
+          }
+        },
+        {
+          "id": "read-02-10-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "See you!",
+            "ko": "이따 봐요!",
+            "fr": "À tout à l'heure !",
+            "de": "Bis gleich!",
+            "ja": "またあとで！"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-02-10-q1",
+          "q": {
+            "en": "Where is the soup?",
+            "ko": "수프는 어디에 있나요?",
+            "fr": "Où est la soupe ?",
+            "de": "Wo ist die Suppe?",
+            "ja": "スープはどこにありますか。"
+          },
+          "options": [
+            {
+              "en": "On the table",
+              "ko": "식탁 위",
+              "fr": "Sur la table",
+              "de": "Auf dem Tisch",
+              "ja": "テーブルの上"
+            },
+            {
+              "en": "At the park",
+              "ko": "공원",
+              "fr": "Au parc",
+              "de": "Im Park",
+              "ja": "公園"
+            },
+            {
+              "en": "In the fridge",
+              "ko": "냉장고 안",
+              "fr": "Dans le frigo",
+              "de": "Im Kühlschrank",
+              "ja": "冷蔵庫の中"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-02-10-q2",
+          "q": {
+            "en": "Where is the writer?",
+            "ko": "쓴 사람은 어디에 있나요?",
+            "fr": "Où est la personne ?",
+            "de": "Wo ist die Person?",
+            "ja": "書いた人はどこにいますか。"
+          },
+          "options": [
+            {
+              "en": "At the park",
+              "ko": "공원",
+              "fr": "Au parc",
+              "de": "Im Park",
+              "ja": "公園"
+            },
+            {
+              "en": "At home",
+              "ko": "집",
+              "fr": "À la maison",
+              "de": "Zu Hause",
+              "ja": "家"
+            },
+            {
+              "en": "At school",
+              "ko": "학교",
+              "fr": "À l'école",
+              "de": "In der Schule",
+              "ja": "学校"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-02-10-q3",
+          "q": {
+            "en": "What time should Mina come?",
+            "ko": "미나는 몇 시에 와야 하나요?",
+            "fr": "À quelle heure Mina doit-elle venir ?",
+            "de": "Wann soll Mina kommen?",
+            "ja": "ミナは何時に来ますか。"
+          },
+          "options": [
+            {
+              "en": "At 6:00",
+              "ko": "6시",
+              "fr": "À 18 h",
+              "de": "Um 18 Uhr",
+              "ja": "6時"
+            },
+            {
+              "en": "At 4:00",
+              "ko": "4시",
+              "fr": "À 16 h",
+              "de": "Um 16 Uhr",
+              "ja": "4時"
+            },
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

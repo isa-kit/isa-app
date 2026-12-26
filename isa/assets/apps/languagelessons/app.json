@@ -1,0 +1,16 @@
+{
+  "id": "languagelessons",
+  "name": "Language Lessons",
+  "category": "Reference",
+  "description": "Everyday phrases in English, Korean, French, German and Japanese: pick the language you speak and the one you are learning, then follow a map of themes that split and join. Draft lessons, not yet checked by native speakers.",
+  "icon": "translate",
+  "color": "#2E7D6B",
+  "store": {
+    "type": "sqflite",
+    "namespace": "isan_languagelessons"
+  },
+  "seedVersion": "2026-12-19.languagelessons.6",
+  "durableSettings": [
+    "langlearnHistoryExampleHidden"
+  ]
+}

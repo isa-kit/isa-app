@@ -1,0 +1,1063 @@
+{
+  "plan": "conv-everyday",
+  "row": 9,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "A headache",
+        "ko": "두통",
+        "fr": "Un mal de tête",
+        "de": "Kopfschmerzen",
+        "ja": "頭痛"
+      },
+      "setting": {
+        "en": "A friend sees that you are not well.",
+        "ko": "친구가 몸이 안 좋아 보인다고 물어봐요.",
+        "fr": "Un ami voit que vous n'allez pas bien.",
+        "de": "Ein Freund merkt, dass es Ihnen nicht gut geht.",
+        "ja": "友達に具合が悪そうだと言われます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-01-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "You look tired. Are you okay?",
+            "ko": "피곤해 보여요. 괜찮아요?",
+            "fr": "Tu as l'air fatigué. Ça va ?",
+            "de": "Du siehst müde aus. Geht es dir gut?",
+            "ja": "疲れているようですね。大丈夫ですか？"
+          }
+        },
+        {
+          "id": "conv-09-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, I have a headache.",
+            "ko": "아니요, 머리가 아파요.",
+            "fr": "Non, j'ai mal à la tête.",
+            "de": "Nein, ich habe Kopfschmerzen.",
+            "ja": "いいえ、頭が痛いです。"
+          }
+        },
+        {
+          "id": "conv-09-01-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Since when?",
+            "ko": "언제부터요?",
+            "fr": "Depuis quand ?",
+            "de": "Seit wann?",
+            "ja": "いつからですか？"
+          }
+        },
+        {
+          "id": "conv-09-01-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Since this morning.",
+            "ko": "오늘 아침부터요.",
+            "fr": "Depuis ce matin.",
+            "de": "Seit heute Morgen.",
+            "ja": "今朝からです。"
+          }
+        },
+        {
+          "id": "conv-09-01-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you want some water?",
+            "ko": "물 좀 마실래요?",
+            "fr": "Tu veux de l'eau ?",
+            "de": "Möchtest du Wasser?",
+            "ja": "水を飲みますか？"
+          }
+        },
+        {
+          "id": "conv-09-01-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, please. Thank you.",
+            "ko": "네, 부탁해요. 고마워요.",
+            "fr": "Oui, s'il te plaît. Merci.",
+            "de": "Ja, bitte. Danke.",
+            "ja": "はい、お願いします。ありがとう。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "A cold",
+        "ko": "감기",
+        "fr": "Un rhume",
+        "de": "Eine Erkältung",
+        "ja": "風邪"
+      },
+      "setting": {
+        "en": "You tell a friend about your cold and sore throat.",
+        "ko": "친구에게 감기와 목 아픔을 말해요.",
+        "fr": "Vous parlez à un ami de votre rhume et de votre mal de gorge.",
+        "de": "Sie erzählen einem Freund von Ihrer Erkältung und den Halsschmerzen.",
+        "ja": "友達に風邪とのどの痛みについて話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-02-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "You don't sound well.",
+            "ko": "목소리가 안 좋아요.",
+            "fr": "Tu n'as pas l'air bien.",
+            "de": "Du klingst nicht gut.",
+            "ja": "声の調子がよくないですね。"
+          }
+        },
+        {
+          "id": "conv-09-02-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I have a cold and a sore throat.",
+            "ko": "감기에 걸렸고 목이 아파요.",
+            "fr": "J'ai un rhume et mal à la gorge.",
+            "de": "Ich bin erkältet und habe Halsschmerzen.",
+            "ja": "風邪をひいて、のどが痛いです。"
+          }
+        },
+        {
+          "id": "conv-09-02-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Do you have a fever?",
+            "ko": "열이 있어요?",
+            "fr": "Tu as de la fièvre ?",
+            "de": "Hast du Fieber?",
+            "ja": "熱はありますか？"
+          }
+        },
+        {
+          "id": "conv-09-02-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, but I'm very tired.",
+            "ko": "아니요, 그런데 많이 피곤해요.",
+            "fr": "Non, mais je tombe de fatigue.",
+            "de": "Nein, aber ich bin sehr müde.",
+            "ja": "いいえ、でもとても疲れています。"
+          }
+        },
+        {
+          "id": "conv-09-02-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Drink tea and rest.",
+            "ko": "차를 마시고 쉬세요.",
+            "fr": "Bois du thé et repose-toi.",
+            "de": "Trink Tee und ruh dich aus.",
+            "ja": "お茶を飲んで休んでください。"
+          }
+        },
+        {
+          "id": "conv-09-02-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. I'll go home early.",
+            "ko": "고마워요. 일찍 집에 갈게요.",
+            "fr": "Merci. Je rentre tôt.",
+            "de": "Danke. Ich gehe früh nach Hause.",
+            "ja": "ありがとう。早めに帰ります。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "At the pharmacy",
+        "ko": "약국에서",
+        "fr": "À la pharmacie",
+        "de": "In der Apotheke",
+        "ja": "薬局で"
+      },
+      "setting": {
+        "en": "You ask the pharmacist for something for a cold.",
+        "ko": "약사에게 감기약을 달라고 해요.",
+        "fr": "Vous demandez au pharmacien quelque chose contre le rhume.",
+        "de": "Sie fragen den Apotheker nach etwas gegen Erkältung.",
+        "ja": "薬剤師に風邪薬をお願いします。"
+      },
+      "roles": {
+        "A": {
+          "en": "Pharmacist",
+          "ko": "약사",
+          "fr": "Pharmacien",
+          "de": "Apotheker",
+          "ja": "薬剤師"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-03-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello. How can I help you?",
+            "ko": "안녕하세요. 무엇을 도와 드릴까요?",
+            "fr": "Bonjour. Que puis-je faire pour vous ?",
+            "de": "Guten Tag. Wie kann ich Ihnen helfen?",
+            "ja": "こんにちは。どうなさいましたか？"
+          }
+        },
+        {
+          "id": "conv-09-03-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I have a cold. Do you have something for it?",
+            "ko": "감기에 걸렸어요. 먹을 약 있어요?",
+            "fr": "J'ai un rhume. Avez-vous quelque chose contre ça ?",
+            "de": "Ich bin erkältet. Haben Sie etwas dagegen?",
+            "ja": "風邪をひきました。何か薬はありますか？"
+          }
+        },
+        {
+          "id": "conv-09-03-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, these tablets are good.",
+            "ko": "네, 이 알약이 좋아요.",
+            "fr": "Oui, ces comprimés sont bons.",
+            "de": "Ja, diese Tabletten sind gut.",
+            "ja": "はい、この錠剤がいいですよ。"
+          }
+        },
+        {
+          "id": "conv-09-03-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How much are they?",
+            "ko": "얼마예요?",
+            "fr": "C'est combien ?",
+            "de": "Was kosten sie?",
+            "ja": "いくらですか？"
+          }
+        },
+        {
+          "id": "conv-09-03-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "They are 8 dollars.",
+            "ko": "8달러예요.",
+            "fr": "Ça fait 8 dollars.",
+            "de": "Sie kosten 8 Dollar.",
+            "ja": "8ドルです。"
+          }
+        },
+        {
+          "id": "conv-09-03-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'll take them. Thank you.",
+            "ko": "그걸로 할게요. 감사합니다.",
+            "fr": "Je les prends. Merci.",
+            "de": "Ich nehme sie. Danke.",
+            "ja": "それをください。ありがとうございます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "How to take it",
+        "ko": "복용 방법",
+        "fr": "Comment le prendre",
+        "de": "Wie man es einnimmt",
+        "ja": "飲み方"
+      },
+      "setting": {
+        "en": "The pharmacist tells you how to take the tablets.",
+        "ko": "약사가 약 먹는 방법을 알려 줘요.",
+        "fr": "Le pharmacien vous explique comment prendre les comprimés.",
+        "de": "Der Apotheker erklärt Ihnen, wie Sie die Tabletten einnehmen.",
+        "ja": "薬剤師が薬の飲み方を教えてくれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Pharmacist",
+          "ko": "약사",
+          "fr": "Pharmacien",
+          "de": "Apotheker",
+          "ja": "薬剤師"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-04-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How do I take them?",
+            "ko": "어떻게 먹어야 해요?",
+            "fr": "Comment dois-je les prendre ?",
+            "de": "Wie nehme ich sie ein?",
+            "ja": "どう飲めばいいですか？"
+          }
+        },
+        {
+          "id": "conv-09-04-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Take one tablet, three times a day.",
+            "ko": "하루에 세 번, 한 알씩 드세요.",
+            "fr": "Prenez un comprimé, trois fois par jour.",
+            "de": "Nehmen Sie dreimal täglich eine Tablette.",
+            "ja": "1日3回、1錠ずつ飲んでください。"
+          }
+        },
+        {
+          "id": "conv-09-04-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Before or after the meal?",
+            "ko": "식사 전에요, 후에요?",
+            "fr": "Avant ou après le repas ?",
+            "de": "Vor oder nach dem Essen?",
+            "ja": "食前ですか、食後ですか？"
+          }
+        },
+        {
+          "id": "conv-09-04-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "After the meal, with water.",
+            "ko": "식사 후에 물과 함께요.",
+            "fr": "Après le repas, avec de l'eau.",
+            "de": "Nach dem Essen, mit Wasser.",
+            "ja": "食後に、水といっしょに飲んでください。"
+          }
+        },
+        {
+          "id": "conv-09-04-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "And if I'm still sick?",
+            "ko": "그래도 계속 아프면요?",
+            "fr": "Et si je suis toujours malade ?",
+            "de": "Und wenn ich noch krank bin?",
+            "ja": "それでも治らなかったら？"
+          }
+        },
+        {
+          "id": "conv-09-04-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Then see a doctor in three days.",
+            "ko": "그럼 삼 일 후에 의사를 만나 보세요.",
+            "fr": "Alors consultez un médecin dans trois jours.",
+            "de": "Dann gehen Sie in drei Tagen zum Arzt.",
+            "ja": "そのときは3日後に医者に行ってください。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "An appointment",
+        "ko": "진료 예약",
+        "fr": "Un rendez-vous",
+        "de": "Ein Termin",
+        "ja": "診察の予約"
+      },
+      "setting": {
+        "en": "You call the doctor's office to make an appointment.",
+        "ko": "병원에 전화해서 진료를 예약해요.",
+        "fr": "Vous appelez le cabinet médical pour prendre rendez-vous.",
+        "de": "Sie rufen in der Arztpraxis an und machen einen Termin.",
+        "ja": "診療所に電話して予約を取ります。"
+      },
+      "roles": {
+        "A": {
+          "en": "Receptionist",
+          "ko": "접수 직원",
+          "fr": "Réceptionniste",
+          "de": "Empfang",
+          "ja": "受付の人"
+        },
+        "B": {
+          "en": "Patient",
+          "ko": "환자",
+          "fr": "Patient",
+          "de": "Patient",
+          "ja": "患者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-06-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Good morning. Doctor's office.",
+            "ko": "안녕하세요. 병원입니다.",
+            "fr": "Bonjour, cabinet médical.",
+            "de": "Guten Morgen, Arztpraxis.",
+            "ja": "おはようございます。診療所です。"
+          }
+        },
+        {
+          "id": "conv-09-06-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Hello. I'd like an appointment, please.",
+            "ko": "안녕하세요. 진료 예약을 하고 싶어요.",
+            "fr": "Bonjour. Je voudrais prendre rendez-vous, s'il vous plaît.",
+            "de": "Guten Morgen. Ich möchte einen Termin, bitte.",
+            "ja": "おはようございます。予約をお願いしたいのですが。"
+          }
+        },
+        {
+          "id": "conv-09-06-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "What is the problem?",
+            "ko": "어디가 안 좋으세요?",
+            "fr": "Quel est le problème ?",
+            "de": "Worum geht es?",
+            "ja": "どうされましたか？"
+          }
+        },
+        {
+          "id": "conv-09-06-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I have a sore throat and a fever.",
+            "ko": "목이 아프고 열이 있어요.",
+            "fr": "J'ai mal à la gorge et de la fièvre.",
+            "de": "Ich habe Halsschmerzen und Fieber.",
+            "ja": "のどが痛くて、熱があります。"
+          }
+        },
+        {
+          "id": "conv-09-06-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Can you come today at three o'clock?",
+            "ko": "오늘 세 시에 올 수 있어요?",
+            "fr": "Pouvez-vous venir aujourd'hui à quinze heures ?",
+            "de": "Können Sie heute um drei Uhr kommen?",
+            "ja": "今日の3時に来られますか？"
+          }
+        },
+        {
+          "id": "conv-09-06-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I can. Thank you.",
+            "ko": "네, 갈 수 있어요. 감사합니다.",
+            "fr": "Oui, je peux. Merci.",
+            "de": "Ja, das geht. Danke.",
+            "ja": "はい、行けます。ありがとうございます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "At the doctor",
+        "ko": "진료실에서",
+        "fr": "Chez le médecin",
+        "de": "Beim Arzt",
+        "ja": "診察室で"
+      },
+      "setting": {
+        "en": "You tell the doctor what hurts.",
+        "ko": "의사에게 어디가 아픈지 말해요.",
+        "fr": "Vous dites au médecin ce qui vous fait mal.",
+        "de": "Sie sagen dem Arzt, was wehtut.",
+        "ja": "医者にどこが痛いか伝えます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Doctor",
+          "ko": "의사",
+          "fr": "Médecin",
+          "de": "Arzt",
+          "ja": "医者"
+        },
+        "B": {
+          "en": "Patient",
+          "ko": "환자",
+          "fr": "Patient",
+          "de": "Patient",
+          "ja": "患者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-07-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello. Please sit down. What's wrong?",
+            "ko": "안녕하세요. 앉으세요. 어디가 아프세요?",
+            "fr": "Bonjour. Asseyez-vous. Qu'est-ce qui ne va pas ?",
+            "de": "Guten Tag. Setzen Sie sich. Was fehlt Ihnen?",
+            "ja": "こんにちは。おかけください。どうされましたか？"
+          }
+        },
+        {
+          "id": "conv-09-07-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "My throat hurts and I have a fever.",
+            "ko": "목이 아프고 열이 나요.",
+            "fr": "J'ai mal à la gorge et de la fièvre.",
+            "de": "Mein Hals tut weh und ich habe Fieber.",
+            "ja": "のどが痛くて、熱があります。"
+          }
+        },
+        {
+          "id": "conv-09-07-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Open your mouth, please.",
+            "ko": "입을 벌려 보세요.",
+            "fr": "Ouvrez la bouche, s'il vous plaît.",
+            "de": "Öffnen Sie bitte den Mund.",
+            "ja": "口を開けてください。"
+          }
+        },
+        {
+          "id": "conv-09-07-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Is it serious?",
+            "ko": "심각한가요?",
+            "fr": "Est-ce grave ?",
+            "de": "Ist es schlimm?",
+            "ja": "重いですか？"
+          }
+        },
+        {
+          "id": "conv-09-07-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "No, it's only a bad cold. Rest for three days.",
+            "ko": "아니요, 심한 감기일 뿐이에요. 삼 일 쉬세요.",
+            "fr": "Non, c'est seulement un gros rhume. Reposez-vous trois jours.",
+            "de": "Nein, es ist nur eine starke Erkältung. Ruhen Sie sich drei Tage aus.",
+            "ja": "いいえ、ひどい風邪です。3日間休んでください。"
+          }
+        },
+        {
+          "id": "conv-09-07-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you, doctor.",
+            "ko": "감사합니다, 선생님.",
+            "fr": "Merci, docteur.",
+            "de": "Vielen Dank für Ihre Hilfe.",
+            "ja": "ありがとうございました、先生。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "A twisted ankle",
+        "ko": "발목을 삠",
+        "fr": "Une cheville tordue",
+        "de": "Ein verstauchter Knöchel",
+        "ja": "足首をひねった"
+      },
+      "setting": {
+        "en": "You hurt your ankle and a friend helps you.",
+        "ko": "발목을 다쳐서 친구가 도와줘요.",
+        "fr": "Vous vous blessez la cheville et un ami vous aide.",
+        "de": "Sie verletzen sich den Knöchel und ein Freund hilft Ihnen.",
+        "ja": "足首を痛めて、友達が助けてくれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-08-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What happened to your foot?",
+            "ko": "발이 왜 그래요?",
+            "fr": "Qu'est-ce qui est arrivé à ton pied ?",
+            "de": "Was ist mit deinem Fuß passiert?",
+            "ja": "足はどうしたのですか？"
+          }
+        },
+        {
+          "id": "conv-09-08-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I fell and twisted my ankle.",
+            "ko": "넘어져서 발목을 삐었어요.",
+            "fr": "J'ai fait une chute et je me suis tordu la cheville.",
+            "de": "Ich bin gefallen und mir ist der Knöchel umgeknickt.",
+            "ja": "転んで足首をひねりました。"
+          }
+        },
+        {
+          "id": "conv-09-08-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Does it hurt a lot?",
+            "ko": "많이 아파요?",
+            "fr": "Ça fait très mal ?",
+            "de": "Tut es sehr weh?",
+            "ja": "とても痛いですか？"
+          }
+        },
+        {
+          "id": "conv-09-08-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, it hurts when I walk.",
+            "ko": "네, 걸을 때 아파요.",
+            "fr": "Oui, ça fait mal quand je marche.",
+            "de": "Ja, beim Gehen tut es weh.",
+            "ja": "はい、歩くと痛いです。"
+          }
+        },
+        {
+          "id": "conv-09-08-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Sit down. I'll bring some ice.",
+            "ko": "앉으세요. 얼음 가져올게요.",
+            "fr": "Assieds-toi. Je t'apporte de la glace.",
+            "de": "Setz dich. Ich hole Eis.",
+            "ja": "座ってください。氷を持ってきます。"
+          }
+        },
+        {
+          "id": "conv-09-08-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. You're very kind.",
+            "ko": "고마워요. 정말 친절하네요.",
+            "fr": "Merci. Tu es très gentil.",
+            "de": "Danke. Du bist sehr nett.",
+            "ja": "ありがとう。本当に優しいですね。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Calling for help",
+        "ko": "도움 요청",
+        "fr": "Appeler à l'aide",
+        "de": "Hilfe rufen",
+        "ja": "助けを呼ぶ"
+      },
+      "setting": {
+        "en": "You call the emergency number because a man fell.",
+        "ko": "한 남자가 쓰러져서 긴급 전화를 걸어요.",
+        "fr": "Vous appelez les urgences parce qu'un homme est tombé.",
+        "de": "Sie rufen den Notruf an, weil ein Mann gestürzt ist.",
+        "ja": "男性が倒れたので、緊急通報に電話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Emergency operator",
+          "ko": "긴급 전화 상담원",
+          "fr": "Opérateur des urgences",
+          "de": "Notruf-Mitarbeiter",
+          "ja": "緊急通報の係"
+        },
+        "B": {
+          "en": "Caller",
+          "ko": "신고자",
+          "fr": "Appelant",
+          "de": "Anrufer",
+          "ja": "通報者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-09-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Emergency services. What happened?",
+            "ko": "긴급 전화입니다. 무슨 일이세요?",
+            "fr": "Urgences, que se passe-t-il ?",
+            "de": "Notruf. Was ist passiert?",
+            "ja": "緊急通報です。どうされましたか？"
+          }
+        },
+        {
+          "id": "conv-09-09-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Help! Please call an ambulance.",
+            "ko": "도와주세요! 구급차를 불러 주세요.",
+            "fr": "Au secours ! Appelez une ambulance, s'il vous plaît.",
+            "de": "Hilfe! Bitte rufen Sie einen Krankenwagen.",
+            "ja": "助けてください！救急車をお願いします。"
+          }
+        },
+        {
+          "id": "conv-09-09-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Where are you?",
+            "ko": "어디예요?",
+            "fr": "Où êtes-vous ?",
+            "de": "Wo sind Sie?",
+            "ja": "今どこにいますか？"
+          }
+        },
+        {
+          "id": "conv-09-09-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm at the station, near the bus stop.",
+            "ko": "역 근처, 버스 정류장 옆이에요.",
+            "fr": "Je suis à la gare, près de l'arrêt de bus.",
+            "de": "Ich bin am Bahnhof, nahe der Bushaltestelle.",
+            "ja": "駅の近く、バス停のそばです。"
+          }
+        },
+        {
+          "id": "conv-09-09-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Is someone hurt?",
+            "ko": "다친 사람이 있어요?",
+            "fr": "Quelqu'un est blessé ?",
+            "de": "Ist jemand verletzt?",
+            "ja": "けがをした人はいますか？"
+          }
+        },
+        {
+          "id": "conv-09-09-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, a man fell. Please come quickly.",
+            "ko": "네, 한 남자가 넘어졌어요. 빨리 와 주세요.",
+            "fr": "Oui, un homme est tombé. Venez vite, s'il vous plaît.",
+            "de": "Ja, ein Mann ist gestürzt. Bitte kommen Sie schnell.",
+            "ja": "はい、男性が倒れました。急いで来てください。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "A visit to the doctor",
+        "ko": "병원 방문",
+        "fr": "Une visite chez le médecin",
+        "de": "Ein Arztbesuch",
+        "ja": "病院に行く"
+      },
+      "setting": {
+        "en": "You tell the doctor what hurts, ask how to take the medicine and learn what to do in an emergency.",
+        "ko": "의사에게 증상을 말하고 약 먹는 법을 묻고 위급할 때 할 일을 들어요.",
+        "fr": "Vous dites au médecin ce qui vous fait mal, demandez comment prendre le médicament et apprenez quoi faire en cas d'urgence.",
+        "de": "Sie sagen dem Arzt, was wehtut, fragen nach der Einnahme und erfahren, was im Notfall zu tun ist.",
+        "ja": "医者に症状を伝え、薬の飲み方を聞き、緊急時の対応を教えてもらいます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Doctor",
+          "ko": "의사",
+          "fr": "Médecin",
+          "de": "Arzt",
+          "ja": "医者"
+        },
+        "B": {
+          "en": "Patient",
+          "ko": "환자",
+          "fr": "Patient",
+          "de": "Patient",
+          "ja": "患者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-09-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello. Please sit down. What's wrong?",
+            "ko": "안녕하세요. 앉으세요. 어디가 아프세요?",
+            "fr": "Bonjour. Asseyez-vous. Qu'est-ce qui ne va pas ?",
+            "de": "Guten Tag. Setzen Sie sich. Was fehlt Ihnen?",
+            "ja": "こんにちは。おかけください。どうされましたか？"
+          }
+        },
+        {
+          "id": "conv-09-10-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "My throat hurts and I have a fever.",
+            "ko": "목이 아프고 열이 나요.",
+            "fr": "J'ai mal à la gorge et de la fièvre.",
+            "de": "Mein Hals tut weh und ich habe Fieber.",
+            "ja": "のどが痛くて、熱があります。"
+          }
+        },
+        {
+          "id": "conv-09-10-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Since when?",
+            "ko": "언제부터요?",
+            "fr": "Depuis quand ?",
+            "de": "Seit wann?",
+            "ja": "いつからですか？"
+          }
+        },
+        {
+          "id": "conv-09-10-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Since this morning. I also have a headache.",
+            "ko": "오늘 아침부터요. 머리도 아파요.",
+            "fr": "Depuis ce matin. J'ai aussi mal à la tête.",
+            "de": "Seit heute Morgen. Ich habe auch Kopfschmerzen.",
+            "ja": "今朝からです。頭も痛いです。"
+          }
+        },
+        {
+          "id": "conv-09-10-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Open your mouth, please. Does it hurt a lot?",
+            "ko": "입을 벌려 보세요. 많이 아파요?",
+            "fr": "Ouvrez la bouche, s'il vous plaît. Ça fait très mal ?",
+            "de": "Öffnen Sie bitte den Mund. Tut es sehr weh?",
+            "ja": "口を開けてください。とても痛いですか？"
+          }
+        },
+        {
+          "id": "conv-09-10-6",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Yes, a lot.",
+            "ko": "네, 많이요.",
+            "fr": "Oui, beaucoup.",
+            "de": "Ja, sehr.",
+            "ja": "はい、とても。"
+          }
+        },
+        {
+          "id": "conv-09-10-7",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It's only a bad cold. Take one tablet, three times a day.",
+            "ko": "심한 감기일 뿐이에요. 하루에 세 번, 한 알씩 드세요.",
+            "fr": "C'est seulement un gros rhume. Prenez un comprimé, trois fois par jour.",
+            "de": "Es ist nur eine starke Erkältung. Nehmen Sie dreimal täglich eine Tablette.",
+            "ja": "ひどい風邪です。1日3回、1錠ずつ飲んでください。"
+          }
+        },
+        {
+          "id": "conv-09-10-8",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Before or after the meal?",
+            "ko": "식사 전에요, 후에요?",
+            "fr": "Avant ou après le repas ?",
+            "de": "Vor oder nach dem Essen?",
+            "ja": "食前ですか、食後ですか？"
+          }
+        },
+        {
+          "id": "conv-09-10-9",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "After the meal, with water. Rest for three days.",
+            "ko": "식사 후에 물과 함께요. 삼 일 쉬세요.",
+            "fr": "Après le repas, avec de l'eau. Reposez-vous trois jours.",
+            "de": "Nach dem Essen, mit Wasser. Ruhen Sie sich drei Tage aus.",
+            "ja": "食後に、水といっしょに飲んでください。3日間休んでください。"
+          }
+        },
+        {
+          "id": "conv-09-10-10",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. And if I'm still sick?",
+            "ko": "감사합니다. 그래도 계속 아프면요?",
+            "fr": "Merci. Et si je suis toujours malade ?",
+            "de": "Danke. Und wenn ich noch krank bin?",
+            "ja": "ありがとうございます。それでも治らなかったら？"
+          }
+        },
+        {
+          "id": "conv-09-10-11",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Then come back. In an emergency, call an ambulance.",
+            "ko": "그럼 다시 오세요. 위급하면 구급차를 부르세요.",
+            "fr": "Alors revenez. En cas d'urgence, appelez une ambulance.",
+            "de": "Dann kommen Sie wieder. Im Notfall rufen Sie einen Krankenwagen.",
+            "ja": "そのときはまた来てください。緊急のときは救急車を呼んでください。"
+          }
+        },
+        {
+          "id": "conv-09-10-12",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I understand. Thank you for your help.",
+            "ko": "알겠습니다. 도와주셔서 감사합니다.",
+            "fr": "J'ai compris. Merci de votre aide.",
+            "de": "Verstanden. Danke für Ihre Hilfe.",
+            "ja": "わかりました。ありがとうございます。"
+          }
+        }
+      ]
+    }
+  ]
+}

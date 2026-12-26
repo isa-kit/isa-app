@@ -1,0 +1,1457 @@
+{
+  "plan": "read-levels",
+  "row": 1,
+  "level": 1,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "On the shop door",
+        "ko": "가게 문",
+        "fr": "Sur la porte du magasin",
+        "de": "An der Ladentür",
+        "ja": "店のドア"
+      },
+      "form": "sign",
+      "sentences": [
+        {
+          "id": "read-01-01-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Welcome!",
+            "ko": "어서 오세요!",
+            "fr": "Bienvenue !",
+            "de": "Willkommen!",
+            "ja": "ようこそ！"
+          }
+        },
+        {
+          "id": "read-01-01-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Open",
+            "ko": "영업 중",
+            "fr": "Ouvert",
+            "de": "Geöffnet",
+            "ja": "営業中"
+          }
+        },
+        {
+          "id": "read-01-01-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please push.",
+            "ko": "밀어 주세요.",
+            "fr": "Poussez, s'il vous plaît.",
+            "de": "Bitte drücken.",
+            "ja": "押してください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-01-q1",
+          "q": {
+            "en": "Is the shop open or closed?",
+            "ko": "가게는 열려 있나요, 닫혀 있나요?",
+            "fr": "Le magasin est-il ouvert ou fermé ?",
+            "de": "Ist der Laden geöffnet oder geschlossen?",
+            "ja": "店は開いていますか、閉まっていますか。"
+          },
+          "options": [
+            {
+              "en": "Closed",
+              "ko": "닫혀 있어요",
+              "fr": "Fermé",
+              "de": "Geschlossen",
+              "ja": "閉まっています"
+            },
+            {
+              "en": "Open",
+              "ko": "열려 있어요",
+              "fr": "Ouvert",
+              "de": "Geöffnet",
+              "ja": "開いています"
+            },
+            {
+              "en": "Open only on Sunday",
+              "ko": "일요일에만 열어요",
+              "fr": "Ouvert seulement le dimanche",
+              "de": "Nur sonntags geöffnet",
+              "ja": "日曜日だけ開いています"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-01-01-q2",
+          "q": {
+            "en": "What should you do at the door?",
+            "ko": "문에서 무엇을 해야 하나요?",
+            "fr": "Que faut-il faire à la porte ?",
+            "de": "Was soll man an der Tür tun?",
+            "ja": "ドアでは何をしますか。"
+          },
+          "options": [
+            {
+              "en": "Pull it",
+              "ko": "당겨요",
+              "fr": "Tirer",
+              "de": "Ziehen",
+              "ja": "引きます"
+            },
+            {
+              "en": "Knock",
+              "ko": "두드려요",
+              "fr": "Frapper",
+              "de": "Klopfen",
+              "ja": "たたきます"
+            },
+            {
+              "en": "Push it",
+              "ko": "밀어요",
+              "fr": "Pousser",
+              "de": "Drücken",
+              "ja": "押します"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-01-01-q3",
+          "q": {
+            "en": "What is the first line on the sign?",
+            "ko": "표지판의 첫 줄은 무엇인가요?",
+            "fr": "Quelle est la première ligne du panneau ?",
+            "de": "Was steht in der ersten Zeile auf dem Schild?",
+            "ja": "看板の最初の行は何ですか。"
+          },
+          "options": [
+            {
+              "en": "Welcome!",
+              "ko": "어서 오세요!",
+              "fr": "Bienvenue !",
+              "de": "Willkommen!",
+              "ja": "ようこそ！"
+            },
+            {
+              "en": "Goodbye!",
+              "ko": "안녕히 가세요!",
+              "fr": "Au revoir !",
+              "de": "Auf Wiedersehen!",
+              "ja": "さようなら。"
+            },
+            {
+              "en": "Sorry!",
+              "ko": "죄송합니다!",
+              "fr": "Désolé !",
+              "de": "Entschuldigung!",
+              "ja": "すみません。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "Opening hours",
+        "ko": "영업시간",
+        "fr": "Heures d'ouverture",
+        "de": "Öffnungszeiten",
+        "ja": "営業時間"
+      },
+      "form": "sign",
+      "sentences": [
+        {
+          "id": "read-01-02-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Opening hours",
+            "ko": "영업시간",
+            "fr": "Heures d'ouverture",
+            "de": "Öffnungszeiten",
+            "ja": "営業時間"
+          }
+        },
+        {
+          "id": "read-01-02-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Monday to Friday: 9:00 to 5:00",
+            "ko": "월요일~금요일: 9시~5시",
+            "fr": "Lundi au vendredi : 9 h à 17 h",
+            "de": "Montag bis Freitag: 9 bis 17 Uhr",
+            "ja": "月曜日から金曜日：9時から5時"
+          }
+        },
+        {
+          "id": "read-01-02-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Saturday: 9:00 to 1:00",
+            "ko": "토요일: 9시~1시",
+            "fr": "Samedi : 9 h à 13 h",
+            "de": "Samstag: 9 bis 13 Uhr",
+            "ja": "土曜日：9時から1時"
+          }
+        },
+        {
+          "id": "read-01-02-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Sunday: closed",
+            "ko": "일요일: 휴무",
+            "fr": "Dimanche : fermé",
+            "de": "Sonntag: geschlossen",
+            "ja": "日曜日：休み"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-02-q1",
+          "q": {
+            "en": "When is the shop closed?",
+            "ko": "가게는 언제 쉬나요?",
+            "fr": "Quand le magasin est-il fermé ?",
+            "de": "Wann ist der Laden geschlossen?",
+            "ja": "店はいつ休みですか。"
+          },
+          "options": [
+            {
+              "en": "On Saturday",
+              "ko": "토요일",
+              "fr": "Le samedi",
+              "de": "Am Samstag",
+              "ja": "土曜日"
+            },
+            {
+              "en": "On Monday",
+              "ko": "월요일",
+              "fr": "Le lundi",
+              "de": "Am Montag",
+              "ja": "月曜日"
+            },
+            {
+              "en": "On Sunday",
+              "ko": "일요일",
+              "fr": "Le dimanche",
+              "de": "Am Sonntag",
+              "ja": "日曜日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-01-02-q2",
+          "q": {
+            "en": "When does the shop open on Saturday?",
+            "ko": "토요일에는 몇 시에 여나요?",
+            "fr": "À quelle heure le magasin ouvre-t-il le samedi ?",
+            "de": "Wann öffnet der Laden am Samstag?",
+            "ja": "土曜日は何時に開きますか。"
+          },
+          "options": [
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            },
+            {
+              "en": "At 1:00",
+              "ko": "1시",
+              "fr": "À 13 h",
+              "de": "Um 13 Uhr",
+              "ja": "1時"
+            },
+            {
+              "en": "At 5:00",
+              "ko": "5시",
+              "fr": "À 17 h",
+              "de": "Um 17 Uhr",
+              "ja": "5時"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-01-02-q3",
+          "q": {
+            "en": "What time does the shop close from Monday to Friday?",
+            "ko": "월요일부터 금요일까지 몇 시에 닫나요?",
+            "fr": "À quelle heure le magasin ferme-t-il du lundi au vendredi ?",
+            "de": "Wann schließt der Laden von Montag bis Freitag?",
+            "ja": "月曜日から金曜日は何時に閉まりますか。"
+          },
+          "options": [
+            {
+              "en": "At 1:00",
+              "ko": "1시",
+              "fr": "À 13 h",
+              "de": "Um 13 Uhr",
+              "ja": "1時"
+            },
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            },
+            {
+              "en": "At 5:00",
+              "ko": "5시",
+              "fr": "À 17 h",
+              "de": "Um 17 Uhr",
+              "ja": "5時"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "On a food box",
+        "ko": "음식 상자",
+        "fr": "Sur une boîte de nourriture",
+        "de": "Auf einer Essensbox",
+        "ja": "食品の箱"
+      },
+      "form": "label",
+      "sentences": [
+        {
+          "id": "read-01-03-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Vegetable soup",
+            "ko": "채소 수프",
+            "fr": "Soupe de légumes",
+            "de": "Gemüsesuppe",
+            "ja": "野菜スープ"
+          }
+        },
+        {
+          "id": "read-01-03-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Keep cold.",
+            "ko": "차게 보관하세요.",
+            "fr": "À conserver au frais.",
+            "de": "Kühl lagern.",
+            "ja": "冷たい所に置いてください。"
+          }
+        },
+        {
+          "id": "read-01-03-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Eat in 3 days.",
+            "ko": "3일 안에 드세요.",
+            "fr": "À consommer sous 3 jours.",
+            "de": "In 3 Tagen essen.",
+            "ja": "3日以内にお召し上がりください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-03-q1",
+          "q": {
+            "en": "What is in the box?",
+            "ko": "상자 안에는 무엇이 있나요?",
+            "fr": "Qu'y a-t-il dans la boîte ?",
+            "de": "Was ist in der Box?",
+            "ja": "箱の中身は何ですか。"
+          },
+          "options": [
+            {
+              "en": "Soup",
+              "ko": "수프",
+              "fr": "De la soupe",
+              "de": "Suppe",
+              "ja": "スープ"
+            },
+            {
+              "en": "Rice",
+              "ko": "밥",
+              "fr": "Du riz",
+              "de": "Reis",
+              "ja": "ご飯"
+            },
+            {
+              "en": "Fruit",
+              "ko": "과일",
+              "fr": "Des fruits",
+              "de": "Obst",
+              "ja": "果物"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-01-03-q2",
+          "q": {
+            "en": "How should you keep it?",
+            "ko": "어떻게 보관해야 하나요?",
+            "fr": "Comment faut-il la conserver ?",
+            "de": "Wie soll man sie aufbewahren?",
+            "ja": "どのように置いておきますか。"
+          },
+          "options": [
+            {
+              "en": "Hot",
+              "ko": "따뜻하게",
+              "fr": "Au chaud",
+              "de": "Warm",
+              "ja": "温かい所に"
+            },
+            {
+              "en": "Cold",
+              "ko": "차게",
+              "fr": "Au frais",
+              "de": "Kühl",
+              "ja": "冷たい所に"
+            },
+            {
+              "en": "In the sun",
+              "ko": "햇빛 아래에",
+              "fr": "Au soleil",
+              "de": "In der Sonne",
+              "ja": "日なたに"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-01-03-q3",
+          "q": {
+            "en": "When should you eat it?",
+            "ko": "언제 먹어야 하나요?",
+            "fr": "Quand faut-il la consommer ?",
+            "de": "Wann soll man sie essen?",
+            "ja": "いつ食べますか。"
+          },
+          "options": [
+            {
+              "en": "In 1 day",
+              "ko": "1일 안에",
+              "fr": "Sous 1 jour",
+              "de": "In 1 Tag",
+              "ja": "1日以内に"
+            },
+            {
+              "en": "In 5 days",
+              "ko": "5일 안에",
+              "fr": "Sous 5 jours",
+              "de": "In 5 Tagen",
+              "ja": "5日以内に"
+            },
+            {
+              "en": "In 3 days",
+              "ko": "3일 안에",
+              "fr": "Sous 3 jours",
+              "de": "In 3 Tagen",
+              "ja": "3日以内に"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "In the building",
+        "ko": "건물 안",
+        "fr": "Dans le bâtiment",
+        "de": "Im Gebäude",
+        "ja": "建物の中"
+      },
+      "form": "sign",
+      "sentences": [
+        {
+          "id": "read-01-04-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Entrance",
+            "ko": "입구",
+            "fr": "Entrée",
+            "de": "Eingang",
+            "ja": "入口"
+          }
+        },
+        {
+          "id": "read-01-04-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Exit",
+            "ko": "출구",
+            "fr": "Sortie",
+            "de": "Ausgang",
+            "ja": "出口"
+          }
+        },
+        {
+          "id": "read-01-04-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Toilets: second floor",
+            "ko": "화장실: 2층",
+            "fr": "Toilettes : deuxième étage",
+            "de": "Toiletten: zweiter Stock",
+            "ja": "トイレ：2階"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-04-q1",
+          "q": {
+            "en": "Where are the toilets?",
+            "ko": "화장실은 어디에 있나요?",
+            "fr": "Où sont les toilettes ?",
+            "de": "Wo sind die Toiletten?",
+            "ja": "トイレはどこですか。"
+          },
+          "options": [
+            {
+              "en": "On the first floor",
+              "ko": "1층",
+              "fr": "Au rez-de-chaussée",
+              "de": "Im Erdgeschoss",
+              "ja": "1階"
+            },
+            {
+              "en": "On the second floor",
+              "ko": "2층",
+              "fr": "Au deuxième étage",
+              "de": "Im zweiten Stock",
+              "ja": "2階"
+            },
+            {
+              "en": "At the exit",
+              "ko": "출구",
+              "fr": "À la sortie",
+              "de": "Am Ausgang",
+              "ja": "出口"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-01-04-q2",
+          "q": {
+            "en": "Which word means the way out?",
+            "ko": "밖으로 나가는 길을 뜻하는 말은 무엇인가요?",
+            "fr": "Quel mot désigne le chemin pour sortir ?",
+            "de": "Welches Wort bedeutet den Weg nach draußen?",
+            "ja": "外へ出る道を表す言葉はどれですか。"
+          },
+          "options": [
+            {
+              "en": "Entrance",
+              "ko": "입구",
+              "fr": "Entrée",
+              "de": "Eingang",
+              "ja": "入口"
+            },
+            {
+              "en": "Toilets",
+              "ko": "화장실",
+              "fr": "Toilettes",
+              "de": "Toiletten",
+              "ja": "トイレ"
+            },
+            {
+              "en": "Exit",
+              "ko": "출구",
+              "fr": "Sortie",
+              "de": "Ausgang",
+              "ja": "出口"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-01-04-q3",
+          "q": {
+            "en": "Which word means the way in?",
+            "ko": "안으로 들어가는 길을 뜻하는 말은 무엇인가요?",
+            "fr": "Quel mot désigne le chemin pour entrer ?",
+            "de": "Welches Wort bedeutet den Weg hinein?",
+            "ja": "中へ入る道を表す言葉はどれですか。"
+          },
+          "options": [
+            {
+              "en": "Entrance",
+              "ko": "입구",
+              "fr": "Entrée",
+              "de": "Eingang",
+              "ja": "入口"
+            },
+            {
+              "en": "Exit",
+              "ko": "출구",
+              "fr": "Sortie",
+              "de": "Ausgang",
+              "ja": "出口"
+            },
+            {
+              "en": "Floor",
+              "ko": "층",
+              "fr": "Étage",
+              "de": "Stock",
+              "ja": "階"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "On a juice bottle",
+        "ko": "주스 병",
+        "fr": "Sur une bouteille de jus",
+        "de": "Auf einer Saftflasche",
+        "ja": "ジュースのびん"
+      },
+      "form": "label",
+      "sentences": [
+        {
+          "id": "read-01-06-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Orange juice",
+            "ko": "오렌지 주스",
+            "fr": "Jus d'orange",
+            "de": "Orangensaft",
+            "ja": "オレンジジュース"
+          }
+        },
+        {
+          "id": "read-01-06-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Shake well.",
+            "ko": "잘 흔드세요.",
+            "fr": "Bien agiter.",
+            "de": "Gut schütteln.",
+            "ja": "よく振ってください。"
+          }
+        },
+        {
+          "id": "read-01-06-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Drink cold.",
+            "ko": "차게 마시세요.",
+            "fr": "À boire frais.",
+            "de": "Kalt trinken.",
+            "ja": "冷やして飲んでください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-06-q1",
+          "q": {
+            "en": "What is in the bottle?",
+            "ko": "병 안에는 무엇이 있나요?",
+            "fr": "Qu'y a-t-il dans la bouteille ?",
+            "de": "Was ist in der Flasche?",
+            "ja": "びんの中身は何ですか。"
+          },
+          "options": [
+            {
+              "en": "Milk",
+              "ko": "우유",
+              "fr": "Du lait",
+              "de": "Milch",
+              "ja": "牛乳"
+            },
+            {
+              "en": "Water",
+              "ko": "물",
+              "fr": "De l'eau",
+              "de": "Wasser",
+              "ja": "水"
+            },
+            {
+              "en": "Orange juice",
+              "ko": "오렌지 주스",
+              "fr": "Du jus d'orange",
+              "de": "Orangensaft",
+              "ja": "オレンジジュース"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-01-06-q2",
+          "q": {
+            "en": "What should you do first?",
+            "ko": "먼저 무엇을 해야 하나요?",
+            "fr": "Que faut-il faire d'abord ?",
+            "de": "Was soll man zuerst tun?",
+            "ja": "最初に何をしますか。"
+          },
+          "options": [
+            {
+              "en": "Shake it",
+              "ko": "흔들어요",
+              "fr": "Agiter",
+              "de": "Schütteln",
+              "ja": "振ります"
+            },
+            {
+              "en": "Open it",
+              "ko": "열어요",
+              "fr": "Ouvrir",
+              "de": "Öffnen",
+              "ja": "開けます"
+            },
+            {
+              "en": "Heat it",
+              "ko": "데워요",
+              "fr": "Chauffer",
+              "de": "Erhitzen",
+              "ja": "温めます"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-01-06-q3",
+          "q": {
+            "en": "How should you drink it?",
+            "ko": "어떻게 마셔야 하나요?",
+            "fr": "Comment faut-il la boire ?",
+            "de": "Wie soll man ihn trinken?",
+            "ja": "どのように飲みますか。"
+          },
+          "options": [
+            {
+              "en": "Hot",
+              "ko": "따뜻하게",
+              "fr": "Chaude",
+              "de": "Heiß",
+              "ja": "温かくして"
+            },
+            {
+              "en": "Slowly",
+              "ko": "천천히",
+              "fr": "Lentement",
+              "de": "Langsam",
+              "ja": "ゆっくり"
+            },
+            {
+              "en": "Cold",
+              "ko": "차게",
+              "fr": "Fraîche",
+              "de": "Kalt",
+              "ja": "冷やして"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "On an office door",
+        "ko": "사무실 문",
+        "fr": "Sur une porte de bureau",
+        "de": "An einer Bürotür",
+        "ja": "事務所のドア"
+      },
+      "form": "sign",
+      "sentences": [
+        {
+          "id": "read-01-07-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Staff only",
+            "ko": "직원 전용",
+            "fr": "Réservé au personnel",
+            "de": "Nur für Personal",
+            "ja": "関係者以外立入禁止"
+          }
+        },
+        {
+          "id": "read-01-07-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Please knock.",
+            "ko": "노크해 주세요.",
+            "fr": "Veuillez frapper.",
+            "de": "Bitte klopfen.",
+            "ja": "ノックしてください。"
+          }
+        },
+        {
+          "id": "read-01-07-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Pull.",
+            "ko": "당기세요.",
+            "fr": "Tirez.",
+            "de": "Ziehen.",
+            "ja": "引いてください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-07-q1",
+          "q": {
+            "en": "Who can go in?",
+            "ko": "누가 들어갈 수 있나요?",
+            "fr": "Qui peut entrer ?",
+            "de": "Wer darf hineingehen?",
+            "ja": "中に入れるのは誰ですか。"
+          },
+          "options": [
+            {
+              "en": "Everyone",
+              "ko": "모든 사람",
+              "fr": "Tout le monde",
+              "de": "Alle",
+              "ja": "みんな"
+            },
+            {
+              "en": "Children",
+              "ko": "어린이",
+              "fr": "Les enfants",
+              "de": "Kinder",
+              "ja": "子ども"
+            },
+            {
+              "en": "Staff",
+              "ko": "직원",
+              "fr": "Le personnel",
+              "de": "Das Personal",
+              "ja": "関係者"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-01-07-q2",
+          "q": {
+            "en": "What should you do before you go in?",
+            "ko": "들어가기 전에 무엇을 해야 하나요?",
+            "fr": "Que faut-il faire avant d'entrer ?",
+            "de": "Was soll man tun, bevor man hineingeht?",
+            "ja": "入る前に何をしますか。"
+          },
+          "options": [
+            {
+              "en": "Knock",
+              "ko": "노크해요",
+              "fr": "Frapper",
+              "de": "Klopfen",
+              "ja": "ノックします"
+            },
+            {
+              "en": "Call",
+              "ko": "전화해요",
+              "fr": "Appeler",
+              "de": "Anrufen",
+              "ja": "電話します"
+            },
+            {
+              "en": "Wait outside",
+              "ko": "밖에서 기다려요",
+              "fr": "Attendre dehors",
+              "de": "Draußen warten",
+              "ja": "外で待ちます"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-01-07-q3",
+          "q": {
+            "en": "How do you open the door?",
+            "ko": "문은 어떻게 여나요?",
+            "fr": "Comment ouvre-t-on la porte ?",
+            "de": "Wie öffnet man die Tür?",
+            "ja": "ドアはどうやって開けますか。"
+          },
+          "options": [
+            {
+              "en": "Push",
+              "ko": "밀어요",
+              "fr": "On pousse",
+              "de": "Drücken",
+              "ja": "押します"
+            },
+            {
+              "en": "Pull",
+              "ko": "당겨요",
+              "fr": "On tire",
+              "de": "Ziehen",
+              "ja": "引きます"
+            },
+            {
+              "en": "Slide",
+              "ko": "옆으로 밀어요",
+              "fr": "On la fait glisser",
+              "de": "Schieben",
+              "ja": "横に動かします"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "On a parcel",
+        "ko": "소포",
+        "fr": "Sur un colis",
+        "de": "Auf einem Paket",
+        "ja": "荷物"
+      },
+      "form": "label",
+      "sentences": [
+        {
+          "id": "read-01-08-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Fragile",
+            "ko": "깨지기 쉬움",
+            "fr": "Fragile",
+            "de": "Zerbrechlich",
+            "ja": "割れ物"
+          }
+        },
+        {
+          "id": "read-01-08-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "This side up",
+            "ko": "이 면이 위로",
+            "fr": "Ce côté en haut",
+            "de": "Diese Seite nach oben",
+            "ja": "この面を上に"
+          }
+        },
+        {
+          "id": "read-01-08-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Keep dry.",
+            "ko": "건조하게 보관하세요.",
+            "fr": "Craint l'humidité.",
+            "de": "Trocken halten.",
+            "ja": "濡らさないでください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-08-q1",
+          "q": {
+            "en": "What is in the parcel?",
+            "ko": "소포 안에는 무엇이 있나요?",
+            "fr": "Que contient le colis ?",
+            "de": "Was ist in dem Paket?",
+            "ja": "荷物には何が入っていますか。"
+          },
+          "options": [
+            {
+              "en": "Something fragile",
+              "ko": "깨지기 쉬운 것",
+              "fr": "Quelque chose de fragile",
+              "de": "Etwas Zerbrechliches",
+              "ja": "割れやすいもの"
+            },
+            {
+              "en": "Something hot",
+              "ko": "뜨거운 것",
+              "fr": "Quelque chose de chaud",
+              "de": "Etwas Heißes",
+              "ja": "熱いもの"
+            },
+            {
+              "en": "Something free",
+              "ko": "공짜인 것",
+              "fr": "Quelque chose de gratuit",
+              "de": "Etwas Kostenloses",
+              "ja": "無料のもの"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-01-08-q2",
+          "q": {
+            "en": "What should you not do to the parcel?",
+            "ko": "소포를 어떻게 하면 안 되나요?",
+            "fr": "Que ne faut-il pas faire au colis ?",
+            "de": "Was soll man mit dem Paket nicht tun?",
+            "ja": "荷物をどうしてはいけませんか。"
+          },
+          "options": [
+            {
+              "en": "Open it",
+              "ko": "열면",
+              "fr": "L'ouvrir",
+              "de": "Es öffnen",
+              "ja": "開ける"
+            },
+            {
+              "en": "Carry it",
+              "ko": "들면",
+              "fr": "Le porter",
+              "de": "Es tragen",
+              "ja": "運ぶ"
+            },
+            {
+              "en": "Make it wet",
+              "ko": "젖게 하면",
+              "fr": "Le mouiller",
+              "de": "Es nass machen",
+              "ja": "濡らす"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-01-08-q3",
+          "q": {
+            "en": "Which way should the parcel go?",
+            "ko": "소포는 어느 쪽이 위로 가야 하나요?",
+            "fr": "Dans quel sens faut-il tenir le colis ?",
+            "de": "Wie soll das Paket stehen?",
+            "ja": "荷物はどちら向きにしますか。"
+          },
+          "options": [
+            {
+              "en": "Upside down",
+              "ko": "거꾸로",
+              "fr": "À l'envers",
+              "de": "Auf dem Kopf",
+              "ja": "逆さま"
+            },
+            {
+              "en": "On its side",
+              "ko": "옆으로",
+              "fr": "Sur le côté",
+              "de": "Auf der Seite",
+              "ja": "横向き"
+            },
+            {
+              "en": "This side up",
+              "ko": "이 면이 위로",
+              "fr": "Ce côté en haut",
+              "de": "Diese Seite nach oben",
+              "ja": "この面を上に"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "At the bus stop",
+        "ko": "버스 정류장",
+        "fr": "À l'arrêt de bus",
+        "de": "An der Bushaltestelle",
+        "ja": "バス停"
+      },
+      "form": "sign",
+      "sentences": [
+        {
+          "id": "read-01-09-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Bus 12",
+            "ko": "12번 버스",
+            "fr": "Bus 12",
+            "de": "Bus 12",
+            "ja": "12番バス"
+          }
+        },
+        {
+          "id": "read-01-09-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Every 20 minutes",
+            "ko": "20분마다",
+            "fr": "Toutes les 20 minutes",
+            "de": "Alle 20 Minuten",
+            "ja": "20分ごと"
+          }
+        },
+        {
+          "id": "read-01-09-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "First bus: 6:00",
+            "ko": "첫차: 6시",
+            "fr": "Premier bus : 6 h",
+            "de": "Erster Bus: 6 Uhr",
+            "ja": "始発：6時"
+          }
+        },
+        {
+          "id": "read-01-09-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Please wait here.",
+            "ko": "여기서 기다려 주세요.",
+            "fr": "Veuillez attendre ici.",
+            "de": "Bitte hier warten.",
+            "ja": "ここでお待ちください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-09-q1",
+          "q": {
+            "en": "Which bus stops here?",
+            "ko": "어느 버스가 여기에 서나요?",
+            "fr": "Quel bus s'arrête ici ?",
+            "de": "Welcher Bus hält hier?",
+            "ja": "どのバスがここに止まりますか。"
+          },
+          "options": [
+            {
+              "en": "Bus 6",
+              "ko": "6번 버스",
+              "fr": "Le bus 6",
+              "de": "Bus 6",
+              "ja": "6番バス"
+            },
+            {
+              "en": "Bus 20",
+              "ko": "20번 버스",
+              "fr": "Le bus 20",
+              "de": "Bus 20",
+              "ja": "20番バス"
+            },
+            {
+              "en": "Bus 12",
+              "ko": "12번 버스",
+              "fr": "Le bus 12",
+              "de": "Bus 12",
+              "ja": "12番バス"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-01-09-q2",
+          "q": {
+            "en": "How often does the bus come?",
+            "ko": "버스는 얼마나 자주 오나요?",
+            "fr": "Le bus passe à quelle fréquence ?",
+            "de": "Wie oft kommt der Bus?",
+            "ja": "バスはどれくらいの間隔で来ますか。"
+          },
+          "options": [
+            {
+              "en": "Every 20 minutes",
+              "ko": "20분마다",
+              "fr": "Toutes les 20 minutes",
+              "de": "Alle 20 Minuten",
+              "ja": "20分ごと"
+            },
+            {
+              "en": "Every 12 minutes",
+              "ko": "12분마다",
+              "fr": "Toutes les 12 minutes",
+              "de": "Alle 12 Minuten",
+              "ja": "12分ごと"
+            },
+            {
+              "en": "Every hour",
+              "ko": "한 시간마다",
+              "fr": "Toutes les heures",
+              "de": "Jede Stunde",
+              "ja": "1時間ごと"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-01-09-q3",
+          "q": {
+            "en": "What time is the first bus?",
+            "ko": "첫차는 몇 시인가요?",
+            "fr": "À quelle heure passe le premier bus ?",
+            "de": "Wann fährt der erste Bus?",
+            "ja": "始発は何時ですか。"
+          },
+          "options": [
+            {
+              "en": "12:00",
+              "ko": "12시",
+              "fr": "12 h",
+              "de": "12 Uhr",
+              "ja": "12時"
+            },
+            {
+              "en": "20:00",
+              "ko": "20시",
+              "fr": "20 h",
+              "de": "20 Uhr",
+              "ja": "20時"
+            },
+            {
+              "en": "6:00",
+              "ko": "6시",
+              "fr": "6 h",
+              "de": "6 Uhr",
+              "ja": "6時"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "Shop and hours",
+        "ko": "가게와 영업시간",
+        "fr": "Le magasin et ses horaires",
+        "de": "Laden und Öffnungszeiten",
+        "ja": "店と営業時間"
+      },
+      "form": "sign",
+      "sentences": [
+        {
+          "id": "read-01-10-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Open",
+            "ko": "영업 중",
+            "fr": "Ouvert",
+            "de": "Geöffnet",
+            "ja": "営業中"
+          }
+        },
+        {
+          "id": "read-01-10-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please push.",
+            "ko": "밀어 주세요.",
+            "fr": "Poussez, s'il vous plaît.",
+            "de": "Bitte drücken.",
+            "ja": "押してください。"
+          }
+        },
+        {
+          "id": "read-01-10-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Opening hours",
+            "ko": "영업시간",
+            "fr": "Heures d'ouverture",
+            "de": "Öffnungszeiten",
+            "ja": "営業時間"
+          }
+        },
+        {
+          "id": "read-01-10-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Monday to Friday: 9:00 to 5:00",
+            "ko": "월요일~금요일: 9시~5시",
+            "fr": "Lundi au vendredi : 9 h à 17 h",
+            "de": "Montag bis Freitag: 9 bis 17 Uhr",
+            "ja": "月曜日から金曜日：9時から5時"
+          }
+        },
+        {
+          "id": "read-01-10-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Saturday: 9:00 to 1:00",
+            "ko": "토요일: 9시~1시",
+            "fr": "Samedi : 9 h à 13 h",
+            "de": "Samstag: 9 bis 13 Uhr",
+            "ja": "土曜日：9時から1時"
+          }
+        },
+        {
+          "id": "read-01-10-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Sunday: closed",
+            "ko": "일요일: 휴무",
+            "fr": "Dimanche : fermé",
+            "de": "Sonntag: geschlossen",
+            "ja": "日曜日：休み"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-01-10-q1",
+          "q": {
+            "en": "Is the shop open?",
+            "ko": "가게는 열려 있나요?",
+            "fr": "Le magasin est-il ouvert ?",
+            "de": "Ist der Laden geöffnet?",
+            "ja": "店は開いていますか。"
+          },
+          "options": [
+            {
+              "en": "No",
+              "ko": "아니요",
+              "fr": "Non",
+              "de": "Nein",
+              "ja": "いいえ"
+            },
+            {
+              "en": "Yes",
+              "ko": "네",
+              "fr": "Oui",
+              "de": "Ja",
+              "ja": "はい"
+            },
+            {
+              "en": "Only on Sunday",
+              "ko": "일요일만",
+              "fr": "Seulement le dimanche",
+              "de": "Nur sonntags",
+              "ja": "日曜日だけ"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-01-10-q2",
+          "q": {
+            "en": "What should you do before you go in?",
+            "ko": "들어가기 전에 무엇을 해야 하나요?",
+            "fr": "Que faut-il faire avant d'entrer ?",
+            "de": "Was soll man tun, bevor man hineingeht?",
+            "ja": "入る前に何をしますか。"
+          },
+          "options": [
+            {
+              "en": "Pull the door",
+              "ko": "문을 당겨요",
+              "fr": "Tirer la porte",
+              "de": "Die Tür ziehen",
+              "ja": "ドアを引きます"
+            },
+            {
+              "en": "Call",
+              "ko": "전화해요",
+              "fr": "Appeler",
+              "de": "Anrufen",
+              "ja": "電話します"
+            },
+            {
+              "en": "Push the door",
+              "ko": "문을 밀어요",
+              "fr": "Pousser la porte",
+              "de": "Die Tür drücken",
+              "ja": "ドアを押します"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-01-10-q3",
+          "q": {
+            "en": "When is the shop closed?",
+            "ko": "가게는 언제 쉬나요?",
+            "fr": "Quand le magasin est-il fermé ?",
+            "de": "Wann ist der Laden geschlossen?",
+            "ja": "店はいつ休みですか。"
+          },
+          "options": [
+            {
+              "en": "On Sunday",
+              "ko": "일요일",
+              "fr": "Le dimanche",
+              "de": "Am Sonntag",
+              "ja": "日曜日"
+            },
+            {
+              "en": "On Saturday",
+              "ko": "토요일",
+              "fr": "Le samedi",
+              "de": "Am Samstag",
+              "ja": "土曜日"
+            },
+            {
+              "en": "On Friday",
+              "ko": "금요일",
+              "fr": "Le vendredi",
+              "de": "Am Freitag",
+              "ja": "金曜日"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

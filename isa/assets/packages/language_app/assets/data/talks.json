@@ -1,0 +1,6341 @@
+[
+ {
+  "id": "talk-01-01",
+  "title": {
+   "en": "Good morning",
+   "ko": "아침 인사"
+  },
+  "setting": {
+   "en": "You greet your neighbor in the morning.",
+   "ko": "아침에 이웃에게 인사해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Neighbor",
+    "ko": "이웃"
+   },
+   "B": {
+    "en": "New neighbor",
+    "ko": "새 이웃"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-01-1",
+    "who": "A",
+    "key": false,
+    "en": "Good morning!",
+    "ko": "안녕하세요!"
+   },
+   {
+    "id": "conv-01-01-2",
+    "who": "B",
+    "key": true,
+    "en": "Good morning! How are you?",
+    "ko": "안녕하세요! 잘 지내세요?"
+   },
+   {
+    "id": "conv-01-01-3",
+    "who": "A",
+    "key": true,
+    "en": "I'm fine, thank you. And you?",
+    "ko": "네, 잘 지내요. 감사합니다. 어떠세요?"
+   },
+   {
+    "id": "conv-01-01-4",
+    "who": "B",
+    "key": false,
+    "en": "I'm fine too.",
+    "ko": "저도 잘 지내요."
+   },
+   {
+    "id": "conv-01-01-5",
+    "who": "A",
+    "key": false,
+    "en": "Have a nice day!",
+    "ko": "좋은 하루 보내세요!"
+   },
+   {
+    "id": "conv-01-01-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you, goodbye!",
+    "ko": "감사합니다. 안녕히 가세요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-01-02",
+  "title": {
+   "en": "Good evening",
+   "ko": "저녁 인사"
+  },
+  "setting": {
+   "en": "You meet a friend in the evening and say good night.",
+   "ko": "저녁에 친구를 만나고 잘 자라고 인사해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-02-1",
+    "who": "A",
+    "key": false,
+    "en": "Good evening! How are you?",
+    "ko": "안녕하세요! 잘 지냈어요?"
+   },
+   {
+    "id": "conv-01-02-2",
+    "who": "B",
+    "key": true,
+    "en": "Good evening! I'm good. And you?",
+    "ko": "안녕하세요! 저는 잘 지내요. 잘 지냈어요?"
+   },
+   {
+    "id": "conv-01-02-3",
+    "who": "A",
+    "key": true,
+    "en": "I'm a little tired.",
+    "ko": "조금 피곤해요."
+   },
+   {
+    "id": "conv-01-02-4",
+    "who": "B",
+    "key": false,
+    "en": "Rest well.",
+    "ko": "푹 쉬세요."
+   },
+   {
+    "id": "conv-01-02-5",
+    "who": "A",
+    "key": true,
+    "en": "Thanks. Good night!",
+    "ko": "고마워요. 잘 자요!"
+   },
+   {
+    "id": "conv-01-02-6",
+    "who": "B",
+    "key": true,
+    "en": "Good night! See you tomorrow.",
+    "ko": "잘 자요! 내일 봐요."
+   }
+  ]
+ },
+ {
+  "id": "talk-01-03",
+  "title": {
+   "en": "My name is",
+   "ko": "제 이름은"
+  },
+  "setting": {
+   "en": "You meet a neighbor and say your name.",
+   "ko": "이웃을 만나 이름을 말해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Neighbor",
+    "ko": "이웃"
+   },
+   "B": {
+    "en": "New neighbor",
+    "ko": "새 이웃"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-03-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello! What's your name?",
+    "ko": "안녕하세요! 이름이 뭐예요?"
+   },
+   {
+    "id": "conv-01-03-2",
+    "who": "B",
+    "key": true,
+    "en": "My name is {name}. And you?",
+    "ko": "제 이름은 {name}입니다. 그쪽은요?"
+   },
+   {
+    "id": "conv-01-03-3",
+    "who": "A",
+    "key": true,
+    "en": "I'm Mina. Nice to meet you.",
+    "ko": "저는 미나예요. 만나서 반가워요."
+   },
+   {
+    "id": "conv-01-03-4",
+    "who": "B",
+    "key": true,
+    "en": "Nice to meet you too.",
+    "ko": "저도 만나서 반가워요."
+   },
+   {
+    "id": "conv-01-03-5",
+    "who": "A",
+    "key": false,
+    "en": "Do you live here?",
+    "ko": "여기 사세요?"
+   },
+   {
+    "id": "conv-01-03-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I live here.",
+    "ko": "네, 여기 살아요."
+   }
+  ]
+ },
+ {
+  "id": "talk-01-04",
+  "title": {
+   "en": "Thank you",
+   "ko": "감사 인사"
+  },
+  "setting": {
+   "en": "A server brings your water and you thank them.",
+   "ko": "점원이 물을 가져다주면 고맙다고 말해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Server",
+    "ko": "점원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-04-1",
+    "who": "A",
+    "key": false,
+    "en": "Here is your water.",
+    "ko": "물 여기 있어요."
+   },
+   {
+    "id": "conv-01-04-2",
+    "who": "B",
+    "key": true,
+    "en": "Thank you very much!",
+    "ko": "정말 감사합니다!"
+   },
+   {
+    "id": "conv-01-04-3",
+    "who": "A",
+    "key": true,
+    "en": "You're welcome.",
+    "ko": "천만에요."
+   },
+   {
+    "id": "conv-01-04-4",
+    "who": "B",
+    "key": false,
+    "en": "Thanks, that's very kind.",
+    "ko": "고마워요. 친절하시네요."
+   },
+   {
+    "id": "conv-01-04-5",
+    "who": "A",
+    "key": true,
+    "en": "No problem.",
+    "ko": "별말씀을요."
+   },
+   {
+    "id": "conv-01-04-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. Have a nice day.",
+    "ko": "감사합니다. 좋은 하루 보내세요."
+   }
+  ]
+ },
+ {
+  "id": "talk-01-06",
+  "title": {
+   "en": "Sorry",
+   "ko": "사과하기"
+  },
+  "setting": {
+   "en": "You bump into someone and say sorry.",
+   "ko": "사람과 부딪혀서 사과해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Stranger",
+    "ko": "낯선 사람"
+   },
+   "B": {
+    "en": "Stranger",
+    "ko": "낯선 사람"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-06-1",
+    "who": "B",
+    "key": true,
+    "en": "Oh, sorry!",
+    "ko": "아, 죄송합니다!"
+   },
+   {
+    "id": "conv-01-06-2",
+    "who": "A",
+    "key": false,
+    "en": "That's okay.",
+    "ko": "괜찮아요."
+   },
+   {
+    "id": "conv-01-06-3",
+    "who": "B",
+    "key": true,
+    "en": "I'm very sorry.",
+    "ko": "정말 죄송합니다."
+   },
+   {
+    "id": "conv-01-06-4",
+    "who": "A",
+    "key": true,
+    "en": "No problem. Are you okay?",
+    "ko": "괜찮아요. 괜찮으세요?"
+   },
+   {
+    "id": "conv-01-06-5",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'm fine. Thank you.",
+    "ko": "네, 괜찮아요. 감사합니다."
+   },
+   {
+    "id": "conv-01-06-6",
+    "who": "A",
+    "key": false,
+    "en": "Have a nice day.",
+    "ko": "좋은 하루 보내세요."
+   }
+  ]
+ },
+ {
+  "id": "talk-01-07",
+  "title": {
+   "en": "Excuse me",
+   "ko": "실례합니다"
+  },
+  "setting": {
+   "en": "You ask a stranger if a seat is free.",
+   "ko": "낯선 사람에게 자리가 비어 있는지 물어요."
+  },
+  "roles": {
+   "A": {
+    "en": "Stranger",
+    "ko": "낯선 사람"
+   },
+   "B": {
+    "en": "Stranger",
+    "ko": "낯선 사람"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-07-1",
+    "who": "B",
+    "key": true,
+    "en": "Excuse me!",
+    "ko": "실례합니다!"
+   },
+   {
+    "id": "conv-01-07-2",
+    "who": "A",
+    "key": false,
+    "en": "Yes? Can I help you?",
+    "ko": "네? 도와 드릴까요?"
+   },
+   {
+    "id": "conv-01-07-3",
+    "who": "B",
+    "key": true,
+    "en": "Is this seat free, please?",
+    "ko": "이 자리 비어 있어요?"
+   },
+   {
+    "id": "conv-01-07-4",
+    "who": "A",
+    "key": true,
+    "en": "Yes, please sit.",
+    "ko": "네, 앉으세요."
+   },
+   {
+    "id": "conv-01-07-5",
+    "who": "B",
+    "key": true,
+    "en": "Thank you very much.",
+    "ko": "정말 감사합니다."
+   },
+   {
+    "id": "conv-01-07-6",
+    "who": "A",
+    "key": false,
+    "en": "You're welcome.",
+    "ko": "천만에요."
+   }
+  ]
+ },
+ {
+  "id": "talk-01-08",
+  "title": {
+   "en": "I don't understand",
+   "ko": "이해하지 못했어요"
+  },
+  "setting": {
+   "en": "A neighbor speaks fast and you ask for it slowly.",
+   "ko": "이웃이 빨리 말해서 천천히 말해 달라고 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Neighbor",
+    "ko": "이웃"
+   },
+   "B": {
+    "en": "New neighbor",
+    "ko": "새 이웃"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-08-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello! Do you have a moment?",
+    "ko": "안녕하세요! 잠깐 시간 있어요?"
+   },
+   {
+    "id": "conv-01-08-2",
+    "who": "B",
+    "key": true,
+    "en": "Sorry, I don't understand.",
+    "ko": "죄송해요, 잘 모르겠어요."
+   },
+   {
+    "id": "conv-01-08-3",
+    "who": "A",
+    "key": true,
+    "en": "Of course. I'll say it again.",
+    "ko": "물론이죠. 다시 말할게요."
+   },
+   {
+    "id": "conv-01-08-4",
+    "who": "B",
+    "key": true,
+    "en": "Slowly, please.",
+    "ko": "천천히 말해 주세요."
+   },
+   {
+    "id": "conv-01-08-5",
+    "who": "A",
+    "key": false,
+    "en": "Do you have time now?",
+    "ko": "지금 시간 있어요?"
+   },
+   {
+    "id": "conv-01-08-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, now I understand. Thank you.",
+    "ko": "네, 이제 알겠어요. 감사합니다."
+   }
+  ]
+ },
+ {
+  "id": "talk-01-09",
+  "title": {
+   "en": "Say it again",
+   "ko": "다시 말해 주세요"
+  },
+  "setting": {
+   "en": "A friend asks you something and you ask to hear it again.",
+   "ko": "친구가 뭔가 물어봐서 다시 말해 달라고 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-09-1",
+    "who": "A",
+    "key": false,
+    "en": "Do you like this place?",
+    "ko": "이곳 마음에 들어요?"
+   },
+   {
+    "id": "conv-01-09-2",
+    "who": "B",
+    "key": true,
+    "en": "Sorry? Can you say that again?",
+    "ko": "네? 다시 한번 말해 줄래요?"
+   },
+   {
+    "id": "conv-01-09-3",
+    "who": "A",
+    "key": false,
+    "en": "I said, do you like it here?",
+    "ko": "여기가 마음에 드냐고 물었어요."
+   },
+   {
+    "id": "conv-01-09-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes, it's very nice.",
+    "ko": "네, 아주 좋아요."
+   },
+   {
+    "id": "conv-01-09-5",
+    "who": "A",
+    "key": true,
+    "en": "Good. See you later!",
+    "ko": "다행이네요. 나중에 봐요!"
+   },
+   {
+    "id": "conv-01-09-6",
+    "who": "B",
+    "key": true,
+    "en": "Bye! See you soon.",
+    "ko": "안녕! 곧 봐요."
+   }
+  ]
+ },
+ {
+  "id": "talk-01-10",
+  "title": {
+   "en": "Meeting a neighbor",
+   "ko": "이웃 만나기"
+  },
+  "setting": {
+   "en": "You meet your neighbor, say your name and say goodbye.",
+   "ko": "이웃을 만나 이름을 말하고 헤어져요."
+  },
+  "roles": {
+   "A": {
+    "en": "Neighbor",
+    "ko": "이웃"
+   },
+   "B": {
+    "en": "New neighbor",
+    "ko": "새 이웃"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-01-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Good morning!",
+    "ko": "안녕하세요!"
+   },
+   {
+    "id": "conv-01-10-2",
+    "who": "B",
+    "key": true,
+    "en": "Good morning! How are you?",
+    "ko": "안녕하세요! 잘 지내세요?"
+   },
+   {
+    "id": "conv-01-10-3",
+    "who": "A",
+    "key": true,
+    "en": "I'm fine, thank you. And you?",
+    "ko": "네, 잘 지내요. 감사합니다. 어떠세요?"
+   },
+   {
+    "id": "conv-01-10-4",
+    "who": "B",
+    "key": true,
+    "en": "I'm fine too. My name is {name}.",
+    "ko": "저도 잘 지내요. 제 이름은 {name}입니다."
+   },
+   {
+    "id": "conv-01-10-5",
+    "who": "A",
+    "key": false,
+    "en": "I'm Mina. Nice to meet you.",
+    "ko": "저는 미나예요. 만나서 반가워요."
+   },
+   {
+    "id": "conv-01-10-6",
+    "who": "B",
+    "key": true,
+    "en": "Nice to meet you too.",
+    "ko": "저도 만나서 반가워요."
+   },
+   {
+    "id": "conv-01-10-7",
+    "who": "A",
+    "key": false,
+    "en": "Do you have a moment?",
+    "ko": "잠깐 시간 있어요?"
+   },
+   {
+    "id": "conv-01-10-8",
+    "who": "B",
+    "key": true,
+    "en": "Sorry, I don't understand. Slowly, please.",
+    "ko": "죄송해요, 잘 모르겠어요. 천천히 말해 주세요."
+   },
+   {
+    "id": "conv-01-10-9",
+    "who": "A",
+    "key": false,
+    "en": "Of course. Do you have time now?",
+    "ko": "물론이죠. 지금 시간 있어요?"
+   },
+   {
+    "id": "conv-01-10-10",
+    "who": "B",
+    "key": false,
+    "en": "Yes, now I understand. Thank you.",
+    "ko": "네, 이제 알겠어요. 감사합니다."
+   },
+   {
+    "id": "conv-01-10-11",
+    "who": "A",
+    "key": false,
+    "en": "You're welcome. Have a nice day!",
+    "ko": "천만에요. 좋은 하루 보내세요!"
+   },
+   {
+    "id": "conv-01-10-12",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. Goodbye!",
+    "ko": "감사합니다. 안녕히 가세요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-02-01",
+  "title": {
+   "en": "Where are you from?",
+   "ko": "어디에서 오셨어요?"
+  },
+  "setting": {
+   "en": "You meet a stranger and talk about where you are from.",
+   "ko": "처음 만난 사람과 어디에서 왔는지 이야기해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Stranger",
+    "ko": "낯선 사람"
+   },
+   "B": {
+    "en": "Stranger",
+    "ko": "낯선 사람"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-01-1",
+    "who": "A",
+    "key": false,
+    "en": "Where are you from?",
+    "ko": "어디에서 오셨어요?"
+   },
+   {
+    "id": "conv-02-01-2",
+    "who": "B",
+    "key": true,
+    "en": "I'm from Canada. And you?",
+    "ko": "캐나다에서 왔어요. 그쪽은요?"
+   },
+   {
+    "id": "conv-02-01-3",
+    "who": "A",
+    "key": true,
+    "en": "I'm from Brazil.",
+    "ko": "브라질에서 왔어요."
+   },
+   {
+    "id": "conv-02-01-4",
+    "who": "B",
+    "key": false,
+    "en": "Oh, nice! Do you live here now?",
+    "ko": "아, 그렇군요! 지금은 여기 사세요?"
+   },
+   {
+    "id": "conv-02-01-5",
+    "who": "A",
+    "key": true,
+    "en": "Yes, I live here now.",
+    "ko": "네, 지금은 여기 살아요."
+   },
+   {
+    "id": "conv-02-01-6",
+    "who": "B",
+    "key": true,
+    "en": "Welcome!",
+    "ko": "환영해요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-02-02",
+  "title": {
+   "en": "What do you do?",
+   "ko": "무슨 일을 하세요?"
+  },
+  "setting": {
+   "en": "A neighbor asks about your work.",
+   "ko": "이웃이 무슨 일을 하는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Neighbor",
+    "ko": "이웃"
+   },
+   "B": {
+    "en": "New neighbor",
+    "ko": "새 이웃"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-02-1",
+    "who": "A",
+    "key": false,
+    "en": "What do you do?",
+    "ko": "무슨 일을 하세요?"
+   },
+   {
+    "id": "conv-02-02-2",
+    "who": "B",
+    "key": true,
+    "en": "I work at a school. And you?",
+    "ko": "저는 학교에서 일해요. 그쪽은요?"
+   },
+   {
+    "id": "conv-02-02-3",
+    "who": "A",
+    "key": true,
+    "en": "I'm a nurse.",
+    "ko": "저는 간호사예요."
+   },
+   {
+    "id": "conv-02-02-4",
+    "who": "B",
+    "key": false,
+    "en": "Do you like your work?",
+    "ko": "일은 마음에 드세요?"
+   },
+   {
+    "id": "conv-02-02-5",
+    "who": "A",
+    "key": true,
+    "en": "Yes, I like it a lot.",
+    "ko": "네, 아주 좋아해요."
+   },
+   {
+    "id": "conv-02-02-6",
+    "who": "B",
+    "key": true,
+    "en": "That's good. I like my work too.",
+    "ko": "좋네요. 저도 제 일이 좋아요."
+   }
+  ]
+ },
+ {
+  "id": "talk-02-03",
+  "title": {
+   "en": "Numbers one to ten",
+   "ko": "하나부터 열까지"
+  },
+  "setting": {
+   "en": "You count things with a friend.",
+   "ko": "친구와 함께 물건을 세어요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-03-1",
+    "who": "A",
+    "key": false,
+    "en": "How many chairs are there?",
+    "ko": "의자가 몇 개 있어요?"
+   },
+   {
+    "id": "conv-02-03-2",
+    "who": "B",
+    "key": true,
+    "en": "There are five.",
+    "ko": "다섯 개 있어요."
+   },
+   {
+    "id": "conv-02-03-3",
+    "who": "A",
+    "key": true,
+    "en": "And how many tables?",
+    "ko": "테이블은 몇 개예요?"
+   },
+   {
+    "id": "conv-02-03-4",
+    "who": "B",
+    "key": false,
+    "en": "There are two.",
+    "ko": "두 개 있어요."
+   },
+   {
+    "id": "conv-02-03-5",
+    "who": "A",
+    "key": true,
+    "en": "Can you count to ten?",
+    "ko": "열까지 셀 수 있어요?"
+   },
+   {
+    "id": "conv-02-03-6",
+    "who": "B",
+    "key": true,
+    "en": "One, two, three, four, five, six, seven, eight, nine, ten.",
+    "ko": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열."
+   }
+  ]
+ },
+ {
+  "id": "talk-02-04",
+  "title": {
+   "en": "How old are you?",
+   "ko": "몇 살이에요?"
+  },
+  "setting": {
+   "en": "You talk about your age with a friend.",
+   "ko": "친구와 나이 이야기를 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-04-1",
+    "who": "A",
+    "key": false,
+    "en": "How old are you?",
+    "ko": "몇 살이에요?"
+   },
+   {
+    "id": "conv-02-04-2",
+    "who": "B",
+    "key": true,
+    "en": "I'm eighteen. And you?",
+    "ko": "열여덟 살이에요. 그쪽은요?"
+   },
+   {
+    "id": "conv-02-04-3",
+    "who": "A",
+    "key": true,
+    "en": "I'm nineteen.",
+    "ko": "열아홉 살이에요."
+   },
+   {
+    "id": "conv-02-04-4",
+    "who": "B",
+    "key": true,
+    "en": "And how old is your cousin?",
+    "ko": "사촌은 몇 살이에요?"
+   },
+   {
+    "id": "conv-02-04-5",
+    "who": "A",
+    "key": true,
+    "en": "He is fifteen.",
+    "ko": "열다섯 살이에요."
+   },
+   {
+    "id": "conv-02-04-6",
+    "who": "B",
+    "key": false,
+    "en": "That's young!",
+    "ko": "어리네요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-02-06",
+  "title": {
+   "en": "My family",
+   "ko": "우리 가족"
+  },
+  "setting": {
+   "en": "A friend asks about your family.",
+   "ko": "친구가 가족에 대해 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-06-1",
+    "who": "A",
+    "key": false,
+    "en": "Tell me about your family.",
+    "ko": "가족 이야기를 해 주세요."
+   },
+   {
+    "id": "conv-02-06-2",
+    "who": "B",
+    "key": true,
+    "en": "I have a mother, a father and a sister.",
+    "ko": "어머니, 아버지, 여동생이 있어요."
+   },
+   {
+    "id": "conv-02-06-3",
+    "who": "A",
+    "key": true,
+    "en": "Do you have a brother?",
+    "ko": "남자 형제는 있어요?"
+   },
+   {
+    "id": "conv-02-06-4",
+    "who": "B",
+    "key": true,
+    "en": "No, I don't.",
+    "ko": "아니요, 없어요."
+   },
+   {
+    "id": "conv-02-06-5",
+    "who": "A",
+    "key": false,
+    "en": "Does your sister live with you?",
+    "ko": "여동생은 같이 살아요?"
+   },
+   {
+    "id": "conv-02-06-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, we live together.",
+    "ko": "네, 같이 살아요."
+   }
+  ]
+ },
+ {
+  "id": "talk-02-07",
+  "title": {
+   "en": "A photo of the family",
+   "ko": "가족사진"
+  },
+  "setting": {
+   "en": "You show a friend a photo of your family.",
+   "ko": "친구에게 가족사진을 보여 줘요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-07-1",
+    "who": "A",
+    "key": false,
+    "en": "Who is this in the photo?",
+    "ko": "사진 속 이 사람은 누구예요?"
+   },
+   {
+    "id": "conv-02-07-2",
+    "who": "B",
+    "key": true,
+    "en": "This is my grandmother.",
+    "ko": "우리 할머니예요."
+   },
+   {
+    "id": "conv-02-07-3",
+    "who": "A",
+    "key": false,
+    "en": "And this man?",
+    "ko": "그럼 이 남자는요?"
+   },
+   {
+    "id": "conv-02-07-4",
+    "who": "B",
+    "key": true,
+    "en": "That's my uncle.",
+    "ko": "삼촌이에요."
+   },
+   {
+    "id": "conv-02-07-5",
+    "who": "A",
+    "key": true,
+    "en": "You have a nice family.",
+    "ko": "멋진 가족이네요."
+   },
+   {
+    "id": "conv-02-07-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you! They are very kind.",
+    "ko": "고마워요! 모두 친절해요."
+   }
+  ]
+ },
+ {
+  "id": "talk-02-08",
+  "title": {
+   "en": "Numbers up to 100",
+   "ko": "100까지 숫자"
+  },
+  "setting": {
+   "en": "You and a friend talk about the ages of your family.",
+   "ko": "친구와 가족의 나이를 이야기해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-08-1",
+    "who": "A",
+    "key": false,
+    "en": "How old is your father?",
+    "ko": "아버지는 몇 살이세요?"
+   },
+   {
+    "id": "conv-02-08-2",
+    "who": "B",
+    "key": true,
+    "en": "He is 50. My mother is 48.",
+    "ko": "50살이에요. 어머니는 48살이에요."
+   },
+   {
+    "id": "conv-02-08-3",
+    "who": "A",
+    "key": false,
+    "en": "And your grandmother?",
+    "ko": "할머니는요?"
+   },
+   {
+    "id": "conv-02-08-4",
+    "who": "B",
+    "key": true,
+    "en": "She is 80.",
+    "ko": "80살이에요."
+   },
+   {
+    "id": "conv-02-08-5",
+    "who": "A",
+    "key": true,
+    "en": "Can you count by tens?",
+    "ko": "열 단위로 셀 수 있어요?"
+   },
+   {
+    "id": "conv-02-08-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes! 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+    "ko": "네! 10, 20, 30, 40, 50, 60, 70, 80, 90, 100."
+   }
+  ]
+ },
+ {
+  "id": "talk-02-09",
+  "title": {
+   "en": "My phone number",
+   "ko": "내 전화번호"
+  },
+  "setting": {
+   "en": "A neighbor asks for your phone number.",
+   "ko": "이웃이 전화번호를 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Neighbor",
+    "ko": "이웃"
+   },
+   "B": {
+    "en": "New neighbor",
+    "ko": "새 이웃"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-09-1",
+    "who": "A",
+    "key": false,
+    "en": "What is your phone number?",
+    "ko": "전화번호가 어떻게 되세요?"
+   },
+   {
+    "id": "conv-02-09-2",
+    "who": "B",
+    "key": true,
+    "en": "It's 555 0142.",
+    "ko": "555 0142예요."
+   },
+   {
+    "id": "conv-02-09-3",
+    "who": "A",
+    "key": true,
+    "en": "Can you say it again?",
+    "ko": "다시 말해 주시겠어요?"
+   },
+   {
+    "id": "conv-02-09-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes. 555 0142.",
+    "ko": "네. 555 0142예요."
+   },
+   {
+    "id": "conv-02-09-5",
+    "who": "A",
+    "key": false,
+    "en": "Thank you. I wrote it down.",
+    "ko": "감사합니다. 적었어요."
+   },
+   {
+    "id": "conv-02-09-6",
+    "who": "B",
+    "key": false,
+    "en": "You're welcome. See you soon!",
+    "ko": "천만에요. 곧 봐요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-02-10",
+  "title": {
+   "en": "Getting to know a neighbor",
+   "ko": "이웃과 알아 가기"
+  },
+  "setting": {
+   "en": "You talk with a new neighbor about home, work and family.",
+   "ko": "새 이웃과 고향, 일, 가족 이야기를 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Neighbor",
+    "ko": "이웃"
+   },
+   "B": {
+    "en": "New neighbor",
+    "ko": "새 이웃"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-02-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Where are you from?",
+    "ko": "어디에서 오셨어요?"
+   },
+   {
+    "id": "conv-02-10-2",
+    "who": "B",
+    "key": true,
+    "en": "I'm from Canada. And you?",
+    "ko": "캐나다에서 왔어요. 그쪽은요?"
+   },
+   {
+    "id": "conv-02-10-3",
+    "who": "A",
+    "key": true,
+    "en": "I'm from Brazil.",
+    "ko": "브라질에서 왔어요."
+   },
+   {
+    "id": "conv-02-10-4",
+    "who": "B",
+    "key": false,
+    "en": "What do you do?",
+    "ko": "무슨 일을 하세요?"
+   },
+   {
+    "id": "conv-02-10-5",
+    "who": "A",
+    "key": true,
+    "en": "I'm a nurse. And you?",
+    "ko": "저는 간호사예요. 그쪽은요?"
+   },
+   {
+    "id": "conv-02-10-6",
+    "who": "B",
+    "key": true,
+    "en": "I work at a school.",
+    "ko": "저는 학교에서 일해요."
+   },
+   {
+    "id": "conv-02-10-7",
+    "who": "A",
+    "key": false,
+    "en": "Tell me about your family.",
+    "ko": "가족 이야기를 해 주세요."
+   },
+   {
+    "id": "conv-02-10-8",
+    "who": "B",
+    "key": true,
+    "en": "I have a mother, a father and a sister.",
+    "ko": "어머니, 아버지, 여동생이 있어요."
+   },
+   {
+    "id": "conv-02-10-9",
+    "who": "A",
+    "key": false,
+    "en": "How old is your sister?",
+    "ko": "여동생은 몇 살이에요?"
+   },
+   {
+    "id": "conv-02-10-10",
+    "who": "B",
+    "key": true,
+    "en": "She is 25.",
+    "ko": "25살이에요."
+   }
+  ]
+ },
+ {
+  "id": "talk-03-01",
+  "title": {
+   "en": "At the café",
+   "ko": "카페에서"
+  },
+  "setting": {
+   "en": "You order a coffee at a café.",
+   "ko": "카페에서 커피를 주문해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Server",
+    "ko": "점원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-01-1",
+    "who": "A",
+    "key": true,
+    "en": "Hello! What would you like?",
+    "ko": "어서 오세요! 뭘 드릴까요?"
+   },
+   {
+    "id": "conv-03-01-2",
+    "who": "B",
+    "key": true,
+    "en": "A coffee, please.",
+    "ko": "커피 한 잔 주세요."
+   },
+   {
+    "id": "conv-03-01-3",
+    "who": "A",
+    "key": false,
+    "en": "Anything else?",
+    "ko": "다른 건요?"
+   },
+   {
+    "id": "conv-03-01-4",
+    "who": "B",
+    "key": true,
+    "en": "No, that's all. Thank you.",
+    "ko": "아니요, 그게 다예요. 감사합니다."
+   },
+   {
+    "id": "conv-03-01-5",
+    "who": "A",
+    "key": true,
+    "en": "Here you are.",
+    "ko": "여기 있어요."
+   },
+   {
+    "id": "conv-03-01-6",
+    "who": "B",
+    "key": false,
+    "en": "Thank you!",
+    "ko": "감사합니다!"
+   }
+  ]
+ },
+ {
+  "id": "talk-03-02",
+  "title": {
+   "en": "A table for two",
+   "ko": "두 명 자리"
+  },
+  "setting": {
+   "en": "You ask for a table at a restaurant and order.",
+   "ko": "식당에서 자리를 부탁하고 주문해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Server",
+    "ko": "점원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-02-1",
+    "who": "A",
+    "key": false,
+    "en": "Welcome! How many people?",
+    "ko": "어서 오세요! 몇 분이세요?"
+   },
+   {
+    "id": "conv-03-02-2",
+    "who": "B",
+    "key": true,
+    "en": "Two people, please.",
+    "ko": "두 명이에요."
+   },
+   {
+    "id": "conv-03-02-3",
+    "who": "A",
+    "key": false,
+    "en": "This way, please. Here is the menu.",
+    "ko": "이쪽으로 오세요. 메뉴 여기 있어요."
+   },
+   {
+    "id": "conv-03-02-4",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. I'd like the soup, please.",
+    "ko": "감사합니다. 수프 주세요."
+   },
+   {
+    "id": "conv-03-02-5",
+    "who": "A",
+    "key": true,
+    "en": "Very good. And to drink?",
+    "ko": "알겠습니다. 음료는요?"
+   },
+   {
+    "id": "conv-03-02-6",
+    "who": "B",
+    "key": true,
+    "en": "Water, please.",
+    "ko": "물 주세요."
+   }
+  ]
+ },
+ {
+  "id": "talk-03-03",
+  "title": {
+   "en": "What do you recommend?",
+   "ko": "추천해 주세요"
+  },
+  "setting": {
+   "en": "You ask the server what is good.",
+   "ko": "점원에게 뭐가 맛있는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Server",
+    "ko": "점원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-03-1",
+    "who": "B",
+    "key": true,
+    "en": "What do you recommend?",
+    "ko": "뭘 추천하세요?"
+   },
+   {
+    "id": "conv-03-03-2",
+    "who": "A",
+    "key": true,
+    "en": "The chicken is very good.",
+    "ko": "닭고기가 아주 맛있어요."
+   },
+   {
+    "id": "conv-03-03-3",
+    "who": "B",
+    "key": false,
+    "en": "Is it spicy?",
+    "ko": "매운가요?"
+   },
+   {
+    "id": "conv-03-03-4",
+    "who": "A",
+    "key": false,
+    "en": "No, it isn't spicy.",
+    "ko": "아니요, 안 매워요."
+   },
+   {
+    "id": "conv-03-03-5",
+    "who": "B",
+    "key": true,
+    "en": "Good. I'd like the chicken, please.",
+    "ko": "좋아요. 닭고기 주세요."
+   },
+   {
+    "id": "conv-03-03-6",
+    "who": "A",
+    "key": false,
+    "en": "Would you like rice with it?",
+    "ko": "밥도 같이 드릴까요?"
+   },
+   {
+    "id": "conv-03-03-7",
+    "who": "B",
+    "key": false,
+    "en": "Yes, with rice, please.",
+    "ko": "네, 밥도 주세요."
+   }
+  ]
+ },
+ {
+  "id": "talk-03-04",
+  "title": {
+   "en": "How much is it?",
+   "ko": "얼마예요?"
+  },
+  "setting": {
+   "en": "You ask the price of food and drinks.",
+   "ko": "음식과 음료의 가격을 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Server",
+    "ko": "점원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-04-1",
+    "who": "B",
+    "key": true,
+    "en": "How much is the soup?",
+    "ko": "수프는 얼마예요?"
+   },
+   {
+    "id": "conv-03-04-2",
+    "who": "A",
+    "key": true,
+    "en": "It's 4 dollars.",
+    "ko": "4달러예요."
+   },
+   {
+    "id": "conv-03-04-3",
+    "who": "B",
+    "key": false,
+    "en": "And the chicken?",
+    "ko": "닭고기는요?"
+   },
+   {
+    "id": "conv-03-04-4",
+    "who": "A",
+    "key": false,
+    "en": "The chicken is 9 dollars.",
+    "ko": "닭고기는 9달러예요."
+   },
+   {
+    "id": "conv-03-04-5",
+    "who": "B",
+    "key": true,
+    "en": "And how much is the coffee?",
+    "ko": "커피는 얼마예요?"
+   },
+   {
+    "id": "conv-03-04-6",
+    "who": "A",
+    "key": true,
+    "en": "The coffee is 3 dollars.",
+    "ko": "커피는 3달러예요."
+   }
+  ]
+ },
+ {
+  "id": "talk-03-06",
+  "title": {
+   "en": "The bill",
+   "ko": "계산서"
+  },
+  "setting": {
+   "en": "You ask for the bill and pay by card.",
+   "ko": "계산서를 부탁하고 카드로 계산해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Server",
+    "ko": "점원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-06-1",
+    "who": "B",
+    "key": true,
+    "en": "The bill, please.",
+    "ko": "계산서 주세요."
+   },
+   {
+    "id": "conv-03-06-2",
+    "who": "A",
+    "key": false,
+    "en": "Of course. That's 16 dollars.",
+    "ko": "네. 16달러예요."
+   },
+   {
+    "id": "conv-03-06-3",
+    "who": "B",
+    "key": true,
+    "en": "Can I pay by card?",
+    "ko": "카드로 계산해도 돼요?"
+   },
+   {
+    "id": "conv-03-06-4",
+    "who": "A",
+    "key": true,
+    "en": "Yes, of course.",
+    "ko": "네, 물론이죠."
+   },
+   {
+    "id": "conv-03-06-5",
+    "who": "B",
+    "key": false,
+    "en": "Here you are.",
+    "ko": "여기 있어요."
+   },
+   {
+    "id": "conv-03-06-6",
+    "who": "A",
+    "key": true,
+    "en": "Thank you. Have a nice day!",
+    "ko": "감사합니다. 좋은 하루 보내세요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-03-07",
+  "title": {
+   "en": "What I like",
+   "ko": "좋아하는 것"
+  },
+  "setting": {
+   "en": "You and a friend say what you like to drink.",
+   "ko": "친구와 좋아하는 음료 이야기를 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-07-1",
+    "who": "A",
+    "key": false,
+    "en": "What do you like to drink?",
+    "ko": "뭘 마시는 걸 좋아해요?"
+   },
+   {
+    "id": "conv-03-07-2",
+    "who": "B",
+    "key": true,
+    "en": "I like tea. And you?",
+    "ko": "저는 차를 좋아해요. 그쪽은요?"
+   },
+   {
+    "id": "conv-03-07-3",
+    "who": "A",
+    "key": true,
+    "en": "I like coffee with milk.",
+    "ko": "저는 우유 넣은 커피를 좋아해요."
+   },
+   {
+    "id": "conv-03-07-4",
+    "who": "B",
+    "key": true,
+    "en": "I don't like milk.",
+    "ko": "저는 우유를 안 좋아해요."
+   },
+   {
+    "id": "conv-03-07-5",
+    "who": "A",
+    "key": false,
+    "en": "Do you like sugar?",
+    "ko": "설탕은 좋아해요?"
+   },
+   {
+    "id": "conv-03-07-6",
+    "who": "B",
+    "key": true,
+    "en": "No, I don't like sugar.",
+    "ko": "아니요, 설탕은 안 좋아해요."
+   }
+  ]
+ },
+ {
+  "id": "talk-03-08",
+  "title": {
+   "en": "Is everything good?",
+   "ko": "맛있게 드셨어요?"
+  },
+  "setting": {
+   "en": "The server checks on you during the meal.",
+   "ko": "식사 중에 점원이 맛이 어떤지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Server",
+    "ko": "점원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-08-1",
+    "who": "A",
+    "key": false,
+    "en": "Is everything good?",
+    "ko": "맛은 어떠세요?"
+   },
+   {
+    "id": "conv-03-08-2",
+    "who": "B",
+    "key": true,
+    "en": "Yes, it's delicious.",
+    "ko": "네, 아주 맛있어요."
+   },
+   {
+    "id": "conv-03-08-3",
+    "who": "A",
+    "key": true,
+    "en": "Would you like some more water?",
+    "ko": "물 더 드릴까요?"
+   },
+   {
+    "id": "conv-03-08-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes, please.",
+    "ko": "네, 부탁해요."
+   },
+   {
+    "id": "conv-03-08-5",
+    "who": "A",
+    "key": false,
+    "en": "And a dessert?",
+    "ko": "디저트도 드릴까요?"
+   },
+   {
+    "id": "conv-03-08-6",
+    "who": "B",
+    "key": true,
+    "en": "No, thank you. I'm full.",
+    "ko": "아니요, 괜찮아요. 배불러요."
+   }
+  ]
+ },
+ {
+  "id": "talk-03-09",
+  "title": {
+   "en": "Sharing a meal",
+   "ko": "같이 먹기"
+  },
+  "setting": {
+   "en": "You decide with a friend what to eat and drink.",
+   "ko": "친구와 무엇을 먹고 마실지 정해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-09-1",
+    "who": "A",
+    "key": false,
+    "en": "Are you hungry?",
+    "ko": "배고파요?"
+   },
+   {
+    "id": "conv-03-09-2",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'm very hungry.",
+    "ko": "네, 아주 배고파요."
+   },
+   {
+    "id": "conv-03-09-3",
+    "who": "A",
+    "key": true,
+    "en": "Shall we share a salad?",
+    "ko": "샐러드 하나 같이 먹을까요?"
+   },
+   {
+    "id": "conv-03-09-4",
+    "who": "B",
+    "key": true,
+    "en": "Good idea. I like salad.",
+    "ko": "좋아요. 저는 샐러드를 좋아해요."
+   },
+   {
+    "id": "conv-03-09-5",
+    "who": "A",
+    "key": false,
+    "en": "Would you like some tea?",
+    "ko": "차 한 잔 어때요?"
+   },
+   {
+    "id": "conv-03-09-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, please. Thank you!",
+    "ko": "네, 좋아요. 고마워요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-03-10",
+  "title": {
+   "en": "Lunch at a restaurant",
+   "ko": "식당에서 점심"
+  },
+  "setting": {
+   "en": "You order lunch, ask the price and pay.",
+   "ko": "점심을 주문하고 가격을 물어보고 계산해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Server",
+    "ko": "점원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-03-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello! What would you like?",
+    "ko": "어서 오세요! 뭘 드릴까요?"
+   },
+   {
+    "id": "conv-03-10-2",
+    "who": "B",
+    "key": true,
+    "en": "What do you recommend?",
+    "ko": "뭘 추천하세요?"
+   },
+   {
+    "id": "conv-03-10-3",
+    "who": "A",
+    "key": true,
+    "en": "The chicken is very good.",
+    "ko": "닭고기가 아주 맛있어요."
+   },
+   {
+    "id": "conv-03-10-4",
+    "who": "B",
+    "key": true,
+    "en": "I'd like the chicken, please.",
+    "ko": "닭고기 주세요."
+   },
+   {
+    "id": "conv-03-10-5",
+    "who": "A",
+    "key": false,
+    "en": "And to drink?",
+    "ko": "음료는요?"
+   },
+   {
+    "id": "conv-03-10-6",
+    "who": "B",
+    "key": true,
+    "en": "Tea, please. How much is it?",
+    "ko": "차 주세요. 얼마예요?"
+   },
+   {
+    "id": "conv-03-10-7",
+    "who": "A",
+    "key": false,
+    "en": "It's 3 dollars.",
+    "ko": "3달러예요."
+   },
+   {
+    "id": "conv-03-10-8",
+    "who": "B",
+    "key": false,
+    "en": "Good. I like tea.",
+    "ko": "좋아요. 저는 차를 좋아해요."
+   },
+   {
+    "id": "conv-03-10-9",
+    "who": "A",
+    "key": false,
+    "en": "Anything else?",
+    "ko": "다른 건요?"
+   },
+   {
+    "id": "conv-03-10-10",
+    "who": "B",
+    "key": true,
+    "en": "No, that's all. The bill, please.",
+    "ko": "아니요, 그게 다예요. 계산서 주세요."
+   },
+   {
+    "id": "conv-03-10-11",
+    "who": "A",
+    "key": false,
+    "en": "That's 16 dollars.",
+    "ko": "16달러예요."
+   },
+   {
+    "id": "conv-03-10-12",
+    "who": "B",
+    "key": true,
+    "en": "Can I pay by card?",
+    "ko": "카드로 계산해도 돼요?"
+   }
+  ]
+ },
+ {
+  "id": "talk-04-01",
+  "title": {
+   "en": "Looking for something",
+   "ko": "물건 찾기"
+  },
+  "setting": {
+   "en": "You ask a seller where to find a jacket and a bag.",
+   "ko": "판매원에게 재킷과 가방이 어디 있는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-01-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello! Can I help you?",
+    "ko": "안녕하세요! 도와 드릴까요?"
+   },
+   {
+    "id": "conv-04-01-2",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'm looking for a jacket.",
+    "ko": "네, 재킷을 찾고 있어요."
+   },
+   {
+    "id": "conv-04-01-3",
+    "who": "A",
+    "key": false,
+    "en": "They are over there, on the left.",
+    "ko": "저쪽 왼쪽에 있어요."
+   },
+   {
+    "id": "conv-04-01-4",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. Do you have bags too?",
+    "ko": "감사합니다. 가방도 있어요?"
+   },
+   {
+    "id": "conv-04-01-5",
+    "who": "A",
+    "key": true,
+    "en": "Yes, the bags are at the back.",
+    "ko": "네, 가방은 안쪽에 있어요."
+   },
+   {
+    "id": "conv-04-01-6",
+    "who": "B",
+    "key": true,
+    "en": "Great. I'll look first.",
+    "ko": "좋아요. 먼저 둘러볼게요."
+   }
+  ]
+ },
+ {
+  "id": "talk-04-02",
+  "title": {
+   "en": "The right size",
+   "ko": "맞는 사이즈"
+  },
+  "setting": {
+   "en": "You ask for a size and try the jacket on.",
+   "ko": "사이즈를 묻고 재킷을 입어 봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-02-1",
+    "who": "B",
+    "key": true,
+    "en": "Do you have this in medium?",
+    "ko": "이거 M 사이즈 있어요?"
+   },
+   {
+    "id": "conv-04-02-2",
+    "who": "A",
+    "key": false,
+    "en": "Let me check. Yes, here you are.",
+    "ko": "확인해 볼게요. 네, 여기 있어요."
+   },
+   {
+    "id": "conv-04-02-3",
+    "who": "B",
+    "key": true,
+    "en": "Can I try it on?",
+    "ko": "입어 봐도 돼요?"
+   },
+   {
+    "id": "conv-04-02-4",
+    "who": "A",
+    "key": false,
+    "en": "Of course. The fitting room is there.",
+    "ko": "물론이죠. 탈의실은 저쪽이에요."
+   },
+   {
+    "id": "conv-04-02-5",
+    "who": "B",
+    "key": true,
+    "en": "It's too small. Do you have a bigger one?",
+    "ko": "너무 작아요. 더 큰 사이즈 있어요?"
+   },
+   {
+    "id": "conv-04-02-6",
+    "who": "A",
+    "key": true,
+    "en": "Yes, here is a large.",
+    "ko": "네, L 사이즈 여기 있어요."
+   }
+  ]
+ },
+ {
+  "id": "talk-04-03",
+  "title": {
+   "en": "Which color?",
+   "ko": "무슨 색?"
+  },
+  "setting": {
+   "en": "You ask for the jacket in another color.",
+   "ko": "다른 색 재킷이 있는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-03-1",
+    "who": "B",
+    "key": true,
+    "en": "Do you have it in blue?",
+    "ko": "파란색도 있어요?"
+   },
+   {
+    "id": "conv-04-03-2",
+    "who": "A",
+    "key": true,
+    "en": "Yes, we have blue, black and red.",
+    "ko": "네, 파란색, 검은색, 빨간색이 있어요."
+   },
+   {
+    "id": "conv-04-03-3",
+    "who": "B",
+    "key": false,
+    "en": "I like black. Can I see it?",
+    "ko": "검은색이 좋아요. 볼 수 있어요?"
+   },
+   {
+    "id": "conv-04-03-4",
+    "who": "A",
+    "key": false,
+    "en": "Sure. Here is the black one.",
+    "ko": "그럼요. 검은색 여기 있어요."
+   },
+   {
+    "id": "conv-04-03-5",
+    "who": "B",
+    "key": true,
+    "en": "It's very nice. I like this color.",
+    "ko": "아주 예뻐요. 이 색이 마음에 들어요."
+   },
+   {
+    "id": "conv-04-03-6",
+    "who": "A",
+    "key": false,
+    "en": "I'm glad.",
+    "ko": "다행이네요."
+   }
+  ]
+ },
+ {
+  "id": "talk-04-04",
+  "title": {
+   "en": "The price",
+   "ko": "가격"
+  },
+  "setting": {
+   "en": "You ask the price of the jacket and the bag.",
+   "ko": "재킷과 가방의 가격을 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-04-1",
+    "who": "B",
+    "key": true,
+    "en": "How much is this jacket?",
+    "ko": "이 재킷은 얼마예요?"
+   },
+   {
+    "id": "conv-04-04-2",
+    "who": "A",
+    "key": true,
+    "en": "It's 60 dollars.",
+    "ko": "60달러예요."
+   },
+   {
+    "id": "conv-04-04-3",
+    "who": "B",
+    "key": false,
+    "en": "And the bag?",
+    "ko": "가방은요?"
+   },
+   {
+    "id": "conv-04-04-4",
+    "who": "A",
+    "key": false,
+    "en": "The bag is 25 dollars.",
+    "ko": "가방은 25달러예요."
+   },
+   {
+    "id": "conv-04-04-5",
+    "who": "B",
+    "key": true,
+    "en": "So together, it's 85 dollars?",
+    "ko": "그럼 합쳐서 85달러예요?"
+   },
+   {
+    "id": "conv-04-04-6",
+    "who": "A",
+    "key": true,
+    "en": "Yes, that's right.",
+    "ko": "네, 맞아요."
+   }
+  ]
+ },
+ {
+  "id": "talk-04-06",
+  "title": {
+   "en": "Too expensive",
+   "ko": "너무 비싸요"
+  },
+  "setting": {
+   "en": "The jacket costs too much, so you ask for a cheaper one.",
+   "ko": "재킷이 너무 비싸서 더 싼 것을 찾아요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-06-1",
+    "who": "B",
+    "key": true,
+    "en": "That's too expensive for me.",
+    "ko": "저한테는 너무 비싸요."
+   },
+   {
+    "id": "conv-04-06-2",
+    "who": "A",
+    "key": false,
+    "en": "I understand.",
+    "ko": "그렇군요."
+   },
+   {
+    "id": "conv-04-06-3",
+    "who": "B",
+    "key": true,
+    "en": "Do you have a cheaper one?",
+    "ko": "더 싼 건 없어요?"
+   },
+   {
+    "id": "conv-04-06-4",
+    "who": "A",
+    "key": true,
+    "en": "This one is 40 dollars.",
+    "ko": "이건 40달러예요."
+   },
+   {
+    "id": "conv-04-06-5",
+    "who": "B",
+    "key": true,
+    "en": "That's better. Thank you.",
+    "ko": "그게 낫네요. 감사합니다."
+   },
+   {
+    "id": "conv-04-06-6",
+    "who": "A",
+    "key": false,
+    "en": "You're welcome.",
+    "ko": "천만에요."
+   }
+  ]
+ },
+ {
+  "id": "talk-04-07",
+  "title": {
+   "en": "I'll take it",
+   "ko": "이걸로 할게요"
+  },
+  "setting": {
+   "en": "You decide to buy the jacket and pay.",
+   "ko": "재킷을 사기로 하고 계산해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-07-1",
+    "who": "B",
+    "key": true,
+    "en": "I'll take this one.",
+    "ko": "이걸로 할게요."
+   },
+   {
+    "id": "conv-04-07-2",
+    "who": "A",
+    "key": false,
+    "en": "Great. Would you like a bag?",
+    "ko": "좋아요. 봉투 필요하세요?"
+   },
+   {
+    "id": "conv-04-07-3",
+    "who": "B",
+    "key": false,
+    "en": "Yes, please. Can I pay by card?",
+    "ko": "네, 주세요. 카드로 계산할 수 있어요?"
+   },
+   {
+    "id": "conv-04-07-4",
+    "who": "A",
+    "key": true,
+    "en": "Yes. That's 40 dollars.",
+    "ko": "네. 40달러예요."
+   },
+   {
+    "id": "conv-04-07-5",
+    "who": "B",
+    "key": true,
+    "en": "Here is my card.",
+    "ko": "여기 카드 있어요."
+   },
+   {
+    "id": "conv-04-07-6",
+    "who": "A",
+    "key": true,
+    "en": "Thank you. Here is your receipt.",
+    "ko": "감사합니다. 영수증 여기 있어요."
+   }
+  ]
+ },
+ {
+  "id": "talk-04-08",
+  "title": {
+   "en": "Bringing it back",
+   "ko": "반품하기"
+  },
+  "setting": {
+   "en": "The jacket is too small, so you bring it back.",
+   "ko": "재킷이 작아서 가게에 가져가요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-08-1",
+    "who": "B",
+    "key": true,
+    "en": "Hello. I'd like to return this jacket.",
+    "ko": "안녕하세요. 이 재킷을 반품하고 싶어요."
+   },
+   {
+    "id": "conv-04-08-2",
+    "who": "A",
+    "key": false,
+    "en": "Of course. What's the problem?",
+    "ko": "그럼요. 무슨 문제가 있어요?"
+   },
+   {
+    "id": "conv-04-08-3",
+    "who": "B",
+    "key": true,
+    "en": "It's too small for me.",
+    "ko": "저한테 너무 작아요."
+   },
+   {
+    "id": "conv-04-08-4",
+    "who": "A",
+    "key": false,
+    "en": "Do you have the receipt?",
+    "ko": "영수증 있으세요?"
+   },
+   {
+    "id": "conv-04-08-5",
+    "who": "B",
+    "key": true,
+    "en": "Yes, here it is.",
+    "ko": "네, 여기 있어요."
+   },
+   {
+    "id": "conv-04-08-6",
+    "who": "A",
+    "key": true,
+    "en": "Thank you. I'll give you your money back.",
+    "ko": "감사합니다. 환불해 드릴게요."
+   }
+  ]
+ },
+ {
+  "id": "talk-04-09",
+  "title": {
+   "en": "A different size",
+   "ko": "다른 사이즈로"
+  },
+  "setting": {
+   "en": "You exchange the jacket for a bigger one.",
+   "ko": "재킷을 더 큰 사이즈로 바꿔요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-09-1",
+    "who": "B",
+    "key": true,
+    "en": "Can I exchange it for a bigger one?",
+    "ko": "더 큰 걸로 바꿀 수 있어요?"
+   },
+   {
+    "id": "conv-04-09-2",
+    "who": "A",
+    "key": true,
+    "en": "Yes. Which size would you like?",
+    "ko": "네. 어떤 사이즈로 드릴까요?"
+   },
+   {
+    "id": "conv-04-09-3",
+    "who": "B",
+    "key": false,
+    "en": "A large, please.",
+    "ko": "L 사이즈로 주세요."
+   },
+   {
+    "id": "conv-04-09-4",
+    "who": "A",
+    "key": false,
+    "en": "Here it is. It's the same price.",
+    "ko": "여기 있어요. 가격은 같아요."
+   },
+   {
+    "id": "conv-04-09-5",
+    "who": "B",
+    "key": true,
+    "en": "Perfect. Thank you for your help.",
+    "ko": "딱 좋아요. 도와주셔서 감사합니다."
+   },
+   {
+    "id": "conv-04-09-6",
+    "who": "A",
+    "key": false,
+    "en": "My pleasure. Have a nice day!",
+    "ko": "별말씀을요. 좋은 하루 보내세요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-04-10",
+  "title": {
+   "en": "Buying a jacket",
+   "ko": "재킷 사기"
+  },
+  "setting": {
+   "en": "You look for a jacket, ask about size and price, and decide.",
+   "ko": "재킷을 찾고 사이즈와 가격을 물어보고 결정해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Seller",
+    "ko": "판매원"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-04-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello! Can I help you?",
+    "ko": "안녕하세요! 도와 드릴까요?"
+   },
+   {
+    "id": "conv-04-10-2",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'm looking for a jacket.",
+    "ko": "네, 재킷을 찾고 있어요."
+   },
+   {
+    "id": "conv-04-10-3",
+    "who": "A",
+    "key": false,
+    "en": "They are over there, on the left.",
+    "ko": "저쪽 왼쪽에 있어요."
+   },
+   {
+    "id": "conv-04-10-4",
+    "who": "B",
+    "key": true,
+    "en": "Do you have this in medium?",
+    "ko": "이거 M 사이즈 있어요?"
+   },
+   {
+    "id": "conv-04-10-5",
+    "who": "A",
+    "key": false,
+    "en": "Yes. We have blue, black and red.",
+    "ko": "네. 파란색, 검은색, 빨간색이 있어요."
+   },
+   {
+    "id": "conv-04-10-6",
+    "who": "B",
+    "key": true,
+    "en": "I like blue. Can I try it on?",
+    "ko": "파란색이 좋아요. 입어 봐도 돼요?"
+   },
+   {
+    "id": "conv-04-10-7",
+    "who": "A",
+    "key": false,
+    "en": "Of course. The fitting room is there.",
+    "ko": "물론이죠. 탈의실은 저쪽이에요."
+   },
+   {
+    "id": "conv-04-10-8",
+    "who": "B",
+    "key": true,
+    "en": "How much is this jacket?",
+    "ko": "이 재킷은 얼마예요?"
+   },
+   {
+    "id": "conv-04-10-9",
+    "who": "A",
+    "key": false,
+    "en": "It's 60 dollars.",
+    "ko": "60달러예요."
+   },
+   {
+    "id": "conv-04-10-10",
+    "who": "B",
+    "key": true,
+    "en": "That's too expensive for me. Do you have a cheaper one?",
+    "ko": "저한테는 너무 비싸요. 더 싼 건 없어요?"
+   },
+   {
+    "id": "conv-04-10-11",
+    "who": "A",
+    "key": false,
+    "en": "This one is 40 dollars.",
+    "ko": "이건 40달러예요."
+   },
+   {
+    "id": "conv-04-10-12",
+    "who": "B",
+    "key": true,
+    "en": "I'll take this one.",
+    "ko": "이걸로 할게요."
+   }
+  ]
+ },
+ {
+  "id": "talk-05-01",
+  "title": {
+   "en": "Where is the station?",
+   "ko": "역이 어디예요?"
+  },
+  "setting": {
+   "en": "You ask a passer-by where the station is.",
+   "ko": "지나가는 사람에게 역이 어디 있는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Passer-by",
+    "ko": "행인"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-01-1",
+    "who": "B",
+    "key": true,
+    "en": "Excuse me, where is the station?",
+    "ko": "실례합니다, 역이 어디예요?"
+   },
+   {
+    "id": "conv-05-01-2",
+    "who": "A",
+    "key": true,
+    "en": "The station is near here.",
+    "ko": "역은 이 근처예요."
+   },
+   {
+    "id": "conv-05-01-3",
+    "who": "B",
+    "key": false,
+    "en": "Is it far?",
+    "ko": "먼가요?"
+   },
+   {
+    "id": "conv-05-01-4",
+    "who": "A",
+    "key": true,
+    "en": "No, it isn't far.",
+    "ko": "아니요, 멀지 않아요."
+   },
+   {
+    "id": "conv-05-01-5",
+    "who": "B",
+    "key": true,
+    "en": "Thank you very much.",
+    "ko": "정말 감사합니다."
+   },
+   {
+    "id": "conv-05-01-6",
+    "who": "A",
+    "key": false,
+    "en": "You're welcome.",
+    "ko": "천만에요."
+   }
+  ]
+ },
+ {
+  "id": "talk-05-02",
+  "title": {
+   "en": "Left, right, straight",
+   "ko": "왼쪽, 오른쪽, 직진"
+  },
+  "setting": {
+   "en": "A passer-by tells you the way to the station.",
+   "ko": "지나가는 사람이 역으로 가는 길을 알려 줘요."
+  },
+  "roles": {
+   "A": {
+    "en": "Passer-by",
+    "ko": "행인"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-02-1",
+    "who": "B",
+    "key": true,
+    "en": "How do I get to the station?",
+    "ko": "역에는 어떻게 가요?"
+   },
+   {
+    "id": "conv-05-02-2",
+    "who": "A",
+    "key": true,
+    "en": "Go straight, then turn left.",
+    "ko": "쭉 가서 왼쪽으로 도세요."
+   },
+   {
+    "id": "conv-05-02-3",
+    "who": "B",
+    "key": false,
+    "en": "Left at the traffic light?",
+    "ko": "신호등에서 왼쪽인가요?"
+   },
+   {
+    "id": "conv-05-02-4",
+    "who": "A",
+    "key": false,
+    "en": "Yes. Then it's on the right.",
+    "ko": "네. 그다음엔 오른쪽에 있어요."
+   },
+   {
+    "id": "conv-05-02-5",
+    "who": "B",
+    "key": true,
+    "en": "Straight, left, then right.",
+    "ko": "직진, 왼쪽, 그다음 오른쪽이네요."
+   },
+   {
+    "id": "conv-05-02-6",
+    "who": "A",
+    "key": true,
+    "en": "That's right.",
+    "ko": "맞아요."
+   }
+  ]
+ },
+ {
+  "id": "talk-05-03",
+  "title": {
+   "en": "How far, how long",
+   "ko": "얼마나 멀어요?"
+  },
+  "setting": {
+   "en": "You ask how far the station is and how long it takes.",
+   "ko": "역이 얼마나 먼지, 얼마나 걸리는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Passer-by",
+    "ko": "행인"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-03-1",
+    "who": "B",
+    "key": true,
+    "en": "How far is it from here?",
+    "ko": "여기서 얼마나 멀어요?"
+   },
+   {
+    "id": "conv-05-03-2",
+    "who": "A",
+    "key": false,
+    "en": "It's about ten minutes on foot.",
+    "ko": "걸어서 십 분쯤 걸려요."
+   },
+   {
+    "id": "conv-05-03-3",
+    "who": "B",
+    "key": true,
+    "en": "Is there a bus?",
+    "ko": "버스가 있어요?"
+   },
+   {
+    "id": "conv-05-03-4",
+    "who": "A",
+    "key": false,
+    "en": "Yes, the bus is faster.",
+    "ko": "네, 버스가 더 빨라요."
+   },
+   {
+    "id": "conv-05-03-5",
+    "who": "B",
+    "key": true,
+    "en": "How long by bus?",
+    "ko": "버스로는 얼마나 걸려요?"
+   },
+   {
+    "id": "conv-05-03-6",
+    "who": "A",
+    "key": true,
+    "en": "Only three minutes.",
+    "ko": "삼 분밖에 안 걸려요."
+   }
+  ]
+ },
+ {
+  "id": "talk-05-04",
+  "title": {
+   "en": "On the bus",
+   "ko": "버스에서"
+  },
+  "setting": {
+   "en": "You get on a bus and ask the driver for help.",
+   "ko": "버스를 타고 기사님께 도움을 청해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Driver",
+    "ko": "운전기사"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-04-1",
+    "who": "B",
+    "key": true,
+    "en": "Does this bus go to the center?",
+    "ko": "이 버스는 시내에 가요?"
+   },
+   {
+    "id": "conv-05-04-2",
+    "who": "A",
+    "key": true,
+    "en": "Yes, it does. Please get on.",
+    "ko": "네, 가요. 타세요."
+   },
+   {
+    "id": "conv-05-04-3",
+    "who": "B",
+    "key": false,
+    "en": "How much is a ticket?",
+    "ko": "표는 얼마예요?"
+   },
+   {
+    "id": "conv-05-04-4",
+    "who": "A",
+    "key": false,
+    "en": "It's 2 dollars.",
+    "ko": "2달러예요."
+   },
+   {
+    "id": "conv-05-04-5",
+    "who": "B",
+    "key": true,
+    "en": "Can you tell me when we arrive?",
+    "ko": "도착하면 알려 주시겠어요?"
+   },
+   {
+    "id": "conv-05-04-6",
+    "who": "A",
+    "key": true,
+    "en": "Of course. It's the fifth stop.",
+    "ko": "물론이죠. 다섯 번째 정류장이에요."
+   }
+  ]
+ },
+ {
+  "id": "talk-05-06",
+  "title": {
+   "en": "A train ticket",
+   "ko": "기차표"
+  },
+  "setting": {
+   "en": "You buy a return train ticket.",
+   "ko": "기차 왕복표를 사요."
+  },
+  "roles": {
+   "A": {
+    "en": "Clerk",
+    "ko": "직원"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-06-1",
+    "who": "B",
+    "key": true,
+    "en": "A ticket to the city, please.",
+    "ko": "시내 가는 표 한 장 주세요."
+   },
+   {
+    "id": "conv-05-06-2",
+    "who": "A",
+    "key": false,
+    "en": "One way or return?",
+    "ko": "편도예요, 왕복이에요?"
+   },
+   {
+    "id": "conv-05-06-3",
+    "who": "B",
+    "key": true,
+    "en": "Return, please.",
+    "ko": "왕복으로 주세요."
+   },
+   {
+    "id": "conv-05-06-4",
+    "who": "A",
+    "key": true,
+    "en": "That's 12 dollars.",
+    "ko": "12달러예요."
+   },
+   {
+    "id": "conv-05-06-5",
+    "who": "B",
+    "key": false,
+    "en": "Here you are.",
+    "ko": "여기 있어요."
+   },
+   {
+    "id": "conv-05-06-6",
+    "who": "A",
+    "key": true,
+    "en": "Thank you. Here is your ticket.",
+    "ko": "감사합니다. 표 여기 있어요."
+   }
+  ]
+ },
+ {
+  "id": "talk-05-07",
+  "title": {
+   "en": "A taxi",
+   "ko": "택시"
+  },
+  "setting": {
+   "en": "You take a taxi to the station.",
+   "ko": "택시를 타고 역으로 가요."
+  },
+  "roles": {
+   "A": {
+    "en": "Driver",
+    "ko": "운전기사"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-07-1",
+    "who": "B",
+    "key": true,
+    "en": "To the station, please.",
+    "ko": "역으로 가 주세요."
+   },
+   {
+    "id": "conv-05-07-2",
+    "who": "A",
+    "key": false,
+    "en": "Of course. Please get in.",
+    "ko": "네. 타세요."
+   },
+   {
+    "id": "conv-05-07-3",
+    "who": "B",
+    "key": false,
+    "en": "How long does it take?",
+    "ko": "얼마나 걸려요?"
+   },
+   {
+    "id": "conv-05-07-4",
+    "who": "A",
+    "key": true,
+    "en": "About fifteen minutes.",
+    "ko": "십오 분쯤 걸려요."
+   },
+   {
+    "id": "conv-05-07-5",
+    "who": "B",
+    "key": true,
+    "en": "Stop here, please.",
+    "ko": "여기서 세워 주세요."
+   },
+   {
+    "id": "conv-05-07-6",
+    "who": "A",
+    "key": true,
+    "en": "That's 15 dollars.",
+    "ko": "15달러예요."
+   }
+  ]
+ },
+ {
+  "id": "talk-05-08",
+  "title": {
+   "en": "When does it leave?",
+   "ko": "몇 시에 출발해요?"
+  },
+  "setting": {
+   "en": "You ask when the next train leaves and arrives.",
+   "ko": "다음 기차가 몇 시에 출발하고 도착하는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Clerk",
+    "ko": "직원"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-08-1",
+    "who": "B",
+    "key": true,
+    "en": "When does the next train leave?",
+    "ko": "다음 기차는 몇 시에 출발해요?"
+   },
+   {
+    "id": "conv-05-08-2",
+    "who": "A",
+    "key": true,
+    "en": "It leaves at nine o'clock.",
+    "ko": "아홉 시에 출발해요."
+   },
+   {
+    "id": "conv-05-08-3",
+    "who": "B",
+    "key": true,
+    "en": "And when does it arrive?",
+    "ko": "그럼 몇 시에 도착해요?"
+   },
+   {
+    "id": "conv-05-08-4",
+    "who": "A",
+    "key": false,
+    "en": "It arrives at ten o'clock.",
+    "ko": "열 시에 도착해요."
+   },
+   {
+    "id": "conv-05-08-5",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. Is it on time?",
+    "ko": "감사합니다. 정시에 출발하나요?"
+   },
+   {
+    "id": "conv-05-08-6",
+    "who": "A",
+    "key": false,
+    "en": "Yes, it's on time.",
+    "ko": "네, 정시예요."
+   }
+  ]
+ },
+ {
+  "id": "talk-05-09",
+  "title": {
+   "en": "Which platform?",
+   "ko": "몇 번 승강장?"
+  },
+  "setting": {
+   "en": "You ask which platform your train leaves from.",
+   "ko": "기차가 어느 승강장에서 출발하는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Clerk",
+    "ko": "직원"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-09-1",
+    "who": "B",
+    "key": true,
+    "en": "Which platform for the city train?",
+    "ko": "시내행 기차는 몇 번 승강장이에요?"
+   },
+   {
+    "id": "conv-05-09-2",
+    "who": "A",
+    "key": true,
+    "en": "Platform three, on the left.",
+    "ko": "삼 번 승강장, 왼쪽이에요."
+   },
+   {
+    "id": "conv-05-09-3",
+    "who": "B",
+    "key": true,
+    "en": "Do I need to change trains?",
+    "ko": "갈아타야 해요?"
+   },
+   {
+    "id": "conv-05-09-4",
+    "who": "A",
+    "key": false,
+    "en": "No, it's direct.",
+    "ko": "아니요, 직행이에요."
+   },
+   {
+    "id": "conv-05-09-5",
+    "who": "B",
+    "key": false,
+    "en": "Great, thank you. I'm in a hurry.",
+    "ko": "좋아요, 감사합니다. 서둘러야 해요."
+   },
+   {
+    "id": "conv-05-09-6",
+    "who": "A",
+    "key": true,
+    "en": "Then go quickly. Have a good trip!",
+    "ko": "그럼 서두르세요. 좋은 여행 되세요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-05-10",
+  "title": {
+   "en": "A trip to the city",
+   "ko": "시내로 가는 여행"
+  },
+  "setting": {
+   "en": "You buy a ticket, ask when the train leaves and find the platform.",
+   "ko": "표를 사고 기차 출발 시간을 묻고 승강장을 찾아요."
+  },
+  "roles": {
+   "A": {
+    "en": "Clerk",
+    "ko": "직원"
+   },
+   "B": {
+    "en": "Traveler",
+    "ko": "여행객"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-05-10-1",
+    "who": "B",
+    "key": true,
+    "en": "A ticket to the city, please.",
+    "ko": "시내 가는 표 한 장 주세요."
+   },
+   {
+    "id": "conv-05-10-2",
+    "who": "A",
+    "key": false,
+    "en": "One way or return?",
+    "ko": "편도예요, 왕복이에요?"
+   },
+   {
+    "id": "conv-05-10-3",
+    "who": "B",
+    "key": true,
+    "en": "Return, please.",
+    "ko": "왕복으로 주세요."
+   },
+   {
+    "id": "conv-05-10-4",
+    "who": "A",
+    "key": false,
+    "en": "That's 12 dollars.",
+    "ko": "12달러예요."
+   },
+   {
+    "id": "conv-05-10-5",
+    "who": "B",
+    "key": false,
+    "en": "Here you are. When does the next train leave?",
+    "ko": "여기 있어요. 다음 기차는 몇 시에 출발해요?"
+   },
+   {
+    "id": "conv-05-10-6",
+    "who": "A",
+    "key": true,
+    "en": "It leaves at nine o'clock.",
+    "ko": "아홉 시에 출발해요."
+   },
+   {
+    "id": "conv-05-10-7",
+    "who": "B",
+    "key": true,
+    "en": "Which platform for the city train?",
+    "ko": "시내행 기차는 몇 번 승강장이에요?"
+   },
+   {
+    "id": "conv-05-10-8",
+    "who": "A",
+    "key": true,
+    "en": "Platform three, on the left.",
+    "ko": "삼 번 승강장, 왼쪽이에요."
+   },
+   {
+    "id": "conv-05-10-9",
+    "who": "B",
+    "key": false,
+    "en": "Do I need to change trains?",
+    "ko": "갈아타야 해요?"
+   },
+   {
+    "id": "conv-05-10-10",
+    "who": "A",
+    "key": false,
+    "en": "No, it's direct. Have a good trip!",
+    "ko": "아니요, 직행이에요. 좋은 여행 되세요!"
+   },
+   {
+    "id": "conv-05-10-11",
+    "who": "B",
+    "key": true,
+    "en": "Thank you very much.",
+    "ko": "정말 감사합니다."
+   }
+  ]
+ },
+ {
+  "id": "talk-06-01",
+  "title": {
+   "en": "Days of the week",
+   "ko": "요일"
+  },
+  "setting": {
+   "en": "You and a friend talk about the days and pick one to meet.",
+   "ko": "친구와 요일 이야기를 하며 만날 날을 골라요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-01-1",
+    "who": "A",
+    "key": false,
+    "en": "What day is it today?",
+    "ko": "오늘 무슨 요일이에요?"
+   },
+   {
+    "id": "conv-06-01-2",
+    "who": "B",
+    "key": true,
+    "en": "Today is Monday.",
+    "ko": "오늘은 월요일이에요."
+   },
+   {
+    "id": "conv-06-01-3",
+    "who": "A",
+    "key": true,
+    "en": "And tomorrow is Tuesday.",
+    "ko": "그럼 내일은 화요일이에요."
+   },
+   {
+    "id": "conv-06-01-4",
+    "who": "B",
+    "key": false,
+    "en": "Are you free on Wednesday?",
+    "ko": "수요일에 시간 있어요?"
+   },
+   {
+    "id": "conv-06-01-5",
+    "who": "A",
+    "key": true,
+    "en": "Yes, I'm free on Wednesday.",
+    "ko": "네, 수요일은 괜찮아요."
+   },
+   {
+    "id": "conv-06-01-6",
+    "who": "B",
+    "key": true,
+    "en": "Good! See you on Wednesday.",
+    "ko": "좋아요! 수요일에 봐요."
+   }
+  ]
+ },
+ {
+  "id": "talk-06-02",
+  "title": {
+   "en": "What time is it?",
+   "ko": "지금 몇 시예요?"
+  },
+  "setting": {
+   "en": "You tell a friend the time and when you go home.",
+   "ko": "친구에게 지금 시간과 집에 가는 시간을 말해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-02-1",
+    "who": "A",
+    "key": true,
+    "en": "What time is it?",
+    "ko": "지금 몇 시예요?"
+   },
+   {
+    "id": "conv-06-02-2",
+    "who": "B",
+    "key": true,
+    "en": "It's three o'clock.",
+    "ko": "세 시예요."
+   },
+   {
+    "id": "conv-06-02-3",
+    "who": "A",
+    "key": false,
+    "en": "Is it already three?",
+    "ko": "벌써 세 시예요?"
+   },
+   {
+    "id": "conv-06-02-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes. I go home at half past four.",
+    "ko": "네. 저는 네 시 반에 집에 가요."
+   },
+   {
+    "id": "conv-06-02-5",
+    "who": "A",
+    "key": false,
+    "en": "Me too. Let's go together.",
+    "ko": "저도요. 같이 가요."
+   },
+   {
+    "id": "conv-06-02-6",
+    "who": "B",
+    "key": true,
+    "en": "Good idea. See you at half past four.",
+    "ko": "좋아요. 네 시 반에 봐요."
+   }
+  ]
+ },
+ {
+  "id": "talk-06-03",
+  "title": {
+   "en": "Opening times",
+   "ko": "영업시간"
+  },
+  "setting": {
+   "en": "You ask a friend when the shop opens and closes.",
+   "ko": "친구에게 가게가 몇 시에 열고 닫는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-03-1",
+    "who": "B",
+    "key": true,
+    "en": "What time does the shop open?",
+    "ko": "가게는 몇 시에 열어요?"
+   },
+   {
+    "id": "conv-06-03-2",
+    "who": "A",
+    "key": true,
+    "en": "It opens at nine o'clock.",
+    "ko": "아홉 시에 열어요."
+   },
+   {
+    "id": "conv-06-03-3",
+    "who": "B",
+    "key": false,
+    "en": "And what time does it close?",
+    "ko": "몇 시에 닫아요?"
+   },
+   {
+    "id": "conv-06-03-4",
+    "who": "A",
+    "key": false,
+    "en": "It closes at six in the evening.",
+    "ko": "저녁 여섯 시에 닫아요."
+   },
+   {
+    "id": "conv-06-03-5",
+    "who": "B",
+    "key": true,
+    "en": "Is it open on Sunday?",
+    "ko": "일요일에도 열어요?"
+   },
+   {
+    "id": "conv-06-03-6",
+    "who": "A",
+    "key": true,
+    "en": "No, it's closed on Sunday.",
+    "ko": "아니요, 일요일은 쉬어요."
+   }
+  ]
+ },
+ {
+  "id": "talk-06-04",
+  "title": {
+   "en": "Making a plan",
+   "ko": "약속 잡기"
+  },
+  "setting": {
+   "en": "You make a plan with a friend for Saturday.",
+   "ko": "친구와 토요일 약속을 잡아요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-04-1",
+    "who": "A",
+    "key": false,
+    "en": "Are you free on Saturday?",
+    "ko": "토요일에 시간 있어요?"
+   },
+   {
+    "id": "conv-06-04-2",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'm free all day.",
+    "ko": "네, 하루 종일 괜찮아요."
+   },
+   {
+    "id": "conv-06-04-3",
+    "who": "A",
+    "key": true,
+    "en": "Let's go to the park.",
+    "ko": "공원에 가요."
+   },
+   {
+    "id": "conv-06-04-4",
+    "who": "B",
+    "key": true,
+    "en": "Good idea. What time?",
+    "ko": "좋아요. 몇 시에요?"
+   },
+   {
+    "id": "conv-06-04-5",
+    "who": "A",
+    "key": false,
+    "en": "At eleven o'clock.",
+    "ko": "열한 시에요."
+   },
+   {
+    "id": "conv-06-04-6",
+    "who": "B",
+    "key": true,
+    "en": "Perfect. See you on Saturday at eleven.",
+    "ko": "좋아요. 토요일 열한 시에 봐요."
+   }
+  ]
+ },
+ {
+  "id": "talk-06-06",
+  "title": {
+   "en": "An invitation",
+   "ko": "초대"
+  },
+  "setting": {
+   "en": "You invite a friend to dinner.",
+   "ko": "친구를 저녁 식사에 초대해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-06-1",
+    "who": "B",
+    "key": true,
+    "en": "Would you like to come to dinner?",
+    "ko": "저녁 먹으러 올래요?"
+   },
+   {
+    "id": "conv-06-06-2",
+    "who": "A",
+    "key": false,
+    "en": "Oh, thank you! When?",
+    "ko": "아, 고마워요! 언제요?"
+   },
+   {
+    "id": "conv-06-06-3",
+    "who": "B",
+    "key": true,
+    "en": "On Friday at seven o'clock.",
+    "ko": "금요일 일곱 시에요."
+   },
+   {
+    "id": "conv-06-06-4",
+    "who": "A",
+    "key": true,
+    "en": "Yes, I'd love to!",
+    "ko": "네, 좋아요!"
+   },
+   {
+    "id": "conv-06-06-5",
+    "who": "B",
+    "key": false,
+    "en": "Do you like soup? I'll cook.",
+    "ko": "수프 좋아해요? 제가 만들게요."
+   },
+   {
+    "id": "conv-06-06-6",
+    "who": "A",
+    "key": true,
+    "en": "I love it. Thank you for inviting me.",
+    "ko": "아주 좋아해요. 초대해 줘서 고마워요."
+   }
+  ]
+ },
+ {
+  "id": "talk-06-07",
+  "title": {
+   "en": "Saying no kindly",
+   "ko": "정중하게 거절하기"
+  },
+  "setting": {
+   "en": "A friend invites you, but you cannot come.",
+   "ko": "친구가 초대하는데 갈 수 없어요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-07-1",
+    "who": "A",
+    "key": false,
+    "en": "Would you like to go to the park on Sunday?",
+    "ko": "일요일에 공원에 갈래요?"
+   },
+   {
+    "id": "conv-06-07-2",
+    "who": "B",
+    "key": true,
+    "en": "Thank you, but I can't on Sunday.",
+    "ko": "고맙지만 일요일은 안 돼요."
+   },
+   {
+    "id": "conv-06-07-3",
+    "who": "A",
+    "key": false,
+    "en": "Oh. Are you busy?",
+    "ko": "아, 바빠요?"
+   },
+   {
+    "id": "conv-06-07-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'm sorry. I have work.",
+    "ko": "네, 미안해요. 일이 있어요."
+   },
+   {
+    "id": "conv-06-07-5",
+    "who": "A",
+    "key": true,
+    "en": "That's okay. Maybe next time?",
+    "ko": "괜찮아요. 다음에 같이 가요."
+   },
+   {
+    "id": "conv-06-07-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'd like that. Thank you for asking.",
+    "ko": "네, 좋아요. 물어봐 줘서 고마워요."
+   }
+  ]
+ },
+ {
+  "id": "talk-06-08",
+  "title": {
+   "en": "Changing the time",
+   "ko": "시간 바꾸기"
+  },
+  "setting": {
+   "en": "You ask a friend to move your meeting to another time.",
+   "ko": "친구에게 약속 시간을 바꿔 달라고 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-08-1",
+    "who": "B",
+    "key": true,
+    "en": "Can we change the time?",
+    "ko": "시간을 바꿀 수 있을까요?"
+   },
+   {
+    "id": "conv-06-08-2",
+    "who": "A",
+    "key": false,
+    "en": "Sure. What's the problem?",
+    "ko": "그럼요. 무슨 일이에요?"
+   },
+   {
+    "id": "conv-06-08-3",
+    "who": "B",
+    "key": true,
+    "en": "I have work at eleven.",
+    "ko": "열한 시에 일이 있어요."
+   },
+   {
+    "id": "conv-06-08-4",
+    "who": "A",
+    "key": true,
+    "en": "Then let's meet at one o'clock.",
+    "ko": "그럼 한 시에 만나요."
+   },
+   {
+    "id": "conv-06-08-5",
+    "who": "B",
+    "key": true,
+    "en": "Yes, one o'clock is good.",
+    "ko": "네, 한 시가 좋아요."
+   },
+   {
+    "id": "conv-06-08-6",
+    "who": "A",
+    "key": false,
+    "en": "Great. See you on Saturday.",
+    "ko": "좋아요. 토요일에 봐요."
+   }
+  ]
+ },
+ {
+  "id": "talk-06-09",
+  "title": {
+   "en": "Canceling a plan",
+   "ko": "약속 취소하기"
+  },
+  "setting": {
+   "en": "You are not well, so you cancel and set a new day.",
+   "ko": "몸이 안 좋아서 약속을 취소하고 새 날짜를 잡아요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-09-1",
+    "who": "B",
+    "key": true,
+    "en": "I'm sorry, I have to cancel.",
+    "ko": "미안해요, 취소해야 해요."
+   },
+   {
+    "id": "conv-06-09-2",
+    "who": "A",
+    "key": false,
+    "en": "Oh no. What happened?",
+    "ko": "어머, 무슨 일이에요?"
+   },
+   {
+    "id": "conv-06-09-3",
+    "who": "B",
+    "key": true,
+    "en": "I'm not well today.",
+    "ko": "오늘 몸이 안 좋아요."
+   },
+   {
+    "id": "conv-06-09-4",
+    "who": "A",
+    "key": true,
+    "en": "Don't worry. Rest well.",
+    "ko": "걱정 마요. 푹 쉬어요."
+   },
+   {
+    "id": "conv-06-09-5",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. Can we meet next week?",
+    "ko": "고마워요. 다음 주에 만날까요?"
+   },
+   {
+    "id": "conv-06-09-6",
+    "who": "A",
+    "key": false,
+    "en": "Yes, of course. Get well soon!",
+    "ko": "네, 그럼요. 빨리 나아요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-06-10",
+  "title": {
+   "en": "Planning a weekend",
+   "ko": "주말 계획"
+  },
+  "setting": {
+   "en": "You make a plan, change the time and say no kindly to an invitation.",
+   "ko": "약속을 잡고 시간을 바꾸고 초대를 정중하게 거절해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-06-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Are you free on Saturday?",
+    "ko": "토요일에 시간 있어요?"
+   },
+   {
+    "id": "conv-06-10-2",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'm free all day.",
+    "ko": "네, 하루 종일 괜찮아요."
+   },
+   {
+    "id": "conv-06-10-3",
+    "who": "A",
+    "key": true,
+    "en": "Let's go to the park.",
+    "ko": "공원에 가요."
+   },
+   {
+    "id": "conv-06-10-4",
+    "who": "B",
+    "key": true,
+    "en": "Good idea. What time?",
+    "ko": "좋아요. 몇 시에요?"
+   },
+   {
+    "id": "conv-06-10-5",
+    "who": "A",
+    "key": false,
+    "en": "At eleven o'clock.",
+    "ko": "열한 시에요."
+   },
+   {
+    "id": "conv-06-10-6",
+    "who": "B",
+    "key": true,
+    "en": "Can we change the time? I have work at eleven.",
+    "ko": "시간을 바꿀 수 있을까요? 열한 시에 일이 있어요."
+   },
+   {
+    "id": "conv-06-10-7",
+    "who": "A",
+    "key": false,
+    "en": "Sure. Then let's meet at one o'clock.",
+    "ko": "그럼요. 그럼 한 시에 만나요."
+   },
+   {
+    "id": "conv-06-10-8",
+    "who": "B",
+    "key": false,
+    "en": "Yes, one o'clock is good. Thank you.",
+    "ko": "네, 한 시가 좋아요. 고마워요."
+   },
+   {
+    "id": "conv-06-10-9",
+    "who": "A",
+    "key": false,
+    "en": "Would you like to come to dinner on Sunday?",
+    "ko": "일요일에 저녁 먹으러 올래요?"
+   },
+   {
+    "id": "conv-06-10-10",
+    "who": "B",
+    "key": true,
+    "en": "Thank you, but I can't on Sunday.",
+    "ko": "고맙지만 일요일은 안 돼요."
+   },
+   {
+    "id": "conv-06-10-11",
+    "who": "A",
+    "key": false,
+    "en": "That's okay. Maybe next time?",
+    "ko": "괜찮아요. 다음에 같이 해요."
+   },
+   {
+    "id": "conv-06-10-12",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'd like that. See you on Saturday!",
+    "ko": "네, 좋아요. 토요일에 봐요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-07-01",
+  "title": {
+   "en": "My morning",
+   "ko": "나의 아침"
+  },
+  "setting": {
+   "en": "A friend asks about your morning.",
+   "ko": "친구가 아침에 뭘 하는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-01-1",
+    "who": "A",
+    "key": false,
+    "en": "What time do you get up?",
+    "ko": "몇 시에 일어나요?"
+   },
+   {
+    "id": "conv-07-01-2",
+    "who": "B",
+    "key": true,
+    "en": "I get up at seven o'clock.",
+    "ko": "일곱 시에 일어나요."
+   },
+   {
+    "id": "conv-07-01-3",
+    "who": "A",
+    "key": true,
+    "en": "And then? What do you do?",
+    "ko": "그다음엔 뭘 해요?"
+   },
+   {
+    "id": "conv-07-01-4",
+    "who": "B",
+    "key": true,
+    "en": "I drink coffee and eat breakfast.",
+    "ko": "커피를 마시고 아침을 먹어요."
+   },
+   {
+    "id": "conv-07-01-5",
+    "who": "A",
+    "key": false,
+    "en": "Do you go to work by bus?",
+    "ko": "버스로 출근해요?"
+   },
+   {
+    "id": "conv-07-01-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I leave at eight o'clock.",
+    "ko": "네, 여덟 시에 나가요."
+   }
+  ]
+ },
+ {
+  "id": "talk-07-02",
+  "title": {
+   "en": "My evening",
+   "ko": "나의 저녁"
+  },
+  "setting": {
+   "en": "A friend asks what you do in the evening.",
+   "ko": "친구가 저녁에 뭘 하는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-02-1",
+    "who": "A",
+    "key": false,
+    "en": "What do you do in the evening?",
+    "ko": "저녁에는 뭘 해요?"
+   },
+   {
+    "id": "conv-07-02-2",
+    "who": "B",
+    "key": true,
+    "en": "I cook dinner and read a book.",
+    "ko": "저녁을 만들고 책을 읽어요."
+   },
+   {
+    "id": "conv-07-02-3",
+    "who": "A",
+    "key": false,
+    "en": "Do you watch TV?",
+    "ko": "텔레비전은 봐요?"
+   },
+   {
+    "id": "conv-07-02-4",
+    "who": "B",
+    "key": true,
+    "en": "Sometimes. I go to bed at eleven.",
+    "ko": "가끔 봐요. 열한 시에 자요."
+   },
+   {
+    "id": "conv-07-02-5",
+    "who": "A",
+    "key": true,
+    "en": "That's early. I go to bed later.",
+    "ko": "일찍 자네요. 저는 더 늦게 자요."
+   },
+   {
+    "id": "conv-07-02-6",
+    "who": "B",
+    "key": true,
+    "en": "I like to sleep well.",
+    "ko": "푹 자는 게 좋아요."
+   }
+  ]
+ },
+ {
+  "id": "talk-07-03",
+  "title": {
+   "en": "My home",
+   "ko": "우리 집"
+  },
+  "setting": {
+   "en": "You describe your apartment to a friend.",
+   "ko": "친구에게 우리 집을 설명해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-03-1",
+    "who": "A",
+    "key": false,
+    "en": "Tell me about your apartment.",
+    "ko": "집 이야기를 해 주세요."
+   },
+   {
+    "id": "conv-07-03-2",
+    "who": "B",
+    "key": true,
+    "en": "I have a small apartment with three rooms.",
+    "ko": "방이 세 개인 작은 아파트에 살아요."
+   },
+   {
+    "id": "conv-07-03-3",
+    "who": "A",
+    "key": true,
+    "en": "Is there a kitchen?",
+    "ko": "부엌은 있어요?"
+   },
+   {
+    "id": "conv-07-03-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes, a kitchen, a bedroom and a living room.",
+    "ko": "네, 부엌, 침실, 거실이 있어요."
+   },
+   {
+    "id": "conv-07-03-5",
+    "who": "A",
+    "key": false,
+    "en": "Is it bright?",
+    "ko": "밝아요?"
+   },
+   {
+    "id": "conv-07-03-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I like my apartment a lot.",
+    "ko": "네, 우리 집이 정말 마음에 들어요."
+   }
+  ]
+ },
+ {
+  "id": "talk-07-04",
+  "title": {
+   "en": "A neighbor",
+   "ko": "이웃"
+  },
+  "setting": {
+   "en": "You ask your neighbor if you can borrow some sugar.",
+   "ko": "이웃에게 설탕을 빌려 달라고 부탁해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Neighbor",
+    "ko": "이웃"
+   },
+   "B": {
+    "en": "New neighbor",
+    "ko": "새 이웃"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-04-1",
+    "who": "B",
+    "key": true,
+    "en": "Hello! Sorry to bother you.",
+    "ko": "안녕하세요! 귀찮게 해서 죄송해요."
+   },
+   {
+    "id": "conv-07-04-2",
+    "who": "A",
+    "key": false,
+    "en": "No problem. What can I do for you?",
+    "ko": "괜찮아요. 무슨 일이세요?"
+   },
+   {
+    "id": "conv-07-04-3",
+    "who": "B",
+    "key": true,
+    "en": "Can I borrow some sugar, please?",
+    "ko": "설탕을 좀 빌릴 수 있을까요?"
+   },
+   {
+    "id": "conv-07-04-4",
+    "who": "A",
+    "key": true,
+    "en": "Of course. Wait a moment.",
+    "ko": "물론이죠. 잠깐만요."
+   },
+   {
+    "id": "conv-07-04-5",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. I'll bring it back tomorrow.",
+    "ko": "감사합니다. 내일 돌려 드릴게요."
+   },
+   {
+    "id": "conv-07-04-6",
+    "who": "A",
+    "key": false,
+    "en": "No hurry. Have a nice evening!",
+    "ko": "서두르지 않아도 돼요. 좋은 저녁 보내세요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-07-06",
+  "title": {
+   "en": "A phone call",
+   "ko": "전화 통화"
+  },
+  "setting": {
+   "en": "You call a friend and ask if you can talk.",
+   "ko": "친구에게 전화해서 통화할 수 있는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-06-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello?",
+    "ko": "여보세요?"
+   },
+   {
+    "id": "conv-07-06-2",
+    "who": "B",
+    "key": true,
+    "en": "Hello, it's me. Can you talk now?",
+    "ko": "여보세요, 저예요. 지금 통화할 수 있어요?"
+   },
+   {
+    "id": "conv-07-06-3",
+    "who": "A",
+    "key": true,
+    "en": "Yes, I have a few minutes.",
+    "ko": "네, 잠깐은 괜찮아요."
+   },
+   {
+    "id": "conv-07-06-4",
+    "who": "B",
+    "key": false,
+    "en": "I'm on the bus. I'll be home at six.",
+    "ko": "버스 안이에요. 여섯 시에 집에 도착해요."
+   },
+   {
+    "id": "conv-07-06-5",
+    "who": "A",
+    "key": true,
+    "en": "Okay. I'll call you later.",
+    "ko": "알겠어요. 나중에 전화할게요."
+   },
+   {
+    "id": "conv-07-06-6",
+    "who": "B",
+    "key": true,
+    "en": "Thanks. Talk to you later.",
+    "ko": "고마워요. 이따 이야기해요."
+   }
+  ]
+ },
+ {
+  "id": "talk-07-07",
+  "title": {
+   "en": "Leaving a message",
+   "ko": "메시지 남기기"
+  },
+  "setting": {
+   "en": "You call a friend's home and leave a message.",
+   "ko": "친구 집에 전화해서 메시지를 남겨요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-07-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello?",
+    "ko": "여보세요?"
+   },
+   {
+    "id": "conv-07-07-2",
+    "who": "B",
+    "key": true,
+    "en": "Hello! Can I speak to your mother?",
+    "ko": "여보세요! 어머니 좀 바꿔 줄래요?"
+   },
+   {
+    "id": "conv-07-07-3",
+    "who": "A",
+    "key": false,
+    "en": "She isn't home now.",
+    "ko": "지금 집에 안 계세요."
+   },
+   {
+    "id": "conv-07-07-4",
+    "who": "B",
+    "key": true,
+    "en": "Can I leave a message?",
+    "ko": "메시지를 남겨도 될까요?"
+   },
+   {
+    "id": "conv-07-07-5",
+    "who": "A",
+    "key": true,
+    "en": "Of course. What's the message?",
+    "ko": "물론이죠. 뭐라고 전할까요?"
+   },
+   {
+    "id": "conv-07-07-6",
+    "who": "B",
+    "key": true,
+    "en": "Please tell her I called. I'll call again at six.",
+    "ko": "제가 전화했다고 전해 주세요. 여섯 시에 다시 할게요."
+   }
+  ]
+ },
+ {
+  "id": "talk-07-08",
+  "title": {
+   "en": "Something is broken",
+   "ko": "고장 났어요"
+  },
+  "setting": {
+   "en": "Things in your apartment are broken, so you tell the landlord.",
+   "ko": "집에 고장 난 것이 있어서 집주인에게 말해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Landlord",
+    "ko": "집주인"
+   },
+   "B": {
+    "en": "Tenant",
+    "ko": "세입자"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-08-1",
+    "who": "B",
+    "key": true,
+    "en": "Hello. The light in my kitchen doesn't work.",
+    "ko": "안녕하세요. 부엌 전등이 안 켜져요."
+   },
+   {
+    "id": "conv-07-08-2",
+    "who": "A",
+    "key": false,
+    "en": "Oh, that's a problem. Is it the bulb?",
+    "ko": "아, 큰일이네요. 전구 문제인가요?"
+   },
+   {
+    "id": "conv-07-08-3",
+    "who": "B",
+    "key": true,
+    "en": "No, I tried a new one.",
+    "ko": "아니요, 새것으로 바꿔 봤어요."
+   },
+   {
+    "id": "conv-07-08-4",
+    "who": "A",
+    "key": true,
+    "en": "I can look at it tomorrow morning.",
+    "ko": "내일 아침에 확인해 볼게요."
+   },
+   {
+    "id": "conv-07-08-5",
+    "who": "B",
+    "key": false,
+    "en": "Thank you. The washing machine is broken too.",
+    "ko": "감사합니다. 세탁기도 고장 났어요."
+   },
+   {
+    "id": "conv-07-08-6",
+    "who": "A",
+    "key": true,
+    "en": "Okay, I'll look at both.",
+    "ko": "알겠어요, 둘 다 볼게요."
+   }
+  ]
+ },
+ {
+  "id": "talk-07-09",
+  "title": {
+   "en": "Calling for a repair",
+   "ko": "수리 전화"
+  },
+  "setting": {
+   "en": "You call a repair service about your washing machine.",
+   "ko": "세탁기 때문에 수리 서비스에 전화해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Repairer",
+    "ko": "수리 기사"
+   },
+   "B": {
+    "en": "Tenant",
+    "ko": "세입자"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-09-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello, repair service. How can I help?",
+    "ko": "여보세요, 수리 서비스입니다. 무엇을 도와 드릴까요?"
+   },
+   {
+    "id": "conv-07-09-2",
+    "who": "B",
+    "key": true,
+    "en": "My washing machine is broken.",
+    "ko": "세탁기가 고장 났어요."
+   },
+   {
+    "id": "conv-07-09-3",
+    "who": "A",
+    "key": true,
+    "en": "When can I come?",
+    "ko": "언제 방문하면 될까요?"
+   },
+   {
+    "id": "conv-07-09-4",
+    "who": "B",
+    "key": true,
+    "en": "Tomorrow at ten o'clock, please.",
+    "ko": "내일 열 시에 와 주세요."
+   },
+   {
+    "id": "conv-07-09-5",
+    "who": "A",
+    "key": false,
+    "en": "Good. I'll be there at ten.",
+    "ko": "알겠습니다. 열 시에 갈게요."
+   },
+   {
+    "id": "conv-07-09-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you very much.",
+    "ko": "정말 감사합니다."
+   }
+  ]
+ },
+ {
+  "id": "talk-07-10",
+  "title": {
+   "en": "Telling a friend about my day",
+   "ko": "친구에게 하루 이야기하기"
+  },
+  "setting": {
+   "en": "You phone a friend and talk about your day, your home and a broken machine.",
+   "ko": "친구에게 전화해서 하루와 집, 고장 난 기계에 대해 이야기해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-07-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello?",
+    "ko": "여보세요?"
+   },
+   {
+    "id": "conv-07-10-2",
+    "who": "B",
+    "key": true,
+    "en": "Hello, it's me. Can you talk now?",
+    "ko": "여보세요, 저예요. 지금 통화할 수 있어요?"
+   },
+   {
+    "id": "conv-07-10-3",
+    "who": "A",
+    "key": true,
+    "en": "Yes, I have a few minutes.",
+    "ko": "네, 잠깐은 괜찮아요."
+   },
+   {
+    "id": "conv-07-10-4",
+    "who": "B",
+    "key": true,
+    "en": "I get up at seven o'clock. I leave at eight o'clock.",
+    "ko": "일곱 시에 일어나요. 여덟 시에 나가요."
+   },
+   {
+    "id": "conv-07-10-5",
+    "who": "A",
+    "key": false,
+    "en": "And in the evening?",
+    "ko": "저녁에는요?"
+   },
+   {
+    "id": "conv-07-10-6",
+    "who": "B",
+    "key": false,
+    "en": "I cook dinner and read a book.",
+    "ko": "저녁을 만들고 책을 읽어요."
+   },
+   {
+    "id": "conv-07-10-7",
+    "who": "A",
+    "key": false,
+    "en": "Do you like your apartment?",
+    "ko": "집은 마음에 들어요?"
+   },
+   {
+    "id": "conv-07-10-8",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I like my apartment a lot. But my washing machine is broken.",
+    "ko": "네, 우리 집이 정말 마음에 들어요. 그런데 세탁기가 고장 났어요."
+   },
+   {
+    "id": "conv-07-10-9",
+    "who": "A",
+    "key": false,
+    "en": "Oh no. Call the repair service.",
+    "ko": "어머, 수리 서비스에 전화해 보세요."
+   },
+   {
+    "id": "conv-07-10-10",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'll call tomorrow. Talk to you later.",
+    "ko": "네, 내일 전화할게요. 이따 이야기해요."
+   },
+   {
+    "id": "conv-07-10-11",
+    "who": "A",
+    "key": true,
+    "en": "Okay. Talk to you later!",
+    "ko": "그래요. 이따 이야기해요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-08-01",
+  "title": {
+   "en": "My job",
+   "ko": "내 직업"
+  },
+  "setting": {
+   "en": "A colleague asks what your job is and when you work.",
+   "ko": "동료가 직업과 근무 시간을 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Colleague",
+    "ko": "동료"
+   },
+   "B": {
+    "en": "New colleague",
+    "ko": "새 동료"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-01-1",
+    "who": "A",
+    "key": false,
+    "en": "What is your job?",
+    "ko": "직업이 뭐예요?"
+   },
+   {
+    "id": "conv-08-01-2",
+    "who": "B",
+    "key": true,
+    "en": "I work in the kitchen of a restaurant.",
+    "ko": "식당 주방에서 일해요."
+   },
+   {
+    "id": "conv-08-01-3",
+    "who": "A",
+    "key": true,
+    "en": "Do you like it?",
+    "ko": "마음에 들어요?"
+   },
+   {
+    "id": "conv-08-01-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes, but the work is very busy.",
+    "ko": "네, 그런데 일이 많이 바빠요."
+   },
+   {
+    "id": "conv-08-01-5",
+    "who": "A",
+    "key": false,
+    "en": "What time do you start?",
+    "ko": "몇 시에 시작해요?"
+   },
+   {
+    "id": "conv-08-01-6",
+    "who": "B",
+    "key": true,
+    "en": "I start at eight o'clock and finish at five.",
+    "ko": "여덟 시에 시작해서 다섯 시에 끝나요."
+   }
+  ]
+ },
+ {
+  "id": "talk-08-02",
+  "title": {
+   "en": "The first day",
+   "ko": "첫 출근 날"
+  },
+  "setting": {
+   "en": "You start a new job and ask your manager where things are.",
+   "ko": "새 직장에서 첫날, 상사에게 물건이 어디 있는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Manager",
+    "ko": "상사"
+   },
+   "B": {
+    "en": "New colleague",
+    "ko": "새 동료"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-02-1",
+    "who": "A",
+    "key": false,
+    "en": "Welcome! Today is your first day.",
+    "ko": "환영해요! 오늘이 첫 출근 날이죠."
+   },
+   {
+    "id": "conv-08-02-2",
+    "who": "B",
+    "key": false,
+    "en": "Yes. I'm happy to be here.",
+    "ko": "네. 함께하게 되어 기뻐요."
+   },
+   {
+    "id": "conv-08-02-3",
+    "who": "A",
+    "key": true,
+    "en": "Here is your desk.",
+    "ko": "여기가 책상이에요."
+   },
+   {
+    "id": "conv-08-02-4",
+    "who": "B",
+    "key": true,
+    "en": "Where can I put my bag?",
+    "ko": "가방은 어디에 두면 돼요?"
+   },
+   {
+    "id": "conv-08-02-5",
+    "who": "A",
+    "key": true,
+    "en": "In the cupboard, on the left.",
+    "ko": "왼쪽 사물함에 두세요."
+   },
+   {
+    "id": "conv-08-02-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. What do I do first?",
+    "ko": "감사합니다. 먼저 뭘 하면 돼요?"
+   }
+  ]
+ },
+ {
+  "id": "talk-08-03",
+  "title": {
+   "en": "Asking for help",
+   "ko": "도움 청하기"
+  },
+  "setting": {
+   "en": "You ask a colleague to help you with a machine.",
+   "ko": "동료에게 기계 사용법을 도와 달라고 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Colleague",
+    "ko": "동료"
+   },
+   "B": {
+    "en": "New colleague",
+    "ko": "새 동료"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-03-1",
+    "who": "B",
+    "key": true,
+    "en": "Excuse me, can you help me?",
+    "ko": "실례합니다, 도와주실 수 있어요?"
+   },
+   {
+    "id": "conv-08-03-2",
+    "who": "A",
+    "key": false,
+    "en": "Of course. What is it?",
+    "ko": "물론이죠. 뭔데요?"
+   },
+   {
+    "id": "conv-08-03-3",
+    "who": "B",
+    "key": true,
+    "en": "I don't know how to use this machine.",
+    "ko": "이 기계를 어떻게 쓰는지 몰라요."
+   },
+   {
+    "id": "conv-08-03-4",
+    "who": "A",
+    "key": true,
+    "en": "Press this button, then wait.",
+    "ko": "이 버튼을 누르고 기다리세요."
+   },
+   {
+    "id": "conv-08-03-5",
+    "who": "B",
+    "key": true,
+    "en": "Like this?",
+    "ko": "이렇게요?"
+   },
+   {
+    "id": "conv-08-03-6",
+    "who": "A",
+    "key": false,
+    "en": "Yes, that's right. Well done!",
+    "ko": "네, 맞아요. 잘했어요!"
+   }
+  ]
+ },
+ {
+  "id": "talk-08-04",
+  "title": {
+   "en": "What does it mean?",
+   "ko": "무슨 뜻이에요?"
+  },
+  "setting": {
+   "en": "You ask a colleague what a word means.",
+   "ko": "동료에게 단어의 뜻을 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Colleague",
+    "ko": "동료"
+   },
+   "B": {
+    "en": "New colleague",
+    "ko": "새 동료"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-04-1",
+    "who": "B",
+    "key": true,
+    "en": "Sorry, what does this word mean?",
+    "ko": "죄송해요, 이 단어는 무슨 뜻이에요?"
+   },
+   {
+    "id": "conv-08-04-2",
+    "who": "A",
+    "key": false,
+    "en": "It means to send.",
+    "ko": "보낸다는 뜻이에요."
+   },
+   {
+    "id": "conv-08-04-3",
+    "who": "B",
+    "key": true,
+    "en": "Can you say it more slowly, please?",
+    "ko": "좀 더 천천히 말해 주시겠어요?"
+   },
+   {
+    "id": "conv-08-04-4",
+    "who": "A",
+    "key": true,
+    "en": "Of course. We send the letter today.",
+    "ko": "물론이죠. 오늘 편지를 보내요."
+   },
+   {
+    "id": "conv-08-04-5",
+    "who": "B",
+    "key": true,
+    "en": "Now I understand. Thank you.",
+    "ko": "이제 이해했어요. 감사합니다."
+   },
+   {
+    "id": "conv-08-04-6",
+    "who": "A",
+    "key": false,
+    "en": "You're welcome. Ask me anytime.",
+    "ko": "천만에요. 언제든 물어보세요."
+   }
+  ]
+ },
+ {
+  "id": "talk-08-06",
+  "title": {
+   "en": "In class",
+   "ko": "수업 시간"
+  },
+  "setting": {
+   "en": "The teacher asks you to open your book and you ask for the page.",
+   "ko": "선생님이 책을 펴라고 해서 몇 쪽인지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Teacher",
+    "ko": "선생님"
+   },
+   "B": {
+    "en": "Student",
+    "ko": "학생"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-06-1",
+    "who": "A",
+    "key": false,
+    "en": "Good morning, everyone. Please open your books.",
+    "ko": "여러분, 안녕하세요. 책을 펴세요."
+   },
+   {
+    "id": "conv-08-06-2",
+    "who": "B",
+    "key": true,
+    "en": "Which page, please?",
+    "ko": "몇 쪽이에요?"
+   },
+   {
+    "id": "conv-08-06-3",
+    "who": "A",
+    "key": true,
+    "en": "Page ten. Read the first line.",
+    "ko": "십 쪽이에요. 첫 줄을 읽으세요."
+   },
+   {
+    "id": "conv-08-06-4",
+    "who": "B",
+    "key": true,
+    "en": "Sorry, I didn't hear. Can you repeat?",
+    "ko": "죄송해요, 못 들었어요. 다시 말해 주시겠어요?"
+   },
+   {
+    "id": "conv-08-06-5",
+    "who": "A",
+    "key": false,
+    "en": "Page ten, the first line.",
+    "ko": "십 쪽, 첫 줄이에요."
+   },
+   {
+    "id": "conv-08-06-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. I understand.",
+    "ko": "감사합니다. 알겠어요."
+   }
+  ]
+ },
+ {
+  "id": "talk-08-07",
+  "title": {
+   "en": "A question in class",
+   "ko": "수업 중 질문"
+  },
+  "setting": {
+   "en": "You ask the teacher about the homework.",
+   "ko": "선생님에게 숙제에 대해 질문해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Teacher",
+    "ko": "선생님"
+   },
+   "B": {
+    "en": "Student",
+    "ko": "학생"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-07-1",
+    "who": "A",
+    "key": false,
+    "en": "Do you have any questions?",
+    "ko": "질문 있어요?"
+   },
+   {
+    "id": "conv-08-07-2",
+    "who": "B",
+    "key": true,
+    "en": "Yes. I have a question.",
+    "ko": "네, 질문이 있어요."
+   },
+   {
+    "id": "conv-08-07-3",
+    "who": "A",
+    "key": false,
+    "en": "Go ahead.",
+    "ko": "말해 보세요."
+   },
+   {
+    "id": "conv-08-07-4",
+    "who": "B",
+    "key": true,
+    "en": "Is the homework for tomorrow?",
+    "ko": "숙제는 내일까지예요?"
+   },
+   {
+    "id": "conv-08-07-5",
+    "who": "A",
+    "key": true,
+    "en": "No, it's for Friday.",
+    "ko": "아니요, 금요일까지예요."
+   },
+   {
+    "id": "conv-08-07-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. See you tomorrow.",
+    "ko": "감사합니다. 내일 봬요."
+   }
+  ]
+ },
+ {
+  "id": "talk-08-08",
+  "title": {
+   "en": "A meeting",
+   "ko": "회의"
+  },
+  "setting": {
+   "en": "You follow a short meeting and write things down.",
+   "ko": "짧은 회의를 듣고 내용을 적어요."
+  },
+  "roles": {
+   "A": {
+    "en": "Manager",
+    "ko": "상사"
+   },
+   "B": {
+    "en": "New colleague",
+    "ko": "새 동료"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-08-1",
+    "who": "A",
+    "key": false,
+    "en": "Good morning. Let's start the meeting.",
+    "ko": "좋은 아침이에요. 회의를 시작할게요."
+   },
+   {
+    "id": "conv-08-08-2",
+    "who": "B",
+    "key": true,
+    "en": "Good morning. May I ask a question?",
+    "ko": "안녕하세요. 질문해도 될까요?"
+   },
+   {
+    "id": "conv-08-08-3",
+    "who": "A",
+    "key": true,
+    "en": "First, listen. Then ask.",
+    "ko": "먼저 들어 보세요. 질문은 그다음에요."
+   },
+   {
+    "id": "conv-08-08-4",
+    "who": "B",
+    "key": false,
+    "en": "Okay. Sorry.",
+    "ko": "알겠습니다. 죄송해요."
+   },
+   {
+    "id": "conv-08-08-5",
+    "who": "A",
+    "key": false,
+    "en": "Today we talk about next week.",
+    "ko": "오늘은 다음 주 일정을 이야기해요."
+   },
+   {
+    "id": "conv-08-08-6",
+    "who": "B",
+    "key": true,
+    "en": "I understand. I'll write it down.",
+    "ko": "알겠습니다. 적어 둘게요."
+   }
+  ]
+ },
+ {
+  "id": "talk-08-09",
+  "title": {
+   "en": "Finishing the work",
+   "ko": "일 마무리"
+  },
+  "setting": {
+   "en": "Your manager asks if your work is finished.",
+   "ko": "상사가 일이 끝났는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Manager",
+    "ko": "상사"
+   },
+   "B": {
+    "en": "New colleague",
+    "ko": "새 동료"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-09-1",
+    "who": "A",
+    "key": false,
+    "en": "Is the work finished?",
+    "ko": "일은 끝났어요?"
+   },
+   {
+    "id": "conv-08-09-2",
+    "who": "B",
+    "key": true,
+    "en": "Not yet. I need one more hour.",
+    "ko": "아직이에요. 한 시간 더 필요해요."
+   },
+   {
+    "id": "conv-08-09-3",
+    "who": "A",
+    "key": true,
+    "en": "That's fine. Can you send it today?",
+    "ko": "괜찮아요. 오늘 보내 줄 수 있어요?"
+   },
+   {
+    "id": "conv-08-09-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'll send it at four o'clock.",
+    "ko": "네, 네 시에 보낼게요."
+   },
+   {
+    "id": "conv-08-09-5",
+    "who": "A",
+    "key": false,
+    "en": "Thank you. Can you help me tomorrow too?",
+    "ko": "고마워요. 내일도 도와줄 수 있어요?"
+   },
+   {
+    "id": "conv-08-09-6",
+    "who": "B",
+    "key": true,
+    "en": "Of course. Just ask me.",
+    "ko": "물론이죠. 언제든 말씀하세요."
+   }
+  ]
+ },
+ {
+  "id": "talk-08-10",
+  "title": {
+   "en": "A new job",
+   "ko": "새 직장"
+  },
+  "setting": {
+   "en": "On your first day you ask for help and follow a short meeting.",
+   "ko": "첫 출근 날 도움을 청하고 짧은 회의를 따라가요."
+  },
+  "roles": {
+   "A": {
+    "en": "Manager",
+    "ko": "상사"
+   },
+   "B": {
+    "en": "New colleague",
+    "ko": "새 동료"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-08-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Welcome! Today is your first day.",
+    "ko": "환영해요! 오늘이 첫 출근 날이죠."
+   },
+   {
+    "id": "conv-08-10-2",
+    "who": "B",
+    "key": false,
+    "en": "Yes. I'm happy to be here.",
+    "ko": "네. 함께하게 되어 기뻐요."
+   },
+   {
+    "id": "conv-08-10-3",
+    "who": "A",
+    "key": false,
+    "en": "Here is your desk.",
+    "ko": "여기가 책상이에요."
+   },
+   {
+    "id": "conv-08-10-4",
+    "who": "B",
+    "key": true,
+    "en": "Where can I put my bag?",
+    "ko": "가방은 어디에 두면 돼요?"
+   },
+   {
+    "id": "conv-08-10-5",
+    "who": "A",
+    "key": false,
+    "en": "In the cupboard, on the left.",
+    "ko": "왼쪽 사물함에 두세요."
+   },
+   {
+    "id": "conv-08-10-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. Excuse me, can you help me?",
+    "ko": "감사합니다. 실례지만, 도와주실 수 있어요?"
+   },
+   {
+    "id": "conv-08-10-7",
+    "who": "A",
+    "key": false,
+    "en": "Of course. What is it?",
+    "ko": "물론이죠. 뭔데요?"
+   },
+   {
+    "id": "conv-08-10-8",
+    "who": "B",
+    "key": true,
+    "en": "I don't know how to use this machine.",
+    "ko": "이 기계를 어떻게 쓰는지 몰라요."
+   },
+   {
+    "id": "conv-08-10-9",
+    "who": "A",
+    "key": false,
+    "en": "Press this button, then wait. Then we start the meeting.",
+    "ko": "이 버튼을 누르고 기다리세요. 그다음에 회의를 시작해요."
+   },
+   {
+    "id": "conv-08-10-10",
+    "who": "B",
+    "key": true,
+    "en": "Sorry, what does this word mean?",
+    "ko": "죄송해요, 이 단어는 무슨 뜻이에요?"
+   },
+   {
+    "id": "conv-08-10-11",
+    "who": "A",
+    "key": false,
+    "en": "It means to send. First, listen. Then ask.",
+    "ko": "보낸다는 뜻이에요. 먼저 들어 보세요. 질문은 그다음에요."
+   },
+   {
+    "id": "conv-08-10-12",
+    "who": "B",
+    "key": true,
+    "en": "Now I understand. I'll write it down.",
+    "ko": "이제 이해했어요. 적어 둘게요."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-01",
+  "title": {
+   "en": "A headache",
+   "ko": "두통"
+  },
+  "setting": {
+   "en": "A friend sees that you are not well.",
+   "ko": "친구가 몸이 안 좋아 보인다고 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-01-1",
+    "who": "A",
+    "key": false,
+    "en": "You look tired. Are you okay?",
+    "ko": "피곤해 보여요. 괜찮아요?"
+   },
+   {
+    "id": "conv-09-01-2",
+    "who": "B",
+    "key": true,
+    "en": "No, I have a headache.",
+    "ko": "아니요, 머리가 아파요."
+   },
+   {
+    "id": "conv-09-01-3",
+    "who": "A",
+    "key": true,
+    "en": "Since when?",
+    "ko": "언제부터요?"
+   },
+   {
+    "id": "conv-09-01-4",
+    "who": "B",
+    "key": true,
+    "en": "Since this morning.",
+    "ko": "오늘 아침부터요."
+   },
+   {
+    "id": "conv-09-01-5",
+    "who": "A",
+    "key": false,
+    "en": "Do you want some water?",
+    "ko": "물 좀 마실래요?"
+   },
+   {
+    "id": "conv-09-01-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, please. Thank you.",
+    "ko": "네, 부탁해요. 고마워요."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-02",
+  "title": {
+   "en": "A cold",
+   "ko": "감기"
+  },
+  "setting": {
+   "en": "You tell a friend about your cold and sore throat.",
+   "ko": "친구에게 감기와 목 아픔을 말해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-02-1",
+    "who": "A",
+    "key": false,
+    "en": "You don't sound well.",
+    "ko": "목소리가 안 좋아요."
+   },
+   {
+    "id": "conv-09-02-2",
+    "who": "B",
+    "key": true,
+    "en": "I have a cold and a sore throat.",
+    "ko": "감기에 걸렸고 목이 아파요."
+   },
+   {
+    "id": "conv-09-02-3",
+    "who": "A",
+    "key": true,
+    "en": "Do you have a fever?",
+    "ko": "열이 있어요?"
+   },
+   {
+    "id": "conv-09-02-4",
+    "who": "B",
+    "key": true,
+    "en": "No, but I'm very tired.",
+    "ko": "아니요, 그런데 많이 피곤해요."
+   },
+   {
+    "id": "conv-09-02-5",
+    "who": "A",
+    "key": false,
+    "en": "Drink tea and rest.",
+    "ko": "차를 마시고 쉬세요."
+   },
+   {
+    "id": "conv-09-02-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. I'll go home early.",
+    "ko": "고마워요. 일찍 집에 갈게요."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-03",
+  "title": {
+   "en": "At the pharmacy",
+   "ko": "약국에서"
+  },
+  "setting": {
+   "en": "You ask the pharmacist for something for a cold.",
+   "ko": "약사에게 감기약을 달라고 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Pharmacist",
+    "ko": "약사"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-03-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello. How can I help you?",
+    "ko": "안녕하세요. 무엇을 도와 드릴까요?"
+   },
+   {
+    "id": "conv-09-03-2",
+    "who": "B",
+    "key": true,
+    "en": "I have a cold. Do you have something for it?",
+    "ko": "감기에 걸렸어요. 먹을 약 있어요?"
+   },
+   {
+    "id": "conv-09-03-3",
+    "who": "A",
+    "key": true,
+    "en": "Yes, these tablets are good.",
+    "ko": "네, 이 알약이 좋아요."
+   },
+   {
+    "id": "conv-09-03-4",
+    "who": "B",
+    "key": true,
+    "en": "How much are they?",
+    "ko": "얼마예요?"
+   },
+   {
+    "id": "conv-09-03-5",
+    "who": "A",
+    "key": false,
+    "en": "They are 8 dollars.",
+    "ko": "8달러예요."
+   },
+   {
+    "id": "conv-09-03-6",
+    "who": "B",
+    "key": true,
+    "en": "I'll take them. Thank you.",
+    "ko": "그걸로 할게요. 감사합니다."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-04",
+  "title": {
+   "en": "How to take it",
+   "ko": "복용 방법"
+  },
+  "setting": {
+   "en": "The pharmacist tells you how to take the tablets.",
+   "ko": "약사가 약 먹는 방법을 알려 줘요."
+  },
+  "roles": {
+   "A": {
+    "en": "Pharmacist",
+    "ko": "약사"
+   },
+   "B": {
+    "en": "Customer",
+    "ko": "손님"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-04-1",
+    "who": "B",
+    "key": true,
+    "en": "How do I take them?",
+    "ko": "어떻게 먹어야 해요?"
+   },
+   {
+    "id": "conv-09-04-2",
+    "who": "A",
+    "key": true,
+    "en": "Take one tablet, three times a day.",
+    "ko": "하루에 세 번, 한 알씩 드세요."
+   },
+   {
+    "id": "conv-09-04-3",
+    "who": "B",
+    "key": false,
+    "en": "Before or after the meal?",
+    "ko": "식사 전에요, 후에요?"
+   },
+   {
+    "id": "conv-09-04-4",
+    "who": "A",
+    "key": true,
+    "en": "After the meal, with water.",
+    "ko": "식사 후에 물과 함께요."
+   },
+   {
+    "id": "conv-09-04-5",
+    "who": "B",
+    "key": true,
+    "en": "And if I'm still sick?",
+    "ko": "그래도 계속 아프면요?"
+   },
+   {
+    "id": "conv-09-04-6",
+    "who": "A",
+    "key": false,
+    "en": "Then see a doctor in three days.",
+    "ko": "그럼 삼 일 후에 의사를 만나 보세요."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-06",
+  "title": {
+   "en": "An appointment",
+   "ko": "진료 예약"
+  },
+  "setting": {
+   "en": "You call the doctor's office to make an appointment.",
+   "ko": "병원에 전화해서 진료를 예약해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Receptionist",
+    "ko": "접수 직원"
+   },
+   "B": {
+    "en": "Patient",
+    "ko": "환자"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-06-1",
+    "who": "A",
+    "key": false,
+    "en": "Good morning. Doctor's office.",
+    "ko": "안녕하세요. 병원입니다."
+   },
+   {
+    "id": "conv-09-06-2",
+    "who": "B",
+    "key": true,
+    "en": "Hello. I'd like an appointment, please.",
+    "ko": "안녕하세요. 진료 예약을 하고 싶어요."
+   },
+   {
+    "id": "conv-09-06-3",
+    "who": "A",
+    "key": true,
+    "en": "What is the problem?",
+    "ko": "어디가 안 좋으세요?"
+   },
+   {
+    "id": "conv-09-06-4",
+    "who": "B",
+    "key": true,
+    "en": "I have a sore throat and a fever.",
+    "ko": "목이 아프고 열이 있어요."
+   },
+   {
+    "id": "conv-09-06-5",
+    "who": "A",
+    "key": false,
+    "en": "Can you come today at three o'clock?",
+    "ko": "오늘 세 시에 올 수 있어요?"
+   },
+   {
+    "id": "conv-09-06-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I can. Thank you.",
+    "ko": "네, 갈 수 있어요. 감사합니다."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-07",
+  "title": {
+   "en": "At the doctor",
+   "ko": "진료실에서"
+  },
+  "setting": {
+   "en": "You tell the doctor what hurts.",
+   "ko": "의사에게 어디가 아픈지 말해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Doctor",
+    "ko": "의사"
+   },
+   "B": {
+    "en": "Patient",
+    "ko": "환자"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-07-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello. Please sit down. What's wrong?",
+    "ko": "안녕하세요. 앉으세요. 어디가 아프세요?"
+   },
+   {
+    "id": "conv-09-07-2",
+    "who": "B",
+    "key": true,
+    "en": "My throat hurts and I have a fever.",
+    "ko": "목이 아프고 열이 나요."
+   },
+   {
+    "id": "conv-09-07-3",
+    "who": "A",
+    "key": true,
+    "en": "Open your mouth, please.",
+    "ko": "입을 벌려 보세요."
+   },
+   {
+    "id": "conv-09-07-4",
+    "who": "B",
+    "key": false,
+    "en": "Is it serious?",
+    "ko": "심각한가요?"
+   },
+   {
+    "id": "conv-09-07-5",
+    "who": "A",
+    "key": true,
+    "en": "No, it's only a bad cold. Rest for three days.",
+    "ko": "아니요, 심한 감기일 뿐이에요. 삼 일 쉬세요."
+   },
+   {
+    "id": "conv-09-07-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you, doctor.",
+    "ko": "감사합니다, 선생님."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-08",
+  "title": {
+   "en": "A twisted ankle",
+   "ko": "발목을 삠"
+  },
+  "setting": {
+   "en": "You hurt your ankle and a friend helps you.",
+   "ko": "발목을 다쳐서 친구가 도와줘요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-08-1",
+    "who": "A",
+    "key": false,
+    "en": "What happened to your foot?",
+    "ko": "발이 왜 그래요?"
+   },
+   {
+    "id": "conv-09-08-2",
+    "who": "B",
+    "key": true,
+    "en": "I fell and twisted my ankle.",
+    "ko": "넘어져서 발목을 삐었어요."
+   },
+   {
+    "id": "conv-09-08-3",
+    "who": "A",
+    "key": true,
+    "en": "Does it hurt a lot?",
+    "ko": "많이 아파요?"
+   },
+   {
+    "id": "conv-09-08-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes, it hurts when I walk.",
+    "ko": "네, 걸을 때 아파요."
+   },
+   {
+    "id": "conv-09-08-5",
+    "who": "A",
+    "key": false,
+    "en": "Sit down. I'll bring some ice.",
+    "ko": "앉으세요. 얼음 가져올게요."
+   },
+   {
+    "id": "conv-09-08-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. You're very kind.",
+    "ko": "고마워요. 정말 친절하네요."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-09",
+  "title": {
+   "en": "Calling for help",
+   "ko": "도움 요청"
+  },
+  "setting": {
+   "en": "You call the emergency number because a man fell.",
+   "ko": "한 남자가 쓰러져서 긴급 전화를 걸어요."
+  },
+  "roles": {
+   "A": {
+    "en": "Emergency operator",
+    "ko": "긴급 전화 상담원"
+   },
+   "B": {
+    "en": "Caller",
+    "ko": "신고자"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-09-1",
+    "who": "A",
+    "key": false,
+    "en": "Emergency services. What happened?",
+    "ko": "긴급 전화입니다. 무슨 일이세요?"
+   },
+   {
+    "id": "conv-09-09-2",
+    "who": "B",
+    "key": true,
+    "en": "Help! Please call an ambulance.",
+    "ko": "도와주세요! 구급차를 불러 주세요."
+   },
+   {
+    "id": "conv-09-09-3",
+    "who": "A",
+    "key": true,
+    "en": "Where are you?",
+    "ko": "어디예요?"
+   },
+   {
+    "id": "conv-09-09-4",
+    "who": "B",
+    "key": true,
+    "en": "I'm at the station, near the bus stop.",
+    "ko": "역 근처, 버스 정류장 옆이에요."
+   },
+   {
+    "id": "conv-09-09-5",
+    "who": "A",
+    "key": false,
+    "en": "Is someone hurt?",
+    "ko": "다친 사람이 있어요?"
+   },
+   {
+    "id": "conv-09-09-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, a man fell. Please come quickly.",
+    "ko": "네, 한 남자가 넘어졌어요. 빨리 와 주세요."
+   }
+  ]
+ },
+ {
+  "id": "talk-09-10",
+  "title": {
+   "en": "A visit to the doctor",
+   "ko": "병원 방문"
+  },
+  "setting": {
+   "en": "You tell the doctor what hurts, ask how to take the medicine and learn what to do in an emergency.",
+   "ko": "의사에게 증상을 말하고 약 먹는 법을 묻고 위급할 때 할 일을 들어요."
+  },
+  "roles": {
+   "A": {
+    "en": "Doctor",
+    "ko": "의사"
+   },
+   "B": {
+    "en": "Patient",
+    "ko": "환자"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-09-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Hello. Please sit down. What's wrong?",
+    "ko": "안녕하세요. 앉으세요. 어디가 아프세요?"
+   },
+   {
+    "id": "conv-09-10-2",
+    "who": "B",
+    "key": true,
+    "en": "My throat hurts and I have a fever.",
+    "ko": "목이 아프고 열이 나요."
+   },
+   {
+    "id": "conv-09-10-3",
+    "who": "A",
+    "key": false,
+    "en": "Since when?",
+    "ko": "언제부터요?"
+   },
+   {
+    "id": "conv-09-10-4",
+    "who": "B",
+    "key": true,
+    "en": "Since this morning. I also have a headache.",
+    "ko": "오늘 아침부터요. 머리도 아파요."
+   },
+   {
+    "id": "conv-09-10-5",
+    "who": "A",
+    "key": false,
+    "en": "Open your mouth, please. Does it hurt a lot?",
+    "ko": "입을 벌려 보세요. 많이 아파요?"
+   },
+   {
+    "id": "conv-09-10-6",
+    "who": "B",
+    "key": false,
+    "en": "Yes, a lot.",
+    "ko": "네, 많이요."
+   },
+   {
+    "id": "conv-09-10-7",
+    "who": "A",
+    "key": false,
+    "en": "It's only a bad cold. Take one tablet, three times a day.",
+    "ko": "심한 감기일 뿐이에요. 하루에 세 번, 한 알씩 드세요."
+   },
+   {
+    "id": "conv-09-10-8",
+    "who": "B",
+    "key": true,
+    "en": "Before or after the meal?",
+    "ko": "식사 전에요, 후에요?"
+   },
+   {
+    "id": "conv-09-10-9",
+    "who": "A",
+    "key": true,
+    "en": "After the meal, with water. Rest for three days.",
+    "ko": "식사 후에 물과 함께요. 삼 일 쉬세요."
+   },
+   {
+    "id": "conv-09-10-10",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. And if I'm still sick?",
+    "ko": "감사합니다. 그래도 계속 아프면요?"
+   },
+   {
+    "id": "conv-09-10-11",
+    "who": "A",
+    "key": false,
+    "en": "Then come back. In an emergency, call an ambulance.",
+    "ko": "그럼 다시 오세요. 위급하면 구급차를 부르세요."
+   },
+   {
+    "id": "conv-09-10-12",
+    "who": "B",
+    "key": true,
+    "en": "I understand. Thank you for your help.",
+    "ko": "알겠습니다. 도와주셔서 감사합니다."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-01",
+  "title": {
+   "en": "Yesterday",
+   "ko": "어제"
+  },
+  "setting": {
+   "en": "A friend asks what you did yesterday.",
+   "ko": "친구가 어제 뭘 했는지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-01-1",
+    "who": "A",
+    "key": false,
+    "en": "What did you do yesterday?",
+    "ko": "어제 뭐 했어요?"
+   },
+   {
+    "id": "conv-10-01-2",
+    "who": "B",
+    "key": true,
+    "en": "I went to the park with my sister.",
+    "ko": "여동생과 공원에 갔어요."
+   },
+   {
+    "id": "conv-10-01-3",
+    "who": "A",
+    "key": true,
+    "en": "Was it nice?",
+    "ko": "좋았어요?"
+   },
+   {
+    "id": "conv-10-01-4",
+    "who": "B",
+    "key": true,
+    "en": "Yes, we walked and talked a lot.",
+    "ko": "네, 걸으면서 이야기를 많이 했어요."
+   },
+   {
+    "id": "conv-10-01-5",
+    "who": "A",
+    "key": false,
+    "en": "And in the evening?",
+    "ko": "저녁에는요?"
+   },
+   {
+    "id": "conv-10-01-6",
+    "who": "B",
+    "key": true,
+    "en": "I cooked dinner and went to bed early.",
+    "ko": "저녁을 만들고 일찍 잤어요."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-02",
+  "title": {
+   "en": "A bad weekend",
+   "ko": "별로였던 주말"
+  },
+  "setting": {
+   "en": "You tell a friend that you lost your bag and found it again.",
+   "ko": "가방을 잃어버렸다가 찾은 이야기를 친구에게 해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-02-1",
+    "who": "A",
+    "key": false,
+    "en": "How was your weekend?",
+    "ko": "주말은 어땠어요?"
+   },
+   {
+    "id": "conv-10-02-2",
+    "who": "B",
+    "key": true,
+    "en": "Not so good. I lost my bag.",
+    "ko": "별로였어요. 가방을 잃어버렸어요."
+   },
+   {
+    "id": "conv-10-02-3",
+    "who": "A",
+    "key": true,
+    "en": "Oh no! What happened?",
+    "ko": "어머, 무슨 일이에요?"
+   },
+   {
+    "id": "conv-10-02-4",
+    "who": "B",
+    "key": true,
+    "en": "I left it on the bus.",
+    "ko": "버스에 두고 내렸어요."
+   },
+   {
+    "id": "conv-10-02-5",
+    "who": "A",
+    "key": false,
+    "en": "Did you find it?",
+    "ko": "찾았어요?"
+   },
+   {
+    "id": "conv-10-02-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, the driver kept it. I was lucky.",
+    "ko": "네, 기사님이 보관하고 있었어요. 운이 좋았어요."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-03",
+  "title": {
+   "en": "Tomorrow",
+   "ko": "내일"
+  },
+  "setting": {
+   "en": "A friend asks what you will do tomorrow.",
+   "ko": "친구가 내일 뭘 할 건지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-03-1",
+    "who": "A",
+    "key": false,
+    "en": "What will you do tomorrow?",
+    "ko": "내일은 뭘 할 거예요?"
+   },
+   {
+    "id": "conv-10-03-2",
+    "who": "B",
+    "key": true,
+    "en": "I will visit my grandmother.",
+    "ko": "할머니를 만나러 갈 거예요."
+   },
+   {
+    "id": "conv-10-03-3",
+    "who": "A",
+    "key": true,
+    "en": "Where does she live?",
+    "ko": "어디에 사세요?"
+   },
+   {
+    "id": "conv-10-03-4",
+    "who": "B",
+    "key": true,
+    "en": "In the city. I'll take the train at nine o'clock.",
+    "ko": "시내에요. 아홉 시 기차를 탈 거예요."
+   },
+   {
+    "id": "conv-10-03-5",
+    "who": "A",
+    "key": false,
+    "en": "That's nice. Will you come back in the evening?",
+    "ko": "좋네요. 저녁에 돌아올 거예요?"
+   },
+   {
+    "id": "conv-10-03-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'll be home at seven.",
+    "ko": "네, 일곱 시에 집에 올 거예요."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-04",
+  "title": {
+   "en": "Next year",
+   "ko": "내년"
+  },
+  "setting": {
+   "en": "You talk with a friend about your wishes for next year.",
+   "ko": "친구와 내년에 하고 싶은 일을 이야기해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-04-1",
+    "who": "A",
+    "key": false,
+    "en": "What do you want to do next year?",
+    "ko": "내년에는 뭘 하고 싶어요?"
+   },
+   {
+    "id": "conv-10-04-2",
+    "who": "B",
+    "key": true,
+    "en": "I want to travel. I'd like to go to Brazil.",
+    "ko": "여행을 하고 싶어요. 브라질에 가 보고 싶어요."
+   },
+   {
+    "id": "conv-10-04-3",
+    "who": "A",
+    "key": true,
+    "en": "That's a great plan! When will you go?",
+    "ko": "멋진 계획이네요! 언제 갈 거예요?"
+   },
+   {
+    "id": "conv-10-04-4",
+    "who": "B",
+    "key": true,
+    "en": "In the summer, if I have enough money.",
+    "ko": "여름에요, 돈이 충분하면요."
+   },
+   {
+    "id": "conv-10-04-5",
+    "who": "A",
+    "key": false,
+    "en": "I hope you can go.",
+    "ko": "갈 수 있으면 좋겠어요."
+   },
+   {
+    "id": "conv-10-04-6",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. I hope so too.",
+    "ko": "고마워요. 저도 그러길 바라요."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-06",
+  "title": {
+   "en": "What do you think?",
+   "ko": "어떻게 생각해요?"
+  },
+  "setting": {
+   "en": "A friend asks what you think of the new park.",
+   "ko": "친구가 새 공원이 어떤지 물어봐요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-06-1",
+    "who": "A",
+    "key": false,
+    "en": "Did you see the new park? What do you think?",
+    "ko": "새 공원 봤어요? 어때요?"
+   },
+   {
+    "id": "conv-10-06-2",
+    "who": "B",
+    "key": true,
+    "en": "I think it's very beautiful.",
+    "ko": "정말 아름답다고 생각해요."
+   },
+   {
+    "id": "conv-10-06-3",
+    "who": "A",
+    "key": true,
+    "en": "Why do you think so?",
+    "ko": "왜 그렇게 생각해요?"
+   },
+   {
+    "id": "conv-10-06-4",
+    "who": "B",
+    "key": true,
+    "en": "There are many trees, and it's quiet.",
+    "ko": "나무가 많고 조용해요."
+   },
+   {
+    "id": "conv-10-06-5",
+    "who": "A",
+    "key": false,
+    "en": "That's true. I like the quiet too.",
+    "ko": "맞아요. 저도 조용한 게 좋아요."
+   },
+   {
+    "id": "conv-10-06-6",
+    "who": "B",
+    "key": true,
+    "en": "Let's go there on Saturday.",
+    "ko": "토요일에 거기 가요."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-07",
+  "title": {
+   "en": "How I feel",
+   "ko": "내 기분"
+  },
+  "setting": {
+   "en": "You tell a friend how you feel after an exam.",
+   "ko": "시험이 끝난 뒤 기분이 어떤지 친구에게 말해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-07-1",
+    "who": "A",
+    "key": false,
+    "en": "How do you feel today?",
+    "ko": "오늘 기분이 어때요?"
+   },
+   {
+    "id": "conv-10-07-2",
+    "who": "B",
+    "key": true,
+    "en": "I feel happy. I passed my test.",
+    "ko": "기뻐요. 시험에 합격했어요."
+   },
+   {
+    "id": "conv-10-07-3",
+    "who": "A",
+    "key": true,
+    "en": "Congratulations! That's wonderful!",
+    "ko": "축하해요! 정말 잘됐어요!"
+   },
+   {
+    "id": "conv-10-07-4",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. Yesterday I was nervous.",
+    "ko": "고마워요. 어제는 긴장했어요."
+   },
+   {
+    "id": "conv-10-07-5",
+    "who": "A",
+    "key": false,
+    "en": "Now you can rest.",
+    "ko": "이제 쉬어도 돼요."
+   },
+   {
+    "id": "conv-10-07-6",
+    "who": "B",
+    "key": true,
+    "en": "Yes. I feel relaxed now.",
+    "ko": "네, 이제 마음이 편해요."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-08",
+  "title": {
+   "en": "I agree",
+   "ko": "동의해요"
+  },
+  "setting": {
+   "en": "You and a friend agree to walk instead of taking the bus.",
+   "ko": "친구와 버스 대신 걸어가기로 의견이 맞아요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-08-1",
+    "who": "A",
+    "key": false,
+    "en": "I think we should walk, not take the bus.",
+    "ko": "버스 말고 걸어가는 게 좋겠어요."
+   },
+   {
+    "id": "conv-10-08-2",
+    "who": "B",
+    "key": true,
+    "en": "I agree. The weather is nice.",
+    "ko": "맞아요, 동의해요. 날씨도 좋고요."
+   },
+   {
+    "id": "conv-10-08-3",
+    "who": "A",
+    "key": true,
+    "en": "And it's good for our health.",
+    "ko": "건강에도 좋고요."
+   },
+   {
+    "id": "conv-10-08-4",
+    "who": "B",
+    "key": true,
+    "en": "You're right. Let's go.",
+    "ko": "맞아요. 가요."
+   },
+   {
+    "id": "conv-10-08-5",
+    "who": "A",
+    "key": false,
+    "en": "Do we need the map?",
+    "ko": "지도가 필요해요?"
+   },
+   {
+    "id": "conv-10-08-6",
+    "who": "B",
+    "key": true,
+    "en": "No, I know the way.",
+    "ko": "아니요, 길을 알아요."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-09",
+  "title": {
+   "en": "I don't think so",
+   "ko": "그렇게 생각하지 않아요"
+  },
+  "setting": {
+   "en": "You disagree politely with a friend about a café.",
+   "ko": "카페에 대해 친구와 정중하게 다른 의견을 말해요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-09-1",
+    "who": "A",
+    "key": false,
+    "en": "I think this café is too expensive.",
+    "ko": "이 카페는 너무 비싼 것 같아요."
+   },
+   {
+    "id": "conv-10-09-2",
+    "who": "B",
+    "key": true,
+    "en": "I don't think so. The coffee is good.",
+    "ko": "저는 그렇게 생각하지 않아요. 커피가 맛있어요."
+   },
+   {
+    "id": "conv-10-09-3",
+    "who": "A",
+    "key": true,
+    "en": "Maybe. But the price is high.",
+    "ko": "그럴 수도 있어요. 그래도 가격이 높아요."
+   },
+   {
+    "id": "conv-10-09-4",
+    "who": "B",
+    "key": true,
+    "en": "I understand what you mean.",
+    "ko": "무슨 말인지 알겠어요."
+   },
+   {
+    "id": "conv-10-09-5",
+    "who": "A",
+    "key": false,
+    "en": "Let's try another place.",
+    "ko": "다른 곳에 가 봐요."
+   },
+   {
+    "id": "conv-10-09-6",
+    "who": "B",
+    "key": true,
+    "en": "Okay, that sounds fair.",
+    "ko": "좋아요, 그게 공평하겠네요."
+   }
+  ]
+ },
+ {
+  "id": "talk-10-10",
+  "title": {
+   "en": "Catching up with a friend",
+   "ko": "친구와 근황 나누기"
+  },
+  "setting": {
+   "en": "You catch up with a friend: work, shopping, health, plans and a dinner invitation.",
+   "ko": "친구와 일, 쇼핑, 건강, 계획, 저녁 초대에 대해 근황을 나눠요."
+  },
+  "roles": {
+   "A": {
+    "en": "Friend",
+    "ko": "친구"
+   },
+   "B": {
+    "en": "Friend",
+    "ko": "친구"
+   }
+  },
+  "you": "B",
+  "lines": [
+   {
+    "id": "conv-10-10-1",
+    "who": "A",
+    "key": false,
+    "en": "Good evening! How are you?",
+    "ko": "안녕하세요! 잘 지냈어요?"
+   },
+   {
+    "id": "conv-10-10-2",
+    "who": "B",
+    "key": true,
+    "en": "I'm fine, thank you. I work in a restaurant now.",
+    "ko": "잘 지내요, 고마워요. 지금은 식당에서 일해요."
+   },
+   {
+    "id": "conv-10-10-3",
+    "who": "A",
+    "key": false,
+    "en": "What did you do yesterday?",
+    "ko": "어제 뭐 했어요?"
+   },
+   {
+    "id": "conv-10-10-4",
+    "who": "B",
+    "key": true,
+    "en": "I bought a jacket. It was 40 dollars.",
+    "ko": "재킷을 샀어요. 40달러였어요."
+   },
+   {
+    "id": "conv-10-10-5",
+    "who": "A",
+    "key": false,
+    "en": "I think it's a good price.",
+    "ko": "좋은 가격인 것 같아요."
+   },
+   {
+    "id": "conv-10-10-6",
+    "who": "B",
+    "key": false,
+    "en": "I agree. But I have a cold today.",
+    "ko": "맞아요. 그런데 오늘은 감기에 걸렸어요."
+   },
+   {
+    "id": "conv-10-10-7",
+    "who": "A",
+    "key": true,
+    "en": "Rest well. Would you like to come to dinner on Friday?",
+    "ko": "푹 쉬세요. 금요일에 저녁 먹으러 올래요?"
+   },
+   {
+    "id": "conv-10-10-8",
+    "who": "B",
+    "key": true,
+    "en": "Yes, I'd love to! I like soup.",
+    "ko": "네, 좋아요! 저는 수프를 좋아해요."
+   },
+   {
+    "id": "conv-10-10-9",
+    "who": "A",
+    "key": false,
+    "en": "I'll cook soup at my apartment, at seven o'clock.",
+    "ko": "우리 집에서 일곱 시에 수프를 끓일게요."
+   },
+   {
+    "id": "conv-10-10-10",
+    "who": "B",
+    "key": true,
+    "en": "How do I get to your apartment?",
+    "ko": "집에는 어떻게 가요?"
+   },
+   {
+    "id": "conv-10-10-11",
+    "who": "A",
+    "key": false,
+    "en": "Take the bus. It's the fifth stop.",
+    "ko": "버스를 타세요. 다섯 번째 정류장이에요."
+   },
+   {
+    "id": "conv-10-10-12",
+    "who": "B",
+    "key": true,
+    "en": "Thank you. I feel happy. See you on Friday!",
+    "ko": "고마워요. 기뻐요. 금요일에 봐요!"
+   }
+  ]
+ }
+]

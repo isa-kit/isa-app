@@ -1,0 +1,2153 @@
+{
+  "plan": "read-levels",
+  "row": 7,
+  "level": 4,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "How to make tea",
+        "ko": "차 끓이는 방법",
+        "fr": "Comment préparer du thé",
+        "de": "So kocht man Tee",
+        "ja": "お茶のいれ方"
+      },
+      "form": "instructions",
+      "sentences": [
+        {
+          "id": "read-07-01-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Boil some water in a pot.",
+            "ko": "냄비에 물을 끓이세요.",
+            "fr": "Faites bouillir de l'eau dans une casserole.",
+            "de": "Kochen Sie Wasser in einem Topf.",
+            "ja": "鍋でお湯をわかします。"
+          }
+        },
+        {
+          "id": "read-07-01-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "While the water heats, put a tea bag in a cup.",
+            "ko": "물이 끓는 동안 컵에 티백을 넣으세요.",
+            "fr": "Pendant que l'eau chauffe, mettez un sachet de thé dans une tasse.",
+            "de": "Legen Sie, während das Wasser heiß wird, einen Teebeutel in eine Tasse.",
+            "ja": "お湯がわくあいだに、カップにティーバッグを入れます。"
+          }
+        },
+        {
+          "id": "read-07-01-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "When the water boils, pour it into the cup.",
+            "ko": "물이 끓으면 컵에 부으세요.",
+            "fr": "Quand l'eau bout, versez-la dans la tasse.",
+            "de": "Wenn das Wasser kocht, gießen Sie es in die Tasse.",
+            "ja": "お湯がわいたら、カップに注ぎます。"
+          }
+        },
+        {
+          "id": "read-07-01-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Wait for three minutes.",
+            "ko": "삼 분 동안 기다리세요.",
+            "fr": "Attendez trois minutes.",
+            "de": "Warten Sie drei Minuten.",
+            "ja": "3分待ちます。"
+          }
+        },
+        {
+          "id": "read-07-01-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Then take out the tea bag.",
+            "ko": "그다음 티백을 꺼내세요.",
+            "fr": "Retirez ensuite le sachet.",
+            "de": "Nehmen Sie dann den Teebeutel heraus.",
+            "ja": "そのあと、ティーバッグを取り出します。"
+          }
+        },
+        {
+          "id": "read-07-01-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you like sugar, add one spoon.",
+            "ko": "설탕을 좋아하면 한 스푼 넣으세요.",
+            "fr": "Si vous aimez le sucre, ajoutez une cuillère.",
+            "de": "Wenn Sie Zucker mögen, geben Sie einen Löffel dazu.",
+            "ja": "砂糖が好きなら、スプーン1杯入れます。"
+          }
+        },
+        {
+          "id": "read-07-01-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you like milk, add a little.",
+            "ko": "우유를 좋아하면 조금 넣으세요.",
+            "fr": "Si vous aimez le lait, ajoutez-en un peu.",
+            "de": "Wenn Sie Milch mögen, geben Sie etwas dazu.",
+            "ja": "ミルクが好きなら、少し入れます。"
+          }
+        },
+        {
+          "id": "read-07-01-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Be careful, because the cup is hot.",
+            "ko": "컵이 뜨거우니 조심하세요.",
+            "fr": "Faites attention, car la tasse est chaude.",
+            "de": "Vorsicht, denn die Tasse ist heiß.",
+            "ja": "カップは熱いので、気をつけてください。"
+          }
+        },
+        {
+          "id": "read-07-01-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Drink the tea slowly.",
+            "ko": "차는 천천히 드세요.",
+            "fr": "Buvez le thé lentement.",
+            "de": "Trinken Sie den Tee langsam.",
+            "ja": "お茶はゆっくり飲んでください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-01-q1",
+          "q": {
+            "en": "How long should you wait before taking out the tea bag?",
+            "ko": "티백을 꺼내기 전에 얼마나 기다려야 하나요?",
+            "fr": "Combien de temps faut-il attendre avant de retirer le sachet ?",
+            "de": "Wie lange soll man warten, bevor man den Teebeutel herausnimmt?",
+            "ja": "ティーバッグを取り出す前にどれくらい待ちますか。"
+          },
+          "options": [
+            {
+              "en": "One minute",
+              "ko": "일 분",
+              "fr": "Une minute",
+              "de": "Eine Minute",
+              "ja": "1分"
+            },
+            {
+              "en": "Three minutes",
+              "ko": "삼 분",
+              "fr": "Trois minutes",
+              "de": "Drei Minuten",
+              "ja": "3分"
+            },
+            {
+              "en": "Ten minutes",
+              "ko": "십 분",
+              "fr": "Dix minutes",
+              "de": "Zehn Minuten",
+              "ja": "10分"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-01-q2",
+          "q": {
+            "en": "Why should you be careful?",
+            "ko": "왜 조심해야 하나요?",
+            "fr": "Pourquoi faut-il faire attention ?",
+            "de": "Warum soll man vorsichtig sein?",
+            "ja": "なぜ気をつけますか。"
+          },
+          "options": [
+            {
+              "en": "The cup is hot",
+              "ko": "컵이 뜨거워서",
+              "fr": "La tasse est chaude",
+              "de": "Die Tasse ist heiß",
+              "ja": "カップが熱いから"
+            },
+            {
+              "en": "The pot is heavy",
+              "ko": "냄비가 무거워서",
+              "fr": "La casserole est lourde",
+              "de": "Der Topf ist schwer",
+              "ja": "鍋が重いから"
+            },
+            {
+              "en": "The tea is too sweet",
+              "ko": "차가 너무 달아서",
+              "fr": "Le thé est trop sucré",
+              "de": "Der Tee ist zu süß",
+              "ja": "お茶が甘すぎるから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-07-01-q3",
+          "q": {
+            "en": "What can you add if you like sugar?",
+            "ko": "설탕을 좋아하면 무엇을 넣을 수 있나요?",
+            "fr": "Que peut-on ajouter si on aime le sucre ?",
+            "de": "Was kann man hinzufügen, wenn man Zucker mag?",
+            "ja": "砂糖が好きなら、どうしますか。"
+          },
+          "options": [
+            {
+              "en": "A cup of milk",
+              "ko": "우유 한 컵",
+              "fr": "Une tasse de lait",
+              "de": "Eine Tasse Milch",
+              "ja": "ミルクを1杯"
+            },
+            {
+              "en": "One spoon of sugar",
+              "ko": "설탕 한 스푼",
+              "fr": "Une cuillère de sucre",
+              "de": "Einen Löffel Zucker",
+              "ja": "砂糖をスプーン1杯"
+            },
+            {
+              "en": "Two tea bags",
+              "ko": "티백 두 개",
+              "fr": "Deux sachets de thé",
+              "de": "Zwei Teebeutel",
+              "ja": "ティーバッグを2つ"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "Using the washing machine",
+        "ko": "세탁기 사용법",
+        "fr": "Utiliser la machine à laver",
+        "de": "So benutzen Sie die Waschmaschine",
+        "ja": "洗濯機の使い方"
+      },
+      "form": "instructions",
+      "sentences": [
+        {
+          "id": "read-07-02-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Put your clothes in the machine.",
+            "ko": "세탁기에 빨랫감을 넣으세요.",
+            "fr": "Mettez vos vêtements dans la machine.",
+            "de": "Legen Sie Ihre Wäsche in die Maschine.",
+            "ja": "洗濯物を洗濯機に入れます。"
+          }
+        },
+        {
+          "id": "read-07-02-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Do not fill it more than half.",
+            "ko": "절반 넘게 채우지 마세요.",
+            "fr": "Ne la remplissez pas plus qu'à moitié.",
+            "de": "Füllen Sie sie nicht mehr als halb voll.",
+            "ja": "半分より多く入れないでください。"
+          }
+        },
+        {
+          "id": "read-07-02-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Put the soap in the small box on the top.",
+            "ko": "세제는 위쪽 작은 칸에 넣으세요.",
+            "fr": "Mettez la lessive dans le petit bac sur le dessus.",
+            "de": "Geben Sie das Waschmittel in das kleine Fach oben.",
+            "ja": "洗剤は上の小さな箱に入れます。"
+          }
+        },
+        {
+          "id": "read-07-02-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Then close the door.",
+            "ko": "그다음 문을 닫으세요.",
+            "fr": "Fermez ensuite la porte.",
+            "de": "Schließen Sie dann die Tür.",
+            "ja": "そのあと、ドアを閉めます。"
+          }
+        },
+        {
+          "id": "read-07-02-5",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Press the green button to start.",
+            "ko": "시작하려면 초록색 버튼을 누르세요.",
+            "fr": "Appuyez sur le bouton vert pour démarrer.",
+            "de": "Drücken Sie zum Starten den grünen Knopf.",
+            "ja": "始めるには、緑のボタンを押します。"
+          }
+        },
+        {
+          "id": "read-07-02-6",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "If the door does not close, take out one shirt.",
+            "ko": "문이 닫히지 않으면 셔츠를 한 벌 꺼내세요.",
+            "fr": "Si la porte ne ferme pas, retirez une chemise.",
+            "de": "Wenn sich die Tür nicht schließt, nehmen Sie ein Hemd heraus.",
+            "ja": "ドアが閉まらないときは、シャツを1枚出します。"
+          }
+        },
+        {
+          "id": "read-07-02-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The machine stops after one hour.",
+            "ko": "세탁기는 한 시간 뒤에 멈춥니다.",
+            "fr": "La machine s'arrête après une heure.",
+            "de": "Die Maschine hält nach einer Stunde an.",
+            "ja": "洗濯機は1時間後に止まります。"
+          }
+        },
+        {
+          "id": "read-07-02-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Wait until the red light turns off.",
+            "ko": "빨간 불이 꺼질 때까지 기다리세요.",
+            "fr": "Attendez que le voyant rouge s'éteigne.",
+            "de": "Warten Sie, bis das rote Licht ausgeht.",
+            "ja": "赤いランプが消えるまで待ちます。"
+          }
+        },
+        {
+          "id": "read-07-02-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Then open the door and take out your clothes.",
+            "ko": "그다음 문을 열고 빨래를 꺼내세요.",
+            "fr": "Ouvrez ensuite la porte et sortez vos vêtements.",
+            "de": "Öffnen Sie dann die Tür und nehmen Sie Ihre Wäsche heraus.",
+            "ja": "それからドアを開けて、洗濯物を取り出します。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-02-q1",
+          "q": {
+            "en": "Which button do you press to start?",
+            "ko": "시작하려면 어느 버튼을 눌러야 하나요?",
+            "fr": "Sur quel bouton faut-il appuyer pour démarrer ?",
+            "de": "Welchen Knopf drückt man zum Starten?",
+            "ja": "始めるにはどのボタンを押しますか。"
+          },
+          "options": [
+            {
+              "en": "The red one",
+              "ko": "빨간색",
+              "fr": "Le rouge",
+              "de": "Den roten",
+              "ja": "赤いボタン"
+            },
+            {
+              "en": "The green one",
+              "ko": "초록색",
+              "fr": "Le vert",
+              "de": "Den grünen",
+              "ja": "緑のボタン"
+            },
+            {
+              "en": "The small one",
+              "ko": "작은 것",
+              "fr": "Le petit",
+              "de": "Den kleinen",
+              "ja": "小さいボタン"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-02-q2",
+          "q": {
+            "en": "What should you do if the door does not close?",
+            "ko": "문이 닫히지 않으면 어떻게 해야 하나요?",
+            "fr": "Que faut-il faire si la porte ne ferme pas ?",
+            "de": "Was soll man tun, wenn sich die Tür nicht schließt?",
+            "ja": "ドアが閉まらないときはどうしますか。"
+          },
+          "options": [
+            {
+              "en": "Press the red button",
+              "ko": "빨간 버튼을 누른다",
+              "fr": "Appuyer sur le bouton rouge",
+              "de": "Den roten Knopf drücken",
+              "ja": "赤いボタンを押す"
+            },
+            {
+              "en": "Take out one shirt",
+              "ko": "셔츠를 한 벌 꺼낸다",
+              "fr": "Retirer une chemise",
+              "de": "Ein Hemd herausnehmen",
+              "ja": "シャツを1枚出す"
+            },
+            {
+              "en": "Add more soap",
+              "ko": "세제를 더 넣는다",
+              "fr": "Ajouter de la lessive",
+              "de": "Mehr Waschmittel hinzufügen",
+              "ja": "洗剤を足す"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-02-q3",
+          "q": {
+            "en": "What happens after one hour?",
+            "ko": "한 시간 뒤에 무슨 일이 일어나나요?",
+            "fr": "Que se passe-t-il après une heure ?",
+            "de": "Was passiert nach einer Stunde?",
+            "ja": "1時間後に何が起こりますか。"
+          },
+          "options": [
+            {
+              "en": "The machine stops",
+              "ko": "세탁기가 멈춘다",
+              "fr": "La machine s'arrête",
+              "de": "Die Maschine hält an",
+              "ja": "洗濯機が止まる"
+            },
+            {
+              "en": "The door opens",
+              "ko": "문이 열린다",
+              "fr": "La porte s'ouvre",
+              "de": "Die Tür öffnet sich",
+              "ja": "ドアが開く"
+            },
+            {
+              "en": "The soap box opens",
+              "ko": "세제 칸이 열린다",
+              "fr": "Le bac s'ouvre",
+              "de": "Das Fach öffnet sich",
+              "ja": "洗剤の箱が開く"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "At the train station",
+        "ko": "기차역 안내",
+        "fr": "À la gare",
+        "de": "Am Bahnhof",
+        "ja": "駅のアナウンス"
+      },
+      "form": "announcement",
+      "sentences": [
+        {
+          "id": "read-07-03-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Attention, please.",
+            "ko": "안내 말씀드립니다.",
+            "fr": "Votre attention, s'il vous plaît.",
+            "de": "Achtung, bitte.",
+            "ja": "お知らせします。"
+          }
+        },
+        {
+          "id": "read-07-03-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The 9:15 train to the lake is late.",
+            "ko": "9시 15분 호수행 열차가 지연되고 있습니다.",
+            "fr": "Le train de 9 h 15 pour le lac est en retard.",
+            "de": "Der Zug um 9:15 Uhr zum See hat Verspätung.",
+            "ja": "9時15分発の湖行きの列車が遅れています。"
+          }
+        },
+        {
+          "id": "read-07-03-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It will leave at 9:45 instead.",
+            "ko": "열차는 9시 45분에 출발합니다.",
+            "fr": "Il partira à 9 h 45.",
+            "de": "Er fährt stattdessen um 9:45 Uhr ab.",
+            "ja": "列車は9時45分に出発します。"
+          }
+        },
+        {
+          "id": "read-07-03-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Please wait on platform two.",
+            "ko": "2번 승강장에서 기다려 주십시오.",
+            "fr": "Veuillez patienter sur le quai deux.",
+            "de": "Bitte warten Sie auf Gleis zwei.",
+            "ja": "2番線でお待ちください。"
+          }
+        },
+        {
+          "id": "read-07-03-5",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "If you have a ticket, you do not need to do anything.",
+            "ko": "승차권이 있으면 다른 절차는 필요 없습니다.",
+            "fr": "Si vous avez un billet, vous n'avez rien à faire.",
+            "de": "Wenn Sie eine Fahrkarte haben, müssen Sie nichts tun.",
+            "ja": "切符をお持ちの方は、何もする必要はありません。"
+          }
+        },
+        {
+          "id": "read-07-03-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you want to change your trip, please go to the desk.",
+            "ko": "여행을 변경하시려면 안내 창구로 가 주십시오.",
+            "fr": "Si vous voulez changer de voyage, allez au guichet.",
+            "de": "Wenn Sie Ihre Reise ändern möchten, gehen Sie bitte zum Schalter.",
+            "ja": "旅行の変更をご希望の方は、窓口へお越しください。"
+          }
+        },
+        {
+          "id": "read-07-03-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The desk is open until 11:00.",
+            "ko": "창구는 11시까지 엽니다.",
+            "fr": "Le guichet est ouvert jusqu'à 11 h.",
+            "de": "Der Schalter ist bis 11 Uhr geöffnet.",
+            "ja": "窓口は11時まで開いています。"
+          }
+        },
+        {
+          "id": "read-07-03-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "We are sorry for the delay.",
+            "ko": "지연되어 죄송합니다.",
+            "fr": "Nous sommes désolés pour ce retard.",
+            "de": "Wir bitten um Entschuldigung für die Verspätung.",
+            "ja": "遅れて申し訳ありません。"
+          }
+        },
+        {
+          "id": "read-07-03-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Thank you for your patience.",
+            "ko": "기다려 주셔서 감사합니다.",
+            "fr": "Merci de votre patience.",
+            "de": "Danke für Ihre Geduld.",
+            "ja": "ご協力ありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-03-q1",
+          "q": {
+            "en": "What happened to the 9:15 train?",
+            "ko": "9시 15분 열차에 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé pour le train de 9 h 15 ?",
+            "de": "Was ist mit dem Zug um 9:15 Uhr passiert?",
+            "ja": "9時15分の列車はどうなりましたか。"
+          },
+          "options": [
+            {
+              "en": "It was canceled",
+              "ko": "취소되었다",
+              "fr": "Il a été supprimé",
+              "de": "Er fiel aus",
+              "ja": "運休になった"
+            },
+            {
+              "en": "It is late",
+              "ko": "지연되고 있다",
+              "fr": "Il est en retard",
+              "de": "Er hat Verspätung",
+              "ja": "遅れている"
+            },
+            {
+              "en": "It left early",
+              "ko": "일찍 출발했다",
+              "fr": "Il est parti en avance",
+              "de": "Er fuhr früher ab",
+              "ja": "早く出発した"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-03-q2",
+          "q": {
+            "en": "Where should people wait?",
+            "ko": "사람들은 어디에서 기다려야 하나요?",
+            "fr": "Où les gens doivent-ils attendre ?",
+            "de": "Wo sollen die Leute warten?",
+            "ja": "人々はどこで待ちますか。"
+          },
+          "options": [
+            {
+              "en": "At the desk",
+              "ko": "창구",
+              "fr": "Au guichet",
+              "de": "Am Schalter",
+              "ja": "窓口"
+            },
+            {
+              "en": "On platform four",
+              "ko": "4번 승강장",
+              "fr": "Sur le quai quatre",
+              "de": "Auf Gleis vier",
+              "ja": "4番線"
+            },
+            {
+              "en": "On platform two",
+              "ko": "2번 승강장",
+              "fr": "Sur le quai deux",
+              "de": "Auf Gleis zwei",
+              "ja": "2番線"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-07-03-q3",
+          "q": {
+            "en": "What should people do if they want to change their trip?",
+            "ko": "여행을 변경하려면 어떻게 해야 하나요?",
+            "fr": "Que doivent faire les gens qui veulent changer de voyage ?",
+            "de": "Was sollen Leute tun, die ihre Reise ändern möchten?",
+            "ja": "旅行を変更したい人はどうしますか。"
+          },
+          "options": [
+            {
+              "en": "Go to the desk",
+              "ko": "창구로 간다",
+              "fr": "Aller au guichet",
+              "de": "Zum Schalter gehen",
+              "ja": "窓口へ行く"
+            },
+            {
+              "en": "Wait at the door",
+              "ko": "문 앞에서 기다린다",
+              "fr": "Attendre à la porte",
+              "de": "An der Tür warten",
+              "ja": "ドアの前で待つ"
+            },
+            {
+              "en": "Buy a new ticket online",
+              "ko": "새 승차권을 산다",
+              "fr": "Acheter un nouveau billet",
+              "de": "Eine neue Fahrkarte kaufen",
+              "ja": "新しい切符を買う"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "In the store",
+        "ko": "가게 안내 방송",
+        "fr": "Dans le magasin",
+        "de": "Im Geschäft",
+        "ja": "店内放送"
+      },
+      "form": "announcement",
+      "sentences": [
+        {
+          "id": "read-07-04-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Good morning, shoppers.",
+            "ko": "쇼핑하시는 고객 여러분, 안녕하십니까.",
+            "fr": "Bonjour à tous nos clients.",
+            "de": "Guten Morgen, liebe Kunden.",
+            "ja": "お買い物のお客様、おはようございます。"
+          }
+        },
+        {
+          "id": "read-07-04-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Today the store opens at 8:00.",
+            "ko": "오늘 매장은 8시에 문을 엽니다.",
+            "fr": "Aujourd'hui, le magasin ouvre à 8 h.",
+            "de": "Heute öffnet das Geschäft um 8 Uhr.",
+            "ja": "本日、店は8時に開きます。"
+          }
+        },
+        {
+          "id": "read-07-04-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Fresh bread is on sale until noon.",
+            "ko": "갓 구운 빵을 정오까지 할인합니다.",
+            "fr": "Le pain frais est en promotion jusqu'à midi.",
+            "de": "Frisches Brot ist bis zum Mittag im Angebot.",
+            "ja": "焼きたてのパンを正午まで特価で販売します。"
+          }
+        },
+        {
+          "id": "read-07-04-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "A loaf costs 2 dollars instead of 3.",
+            "ko": "한 개에 3달러 대신 2달러입니다.",
+            "fr": "Un pain coûte 2 dollars au lieu de 3.",
+            "de": "Ein Brot kostet 2 Dollar statt 3.",
+            "ja": "1個3ドルのところ、2ドルです。"
+          }
+        },
+        {
+          "id": "read-07-04-5",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "If you buy two loaves, you get a small cake free.",
+            "ko": "빵을 두 개 사시면 작은 케이크를 드립니다.",
+            "fr": "Si vous achetez deux pains, vous recevez un petit gâteau gratuit.",
+            "de": "Wenn Sie zwei Brote kaufen, bekommen Sie einen kleinen Kuchen gratis.",
+            "ja": "パンを2個お買い上げの方に、小さなケーキを差し上げます。"
+          }
+        },
+        {
+          "id": "read-07-04-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The café on the second floor is closed today.",
+            "ko": "2층 카페는 오늘 문을 닫습니다.",
+            "fr": "Le café du deuxième étage est fermé aujourd'hui.",
+            "de": "Das Café im zweiten Stock ist heute geschlossen.",
+            "ja": "2階のカフェは本日お休みです。"
+          }
+        },
+        {
+          "id": "read-07-04-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "It will open again tomorrow at 9:00.",
+            "ko": "카페는 내일 9시에 다시 엽니다.",
+            "fr": "Il rouvrira demain à 9 h.",
+            "de": "Es öffnet morgen um 9 Uhr wieder.",
+            "ja": "カフェは明日9時にまた開きます。"
+          }
+        },
+        {
+          "id": "read-07-04-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Please keep your shopping bags with you.",
+            "ko": "쇼핑백은 몸 가까이에 두십시오.",
+            "fr": "Veuillez garder vos sacs avec vous.",
+            "de": "Bitte behalten Sie Ihre Einkaufstaschen bei sich.",
+            "ja": "買い物袋はお手元に置いてください。"
+          }
+        },
+        {
+          "id": "read-07-04-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "We wish you a good day.",
+            "ko": "좋은 하루 보내십시오.",
+            "fr": "Nous vous souhaitons une bonne journée.",
+            "de": "Wir wünschen Ihnen einen schönen Tag.",
+            "ja": "どうぞよい一日をお過ごしください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-04-q1",
+          "q": {
+            "en": "How much is a loaf of bread today?",
+            "ko": "오늘 빵 한 개는 얼마인가요?",
+            "fr": "Combien coûte un pain aujourd'hui ?",
+            "de": "Was kostet ein Brot heute?",
+            "ja": "今日、パン1個はいくらですか。"
+          },
+          "options": [
+            {
+              "en": "3 dollars",
+              "ko": "3달러",
+              "fr": "3 dollars",
+              "de": "3 Dollar",
+              "ja": "3ドル"
+            },
+            {
+              "en": "2 dollars",
+              "ko": "2달러",
+              "fr": "2 dollars",
+              "de": "2 Dollar",
+              "ja": "2ドル"
+            },
+            {
+              "en": "1 dollar",
+              "ko": "1달러",
+              "fr": "1 dollar",
+              "de": "1 Dollar",
+              "ja": "1ドル"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-04-q2",
+          "q": {
+            "en": "What do you get if you buy two loaves?",
+            "ko": "빵을 두 개 사면 무엇을 받나요?",
+            "fr": "Que reçoit-on si on achète deux pains ?",
+            "de": "Was bekommt man, wenn man zwei Brote kauft?",
+            "ja": "パンを2個買うと何がもらえますか。"
+          },
+          "options": [
+            {
+              "en": "A small cake",
+              "ko": "작은 케이크",
+              "fr": "Un petit gâteau",
+              "de": "Einen kleinen Kuchen",
+              "ja": "小さなケーキ"
+            },
+            {
+              "en": "A free drink",
+              "ko": "무료 음료",
+              "fr": "Une boisson gratuite",
+              "de": "Ein Gratisgetränk",
+              "ja": "無料の飲み物"
+            },
+            {
+              "en": "A shopping bag",
+              "ko": "쇼핑백",
+              "fr": "Un sac",
+              "de": "Eine Einkaufstasche",
+              "ja": "買い物袋"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-07-04-q3",
+          "q": {
+            "en": "What happened to the café on the second floor?",
+            "ko": "2층 카페는 어떻게 되었나요?",
+            "fr": "Que s'est-il passé pour le café du deuxième étage ?",
+            "de": "Was ist mit dem Café im zweiten Stock passiert?",
+            "ja": "2階のカフェはどうなりましたか。"
+          },
+          "options": [
+            {
+              "en": "It moved downstairs",
+              "ko": "아래층으로 옮겼다",
+              "fr": "Il a déménagé en bas",
+              "de": "Es ist nach unten gezogen",
+              "ja": "下の階に移った"
+            },
+            {
+              "en": "It is open until noon",
+              "ko": "정오까지 연다",
+              "fr": "Il est ouvert jusqu'à midi",
+              "de": "Es ist bis mittags offen",
+              "ja": "正午まで開いている"
+            },
+            {
+              "en": "It is closed today",
+              "ko": "오늘 문을 닫았다",
+              "fr": "Il est fermé aujourd'hui",
+              "de": "Es ist heute geschlossen",
+              "ja": "今日は休み"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "How to send a package",
+        "ko": "소포 보내는 방법",
+        "fr": "Comment envoyer un colis",
+        "de": "So verschicken Sie ein Paket",
+        "ja": "荷物の送り方"
+      },
+      "form": "instructions",
+      "sentences": [
+        {
+          "id": "read-07-06-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "First, find a box that is not too big.",
+            "ko": "먼저 너무 크지 않은 상자를 찾으세요.",
+            "fr": "D'abord, trouvez une boîte qui n'est pas trop grande.",
+            "de": "Suchen Sie zuerst einen Karton, der nicht zu groß ist.",
+            "ja": "まず、大きすぎない箱を探します。"
+          }
+        },
+        {
+          "id": "read-07-06-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Put your things in the box.",
+            "ko": "물건을 상자에 넣으세요.",
+            "fr": "Mettez vos affaires dans la boîte.",
+            "de": "Legen Sie Ihre Sachen in den Karton.",
+            "ja": "品物を箱に入れます。"
+          }
+        },
+        {
+          "id": "read-07-06-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Fill the empty space with paper, so nothing moves.",
+            "ko": "빈 곳은 종이로 채워 물건이 움직이지 않게 하세요.",
+            "fr": "Remplissez le vide avec du papier pour que rien ne bouge.",
+            "de": "Füllen Sie den leeren Platz mit Papier, damit nichts verrutscht.",
+            "ja": "すき間は紙でうめて、中身が動かないようにします。"
+          }
+        },
+        {
+          "id": "read-07-06-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Close the box with tape.",
+            "ko": "테이프로 상자를 붙이세요.",
+            "fr": "Fermez la boîte avec du ruban adhésif.",
+            "de": "Verschließen Sie den Karton mit Klebeband.",
+            "ja": "箱をテープでとめます。"
+          }
+        },
+        {
+          "id": "read-07-06-5",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Write the address on the top.",
+            "ko": "윗면에 주소를 쓰세요.",
+            "fr": "Écrivez l'adresse sur le dessus.",
+            "de": "Schreiben Sie die Adresse auf die Oberseite.",
+            "ja": "上の面に住所を書きます。"
+          }
+        },
+        {
+          "id": "read-07-06-6",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Write your own name on the back, in case the package comes back.",
+            "ko": "소포가 돌아올 수 있으니 뒷면에 본인 이름을 쓰세요.",
+            "fr": "Écrivez votre nom au dos, au cas où le colis reviendrait.",
+            "de": "Schreiben Sie Ihren Namen auf die Rückseite, falls das Paket zurückkommt.",
+            "ja": "荷物が戻ってきたときのために、裏に自分の名前を書きます。"
+          }
+        },
+        {
+          "id": "read-07-06-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Take it to the post office before 5:00 p.m.",
+            "ko": "오후 5시 전에 우체국으로 가져가세요.",
+            "fr": "Apportez-le à la poste avant 17 h.",
+            "de": "Bringen Sie es vor 17 Uhr zur Post.",
+            "ja": "午後5時までに郵便局へ持っていきます。"
+          }
+        },
+        {
+          "id": "read-07-06-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "If you go after 5:00 p.m., it will leave tomorrow.",
+            "ko": "오후 5시 이후에 가면 내일 출발합니다.",
+            "fr": "Si vous y allez après 17 h, il partira demain.",
+            "de": "Wenn Sie nach 17 Uhr gehen, wird es morgen verschickt.",
+            "ja": "午後5時を過ぎると、発送は明日になります。"
+          }
+        },
+        {
+          "id": "read-07-06-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Keep the receipt until the package arrives.",
+            "ko": "소포가 도착할 때까지 영수증을 보관하세요.",
+            "fr": "Gardez le reçu jusqu'à l'arrivée du colis.",
+            "de": "Bewahren Sie den Beleg auf, bis das Paket ankommt.",
+            "ja": "荷物が届くまで、レシートを保管します。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-06-q1",
+          "q": {
+            "en": "Why should you fill the empty space with paper?",
+            "ko": "빈 곳을 왜 종이로 채워야 하나요?",
+            "fr": "Pourquoi faut-il remplir le vide avec du papier ?",
+            "de": "Warum soll man den leeren Platz mit Papier füllen?",
+            "ja": "なぜすき間を紙でうめますか。"
+          },
+          "options": [
+            {
+              "en": "So nothing moves",
+              "ko": "물건이 움직이지 않게 하려고",
+              "fr": "Pour que rien ne bouge",
+              "de": "Damit nichts verrutscht",
+              "ja": "中身が動かないようにするため"
+            },
+            {
+              "en": "To make the box heavy",
+              "ko": "상자를 무겁게 하려고",
+              "fr": "Pour alourdir la boîte",
+              "de": "Damit der Karton schwer wird",
+              "ja": "箱を重くするため"
+            },
+            {
+              "en": "To save money",
+              "ko": "돈을 아끼려고",
+              "fr": "Pour économiser de l'argent",
+              "de": "Um Geld zu sparen",
+              "ja": "お金をうかせるため"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-07-06-q2",
+          "q": {
+            "en": "Why should you write your own name on the back?",
+            "ko": "뒷면에 본인 이름을 왜 써야 하나요?",
+            "fr": "Pourquoi faut-il écrire son nom au dos ?",
+            "de": "Warum soll man seinen Namen auf die Rückseite schreiben?",
+            "ja": "なぜ裏に自分の名前を書きますか。"
+          },
+          "options": [
+            {
+              "en": "Because the post office asks for it",
+              "ko": "우체국이 요구해서",
+              "fr": "Parce que la poste le demande",
+              "de": "Weil die Post es verlangt",
+              "ja": "郵便局に求められるから"
+            },
+            {
+              "en": "In case the package comes back",
+              "ko": "소포가 돌아올 수 있어서",
+              "fr": "Au cas où le colis reviendrait",
+              "de": "Falls das Paket zurückkommt",
+              "ja": "荷物が戻ってきたときのため"
+            },
+            {
+              "en": "Because it is a gift",
+              "ko": "선물이어서",
+              "fr": "Parce que c'est un cadeau",
+              "de": "Weil es ein Geschenk ist",
+              "ja": "プレゼントだから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-06-q3",
+          "q": {
+            "en": "What happens if you go to the post office after 5:00 p.m.?",
+            "ko": "오후 5시 이후에 우체국에 가면 어떻게 되나요?",
+            "fr": "Que se passe-t-il si on va à la poste après 17 h ?",
+            "de": "Was passiert, wenn man nach 17 Uhr zur Post geht?",
+            "ja": "午後5時を過ぎて郵便局へ行くとどうなりますか。"
+          },
+          "options": [
+            {
+              "en": "It will not leave",
+              "ko": "보낼 수 없다",
+              "fr": "Il ne partira pas",
+              "de": "Es wird nicht verschickt",
+              "ja": "送れない"
+            },
+            {
+              "en": "It arrives early",
+              "ko": "일찍 도착한다",
+              "fr": "Il arrive plus tôt",
+              "de": "Es kommt früher an",
+              "ja": "早く届く"
+            },
+            {
+              "en": "It leaves tomorrow",
+              "ko": "내일 출발한다",
+              "fr": "Il part demain",
+              "de": "Es wird morgen verschickt",
+              "ja": "明日発送される"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "A town notice",
+        "ko": "마을 공지",
+        "fr": "Un avis de la ville",
+        "de": "Eine Mitteilung der Stadt",
+        "ja": "町からのお知らせ"
+      },
+      "form": "announcement",
+      "sentences": [
+        {
+          "id": "read-07-07-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Attention, neighbors.",
+            "ko": "주민 여러분께 알립니다.",
+            "fr": "Chers voisins, un instant d'attention.",
+            "de": "Liebe Nachbarn, bitte aufgepasst.",
+            "ja": "近所のみなさまへお知らせします。"
+          }
+        },
+        {
+          "id": "read-07-07-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The town will hold a clean-up day on Saturday, March 15.",
+            "ko": "3월 15일 토요일에 마을 청소의 날을 엽니다.",
+            "fr": "La ville organise une journée de nettoyage le samedi 15 mars.",
+            "de": "Die Stadt veranstaltet am Samstag, den 15. März, einen Putztag.",
+            "ja": "3月15日の土曜日に、町の清掃の日を行います。"
+          }
+        },
+        {
+          "id": "read-07-07-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "We will meet at the park at 9:00.",
+            "ko": "9시에 공원에서 모입니다.",
+            "fr": "Nous nous retrouverons au parc à 9 h.",
+            "de": "Wir treffen uns um 9 Uhr im Park.",
+            "ja": "9時に公園に集まります。"
+          }
+        },
+        {
+          "id": "read-07-07-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Everyone should wear old clothes.",
+            "ko": "모두 낡은 옷을 입고 오세요.",
+            "fr": "Chacun devrait porter de vieux vêtements.",
+            "de": "Alle sollten alte Kleidung tragen.",
+            "ja": "古い服を着てきてください。"
+          }
+        },
+        {
+          "id": "read-07-07-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "We will give you gloves and bags.",
+            "ko": "장갑과 봉투는 저희가 드립니다.",
+            "fr": "Nous vous donnerons des gants et des sacs.",
+            "de": "Handschuhe und Säcke bekommen Sie von uns.",
+            "ja": "手ぶくろとごみ袋はこちらで用意します。"
+          }
+        },
+        {
+          "id": "read-07-07-6",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "If it rains, the day will move to Sunday, March 16.",
+            "ko": "비가 오면 3월 16일 일요일로 미룹니다.",
+            "fr": "S'il pleut, la journée sera reportée au dimanche 16 mars.",
+            "de": "Wenn es regnet, wird der Tag auf Sonntag, den 16. März, verschoben.",
+            "ja": "雨の場合は、3月16日の日曜日に延期します。"
+          }
+        },
+        {
+          "id": "read-07-07-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Children can come with an adult.",
+            "ko": "어린이는 어른과 함께 올 수 있습니다.",
+            "fr": "Les enfants peuvent venir avec un adulte.",
+            "de": "Kinder können mit einem Erwachsenen kommen.",
+            "ja": "子どもは大人と一緒に参加できます。"
+          }
+        },
+        {
+          "id": "read-07-07-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "We will have soup and bread at noon.",
+            "ko": "정오에는 수프와 빵을 드립니다.",
+            "fr": "Nous servirons de la soupe et du pain à midi.",
+            "de": "Mittags gibt es Suppe und Brot.",
+            "ja": "正午にはスープとパンを用意します。"
+          }
+        },
+        {
+          "id": "read-07-07-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The work will end at 1:00.",
+            "ko": "작업은 오후 1시에 끝납니다.",
+            "fr": "Le travail se terminera à 13 h.",
+            "de": "Die Arbeit endet um 13 Uhr.",
+            "ja": "作業は午後1時に終わります。"
+          }
+        },
+        {
+          "id": "read-07-07-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Please tell your friends.",
+            "ko": "친구들에게도 알려 주십시오.",
+            "fr": "Pensez à en parler à vos amis.",
+            "de": "Bitte sagen Sie es Ihren Freunden weiter.",
+            "ja": "お友だちにもお知らせください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-07-q1",
+          "q": {
+            "en": "When will the clean-up day be?",
+            "ko": "청소의 날은 언제인가요?",
+            "fr": "Quand aura lieu la journée de nettoyage ?",
+            "de": "Wann findet der Putztag statt?",
+            "ja": "清掃の日はいつですか。"
+          },
+          "options": [
+            {
+              "en": "Sunday, March 15",
+              "ko": "3월 15일 일요일",
+              "fr": "Le dimanche 15 mars",
+              "de": "Sonntag, den 15. März",
+              "ja": "3月15日の日曜日"
+            },
+            {
+              "en": "Saturday, March 15",
+              "ko": "3월 15일 토요일",
+              "fr": "Le samedi 15 mars",
+              "de": "Samstag, den 15. März",
+              "ja": "3月15日の土曜日"
+            },
+            {
+              "en": "Saturday, March 16",
+              "ko": "3월 16일 토요일",
+              "fr": "Le samedi 16 mars",
+              "de": "Samstag, den 16. März",
+              "ja": "3月16日の土曜日"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-07-q2",
+          "q": {
+            "en": "What happens if it rains?",
+            "ko": "비가 오면 어떻게 되나요?",
+            "fr": "Que se passe-t-il s'il pleut ?",
+            "de": "Was passiert, wenn es regnet?",
+            "ja": "雨が降ったらどうなりますか。"
+          },
+          "options": [
+            {
+              "en": "The day is canceled",
+              "ko": "취소된다",
+              "fr": "La journée est annulée",
+              "de": "Der Tag fällt aus",
+              "ja": "中止になる"
+            },
+            {
+              "en": "The day moves to Sunday",
+              "ko": "일요일로 미뤄진다",
+              "fr": "La journée est reportée au dimanche",
+              "de": "Der Tag wird auf Sonntag verschoben",
+              "ja": "日曜日に延期される"
+            },
+            {
+              "en": "Everyone stays home",
+              "ko": "모두 집에 있는다",
+              "fr": "Tout le monde reste chez soi",
+              "de": "Alle bleiben zu Hause",
+              "ja": "みんな家にいる"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-07-q3",
+          "q": {
+            "en": "What will the town give the helpers?",
+            "ko": "마을은 도와주는 사람들에게 무엇을 주나요?",
+            "fr": "Que donnera la ville aux participants ?",
+            "de": "Was gibt die Stadt den Helfern?",
+            "ja": "町は参加者に何を渡しますか。"
+          },
+          "options": [
+            {
+              "en": "Gloves and bags",
+              "ko": "장갑과 봉투",
+              "fr": "Des gants et des sacs",
+              "de": "Handschuhe und Säcke",
+              "ja": "手ぶくろとごみ袋"
+            },
+            {
+              "en": "New shoes",
+              "ko": "새 신발",
+              "fr": "Des chaussures neuves",
+              "de": "Neue Schuhe",
+              "ja": "新しいくつ"
+            },
+            {
+              "en": "Old clothes",
+              "ko": "낡은 옷",
+              "fr": "De vieux vêtements",
+              "de": "Alte Kleidung",
+              "ja": "古い服"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "Borrowing a library book",
+        "ko": "도서관 책 빌리는 방법",
+        "fr": "Emprunter un livre à la bibliothèque",
+        "de": "So leihen Sie ein Buch aus",
+        "ja": "図書館で本を借りる"
+      },
+      "form": "instructions",
+      "sentences": [
+        {
+          "id": "read-07-08-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Choose your book from the shelf.",
+            "ko": "책장에서 책을 고르세요.",
+            "fr": "Choisissez votre livre sur l'étagère.",
+            "de": "Suchen Sie sich ein Buch aus dem Regal aus.",
+            "ja": "棚から本を選びます。"
+          }
+        },
+        {
+          "id": "read-07-08-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Take it to the desk.",
+            "ko": "책을 카운터로 가져가세요.",
+            "fr": "Apportez-le au comptoir.",
+            "de": "Bringen Sie es zum Tresen.",
+            "ja": "カウンターに持っていきます。"
+          }
+        },
+        {
+          "id": "read-07-08-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Show your library card.",
+            "ko": "도서관 카드를 보여 주세요.",
+            "fr": "Présentez votre carte de bibliothèque.",
+            "de": "Zeigen Sie Ihren Bibliotheksausweis.",
+            "ja": "図書館のカードを見せます。"
+          }
+        },
+        {
+          "id": "read-07-08-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "If you have no card, you can get one for free.",
+            "ko": "카드가 없으면 무료로 만들 수 있습니다.",
+            "fr": "Si vous n'avez pas de carte, vous pouvez en obtenir une gratuitement.",
+            "de": "Wenn Sie keinen Ausweis haben, bekommen Sie einen kostenlos.",
+            "ja": "カードがなければ、無料で作れます。"
+          }
+        },
+        {
+          "id": "read-07-08-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "You need a photo and a letter with your address.",
+            "ko": "사진과 주소가 적힌 편지가 필요합니다.",
+            "fr": "Il vous faut une photo et une lettre avec votre adresse.",
+            "de": "Sie brauchen ein Foto und einen Brief mit Ihrer Adresse.",
+            "ja": "写真と、住所が書かれた手紙が必要です。"
+          }
+        },
+        {
+          "id": "read-07-08-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The librarian will write the date on a small card.",
+            "ko": "직원이 작은 카드에 날짜를 적어 줍니다.",
+            "fr": "Le bibliothécaire écrira la date sur une petite carte.",
+            "de": "Der Bibliothekar schreibt das Datum auf eine kleine Karte.",
+            "ja": "職員が小さなカードに日付を書いてくれます。"
+          }
+        },
+        {
+          "id": "read-07-08-7",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "You can keep the book for three weeks.",
+            "ko": "책은 삼 주 동안 빌릴 수 있습니다.",
+            "fr": "Vous pouvez garder le livre trois semaines.",
+            "de": "Sie können das Buch drei Wochen behalten.",
+            "ja": "本は3週間借りられます。"
+          }
+        },
+        {
+          "id": "read-07-08-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you need more time, you can ask for two more weeks.",
+            "ko": "시간이 더 필요하면 이 주 더 연장할 수 있습니다.",
+            "fr": "Si vous avez besoin de plus de temps, vous pouvez demander deux semaines de plus.",
+            "de": "Wenn Sie mehr Zeit brauchen, können Sie zwei weitere Wochen verlangen.",
+            "ja": "もっと時間が必要なら、あと2週間延ばせます。"
+          }
+        },
+        {
+          "id": "read-07-08-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Bring the book back before the date, so that others can read it.",
+            "ko": "다른 사람도 읽을 수 있도록 날짜 전에 책을 돌려주세요.",
+            "fr": "Rapportez le livre avant la date, pour que d'autres puissent le lire.",
+            "de": "Bringen Sie das Buch vor dem Datum zurück, damit andere es lesen können.",
+            "ja": "ほかの人も読めるように、日付までに本を返します。"
+          }
+        },
+        {
+          "id": "read-07-08-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you are late, you must pay 1 dollar for each day.",
+            "ko": "늦으면 하루에 1달러를 내야 합니다.",
+            "fr": "Si vous êtes en retard, vous devez payer 1 dollar par jour.",
+            "de": "Wenn Sie zu spät sind, müssen Sie pro Tag 1 Dollar zahlen.",
+            "ja": "遅れると、1日につき1ドルかかります。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-08-q1",
+          "q": {
+            "en": "How long can you keep the book?",
+            "ko": "책은 얼마 동안 빌릴 수 있나요?",
+            "fr": "Combien de temps peut-on garder le livre ?",
+            "de": "Wie lange kann man das Buch behalten?",
+            "ja": "本はどれくらい借りられますか。"
+          },
+          "options": [
+            {
+              "en": "One week",
+              "ko": "일 주",
+              "fr": "Une semaine",
+              "de": "Eine Woche",
+              "ja": "1週間"
+            },
+            {
+              "en": "Three weeks",
+              "ko": "삼 주",
+              "fr": "Trois semaines",
+              "de": "Drei Wochen",
+              "ja": "3週間"
+            },
+            {
+              "en": "Five weeks",
+              "ko": "오 주",
+              "fr": "Cinq semaines",
+              "de": "Fünf Wochen",
+              "ja": "5週間"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-07-08-q2",
+          "q": {
+            "en": "Why should you bring the book back before the date?",
+            "ko": "날짜 전에 책을 왜 돌려줘야 하나요?",
+            "fr": "Pourquoi faut-il rapporter le livre avant la date ?",
+            "de": "Warum soll man das Buch vor dem Datum zurückbringen?",
+            "ja": "なぜ日付までに本を返しますか。"
+          },
+          "options": [
+            {
+              "en": "So others can read it",
+              "ko": "다른 사람이 읽을 수 있도록",
+              "fr": "Pour que d'autres puissent le lire",
+              "de": "Damit andere es lesen können",
+              "ja": "ほかの人も読めるように"
+            },
+            {
+              "en": "The library is closing",
+              "ko": "도서관이 문을 닫아서",
+              "fr": "La bibliothèque ferme",
+              "de": "Die Bibliothek schließt",
+              "ja": "図書館が閉まるから"
+            },
+            {
+              "en": "The shelf is empty",
+              "ko": "책장이 비어서",
+              "fr": "L'étagère est vide",
+              "de": "Das Regal ist leer",
+              "ja": "棚が空だから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-07-08-q3",
+          "q": {
+            "en": "What do you need to get a library card?",
+            "ko": "도서관 카드를 만들려면 무엇이 필요한가요?",
+            "fr": "Que faut-il pour obtenir une carte de bibliothèque ?",
+            "de": "Was braucht man für einen Bibliotheksausweis?",
+            "ja": "図書館のカードを作るのに何が必要ですか。"
+          },
+          "options": [
+            {
+              "en": "Ten dollars",
+              "ko": "10달러",
+              "fr": "Dix dollars",
+              "de": "Zehn Dollar",
+              "ja": "10ドル"
+            },
+            {
+              "en": "A book",
+              "ko": "책 한 권",
+              "fr": "Un livre",
+              "de": "Ein Buch",
+              "ja": "本1冊"
+            },
+            {
+              "en": "A photo and a letter with an address",
+              "ko": "사진과 주소가 적힌 편지",
+              "fr": "Une photo et une lettre avec une adresse",
+              "de": "Ein Foto und einen Brief mit Adresse",
+              "ja": "写真と住所が書かれた手紙"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "A school notice",
+        "ko": "학교 공지",
+        "fr": "Un avis de l'école",
+        "de": "Eine Mitteilung der Schule",
+        "ja": "学校からのお知らせ"
+      },
+      "form": "announcement",
+      "sentences": [
+        {
+          "id": "read-07-09-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Dear parents,",
+            "ko": "학부모님께,",
+            "fr": "Chers parents,",
+            "de": "Liebe Eltern,",
+            "ja": "保護者のみなさまへ"
+          }
+        },
+        {
+          "id": "read-07-09-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Next week, the school will have a short schedule.",
+            "ko": "다음 주에는 학교가 단축 수업으로 운영됩니다.",
+            "fr": "La semaine prochaine, l'école aura un horaire réduit.",
+            "de": "Nächste Woche gilt an der Schule ein kürzerer Stundenplan.",
+            "ja": "来週は、学校は短縮日程になります。"
+          }
+        },
+        {
+          "id": "read-07-09-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "On Monday and Tuesday, class will end at noon.",
+            "ko": "월요일과 화요일에는 수업이 정오에 끝납니다.",
+            "fr": "Lundi et mardi, les cours finiront à midi.",
+            "de": "Am Montag und Dienstag endet der Unterricht um 12 Uhr.",
+            "ja": "月曜日と火曜日は、授業は正午に終わります。"
+          }
+        },
+        {
+          "id": "read-07-09-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "On Wednesday, there will be no class, because the teachers will have a meeting.",
+            "ko": "수요일에는 교사 회의가 있어서 수업이 없습니다.",
+            "fr": "Mercredi, il n'y aura pas de cours, car les professeurs auront une réunion.",
+            "de": "Am Mittwoch fällt der Unterricht aus, weil die Lehrer eine Besprechung haben.",
+            "ja": "水曜日は先生たちの会議があるので、授業はありません。"
+          }
+        },
+        {
+          "id": "read-07-09-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Class will start again on Thursday at the usual time.",
+            "ko": "목요일에는 평소 시간에 수업이 다시 시작됩니다.",
+            "fr": "Les cours reprendront jeudi à l'heure habituelle.",
+            "de": "Am Donnerstag beginnt der Unterricht wieder zur gewohnten Zeit.",
+            "ja": "木曜日は、いつもの時間に授業が再開します。"
+          }
+        },
+        {
+          "id": "read-07-09-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "On Monday and Tuesday, please send lunch from home.",
+            "ko": "월요일과 화요일에는 도시락을 보내 주십시오.",
+            "fr": "Lundi et mardi, merci d'envoyer un repas de la maison.",
+            "de": "Am Montag und Dienstag geben Sie Ihrem Kind bitte ein Mittagessen mit.",
+            "ja": "月曜日と火曜日は、お弁当を持たせてください。"
+          }
+        },
+        {
+          "id": "read-07-09-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The school bus will leave at noon on those days.",
+            "ko": "그 이틀은 스쿨버스가 정오에 출발합니다.",
+            "fr": "Ces jours-là, le bus scolaire partira à midi.",
+            "de": "An diesen Tagen fährt der Schulbus um 12 Uhr ab.",
+            "ja": "この2日間、スクールバスは正午に出発します。"
+          }
+        },
+        {
+          "id": "read-07-09-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "If you cannot pick up your child, please call the office before Monday.",
+            "ko": "아이를 데리러 올 수 없으면 월요일 전에 사무실로 전화해 주십시오.",
+            "fr": "Si vous ne pouvez pas venir chercher votre enfant, appelez le secrétariat avant lundi.",
+            "de": "Wenn Sie Ihr Kind nicht abholen können, rufen Sie bitte vor Montag das Büro an.",
+            "ja": "お迎えに来られない場合は、月曜日までに事務室へお電話ください。"
+          }
+        },
+        {
+          "id": "read-07-09-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The office is open from 8:00 to 4:00.",
+            "ko": "사무실은 8시부터 4시까지 엽니다.",
+            "fr": "Le secrétariat est ouvert de 8 h à 16 h.",
+            "de": "Das Büro ist von 8 bis 16 Uhr geöffnet.",
+            "ja": "事務室は午前8時から午後4時まで開いています。"
+          }
+        },
+        {
+          "id": "read-07-09-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Thank you for your help.",
+            "ko": "협조해 주셔서 감사합니다.",
+            "fr": "Merci de votre aide.",
+            "de": "Vielen Dank für Ihre Unterstützung.",
+            "ja": "ご協力ありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-09-q1",
+          "q": {
+            "en": "Why is there no class on Wednesday?",
+            "ko": "수요일에는 왜 수업이 없나요?",
+            "fr": "Pourquoi n'y a-t-il pas de cours mercredi ?",
+            "de": "Warum gibt es am Mittwoch keinen Unterricht?",
+            "ja": "水曜日はなぜ授業がありませんか。"
+          },
+          "options": [
+            {
+              "en": "The teachers have a meeting",
+              "ko": "교사 회의가 있어서",
+              "fr": "Les professeurs ont une réunion",
+              "de": "Die Lehrer haben eine Besprechung",
+              "ja": "先生たちの会議があるから"
+            },
+            {
+              "en": "The school is closed for a holiday",
+              "ko": "휴일이어서",
+              "fr": "L'école est fermée pour un jour férié",
+              "de": "Die Schule hat einen Feiertag",
+              "ja": "休日だから"
+            },
+            {
+              "en": "The bus is broken",
+              "ko": "버스가 고장 나서",
+              "fr": "Le bus est en panne",
+              "de": "Der Bus ist kaputt",
+              "ja": "バスが故障しているから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-07-09-q2",
+          "q": {
+            "en": "When will class end on Monday and Tuesday?",
+            "ko": "월요일과 화요일에는 수업이 언제 끝나나요?",
+            "fr": "À quelle heure les cours finiront-ils lundi et mardi ?",
+            "de": "Wann endet der Unterricht am Montag und Dienstag?",
+            "ja": "月曜日と火曜日は何時に授業が終わりますか。"
+          },
+          "options": [
+            {
+              "en": "At 4:00",
+              "ko": "4시",
+              "fr": "À 16 h",
+              "de": "Um 16 Uhr",
+              "ja": "4時"
+            },
+            {
+              "en": "At 9:00",
+              "ko": "9시",
+              "fr": "À 9 h",
+              "de": "Um 9 Uhr",
+              "ja": "9時"
+            },
+            {
+              "en": "At noon",
+              "ko": "정오",
+              "fr": "À midi",
+              "de": "Um 12 Uhr",
+              "ja": "正午"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-07-09-q3",
+          "q": {
+            "en": "What should parents do if they cannot pick up their child?",
+            "ko": "부모가 아이를 데리러 올 수 없으면 어떻게 해야 하나요?",
+            "fr": "Que doivent faire les parents s'ils ne peuvent pas venir chercher leur enfant ?",
+            "de": "Was sollen Eltern tun, wenn sie ihr Kind nicht abholen können?",
+            "ja": "保護者がお迎えに来られない場合はどうしますか。"
+          },
+          "options": [
+            {
+              "en": "Send a letter on Thursday",
+              "ko": "목요일에 편지를 보낸다",
+              "fr": "Envoyer une lettre jeudi",
+              "de": "Am Donnerstag einen Brief schicken",
+              "ja": "木曜日に手紙を送る"
+            },
+            {
+              "en": "Come on Wednesday",
+              "ko": "수요일에 온다",
+              "fr": "Venir mercredi",
+              "de": "Am Mittwoch kommen",
+              "ja": "水曜日に来る"
+            },
+            {
+              "en": "Call the office before Monday",
+              "ko": "월요일 전에 사무실로 전화한다",
+              "fr": "Appeler le secrétariat avant lundi",
+              "de": "Vor Montag das Büro anrufen",
+              "ja": "月曜日までに事務室へ電話する"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "At the library",
+        "ko": "도서관 안내",
+        "fr": "À la bibliothèque",
+        "de": "In der Bibliothek",
+        "ja": "図書館のお知らせ"
+      },
+      "form": "announcement",
+      "sentences": [
+        {
+          "id": "read-07-10-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Attention, library visitors.",
+            "ko": "도서관 이용객 여러분께 알립니다.",
+            "fr": "Chers visiteurs de la bibliothèque, un instant d'attention.",
+            "de": "Liebe Besucher der Bibliothek, bitte aufgepasst.",
+            "ja": "図書館をご利用のみなさまへお知らせします。"
+          }
+        },
+        {
+          "id": "read-07-10-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The library will close early on Saturday, March 15.",
+            "ko": "도서관은 3월 15일 토요일에 일찍 문을 닫습니다.",
+            "fr": "La bibliothèque fermera tôt le samedi 15 mars.",
+            "de": "Die Bibliothek schließt am Samstag, den 15. März, früher.",
+            "ja": "図書館は3月15日の土曜日、早く閉まります。"
+          }
+        },
+        {
+          "id": "read-07-10-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It will close at noon instead of 5:00 p.m.",
+            "ko": "오후 5시 대신 정오에 닫습니다.",
+            "fr": "Elle fermera à midi au lieu de 17 h.",
+            "de": "Sie schließt um 12 Uhr statt um 17 Uhr.",
+            "ja": "午後5時ではなく、正午に閉まります。"
+          }
+        },
+        {
+          "id": "read-07-10-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "If you have a book to return, please bring it before noon.",
+            "ko": "반납할 책이 있으면 정오 전에 가져와 주십시오.",
+            "fr": "Si vous avez un livre à rendre, apportez-le avant midi.",
+            "de": "Wenn Sie ein Buch zurückgeben möchten, bringen Sie es bitte vor 12 Uhr.",
+            "ja": "返す本がある方は、正午までにお持ちください。"
+          }
+        },
+        {
+          "id": "read-07-10-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Here is how to borrow a book.",
+            "ko": "책을 빌리는 방법은 다음과 같습니다.",
+            "fr": "Voici comment emprunter un livre.",
+            "de": "So leihen Sie ein Buch aus.",
+            "ja": "本の借り方をご案内します。"
+          }
+        },
+        {
+          "id": "read-07-10-6",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Choose your book from the shelf.",
+            "ko": "책장에서 책을 고르세요.",
+            "fr": "Choisissez votre livre sur l'étagère.",
+            "de": "Suchen Sie sich ein Buch aus dem Regal aus.",
+            "ja": "棚から本を選びます。"
+          }
+        },
+        {
+          "id": "read-07-10-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Take it to the desk.",
+            "ko": "책을 카운터로 가져가세요.",
+            "fr": "Apportez-le au comptoir.",
+            "de": "Bringen Sie es zum Tresen.",
+            "ja": "カウンターに持っていきます。"
+          }
+        },
+        {
+          "id": "read-07-10-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Show your library card.",
+            "ko": "도서관 카드를 보여 주세요.",
+            "fr": "Présentez votre carte de bibliothèque.",
+            "de": "Zeigen Sie Ihren Bibliotheksausweis.",
+            "ja": "図書館のカードを見せます。"
+          }
+        },
+        {
+          "id": "read-07-10-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you have no card, you can get one for free.",
+            "ko": "카드가 없으면 무료로 만들 수 있습니다.",
+            "fr": "Si vous n'avez pas de carte, vous pouvez en obtenir une gratuitement.",
+            "de": "Wenn Sie keinen Ausweis haben, bekommen Sie einen kostenlos.",
+            "ja": "カードがなければ、無料で作れます。"
+          }
+        },
+        {
+          "id": "read-07-10-10",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "You can keep the book for three weeks.",
+            "ko": "책은 삼 주 동안 빌릴 수 있습니다.",
+            "fr": "Vous pouvez garder le livre trois semaines.",
+            "de": "Sie können das Buch drei Wochen behalten.",
+            "ja": "本は3週間借りられます。"
+          }
+        },
+        {
+          "id": "read-07-10-11",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you need more time, you can ask for two more weeks.",
+            "ko": "시간이 더 필요하면 이 주 더 연장할 수 있습니다.",
+            "fr": "Si vous avez besoin de plus de temps, vous pouvez demander deux semaines de plus.",
+            "de": "Wenn Sie mehr Zeit brauchen, können Sie zwei weitere Wochen verlangen.",
+            "ja": "もっと時間が必要なら、あと2週間延ばせます。"
+          }
+        },
+        {
+          "id": "read-07-10-12",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Bring the book back before the date, so that others can read it.",
+            "ko": "다른 사람도 읽을 수 있도록 날짜 전에 책을 돌려주세요.",
+            "fr": "Rapportez le livre avant la date, pour que d'autres puissent le lire.",
+            "de": "Bringen Sie das Buch vor dem Datum zurück, damit andere es lesen können.",
+            "ja": "ほかの人も読めるように、日付までに本を返します。"
+          }
+        },
+        {
+          "id": "read-07-10-13",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "If you are late, you must pay 1 dollar for each day.",
+            "ko": "늦으면 하루에 1달러를 내야 합니다.",
+            "fr": "Si vous êtes en retard, vous devez payer 1 dollar par jour.",
+            "de": "Wenn Sie zu spät sind, müssen Sie pro Tag 1 Dollar zahlen.",
+            "ja": "遅れると、1日につき1ドルかかります。"
+          }
+        },
+        {
+          "id": "read-07-10-14",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "We are sorry for the trouble.",
+            "ko": "불편을 드려 죄송합니다.",
+            "fr": "Nous sommes désolés pour la gêne.",
+            "de": "Wir bitten um Verständnis.",
+            "ja": "ご不便をおかけして申し訳ありません。"
+          }
+        },
+        {
+          "id": "read-07-10-15",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Thank you for reading.",
+            "ko": "읽어 주셔서 감사합니다.",
+            "fr": "Merci à tous nos lecteurs.",
+            "de": "Danke fürs Lesen.",
+            "ja": "いつも本を読んでくださってありがとうございます。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-07-10-q1",
+          "q": {
+            "en": "When will the library close early?",
+            "ko": "도서관은 언제 일찍 문을 닫나요?",
+            "fr": "Quand la bibliothèque fermera-t-elle tôt ?",
+            "de": "Wann schließt die Bibliothek früher?",
+            "ja": "図書館はいつ早く閉まりますか。"
+          },
+          "options": [
+            {
+              "en": "On Sunday, March 15",
+              "ko": "3월 15일 일요일",
+              "fr": "Le dimanche 15 mars",
+              "de": "Am Sonntag, den 15. März",
+              "ja": "3月15日の日曜日"
+            },
+            {
+              "en": "On Friday, March 14",
+              "ko": "3월 14일 금요일",
+              "fr": "Le vendredi 14 mars",
+              "de": "Am Freitag, den 14. März",
+              "ja": "3月14日の金曜日"
+            },
+            {
+              "en": "On Saturday, March 15",
+              "ko": "3월 15일 토요일",
+              "fr": "Le samedi 15 mars",
+              "de": "Am Samstag, den 15. März",
+              "ja": "3月15日の土曜日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-07-10-q2",
+          "q": {
+            "en": "Why should you bring your book back before the date?",
+            "ko": "날짜 전에 책을 왜 돌려줘야 하나요?",
+            "fr": "Pourquoi faut-il rapporter le livre avant la date ?",
+            "de": "Warum soll man das Buch vor dem Datum zurückbringen?",
+            "ja": "なぜ日付までに本を返しますか。"
+          },
+          "options": [
+            {
+              "en": "So others can read it",
+              "ko": "다른 사람이 읽을 수 있도록",
+              "fr": "Pour que d'autres puissent le lire",
+              "de": "Damit andere es lesen können",
+              "ja": "ほかの人も読めるように"
+            },
+            {
+              "en": "The library is closing",
+              "ko": "도서관이 문을 닫아서",
+              "fr": "La bibliothèque ferme",
+              "de": "Die Bibliothek schließt",
+              "ja": "図書館が閉まるから"
+            },
+            {
+              "en": "It costs money",
+              "ko": "돈이 들어서",
+              "fr": "Cela coûte de l'argent",
+              "de": "Es kostet Geld",
+              "ja": "お金がかかるから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-07-10-q3",
+          "q": {
+            "en": "How much do you pay for each day you are late?",
+            "ko": "하루 늦을 때마다 얼마를 내나요?",
+            "fr": "Combien paie-t-on pour chaque jour de retard ?",
+            "de": "Wie viel zahlt man für jeden Tag Verspätung?",
+            "ja": "遅れると1日いくら払いますか。"
+          },
+          "options": [
+            {
+              "en": "5 dollars",
+              "ko": "5달러",
+              "fr": "5 dollars",
+              "de": "5 Dollar",
+              "ja": "5ドル"
+            },
+            {
+              "en": "1 dollar",
+              "ko": "1달러",
+              "fr": "1 dollar",
+              "de": "1 Dollar",
+              "ja": "1ドル"
+            },
+            {
+              "en": "3 dollars",
+              "ko": "3달러",
+              "fr": "3 dollars",
+              "de": "3 Dollar",
+              "ja": "3ドル"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

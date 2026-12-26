@@ -1,0 +1,68 @@
+{
+  "app": {
+    "title": {
+      "en": "Language Lessons",
+      "ko": "언어 수업",
+      "fr": "Leçons de langue",
+      "de": "Sprachlektionen",
+      "ja": "語学レッスン"
+    },
+    "languages": [
+      "en",
+      "ko",
+      "fr",
+      "de",
+      "ja"
+    ],
+    "translatable": true,
+    "appDataTools": true,
+    "primaryColor": "#2E7D6B",
+    "theme": "minimal",
+    "sync": {
+      "pocketbase": false,
+      "drive": false,
+      "room": false,
+      "mesh": false
+    },
+    "intro": {
+      "purpose": {
+        "en": "Language Lessons: everyday phrases in English, Korean, French, German and Japanese. Pick the language you speak and the one you are learning, follow a map of themes that split and join, and practise a few minutes a day. Lessons are drafts, not yet checked by native speakers. Talking practice with a model is optional and uses a connection you set up yourself; without one, nothing is sent anywhere.",
+        "ko": "언어 수업: 영어, 한국어, 프랑스어, 독일어, 일본어의 일상 표현. 내가 쓰는 언어와 배우는 언어를 고르고, 갈라졌다 다시 만나는 주제 지도를 따라 하루 몇 분씩 연습합니다. 수업은 초안이며 아직 원어민이 확인하지 않았습니다. 모델과의 대화 연습은 선택이며 직접 설정한 연결을 씁니다. 연결이 없으면 아무것도 보내지 않습니다.",
+        "fr": "Leçons de langue : des phrases du quotidien en anglais, coréen, français, allemand et japonais. Choisissez la langue que vous parlez et celle que vous apprenez, suivez une carte de thèmes qui se séparent et se rejoignent, et pratiquez quelques minutes par jour. Les leçons sont des brouillons, pas encore vérifiés par des locuteurs natifs. La conversation avec un modèle est facultative et utilise une connexion que vous réglez vous-même ; sans elle, rien n'est envoyé.",
+        "de": "Sprachlektionen: Alltagssätze auf Englisch, Koreanisch, Französisch, Deutsch und Japanisch. Wähle die Sprache, die du sprichst, und die, die du lernst, folge einer Karte von Themen, die sich teilen und wieder treffen, und übe ein paar Minuten am Tag. Die Lektionen sind Entwürfe und noch nicht von Muttersprachlern geprüft. Das Gesprächstraining mit einem Modell ist freiwillig und nutzt eine Verbindung, die du selbst einrichtest; ohne sie wird nichts gesendet.",
+        "ja": "語学レッスン：英語、韓国語、フランス語、ドイツ語、日本語の日常フレーズ。話せる言語と学ぶ言語を選び、分かれてはまた合流するテーマの地図に沿って、1日数分ずつ練習します。レッスンは下書きで、まだネイティブスピーカーの確認を受けていません。モデルとの会話練習は任意で、自分で設定した接続を使います。接続がなければ何も送信されません。"
+      }
+    }
+  },
+  "nav": [
+    {
+      "id": "home",
+      "label": {
+        "en": "Language Lessons",
+        "ko": "언어 수업",
+        "fr": "Leçons de langue",
+        "de": "Sprachlektionen",
+        "ja": "語学レッスン"
+      },
+      "icon": "translate",
+      "screen": "home"
+    }
+  ],
+  "screens": {
+    "home": {
+      "title": {
+        "en": "Language Lessons",
+        "ko": "언어 수업",
+        "fr": "Leçons de langue",
+        "de": "Sprachlektionen",
+        "ja": "語学レッスン"
+      },
+      "body": {
+        "type": "hostedscreen",
+        "screen": "language",
+        "table": "progress",
+        "fillPhone": true
+      }
+    }
+  }
+}

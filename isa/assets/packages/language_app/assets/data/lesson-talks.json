@@ -1,0 +1,1510 @@
+[
+ {
+  "lesson": "ko-en-11-days",
+  "talk": "talk-06-01",
+  "parts": [
+   {
+    "part": "ko-en-11-days-d1",
+    "line": "conv-06-01-1"
+   },
+   {
+    "part": "ko-en-11-days-d2",
+    "line": "conv-06-01-2"
+   },
+   {
+    "part": "ko-en-11-days-d3",
+    "line": "conv-06-01-4"
+   },
+   {
+    "part": "ko-en-11-days-d4",
+    "line": "conv-06-01-5"
+   },
+   {
+    "part": "ko-en-11-days-d5",
+    "line": "conv-06-01-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-12-time",
+  "talk": "talk-06-02",
+  "parts": [
+   {
+    "part": "ko-en-12-time-d1",
+    "line": "conv-06-02-1"
+   },
+   {
+    "part": "ko-en-12-time-d2",
+    "line": "conv-06-02-2"
+   },
+   {
+    "part": "ko-en-12-time-d3",
+    "line": "conv-06-02-4"
+   },
+   {
+    "part": "ko-en-12-time-d4",
+    "line": "conv-06-02-5"
+   },
+   {
+    "part": "ko-en-12-time-d5",
+    "line": "conv-06-02-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-13-making-a-plan",
+  "talk": "talk-06-04",
+  "parts": [
+   {
+    "part": "ko-en-13-making-a-plan-d1",
+    "line": "conv-06-04-1"
+   },
+   {
+    "part": "ko-en-13-making-a-plan-d2",
+    "line": "conv-06-04-2"
+   },
+   {
+    "part": "ko-en-13-making-a-plan-d3",
+    "line": "conv-06-04-3"
+   },
+   {
+    "part": "ko-en-13-making-a-plan-d4",
+    "line": "conv-06-04-4"
+   },
+   {
+    "part": "ko-en-13-making-a-plan-d5",
+    "line": "conv-06-04-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-14-invitation",
+  "talk": "talk-06-06",
+  "parts": [
+   {
+    "part": "ko-en-14-invitation-d1",
+    "line": "conv-06-06-1"
+   },
+   {
+    "part": "ko-en-14-invitation-d2",
+    "line": "conv-06-06-3"
+   },
+   {
+    "part": "ko-en-14-invitation-d3",
+    "line": "conv-06-06-4"
+   },
+   {
+    "part": "ko-en-14-invitation-d4",
+    "line": "conv-06-06-5"
+   },
+   {
+    "part": "ko-en-14-invitation-d5",
+    "line": "conv-06-06-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-15-changing-the-time",
+  "talk": "talk-06-08",
+  "parts": [
+   {
+    "part": "ko-en-15-changing-the-time-d1",
+    "line": "conv-06-08-1"
+   },
+   {
+    "part": "ko-en-15-changing-the-time-d2",
+    "line": "conv-06-08-2"
+   },
+   {
+    "part": "ko-en-15-changing-the-time-d3",
+    "line": "conv-06-08-3"
+   },
+   {
+    "part": "ko-en-15-changing-the-time-d4",
+    "line": "conv-06-08-4"
+   },
+   {
+    "part": "ko-en-15-changing-the-time-d5",
+    "line": "conv-06-08-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-16-my-work",
+  "talk": "talk-02-02",
+  "parts": [
+   {
+    "part": "ko-en-16-my-work-d1",
+    "line": "conv-02-02-1"
+   },
+   {
+    "part": "ko-en-16-my-work-d2",
+    "line": "conv-02-02-2"
+   },
+   {
+    "part": "ko-en-16-my-work-d3",
+    "line": "conv-02-02-3"
+   },
+   {
+    "part": "ko-en-16-my-work-d4",
+    "line": "conv-02-02-5"
+   },
+   {
+    "part": "ko-en-16-my-work-d5",
+    "line": "conv-02-02-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-17-asking-for-help",
+  "talk": "talk-08-03",
+  "parts": [
+   {
+    "part": "ko-en-17-asking-for-help-d1",
+    "line": "conv-08-03-1"
+   },
+   {
+    "part": "ko-en-17-asking-for-help-d2",
+    "line": "conv-08-03-3"
+   },
+   {
+    "part": "ko-en-17-asking-for-help-d3",
+    "line": "conv-08-03-4"
+   },
+   {
+    "part": "ko-en-17-asking-for-help-d4",
+    "line": "conv-08-03-5"
+   },
+   {
+    "part": "ko-en-17-asking-for-help-d5",
+    "line": "conv-08-03-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-18-what-does-it-mean",
+  "talk": "talk-08-04",
+  "parts": [
+   {
+    "part": "ko-en-18-what-does-it-mean-d1",
+    "line": "conv-08-04-1"
+   },
+   {
+    "part": "ko-en-18-what-does-it-mean-d2",
+    "line": "conv-08-04-2"
+   },
+   {
+    "part": "ko-en-18-what-does-it-mean-d3",
+    "line": "conv-08-04-3"
+   },
+   {
+    "part": "ko-en-18-what-does-it-mean-d4",
+    "line": "conv-08-04-4"
+   },
+   {
+    "part": "ko-en-18-what-does-it-mean-d5",
+    "line": "conv-08-04-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-19-yesterday",
+  "talk": "talk-10-01",
+  "parts": [
+   {
+    "part": "ko-en-19-yesterday-d1",
+    "line": "conv-10-01-1"
+   },
+   {
+    "part": "ko-en-19-yesterday-d2",
+    "line": "conv-10-01-2"
+   },
+   {
+    "part": "ko-en-19-yesterday-d3",
+    "line": "conv-10-01-3"
+   },
+   {
+    "part": "ko-en-19-yesterday-d4",
+    "line": "conv-10-01-4"
+   },
+   {
+    "part": "ko-en-19-yesterday-d5",
+    "line": "conv-10-01-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-20-how-i-feel",
+  "talk": "talk-10-07",
+  "parts": [
+   {
+    "part": "ko-en-20-how-i-feel-d1",
+    "line": "conv-10-07-1"
+   },
+   {
+    "part": "ko-en-20-how-i-feel-d2",
+    "line": "conv-10-07-2"
+   },
+   {
+    "part": "ko-en-20-how-i-feel-d3",
+    "line": "conv-10-07-3"
+   },
+   {
+    "part": "ko-en-20-how-i-feel-d4",
+    "line": "conv-10-07-4"
+   },
+   {
+    "part": "ko-en-20-how-i-feel-d5",
+    "line": "conv-10-07-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-03-good-morning",
+  "talk": "talk-01-01",
+  "parts": [
+   {
+    "part": "en-ko-03-good-morning-d1",
+    "line": "conv-01-01-2"
+   },
+   {
+    "part": "en-ko-03-good-morning-d2",
+    "line": "conv-01-01-3"
+   },
+   {
+    "part": "en-ko-03-good-morning-d3",
+    "line": "conv-01-01-4"
+   },
+   {
+    "part": "en-ko-03-good-morning-d4",
+    "line": "conv-01-01-5"
+   },
+   {
+    "part": "en-ko-03-good-morning-d5",
+    "line": "conv-01-01-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-04-thank-you",
+  "talk": "talk-01-04",
+  "parts": [
+   {
+    "part": "en-ko-04-thank-you-d1",
+    "line": "conv-01-04-1"
+   },
+   {
+    "part": "en-ko-04-thank-you-d2",
+    "line": "conv-01-04-2"
+   },
+   {
+    "part": "en-ko-04-thank-you-d3",
+    "line": "conv-01-04-4"
+   },
+   {
+    "part": "en-ko-04-thank-you-d4",
+    "line": "conv-01-04-5"
+   },
+   {
+    "part": "en-ko-04-thank-you-d5",
+    "line": "conv-01-04-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-05-excuse-me",
+  "talk": "talk-01-07",
+  "parts": [
+   {
+    "part": "en-ko-05-excuse-me-d1",
+    "line": "conv-01-07-1"
+   },
+   {
+    "part": "en-ko-05-excuse-me-d2",
+    "line": "conv-01-07-2"
+   },
+   {
+    "part": "en-ko-05-excuse-me-d3",
+    "line": "conv-01-07-3"
+   },
+   {
+    "part": "en-ko-05-excuse-me-d4",
+    "line": "conv-01-07-4"
+   },
+   {
+    "part": "en-ko-05-excuse-me-d5",
+    "line": "conv-01-07-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-06-cafe",
+  "talk": "talk-03-01",
+  "parts": [
+   {
+    "part": "en-ko-06-cafe-d1",
+    "line": "conv-03-01-1"
+   },
+   {
+    "part": "en-ko-06-cafe-d2",
+    "line": "conv-03-01-2"
+   },
+   {
+    "part": "en-ko-06-cafe-d3",
+    "line": "conv-03-01-3"
+   },
+   {
+    "part": "en-ko-06-cafe-d4",
+    "line": "conv-03-01-4"
+   },
+   {
+    "part": "en-ko-06-cafe-d5",
+    "line": "conv-03-01-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-07-the-bill",
+  "talk": "talk-03-06",
+  "parts": [
+   {
+    "part": "en-ko-07-the-bill-d1",
+    "line": "conv-03-06-1"
+   },
+   {
+    "part": "en-ko-07-the-bill-d2",
+    "line": "conv-03-06-3"
+   },
+   {
+    "part": "en-ko-07-the-bill-d3",
+    "line": "conv-03-06-4"
+   },
+   {
+    "part": "en-ko-07-the-bill-d4",
+    "line": "conv-03-06-5"
+   },
+   {
+    "part": "en-ko-07-the-bill-d5",
+    "line": "conv-03-06-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-08-what-i-like",
+  "talk": "talk-03-07",
+  "parts": [
+   {
+    "part": "en-ko-08-what-i-like-d1",
+    "line": "conv-03-07-1"
+   },
+   {
+    "part": "en-ko-08-what-i-like-d2",
+    "line": "conv-03-07-2"
+   },
+   {
+    "part": "en-ko-08-what-i-like-d3",
+    "line": "conv-03-07-3"
+   },
+   {
+    "part": "en-ko-08-what-i-like-d4",
+    "line": "conv-03-07-4"
+   },
+   {
+    "part": "en-ko-08-what-i-like-d5",
+    "line": "conv-03-07-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-09-the-station",
+  "talk": "talk-05-01",
+  "parts": [
+   {
+    "part": "en-ko-09-the-station-d1",
+    "line": "conv-05-01-1"
+   },
+   {
+    "part": "en-ko-09-the-station-d2",
+    "line": "conv-05-01-2"
+   },
+   {
+    "part": "en-ko-09-the-station-d3",
+    "line": "conv-05-01-3"
+   },
+   {
+    "part": "en-ko-09-the-station-d4",
+    "line": "conv-05-01-4"
+   },
+   {
+    "part": "en-ko-09-the-station-d5",
+    "line": "conv-05-01-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-10-left-right",
+  "talk": "talk-05-02",
+  "parts": [
+   {
+    "part": "en-ko-10-left-right-d1",
+    "line": "conv-05-02-1"
+   },
+   {
+    "part": "en-ko-10-left-right-d2",
+    "line": "conv-05-02-2"
+   },
+   {
+    "part": "en-ko-10-left-right-d3",
+    "line": "conv-05-02-3"
+   },
+   {
+    "part": "en-ko-10-left-right-d4",
+    "line": "conv-05-02-4"
+   },
+   {
+    "part": "en-ko-10-left-right-d5",
+    "line": "conv-05-02-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-14-my-name-is",
+  "talk": "talk-01-03",
+  "parts": [
+   {
+    "part": "en-ko-14-my-name-is-d1",
+    "line": "conv-01-03-1"
+   },
+   {
+    "part": "en-ko-14-my-name-is-d2",
+    "line": "conv-01-03-3"
+   },
+   {
+    "part": "en-ko-14-my-name-is-d3",
+    "line": "conv-01-03-4"
+   },
+   {
+    "part": "en-ko-14-my-name-is-d4",
+    "line": "conv-01-03-5"
+   },
+   {
+    "part": "en-ko-14-my-name-is-d5",
+    "line": "conv-01-03-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-15-meeting-a-neighbor",
+  "talk": "talk-01-10",
+  "parts": [
+   {
+    "part": "en-ko-15-meeting-a-neighbor-d1",
+    "line": "conv-01-10-2"
+   },
+   {
+    "part": "en-ko-15-meeting-a-neighbor-d2",
+    "line": "conv-01-10-3"
+   },
+   {
+    "part": "en-ko-15-meeting-a-neighbor-d3",
+    "line": "conv-01-10-7"
+   },
+   {
+    "part": "en-ko-15-meeting-a-neighbor-d4",
+    "line": "conv-01-10-9"
+   },
+   {
+    "part": "en-ko-15-meeting-a-neighbor-d5",
+    "line": "conv-01-10-11"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-16-where-are-you-from",
+  "talk": "talk-02-01",
+  "parts": [
+   {
+    "part": "en-ko-16-where-are-you-from-d1",
+    "line": "conv-02-01-1"
+   },
+   {
+    "part": "en-ko-16-where-are-you-from-d2",
+    "line": "conv-02-01-2"
+   },
+   {
+    "part": "en-ko-16-where-are-you-from-d3",
+    "line": "conv-02-01-3"
+   },
+   {
+    "part": "en-ko-16-where-are-you-from-d4",
+    "line": "conv-02-01-4"
+   },
+   {
+    "part": "en-ko-16-where-are-you-from-d5",
+    "line": "conv-02-01-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-17-numbers-to-ten",
+  "talk": "talk-02-03",
+  "parts": [
+   {
+    "part": "en-ko-17-numbers-to-ten-d1",
+    "line": "conv-02-03-1"
+   },
+   {
+    "part": "en-ko-17-numbers-to-ten-d2",
+    "line": "conv-02-03-2"
+   },
+   {
+    "part": "en-ko-17-numbers-to-ten-d3",
+    "line": "conv-02-03-3"
+   },
+   {
+    "part": "en-ko-17-numbers-to-ten-d4",
+    "line": "conv-02-03-4"
+   },
+   {
+    "part": "en-ko-17-numbers-to-ten-d5",
+    "line": "conv-02-03-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-18-how-old",
+  "talk": "talk-02-04",
+  "parts": [
+   {
+    "part": "en-ko-18-how-old-d1",
+    "line": "conv-02-04-1"
+   },
+   {
+    "part": "en-ko-18-how-old-d2",
+    "line": "conv-02-04-2"
+   },
+   {
+    "part": "en-ko-18-how-old-d3",
+    "line": "conv-02-04-3"
+   },
+   {
+    "part": "en-ko-18-how-old-d4",
+    "line": "conv-02-04-4"
+   },
+   {
+    "part": "en-ko-18-how-old-d5",
+    "line": "conv-02-04-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-19-my-family",
+  "talk": "talk-02-06",
+  "parts": [
+   {
+    "part": "en-ko-19-my-family-d1",
+    "line": "conv-02-06-1"
+   },
+   {
+    "part": "en-ko-19-my-family-d2",
+    "line": "conv-02-06-2"
+   },
+   {
+    "part": "en-ko-19-my-family-d3",
+    "line": "conv-02-06-3"
+   },
+   {
+    "part": "en-ko-19-my-family-d4",
+    "line": "conv-02-06-5"
+   },
+   {
+    "part": "en-ko-19-my-family-d5",
+    "line": "conv-02-06-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-20-numbers-to-100",
+  "talk": "talk-02-08",
+  "parts": [
+   {
+    "part": "en-ko-20-numbers-to-100-d1",
+    "line": "conv-02-08-1"
+   },
+   {
+    "part": "en-ko-20-numbers-to-100-d2",
+    "line": "conv-02-08-2"
+   },
+   {
+    "part": "en-ko-20-numbers-to-100-d3",
+    "line": "conv-02-08-3"
+   },
+   {
+    "part": "en-ko-20-numbers-to-100-d4",
+    "line": "conv-02-08-4"
+   },
+   {
+    "part": "en-ko-20-numbers-to-100-d5",
+    "line": "conv-02-08-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-21-sorry",
+  "talk": "talk-01-06",
+  "parts": [
+   {
+    "part": "en-ko-21-sorry-d1",
+    "line": "conv-01-06-1"
+   },
+   {
+    "part": "en-ko-21-sorry-d2",
+    "line": "conv-01-06-2"
+   },
+   {
+    "part": "en-ko-21-sorry-d3",
+    "line": "conv-01-06-3"
+   },
+   {
+    "part": "en-ko-21-sorry-d4",
+    "line": "conv-01-06-4"
+   },
+   {
+    "part": "en-ko-21-sorry-d5",
+    "line": "conv-01-06-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-22-i-dont-understand",
+  "talk": "talk-01-08",
+  "parts": [
+   {
+    "part": "en-ko-22-i-dont-understand-d1",
+    "line": "conv-01-08-1"
+   },
+   {
+    "part": "en-ko-22-i-dont-understand-d2",
+    "line": "conv-01-08-2"
+   },
+   {
+    "part": "en-ko-22-i-dont-understand-d3",
+    "line": "conv-01-08-3"
+   },
+   {
+    "part": "en-ko-22-i-dont-understand-d4",
+    "line": "conv-01-08-4"
+   },
+   {
+    "part": "en-ko-22-i-dont-understand-d5",
+    "line": "conv-01-08-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-23-say-it-again",
+  "talk": "talk-01-09",
+  "parts": [
+   {
+    "part": "en-ko-23-say-it-again-d1",
+    "line": "conv-01-09-1"
+   },
+   {
+    "part": "en-ko-23-say-it-again-d2",
+    "line": "conv-01-09-2"
+   },
+   {
+    "part": "en-ko-23-say-it-again-d3",
+    "line": "conv-01-09-3"
+   },
+   {
+    "part": "en-ko-23-say-it-again-d4",
+    "line": "conv-01-09-4"
+   },
+   {
+    "part": "en-ko-23-say-it-again-d5",
+    "line": "conv-01-09-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-24-a-table-for-two",
+  "talk": "talk-03-02",
+  "parts": [
+   {
+    "part": "en-ko-24-a-table-for-two-d1",
+    "line": "conv-03-02-1"
+   },
+   {
+    "part": "en-ko-24-a-table-for-two-d2",
+    "line": "conv-03-02-2"
+   },
+   {
+    "part": "en-ko-24-a-table-for-two-d3",
+    "line": "conv-03-02-3"
+   },
+   {
+    "part": "en-ko-24-a-table-for-two-d4",
+    "line": "conv-03-02-4"
+   },
+   {
+    "part": "en-ko-24-a-table-for-two-d5",
+    "line": "conv-03-02-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-25-what-do-you-recommend",
+  "talk": "talk-03-03",
+  "parts": [
+   {
+    "part": "en-ko-25-what-do-you-recommend-d1",
+    "line": "conv-03-03-1"
+   },
+   {
+    "part": "en-ko-25-what-do-you-recommend-d2",
+    "line": "conv-03-03-2"
+   },
+   {
+    "part": "en-ko-25-what-do-you-recommend-d3",
+    "line": "conv-03-03-3"
+   },
+   {
+    "part": "en-ko-25-what-do-you-recommend-d4",
+    "line": "conv-03-03-4"
+   },
+   {
+    "part": "en-ko-25-what-do-you-recommend-d5",
+    "line": "conv-03-03-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-26-how-much",
+  "talk": "talk-03-04",
+  "parts": [
+   {
+    "part": "en-ko-26-how-much-d1",
+    "line": "conv-03-04-1"
+   },
+   {
+    "part": "en-ko-26-how-much-d2",
+    "line": "conv-03-04-2"
+   },
+   {
+    "part": "en-ko-26-how-much-d3",
+    "line": "conv-03-04-3"
+   },
+   {
+    "part": "en-ko-26-how-much-d4",
+    "line": "conv-03-04-4"
+   },
+   {
+    "part": "en-ko-26-how-much-d5",
+    "line": "conv-03-04-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-27-how-far",
+  "talk": "talk-05-03",
+  "parts": [
+   {
+    "part": "en-ko-27-how-far-d1",
+    "line": "conv-05-03-1"
+   },
+   {
+    "part": "en-ko-27-how-far-d2",
+    "line": "conv-05-03-2"
+   },
+   {
+    "part": "en-ko-27-how-far-d3",
+    "line": "conv-05-03-3"
+   },
+   {
+    "part": "en-ko-27-how-far-d4",
+    "line": "conv-05-03-5"
+   },
+   {
+    "part": "en-ko-27-how-far-d5",
+    "line": "conv-05-03-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-28-a-train-ticket",
+  "talk": "talk-05-06",
+  "parts": [
+   {
+    "part": "en-ko-28-a-train-ticket-d1",
+    "line": "conv-05-06-1"
+   },
+   {
+    "part": "en-ko-28-a-train-ticket-d2",
+    "line": "conv-05-06-2"
+   },
+   {
+    "part": "en-ko-28-a-train-ticket-d3",
+    "line": "conv-05-06-3"
+   },
+   {
+    "part": "en-ko-28-a-train-ticket-d4",
+    "line": "conv-05-06-4"
+   },
+   {
+    "part": "en-ko-28-a-train-ticket-d5",
+    "line": "conv-05-06-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-29-a-taxi",
+  "talk": "talk-05-07",
+  "parts": [
+   {
+    "part": "en-ko-29-a-taxi-d1",
+    "line": "conv-05-07-1"
+   },
+   {
+    "part": "en-ko-29-a-taxi-d2",
+    "line": "conv-05-07-2"
+   },
+   {
+    "part": "en-ko-29-a-taxi-d3",
+    "line": "conv-05-07-3"
+   },
+   {
+    "part": "en-ko-29-a-taxi-d4",
+    "line": "conv-05-07-4"
+   },
+   {
+    "part": "en-ko-29-a-taxi-d5",
+    "line": "conv-05-07-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-30-opening-times",
+  "talk": "talk-06-03",
+  "parts": [
+   {
+    "part": "en-ko-30-opening-times-d1",
+    "line": "conv-06-03-1"
+   },
+   {
+    "part": "en-ko-30-opening-times-d2",
+    "line": "conv-06-03-2"
+   },
+   {
+    "part": "en-ko-30-opening-times-d3",
+    "line": "conv-06-03-3"
+   },
+   {
+    "part": "en-ko-30-opening-times-d4",
+    "line": "conv-06-03-4"
+   },
+   {
+    "part": "en-ko-30-opening-times-d5",
+    "line": "conv-06-03-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-31-my-morning",
+  "talk": "talk-07-01",
+  "parts": [
+   {
+    "part": "en-ko-31-my-morning-d1",
+    "line": "conv-07-01-1"
+   },
+   {
+    "part": "en-ko-31-my-morning-d2",
+    "line": "conv-07-01-2"
+   },
+   {
+    "part": "en-ko-31-my-morning-d3",
+    "line": "conv-07-01-3"
+   },
+   {
+    "part": "en-ko-31-my-morning-d4",
+    "line": "conv-07-01-4"
+   },
+   {
+    "part": "en-ko-31-my-morning-d5",
+    "line": "conv-07-01-5"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-32-my-evening",
+  "talk": "talk-07-02",
+  "parts": [
+   {
+    "part": "en-ko-32-my-evening-d1",
+    "line": "conv-07-02-1"
+   },
+   {
+    "part": "en-ko-32-my-evening-d2",
+    "line": "conv-07-02-2"
+   },
+   {
+    "part": "en-ko-32-my-evening-d3",
+    "line": "conv-07-02-3"
+   },
+   {
+    "part": "en-ko-32-my-evening-d4",
+    "line": "conv-07-02-4"
+   },
+   {
+    "part": "en-ko-32-my-evening-d5",
+    "line": "conv-07-02-6"
+   }
+  ]
+ },
+ {
+  "lesson": "en-ko-33-good-evening",
+  "talk": "talk-01-02",
+  "parts": [
+   {
+    "part": "en-ko-33-good-evening-d1",
+    "line": "conv-01-02-1"
+   },
+   {
+    "part": "en-ko-33-good-evening-d2",
+    "line": "conv-01-02-3"
+   },
+   {
+    "part": "en-ko-33-good-evening-d3",
+    "line": "conv-01-02-4"
+   },
+   {
+    "part": "en-ko-33-good-evening-d4",
+    "line": "conv-01-02-5"
+   },
+   {
+    "part": "en-ko-33-good-evening-d5",
+    "line": "conv-01-02-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-21-my-name-is",
+  "talk": "talk-01-03",
+  "parts": [
+   {
+    "part": "ko-en-21-my-name-is-d1",
+    "line": "conv-01-03-1"
+   },
+   {
+    "part": "ko-en-21-my-name-is-d2",
+    "line": "conv-01-03-3"
+   },
+   {
+    "part": "ko-en-21-my-name-is-d3",
+    "line": "conv-01-03-4"
+   },
+   {
+    "part": "ko-en-21-my-name-is-d4",
+    "line": "conv-01-03-5"
+   },
+   {
+    "part": "ko-en-21-my-name-is-d5",
+    "line": "conv-01-03-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-22-meeting-a-neighbor",
+  "talk": "talk-01-10",
+  "parts": [
+   {
+    "part": "ko-en-22-meeting-a-neighbor-d1",
+    "line": "conv-01-10-2"
+   },
+   {
+    "part": "ko-en-22-meeting-a-neighbor-d2",
+    "line": "conv-01-10-3"
+   },
+   {
+    "part": "ko-en-22-meeting-a-neighbor-d3",
+    "line": "conv-01-10-7"
+   },
+   {
+    "part": "ko-en-22-meeting-a-neighbor-d4",
+    "line": "conv-01-10-9"
+   },
+   {
+    "part": "ko-en-22-meeting-a-neighbor-d5",
+    "line": "conv-01-10-11"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-23-where-are-you-from",
+  "talk": "talk-02-01",
+  "parts": [
+   {
+    "part": "ko-en-23-where-are-you-from-d1",
+    "line": "conv-02-01-1"
+   },
+   {
+    "part": "ko-en-23-where-are-you-from-d2",
+    "line": "conv-02-01-2"
+   },
+   {
+    "part": "ko-en-23-where-are-you-from-d3",
+    "line": "conv-02-01-3"
+   },
+   {
+    "part": "ko-en-23-where-are-you-from-d4",
+    "line": "conv-02-01-4"
+   },
+   {
+    "part": "ko-en-23-where-are-you-from-d5",
+    "line": "conv-02-01-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-24-numbers-to-ten",
+  "talk": "talk-02-03",
+  "parts": [
+   {
+    "part": "ko-en-24-numbers-to-ten-d1",
+    "line": "conv-02-03-1"
+   },
+   {
+    "part": "ko-en-24-numbers-to-ten-d2",
+    "line": "conv-02-03-2"
+   },
+   {
+    "part": "ko-en-24-numbers-to-ten-d3",
+    "line": "conv-02-03-3"
+   },
+   {
+    "part": "ko-en-24-numbers-to-ten-d4",
+    "line": "conv-02-03-4"
+   },
+   {
+    "part": "ko-en-24-numbers-to-ten-d5",
+    "line": "conv-02-03-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-25-how-old",
+  "talk": "talk-02-04",
+  "parts": [
+   {
+    "part": "ko-en-25-how-old-d1",
+    "line": "conv-02-04-1"
+   },
+   {
+    "part": "ko-en-25-how-old-d2",
+    "line": "conv-02-04-2"
+   },
+   {
+    "part": "ko-en-25-how-old-d3",
+    "line": "conv-02-04-3"
+   },
+   {
+    "part": "ko-en-25-how-old-d4",
+    "line": "conv-02-04-4"
+   },
+   {
+    "part": "ko-en-25-how-old-d5",
+    "line": "conv-02-04-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-26-my-family",
+  "talk": "talk-02-06",
+  "parts": [
+   {
+    "part": "ko-en-26-my-family-d1",
+    "line": "conv-02-06-1"
+   },
+   {
+    "part": "ko-en-26-my-family-d2",
+    "line": "conv-02-06-2"
+   },
+   {
+    "part": "ko-en-26-my-family-d3",
+    "line": "conv-02-06-3"
+   },
+   {
+    "part": "ko-en-26-my-family-d4",
+    "line": "conv-02-06-5"
+   },
+   {
+    "part": "ko-en-26-my-family-d5",
+    "line": "conv-02-06-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-27-numbers-to-100",
+  "talk": "talk-02-08",
+  "parts": [
+   {
+    "part": "ko-en-27-numbers-to-100-d1",
+    "line": "conv-02-08-1"
+   },
+   {
+    "part": "ko-en-27-numbers-to-100-d2",
+    "line": "conv-02-08-2"
+   },
+   {
+    "part": "ko-en-27-numbers-to-100-d3",
+    "line": "conv-02-08-3"
+   },
+   {
+    "part": "ko-en-27-numbers-to-100-d4",
+    "line": "conv-02-08-4"
+   },
+   {
+    "part": "ko-en-27-numbers-to-100-d5",
+    "line": "conv-02-08-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-28-sorry",
+  "talk": "talk-01-06",
+  "parts": [
+   {
+    "part": "ko-en-28-sorry-d1",
+    "line": "conv-01-06-1"
+   },
+   {
+    "part": "ko-en-28-sorry-d2",
+    "line": "conv-01-06-2"
+   },
+   {
+    "part": "ko-en-28-sorry-d3",
+    "line": "conv-01-06-3"
+   },
+   {
+    "part": "ko-en-28-sorry-d4",
+    "line": "conv-01-06-4"
+   },
+   {
+    "part": "ko-en-28-sorry-d5",
+    "line": "conv-01-06-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-29-i-dont-understand",
+  "talk": "talk-01-08",
+  "parts": [
+   {
+    "part": "ko-en-29-i-dont-understand-d1",
+    "line": "conv-01-08-1"
+   },
+   {
+    "part": "ko-en-29-i-dont-understand-d2",
+    "line": "conv-01-08-2"
+   },
+   {
+    "part": "ko-en-29-i-dont-understand-d3",
+    "line": "conv-01-08-3"
+   },
+   {
+    "part": "ko-en-29-i-dont-understand-d4",
+    "line": "conv-01-08-4"
+   },
+   {
+    "part": "ko-en-29-i-dont-understand-d5",
+    "line": "conv-01-08-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-30-say-it-again",
+  "talk": "talk-01-09",
+  "parts": [
+   {
+    "part": "ko-en-30-say-it-again-d1",
+    "line": "conv-01-09-1"
+   },
+   {
+    "part": "ko-en-30-say-it-again-d2",
+    "line": "conv-01-09-2"
+   },
+   {
+    "part": "ko-en-30-say-it-again-d3",
+    "line": "conv-01-09-3"
+   },
+   {
+    "part": "ko-en-30-say-it-again-d4",
+    "line": "conv-01-09-4"
+   },
+   {
+    "part": "ko-en-30-say-it-again-d5",
+    "line": "conv-01-09-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-31-a-table-for-two",
+  "talk": "talk-03-02",
+  "parts": [
+   {
+    "part": "ko-en-31-a-table-for-two-d1",
+    "line": "conv-03-02-1"
+   },
+   {
+    "part": "ko-en-31-a-table-for-two-d2",
+    "line": "conv-03-02-2"
+   },
+   {
+    "part": "ko-en-31-a-table-for-two-d3",
+    "line": "conv-03-02-3"
+   },
+   {
+    "part": "ko-en-31-a-table-for-two-d4",
+    "line": "conv-03-02-4"
+   },
+   {
+    "part": "ko-en-31-a-table-for-two-d5",
+    "line": "conv-03-02-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-32-what-do-you-recommend",
+  "talk": "talk-03-03",
+  "parts": [
+   {
+    "part": "ko-en-32-what-do-you-recommend-d1",
+    "line": "conv-03-03-1"
+   },
+   {
+    "part": "ko-en-32-what-do-you-recommend-d2",
+    "line": "conv-03-03-2"
+   },
+   {
+    "part": "ko-en-32-what-do-you-recommend-d3",
+    "line": "conv-03-03-3"
+   },
+   {
+    "part": "ko-en-32-what-do-you-recommend-d4",
+    "line": "conv-03-03-4"
+   },
+   {
+    "part": "ko-en-32-what-do-you-recommend-d5",
+    "line": "conv-03-03-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-33-how-much",
+  "talk": "talk-03-04",
+  "parts": [
+   {
+    "part": "ko-en-33-how-much-d1",
+    "line": "conv-03-04-1"
+   },
+   {
+    "part": "ko-en-33-how-much-d2",
+    "line": "conv-03-04-2"
+   },
+   {
+    "part": "ko-en-33-how-much-d3",
+    "line": "conv-03-04-3"
+   },
+   {
+    "part": "ko-en-33-how-much-d4",
+    "line": "conv-03-04-4"
+   },
+   {
+    "part": "ko-en-33-how-much-d5",
+    "line": "conv-03-04-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-34-how-far",
+  "talk": "talk-05-03",
+  "parts": [
+   {
+    "part": "ko-en-34-how-far-d1",
+    "line": "conv-05-03-1"
+   },
+   {
+    "part": "ko-en-34-how-far-d2",
+    "line": "conv-05-03-2"
+   },
+   {
+    "part": "ko-en-34-how-far-d3",
+    "line": "conv-05-03-3"
+   },
+   {
+    "part": "ko-en-34-how-far-d4",
+    "line": "conv-05-03-5"
+   },
+   {
+    "part": "ko-en-34-how-far-d5",
+    "line": "conv-05-03-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-35-a-train-ticket",
+  "talk": "talk-05-06",
+  "parts": [
+   {
+    "part": "ko-en-35-a-train-ticket-d1",
+    "line": "conv-05-06-1"
+   },
+   {
+    "part": "ko-en-35-a-train-ticket-d2",
+    "line": "conv-05-06-2"
+   },
+   {
+    "part": "ko-en-35-a-train-ticket-d3",
+    "line": "conv-05-06-3"
+   },
+   {
+    "part": "ko-en-35-a-train-ticket-d4",
+    "line": "conv-05-06-4"
+   },
+   {
+    "part": "ko-en-35-a-train-ticket-d5",
+    "line": "conv-05-06-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-36-a-taxi",
+  "talk": "talk-05-07",
+  "parts": [
+   {
+    "part": "ko-en-36-a-taxi-d1",
+    "line": "conv-05-07-1"
+   },
+   {
+    "part": "ko-en-36-a-taxi-d2",
+    "line": "conv-05-07-2"
+   },
+   {
+    "part": "ko-en-36-a-taxi-d3",
+    "line": "conv-05-07-3"
+   },
+   {
+    "part": "ko-en-36-a-taxi-d4",
+    "line": "conv-05-07-4"
+   },
+   {
+    "part": "ko-en-36-a-taxi-d5",
+    "line": "conv-05-07-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-37-opening-times",
+  "talk": "talk-06-03",
+  "parts": [
+   {
+    "part": "ko-en-37-opening-times-d1",
+    "line": "conv-06-03-1"
+   },
+   {
+    "part": "ko-en-37-opening-times-d2",
+    "line": "conv-06-03-2"
+   },
+   {
+    "part": "ko-en-37-opening-times-d3",
+    "line": "conv-06-03-3"
+   },
+   {
+    "part": "ko-en-37-opening-times-d4",
+    "line": "conv-06-03-4"
+   },
+   {
+    "part": "ko-en-37-opening-times-d5",
+    "line": "conv-06-03-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-38-my-morning",
+  "talk": "talk-07-01",
+  "parts": [
+   {
+    "part": "ko-en-38-my-morning-d1",
+    "line": "conv-07-01-1"
+   },
+   {
+    "part": "ko-en-38-my-morning-d2",
+    "line": "conv-07-01-2"
+   },
+   {
+    "part": "ko-en-38-my-morning-d3",
+    "line": "conv-07-01-3"
+   },
+   {
+    "part": "ko-en-38-my-morning-d4",
+    "line": "conv-07-01-4"
+   },
+   {
+    "part": "ko-en-38-my-morning-d5",
+    "line": "conv-07-01-5"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-39-my-evening",
+  "talk": "talk-07-02",
+  "parts": [
+   {
+    "part": "ko-en-39-my-evening-d1",
+    "line": "conv-07-02-1"
+   },
+   {
+    "part": "ko-en-39-my-evening-d2",
+    "line": "conv-07-02-2"
+   },
+   {
+    "part": "ko-en-39-my-evening-d3",
+    "line": "conv-07-02-3"
+   },
+   {
+    "part": "ko-en-39-my-evening-d4",
+    "line": "conv-07-02-4"
+   },
+   {
+    "part": "ko-en-39-my-evening-d5",
+    "line": "conv-07-02-6"
+   }
+  ]
+ },
+ {
+  "lesson": "ko-en-40-good-evening",
+  "talk": "talk-01-02",
+  "parts": [
+   {
+    "part": "ko-en-40-good-evening-d1",
+    "line": "conv-01-02-1"
+   },
+   {
+    "part": "ko-en-40-good-evening-d2",
+    "line": "conv-01-02-3"
+   },
+   {
+    "part": "ko-en-40-good-evening-d3",
+    "line": "conv-01-02-4"
+   },
+   {
+    "part": "ko-en-40-good-evening-d4",
+    "line": "conv-01-02-5"
+   },
+   {
+    "part": "ko-en-40-good-evening-d5",
+    "line": "conv-01-02-6"
+   }
+  ]
+ }
+]

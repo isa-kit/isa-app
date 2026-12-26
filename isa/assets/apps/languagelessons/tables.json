@@ -1,0 +1,80 @@
+{
+  "tables": [
+    {
+      "name": "pairs",
+      "label": "Language pairs",
+      "icon": "translate",
+      "description": "RETIRED (moved onto the shared lesson engine, 2026-12-12): Supported language pairs (Korean to English first, English to French second) for first-time setup and switching.",
+      "hidden": true
+    },
+    {
+      "name": "parts",
+      "label": "Parts",
+      "icon": "extension",
+      "description": "The engine PARTS table: one small piece of a lesson each (rule, steps, example, one typed or pick drill, repeat), with the pair it belongs to. Rows here are drafts."
+    },
+    {
+      "name": "lessons",
+      "label": "Lessons",
+      "icon": "account_tree",
+      "description": "The engine LESSONS table (shared lesson engine): each lesson is an ordered list of parts on a string, with a pair (ko>en, en>ko, en>fr). Rows here are drafts. Older text columns are kept but hidden."
+    },
+    {
+      "name": "lesson_parts",
+      "label": "Lesson parts",
+      "icon": "view_list",
+      "description": "RETIRED (moved onto the shared lesson engine, 2026-12-12): Five parts per lesson (rule, steps, example, drill, repeat), keyed by lessonId and pair.",
+      "hidden": true
+    },
+    {
+      "name": "drills",
+      "label": "Drill items",
+      "icon": "quiz",
+      "description": "RETIRED (moved onto the shared lesson engine, 2026-12-12): Typed, read, listen (stand-in), and speak (stand-in) drill lines with meaning and expected answer, keyed by lessonId and pair.",
+      "hidden": true
+    },
+    {
+      "name": "placement_checks",
+      "label": "Short level check",
+      "icon": "fact_check",
+      "description": "Five short level-check items per language pair for the First time screen."
+    },
+    {
+      "name": "today_cards",
+      "label": "More on offer",
+      "icon": "auto_stories",
+      "description": "Calm review offers and suggestion cards for Today (sample draft state; nothing locks, zero guilt wording)."
+    },
+    {
+      "name": "plan_days",
+      "label": "Weekly plan",
+      "icon": "calendar_month",
+      "description": "Optional weekly plan sessions; dropping or skipping days never locks lessons."
+    },
+    {
+      "name": "history",
+      "label": "Finished lessons",
+      "icon": "history",
+      "description": "Lessons finished before the lessons moved onto the shared engine (kept, shown on History). New tries are kept in \"tries\"."
+    },
+    {
+      "name": "prefs",
+      "label": "Preferences",
+      "icon": "settings",
+      "description": "Single-row local preferences for pair, level, optional plan state, history clear state, and kind streak suggestion."
+    },
+    {
+      "name": "tries",
+      "label": "Your tries",
+      "icon": "history",
+      "description": "Your record: one row per try at a part (when, which part and lesson, how it went). Local to this device, never synced."
+    },
+    {
+      "name": "progress",
+      "label": "Saved progress",
+      "icon": "bookmark",
+      "description": "What the Language Lessons screen saves: one row per key, the value is that screen's own saved state (languages chosen, lessons done, reviews). Kept here so it is yours and backs up like any row.",
+      "hidden": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "tables": [
+    {
+      "name": "entries",
+      "label": "Canvases",
+      "icon": "space_dashboard",
+      "description": "Each canvas (a board) and what it holds: its frames, each frame's versions, and comments. The same rows the Dispatch design board uses, so one tool shows both."
+    },
+    {
+      "name": "relations",
+      "label": "Links",
+      "icon": "hub",
+      "hidden": true,
+      "description": "What holds what: a canvas holds its frames, a frame its versions."
+    }
+  ]
+}

@@ -1,0 +1,1063 @@
+{
+  "plan": "conv-everyday",
+  "row": 6,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Days of the week",
+        "ko": "요일",
+        "fr": "Les jours de la semaine",
+        "de": "Die Wochentage",
+        "ja": "曜日"
+      },
+      "setting": {
+        "en": "You and a friend talk about the days and pick one to meet.",
+        "ko": "친구와 요일 이야기를 하며 만날 날을 골라요.",
+        "fr": "Vous parlez des jours avec un ami et choisissez un jour pour vous voir.",
+        "de": "Sie sprechen mit einem Freund über die Tage und wählen einen zum Treffen.",
+        "ja": "友達と曜日の話をして、会う日を決めます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-01-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What day is it today?",
+            "ko": "오늘 무슨 요일이에요?",
+            "fr": "Quel jour on est aujourd'hui ?",
+            "de": "Welcher Tag ist heute?",
+            "ja": "今日は何曜日ですか？"
+          }
+        },
+        {
+          "id": "conv-06-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Today is Monday.",
+            "ko": "오늘은 월요일이에요.",
+            "fr": "Aujourd'hui, c'est lundi.",
+            "de": "Heute ist Montag.",
+            "ja": "今日は月曜日です。"
+          }
+        },
+        {
+          "id": "conv-06-01-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "And tomorrow is Tuesday.",
+            "ko": "그럼 내일은 화요일이에요.",
+            "fr": "Et demain, c'est mardi.",
+            "de": "Und morgen ist Dienstag.",
+            "ja": "明日は火曜日です。"
+          }
+        },
+        {
+          "id": "conv-06-01-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Are you free on Wednesday?",
+            "ko": "수요일에 시간 있어요?",
+            "fr": "Tu es libre mercredi ?",
+            "de": "Hast du am Mittwoch Zeit?",
+            "ja": "水曜日は空いていますか？"
+          }
+        },
+        {
+          "id": "conv-06-01-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, I'm free on Wednesday.",
+            "ko": "네, 수요일은 괜찮아요.",
+            "fr": "Oui, je suis libre mercredi.",
+            "de": "Ja, am Mittwoch habe ich Zeit.",
+            "ja": "はい、水曜日は大丈夫です。"
+          }
+        },
+        {
+          "id": "conv-06-01-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good! See you on Wednesday.",
+            "ko": "좋아요! 수요일에 봐요.",
+            "fr": "Super ! À mercredi.",
+            "de": "Gut! Bis Mittwoch.",
+            "ja": "よかった！では水曜日に。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "What time is it?",
+        "ko": "지금 몇 시예요?",
+        "fr": "Quelle heure est-il ?",
+        "de": "Wie spät ist es?",
+        "ja": "今、何時？"
+      },
+      "setting": {
+        "en": "You tell a friend the time and when you go home.",
+        "ko": "친구에게 지금 시간과 집에 가는 시간을 말해요.",
+        "fr": "Vous dites l'heure à un ami et l'heure de votre départ.",
+        "de": "Sie sagen einem Freund die Uhrzeit und wann Sie nach Hause gehen.",
+        "ja": "友達に時刻と帰る時間を伝えます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-02-1",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "What time is it?",
+            "ko": "지금 몇 시예요?",
+            "fr": "Il est quelle heure ?",
+            "de": "Wie spät ist es?",
+            "ja": "今、何時ですか？"
+          }
+        },
+        {
+          "id": "conv-06-02-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "It's three o'clock.",
+            "ko": "세 시예요.",
+            "fr": "Il est trois heures.",
+            "de": "Es ist drei Uhr.",
+            "ja": "3時です。"
+          }
+        },
+        {
+          "id": "conv-06-02-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Is it already three?",
+            "ko": "벌써 세 시예요?",
+            "fr": "Il est déjà trois heures ?",
+            "de": "Schon drei Uhr?",
+            "ja": "もう3時ですか？"
+          }
+        },
+        {
+          "id": "conv-06-02-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes. I go home at half past four.",
+            "ko": "네. 저는 네 시 반에 집에 가요.",
+            "fr": "Oui. Je rentre à quatre heures et demie.",
+            "de": "Ja. Ich gehe um halb fünf nach Hause.",
+            "ja": "はい。私は4時半に帰ります。"
+          }
+        },
+        {
+          "id": "conv-06-02-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Me too. Let's go together.",
+            "ko": "저도요. 같이 가요.",
+            "fr": "Moi aussi. Rentrons ensemble.",
+            "de": "Ich auch. Lass uns zusammen gehen.",
+            "ja": "私もです。いっしょに帰りましょう。"
+          }
+        },
+        {
+          "id": "conv-06-02-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good idea. See you at half past four.",
+            "ko": "좋아요. 네 시 반에 봐요.",
+            "fr": "Bonne idée. À quatre heures et demie.",
+            "de": "Gute Idee. Bis halb fünf.",
+            "ja": "いいですね。では4時半に。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "Opening times",
+        "ko": "영업시간",
+        "fr": "Les horaires d'ouverture",
+        "de": "Öffnungszeiten",
+        "ja": "営業時間"
+      },
+      "setting": {
+        "en": "You ask a friend when the shop opens and closes.",
+        "ko": "친구에게 가게가 몇 시에 열고 닫는지 물어봐요.",
+        "fr": "Vous demandez à un ami à quelle heure le magasin ouvre et ferme.",
+        "de": "Sie fragen einen Freund, wann der Laden öffnet und schließt.",
+        "ja": "友達にお店が何時に開いて閉まるか聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-03-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "What time does the shop open?",
+            "ko": "가게는 몇 시에 열어요?",
+            "fr": "À quelle heure ouvre le magasin ?",
+            "de": "Um wie viel Uhr öffnet der Laden?",
+            "ja": "お店は何時に開きますか？"
+          }
+        },
+        {
+          "id": "conv-06-03-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "It opens at nine o'clock.",
+            "ko": "아홉 시에 열어요.",
+            "fr": "Il ouvre à neuf heures.",
+            "de": "Er öffnet um neun Uhr.",
+            "ja": "9時に開きます。"
+          }
+        },
+        {
+          "id": "conv-06-03-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "And what time does it close?",
+            "ko": "몇 시에 닫아요?",
+            "fr": "Et il ferme à quelle heure ?",
+            "de": "Und wann schließt er?",
+            "ja": "何時に閉まりますか？"
+          }
+        },
+        {
+          "id": "conv-06-03-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It closes at six in the evening.",
+            "ko": "저녁 여섯 시에 닫아요.",
+            "fr": "Il ferme à dix-huit heures.",
+            "de": "Er schließt um achtzehn Uhr.",
+            "ja": "夕方6時に閉まります。"
+          }
+        },
+        {
+          "id": "conv-06-03-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Is it open on Sunday?",
+            "ko": "일요일에도 열어요?",
+            "fr": "Il est ouvert le dimanche ?",
+            "de": "Hat er sonntags geöffnet?",
+            "ja": "日曜日も開いていますか？"
+          }
+        },
+        {
+          "id": "conv-06-03-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "No, it's closed on Sunday.",
+            "ko": "아니요, 일요일은 쉬어요.",
+            "fr": "Non, il est fermé le dimanche.",
+            "de": "Nein, sonntags ist er geschlossen.",
+            "ja": "いいえ、日曜日は休みです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "Making a plan",
+        "ko": "약속 잡기",
+        "fr": "Faire un projet",
+        "de": "Etwas verabreden",
+        "ja": "約束をする"
+      },
+      "setting": {
+        "en": "You make a plan with a friend for Saturday.",
+        "ko": "친구와 토요일 약속을 잡아요.",
+        "fr": "Vous faites un projet avec un ami pour samedi.",
+        "de": "Sie verabreden sich mit einem Freund für Samstag.",
+        "ja": "友達と土曜日の約束をします。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-04-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Are you free on Saturday?",
+            "ko": "토요일에 시간 있어요?",
+            "fr": "Tu es libre samedi ?",
+            "de": "Hast du am Samstag Zeit?",
+            "ja": "土曜日は空いていますか？"
+          }
+        },
+        {
+          "id": "conv-06-04-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'm free all day.",
+            "ko": "네, 하루 종일 괜찮아요.",
+            "fr": "Oui, je suis libre toute la journée.",
+            "de": "Ja, ich habe den ganzen Tag Zeit.",
+            "ja": "はい、一日中空いています。"
+          }
+        },
+        {
+          "id": "conv-06-04-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Let's go to the park.",
+            "ko": "공원에 가요.",
+            "fr": "Allons au parc.",
+            "de": "Lass uns in den Park gehen.",
+            "ja": "公園に行きましょう。"
+          }
+        },
+        {
+          "id": "conv-06-04-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good idea. What time?",
+            "ko": "좋아요. 몇 시에요?",
+            "fr": "Bonne idée. À quelle heure ?",
+            "de": "Gute Idee. Um wie viel Uhr?",
+            "ja": "いいですね。何時にしますか？"
+          }
+        },
+        {
+          "id": "conv-06-04-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "At eleven o'clock.",
+            "ko": "열한 시에요.",
+            "fr": "À onze heures.",
+            "de": "Um elf Uhr.",
+            "ja": "11時はどうですか？"
+          }
+        },
+        {
+          "id": "conv-06-04-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Perfect. See you on Saturday at eleven.",
+            "ko": "좋아요. 토요일 열한 시에 봐요.",
+            "fr": "Parfait. À samedi, onze heures.",
+            "de": "Perfekt. Bis Samstag um elf.",
+            "ja": "いいですね。では土曜日の11時に。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "An invitation",
+        "ko": "초대",
+        "fr": "Une invitation",
+        "de": "Eine Einladung",
+        "ja": "招待"
+      },
+      "setting": {
+        "en": "You invite a friend to dinner.",
+        "ko": "친구를 저녁 식사에 초대해요.",
+        "fr": "Vous invitez un ami à dîner.",
+        "de": "Sie laden einen Freund zum Abendessen ein.",
+        "ja": "友達を夕食に招待します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-06-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Would you like to come to dinner?",
+            "ko": "저녁 먹으러 올래요?",
+            "fr": "Tu veux venir dîner ?",
+            "de": "Möchtest du zum Abendessen kommen?",
+            "ja": "夕食に来ませんか？"
+          }
+        },
+        {
+          "id": "conv-06-06-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Oh, thank you! When?",
+            "ko": "아, 고마워요! 언제요?",
+            "fr": "Oh, merci ! Quand ?",
+            "de": "Oh, danke! Wann?",
+            "ja": "わあ、ありがとう！いつですか？"
+          }
+        },
+        {
+          "id": "conv-06-06-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "On Friday at seven o'clock.",
+            "ko": "금요일 일곱 시에요.",
+            "fr": "Vendredi à dix-neuf heures.",
+            "de": "Am Freitag um sieben Uhr.",
+            "ja": "金曜日の7時です。"
+          }
+        },
+        {
+          "id": "conv-06-06-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, I'd love to!",
+            "ko": "네, 좋아요!",
+            "fr": "Oui, avec plaisir !",
+            "de": "Ja, sehr gern!",
+            "ja": "はい、ぜひ！"
+          }
+        },
+        {
+          "id": "conv-06-06-5",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Do you like soup? I'll cook.",
+            "ko": "수프 좋아해요? 제가 만들게요.",
+            "fr": "Tu aimes la soupe ? Je cuisine.",
+            "de": "Magst du Suppe? Ich koche.",
+            "ja": "スープは好きですか？私が作ります。"
+          }
+        },
+        {
+          "id": "conv-06-06-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I love it. Thank you for inviting me.",
+            "ko": "아주 좋아해요. 초대해 줘서 고마워요.",
+            "fr": "J'adore. Merci de m'inviter.",
+            "de": "Sehr gern. Danke für die Einladung.",
+            "ja": "大好きです。誘ってくれてありがとう。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "Saying no kindly",
+        "ko": "정중하게 거절하기",
+        "fr": "Refuser gentiment",
+        "de": "Freundlich Nein sagen",
+        "ja": "やんわり断る"
+      },
+      "setting": {
+        "en": "A friend invites you, but you cannot come.",
+        "ko": "친구가 초대하는데 갈 수 없어요.",
+        "fr": "Un ami vous invite, mais vous ne pouvez pas venir.",
+        "de": "Ein Freund lädt Sie ein, aber Sie können nicht kommen.",
+        "ja": "友達に誘われましたが、行けません。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-07-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Would you like to go to the park on Sunday?",
+            "ko": "일요일에 공원에 갈래요?",
+            "fr": "Tu veux aller au parc dimanche ?",
+            "de": "Hast du Lust, am Sonntag in den Park zu gehen?",
+            "ja": "日曜日に公園に行きませんか？"
+          }
+        },
+        {
+          "id": "conv-06-07-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you, but I can't on Sunday.",
+            "ko": "고맙지만 일요일은 안 돼요.",
+            "fr": "Merci, mais dimanche, je ne peux pas.",
+            "de": "Danke, aber am Sonntag kann ich nicht.",
+            "ja": "ありがとう。でも日曜日は行けません。"
+          }
+        },
+        {
+          "id": "conv-06-07-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Oh. Are you busy?",
+            "ko": "아, 바빠요?",
+            "fr": "Ah. Tu es occupé ?",
+            "de": "Oh. Bist du beschäftigt?",
+            "ja": "そうですか。忙しいですか？"
+          }
+        },
+        {
+          "id": "conv-06-07-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'm sorry. I have work.",
+            "ko": "네, 미안해요. 일이 있어요.",
+            "fr": "Oui, pardon. J'ai du travail.",
+            "de": "Ja, tut mir leid. Ich muss arbeiten.",
+            "ja": "はい、ごめんなさい。仕事があります。"
+          }
+        },
+        {
+          "id": "conv-06-07-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "That's okay. Maybe next time?",
+            "ko": "괜찮아요. 다음에 같이 가요.",
+            "fr": "Ce n'est pas grave. Peut-être une autre fois ?",
+            "de": "Kein Problem. Vielleicht ein anderes Mal?",
+            "ja": "大丈夫です。また今度どうですか？"
+          }
+        },
+        {
+          "id": "conv-06-07-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'd like that. Thank you for asking.",
+            "ko": "네, 좋아요. 물어봐 줘서 고마워요.",
+            "fr": "Oui, avec plaisir. Merci de me l'avoir proposé.",
+            "de": "Ja, sehr gern. Danke für die Einladung.",
+            "ja": "はい、ぜひ。誘ってくれてありがとう。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "Changing the time",
+        "ko": "시간 바꾸기",
+        "fr": "Changer l'heure",
+        "de": "Die Zeit ändern",
+        "ja": "時間を変える"
+      },
+      "setting": {
+        "en": "You ask a friend to move your meeting to another time.",
+        "ko": "친구에게 약속 시간을 바꿔 달라고 해요.",
+        "fr": "Vous demandez à un ami de déplacer votre rendez-vous.",
+        "de": "Sie bitten einen Freund, Ihr Treffen zu verschieben.",
+        "ja": "友達に約束の時間を変えてもらいます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-08-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can we change the time?",
+            "ko": "시간을 바꿀 수 있을까요?",
+            "fr": "On peut changer l'heure ?",
+            "de": "Können wir die Zeit ändern?",
+            "ja": "時間を変えてもいいですか？"
+          }
+        },
+        {
+          "id": "conv-06-08-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Sure. What's the problem?",
+            "ko": "그럼요. 무슨 일이에요?",
+            "fr": "Bien sûr. Il y a un problème ?",
+            "de": "Klar. Was ist los?",
+            "ja": "もちろん。何かありましたか？"
+          }
+        },
+        {
+          "id": "conv-06-08-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I have work at eleven.",
+            "ko": "열한 시에 일이 있어요.",
+            "fr": "J'ai du travail à onze heures.",
+            "de": "Ich muss um elf Uhr arbeiten.",
+            "ja": "11時に仕事があります。"
+          }
+        },
+        {
+          "id": "conv-06-08-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Then let's meet at one o'clock.",
+            "ko": "그럼 한 시에 만나요.",
+            "fr": "Alors retrouvons-nous à treize heures.",
+            "de": "Dann treffen wir uns um ein Uhr.",
+            "ja": "じゃあ、1時に会いましょう。"
+          }
+        },
+        {
+          "id": "conv-06-08-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, one o'clock is good.",
+            "ko": "네, 한 시가 좋아요.",
+            "fr": "Oui, treize heures, c'est bien.",
+            "de": "Ja, ein Uhr passt gut.",
+            "ja": "はい、1時で大丈夫です。"
+          }
+        },
+        {
+          "id": "conv-06-08-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Great. See you on Saturday.",
+            "ko": "좋아요. 토요일에 봐요.",
+            "fr": "Très bien. À samedi.",
+            "de": "Gut. Bis Samstag.",
+            "ja": "よかった。では土曜日に。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Canceling a plan",
+        "ko": "약속 취소하기",
+        "fr": "Annuler un projet",
+        "de": "Eine Verabredung absagen",
+        "ja": "約束のキャンセル"
+      },
+      "setting": {
+        "en": "You are not well, so you cancel and set a new day.",
+        "ko": "몸이 안 좋아서 약속을 취소하고 새 날짜를 잡아요.",
+        "fr": "Vous n'allez pas bien, alors vous annulez et proposez un autre jour.",
+        "de": "Sie fühlen sich nicht gut, sagen ab und verabreden einen neuen Tag.",
+        "ja": "体調が悪いので約束をキャンセルして、別の日を決めます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-09-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm sorry, I have to cancel.",
+            "ko": "미안해요, 취소해야 해요.",
+            "fr": "Pardon, je dois annuler.",
+            "de": "Es tut mir leid, ich muss absagen.",
+            "ja": "ごめんなさい、キャンセルしなければなりません。"
+          }
+        },
+        {
+          "id": "conv-06-09-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Oh no. What happened?",
+            "ko": "어머, 무슨 일이에요?",
+            "fr": "Oh non. Que s'est-il passé ?",
+            "de": "Oh nein. Was ist passiert?",
+            "ja": "えっ、どうしたんですか？"
+          }
+        },
+        {
+          "id": "conv-06-09-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm not well today.",
+            "ko": "오늘 몸이 안 좋아요.",
+            "fr": "Je ne me sens pas bien aujourd'hui.",
+            "de": "Mir geht es heute nicht gut.",
+            "ja": "今日は体調が悪いです。"
+          }
+        },
+        {
+          "id": "conv-06-09-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Don't worry. Rest well.",
+            "ko": "걱정 마요. 푹 쉬어요.",
+            "fr": "Ne t'inquiète pas. Repose-toi bien.",
+            "de": "Keine Sorge. Ruh dich gut aus.",
+            "ja": "心配しないで。ゆっくり休んでください。"
+          }
+        },
+        {
+          "id": "conv-06-09-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. Can we meet next week?",
+            "ko": "고마워요. 다음 주에 만날까요?",
+            "fr": "Merci. On se voit la semaine prochaine ?",
+            "de": "Danke. Treffen wir uns nächste Woche?",
+            "ja": "ありがとう。来週会えますか？"
+          }
+        },
+        {
+          "id": "conv-06-09-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Yes, of course. Get well soon!",
+            "ko": "네, 그럼요. 빨리 나아요!",
+            "fr": "Oui, bien sûr. Rétablis-toi vite !",
+            "de": "Ja, natürlich. Gute Besserung!",
+            "ja": "もちろん。早くよくなってくださいね。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "Planning a weekend",
+        "ko": "주말 계획",
+        "fr": "Organiser un week-end",
+        "de": "Das Wochenende planen",
+        "ja": "週末の計画"
+      },
+      "setting": {
+        "en": "You make a plan, change the time and say no kindly to an invitation.",
+        "ko": "약속을 잡고 시간을 바꾸고 초대를 정중하게 거절해요.",
+        "fr": "Vous faites un projet, changez l'heure et refusez gentiment une invitation.",
+        "de": "Sie verabreden sich, ändern die Zeit und lehnen eine Einladung freundlich ab.",
+        "ja": "約束をして、時間を変え、誘いをやんわり断ります。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-06-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Are you free on Saturday?",
+            "ko": "토요일에 시간 있어요?",
+            "fr": "Tu es libre samedi ?",
+            "de": "Hast du am Samstag Zeit?",
+            "ja": "土曜日は空いていますか？"
+          }
+        },
+        {
+          "id": "conv-06-10-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'm free all day.",
+            "ko": "네, 하루 종일 괜찮아요.",
+            "fr": "Oui, je suis libre toute la journée.",
+            "de": "Ja, ich habe den ganzen Tag Zeit.",
+            "ja": "はい、一日中空いています。"
+          }
+        },
+        {
+          "id": "conv-06-10-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Let's go to the park.",
+            "ko": "공원에 가요.",
+            "fr": "Allons au parc.",
+            "de": "Lass uns in den Park gehen.",
+            "ja": "公園に行きましょう。"
+          }
+        },
+        {
+          "id": "conv-06-10-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good idea. What time?",
+            "ko": "좋아요. 몇 시에요?",
+            "fr": "Bonne idée. À quelle heure ?",
+            "de": "Gute Idee. Um wie viel Uhr?",
+            "ja": "いいですね。何時にしますか？"
+          }
+        },
+        {
+          "id": "conv-06-10-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "At eleven o'clock.",
+            "ko": "열한 시에요.",
+            "fr": "À onze heures.",
+            "de": "Um elf Uhr.",
+            "ja": "11時はどうですか？"
+          }
+        },
+        {
+          "id": "conv-06-10-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can we change the time? I have work at eleven.",
+            "ko": "시간을 바꿀 수 있을까요? 열한 시에 일이 있어요.",
+            "fr": "On peut changer l'heure ? J'ai du travail à onze heures.",
+            "de": "Können wir die Zeit ändern? Ich muss um elf Uhr arbeiten.",
+            "ja": "時間を変えてもいいですか？11時に仕事があります。"
+          }
+        },
+        {
+          "id": "conv-06-10-7",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Sure. Then let's meet at one o'clock.",
+            "ko": "그럼요. 그럼 한 시에 만나요.",
+            "fr": "Bien sûr. Alors retrouvons-nous à treize heures.",
+            "de": "Klar. Dann treffen wir uns um ein Uhr.",
+            "ja": "もちろん。じゃあ、1時に会いましょう。"
+          }
+        },
+        {
+          "id": "conv-06-10-8",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Yes, one o'clock is good. Thank you.",
+            "ko": "네, 한 시가 좋아요. 고마워요.",
+            "fr": "Oui, treize heures, c'est bien. Merci.",
+            "de": "Ja, ein Uhr passt gut. Danke.",
+            "ja": "はい、1時で大丈夫です。ありがとう。"
+          }
+        },
+        {
+          "id": "conv-06-10-9",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Would you like to come to dinner on Sunday?",
+            "ko": "일요일에 저녁 먹으러 올래요?",
+            "fr": "Tu veux venir dîner dimanche ?",
+            "de": "Möchtest du am Sonntag zum Abendessen kommen?",
+            "ja": "日曜日に夕食に来ませんか？"
+          }
+        },
+        {
+          "id": "conv-06-10-10",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you, but I can't on Sunday.",
+            "ko": "고맙지만 일요일은 안 돼요.",
+            "fr": "Merci, mais dimanche, je ne peux pas.",
+            "de": "Danke, aber am Sonntag kann ich nicht.",
+            "ja": "ありがとう。でも日曜日は行けません。"
+          }
+        },
+        {
+          "id": "conv-06-10-11",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "That's okay. Maybe next time?",
+            "ko": "괜찮아요. 다음에 같이 해요.",
+            "fr": "Ce n'est pas grave. Peut-être une autre fois ?",
+            "de": "Kein Problem. Vielleicht ein anderes Mal?",
+            "ja": "大丈夫です。また今度どうですか？"
+          }
+        },
+        {
+          "id": "conv-06-10-12",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'd like that. See you on Saturday!",
+            "ko": "네, 좋아요. 토요일에 봐요!",
+            "fr": "Oui, avec plaisir. À samedi !",
+            "de": "Ja, sehr gern. Bis Samstag!",
+            "ja": "はい、ぜひ。では土曜日に！"
+          }
+        }
+      ]
+    }
+  ]
+}

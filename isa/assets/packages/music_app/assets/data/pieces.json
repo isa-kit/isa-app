@@ -1,0 +1,51 @@
+{
+ "what": "The five built-in piano pieces of Music Bench. All in C. Written for the app; Hanon (1873) and Beethoven (1824) are public domain. Their notes are in pieces-notes.dart.txt.",
+ "left_out": "Guitar, ukulele and trumpet starter pieces: this course is piano only.",
+ "pieces": [
+  {
+   "id": "example-fivefinger",
+   "title": "Five-finger warm-up in C",
+   "level": "First steps",
+   "bars": 8,
+   "time": "4/4",
+   "tempo": 80,
+   "fingering": "written on every note"
+  },
+  {
+   "id": "example-cscale",
+   "title": "C major scale, two octaves",
+   "level": "First steps",
+   "bars": 8,
+   "time": "4/4",
+   "tempo": 80,
+   "fingering": "written on every note"
+  },
+  {
+   "id": "example-hanon1",
+   "title": "Finger pattern after Hanon No. 1",
+   "level": "Easy",
+   "bars": 30,
+   "time": "2/4",
+   "tempo": 60,
+   "fingering": "written on every note"
+  },
+  {
+   "id": "example-odetojoy",
+   "title": "Ode to Joy",
+   "level": "First steps",
+   "bars": 16,
+   "time": "4/4",
+   "tempo": 120,
+   "fingering": "only the first note of some lines"
+  },
+  {
+   "id": "example-blues",
+   "title": "Twelve-bar blues in C",
+   "level": "Easy",
+   "bars": 12,
+   "time": "4/4",
+   "tempo": 96,
+   "fingering": "left hand only"
+  }
+ ]
+}

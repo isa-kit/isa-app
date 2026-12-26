@@ -1,0 +1,15 @@
+{
+  "id": "canvas",
+  "name": "Canvas",
+  "category": "Creative",
+  "description": "Open a canvas folder (a canvas.json and its pages), look at its boards, change them and save back to the same files.",
+  "icon": "space_dashboard",
+  "color": "#0F6F84",
+  "store": {
+    "type": "sqflite",
+    "namespace": "isan_canvas"
+  },
+  "seedVersion": "2026-12-08.canvas.1",
+  "seedContent": "initial-only",
+  "simpleFileChrome": true
+}

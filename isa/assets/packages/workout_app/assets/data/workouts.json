@@ -1,0 +1,401 @@
+[
+  {
+    "id": "first_workout",
+    "name": "First workout",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_01",
+      "ex_29",
+      "ex_23"
+    ],
+    "goals": [
+      "Overall health",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "full_body",
+    "name": "Full body",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_28",
+      "ex_03",
+      "ex_62",
+      "ex_97"
+    ],
+    "goals": [
+      "Overall health",
+      "Cardio",
+      "Fat loss",
+      "Endurance"
+    ]
+  },
+  {
+    "id": "upper_body",
+    "name": "Upper body",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_04",
+      "ex_10",
+      "ex_49",
+      "ex_20"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth"
+    ]
+  },
+  {
+    "id": "abs",
+    "name": "Abs",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_23",
+      "ex_25",
+      "ex_131"
+    ],
+    "goals": [
+      "Strength",
+      "Endurance",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "legs_and_glutes",
+    "name": "Legs and glutes",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_28",
+      "ex_26",
+      "ex_97"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth",
+      "Fat loss",
+      "Cardio"
+    ]
+  },
+  {
+    "id": "longer_holds",
+    "name": "Longer holds",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_24",
+      "ex_25",
+      "ex_30"
+    ],
+    "goals": [
+      "Endurance",
+      "Strength",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "six_minute_stretch",
+    "name": "Six-minute stretch",
+    "setsPerMove": 1,
+    "moveIds": [
+      "ex_71",
+      "ex_48",
+      "ex_87",
+      "ex_83"
+    ],
+    "goals": [
+      "Flexibility",
+      "Overall health",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "chest_wall",
+    "name": "Chest at the wall",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_01",
+      "ex_21",
+      "ex_03"
+    ],
+    "goals": [
+      "Strength",
+      "Endurance",
+      "Overall health",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "chest_weights",
+    "name": "Chest with dumbbells",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_04",
+      "ex_03",
+      "ex_120"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth",
+      "Endurance"
+    ]
+  },
+  {
+    "id": "back_standing",
+    "name": "Standing back",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_144",
+      "ex_145",
+      "ex_146",
+      "ex_147"
+    ],
+    "goals": [
+      "Overall health",
+      "Strength",
+      "Endurance",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "back_weights",
+    "name": "Back with dumbbells",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_10",
+      "ex_139",
+      "ex_145",
+      "ex_146"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth",
+      "Endurance",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "shoulders_standing",
+    "name": "Standing shoulders",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_16",
+      "ex_49",
+      "ex_144",
+      "ex_147"
+    ],
+    "goals": [
+      "Strength",
+      "Endurance",
+      "Overall health",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "shoulders_weights",
+    "name": "Shoulders with dumbbells",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_18",
+      "ex_17",
+      "ex_139"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth",
+      "Endurance"
+    ]
+  },
+  {
+    "id": "arms_standing",
+    "name": "Arms, nothing needed",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_20",
+      "ex_150",
+      "ex_151",
+      "ex_148",
+      "ex_149"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth",
+      "Endurance",
+      "Maintenance",
+      "Overall health"
+    ]
+  },
+  {
+    "id": "arms_weights",
+    "name": "Arms with dumbbells",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_19",
+      "ex_120",
+      "ex_151",
+      "ex_148"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth",
+      "Endurance"
+    ]
+  },
+  {
+    "id": "abs_standing",
+    "name": "Standing core",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_133",
+      "ex_62",
+      "ex_35"
+    ],
+    "goals": [
+      "Overall health",
+      "Endurance",
+      "Cardio",
+      "Fat loss",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "abs_weights",
+    "name": "Core and carry",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_125",
+      "ex_24",
+      "ex_25",
+      "ex_131"
+    ],
+    "goals": [
+      "Strength",
+      "Endurance",
+      "Overall health",
+      "Fat loss"
+    ]
+  },
+  {
+    "id": "legs_standing",
+    "name": "Standing legs",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_28",
+      "ex_97",
+      "ex_108",
+      "ex_33"
+    ],
+    "goals": [
+      "Strength",
+      "Endurance",
+      "Cardio",
+      "Fat loss",
+      "Overall health",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "legs_weights",
+    "name": "Legs with dumbbells",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_31",
+      "ex_32",
+      "ex_97",
+      "ex_33"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth",
+      "Fat loss",
+      "Endurance"
+    ]
+  },
+  {
+    "id": "full_body_gentle",
+    "name": "Wall and chair full body",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_01",
+      "ex_144",
+      "ex_29",
+      "ex_30"
+    ],
+    "goals": [
+      "Overall health",
+      "Strength",
+      "Endurance",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "full_body_weights",
+    "name": "Full body with dumbbells",
+    "setsPerMove": 2,
+    "moveIds": [
+      "ex_31",
+      "ex_04",
+      "ex_10",
+      "ex_32",
+      "ex_18"
+    ],
+    "goals": [
+      "Strength",
+      "Muscle growth",
+      "Fat loss",
+      "Overall health",
+      "Cardio",
+      "Endurance"
+    ]
+  },
+  {
+    "id": "standing_stretch",
+    "name": "Standing stretch",
+    "setsPerMove": 1,
+    "moveIds": [
+      "ex_83",
+      "ex_52",
+      "ex_56",
+      "ex_71"
+    ],
+    "goals": [
+      "Flexibility",
+      "Overall health",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "wall_stretch",
+    "name": "Wall and floor stretch",
+    "setsPerMove": 1,
+    "moveIds": [
+      "ex_48",
+      "ex_87",
+      "ex_74",
+      "ex_52",
+      "ex_56"
+    ],
+    "goals": [
+      "Flexibility",
+      "Overall health",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "warm_up",
+    "name": "Five-minute warm-up",
+    "setsPerMove": 1,
+    "moveIds": [
+      "ex_62",
+      "ex_16",
+      "ex_35",
+      "ex_28",
+      "ex_80"
+    ],
+    "goals": [
+      "Cardio",
+      "Overall health",
+      "Fat loss",
+      "Endurance",
+      "Maintenance"
+    ]
+  }
+]

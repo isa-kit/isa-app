@@ -1,0 +1,2225 @@
+{
+  "plan": "read-levels",
+  "row": 8,
+  "level": 4,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "An email from a friend",
+        "ko": "친구에게서 온 이메일",
+        "fr": "Un e-mail d'un ami",
+        "de": "Eine E-Mail von einem Freund",
+        "ja": "友だちからのメール"
+      },
+      "form": "email",
+      "sentences": [
+        {
+          "id": "read-08-01-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hi Mina,",
+            "ko": "미나에게,",
+            "fr": "Salut Mina,",
+            "de": "Hallo Mina,",
+            "ja": "ミナへ"
+          }
+        },
+        {
+          "id": "read-08-01-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "How are you?",
+            "ko": "잘 지내요?",
+            "fr": "Comment vas-tu ?",
+            "de": "Wie geht es dir?",
+            "ja": "元気ですか。"
+          }
+        },
+        {
+          "id": "read-08-01-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I hope your week was good.",
+            "ko": "한 주 잘 보냈기를 바라요.",
+            "fr": "J'espère que ta semaine s'est bien passée.",
+            "de": "Ich hoffe, du hattest eine gute Woche.",
+            "ja": "良い一週間だったでしょうか。"
+          }
+        },
+        {
+          "id": "read-08-01-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I have news: I found a new job at a bookshop.",
+            "ko": "소식이 있어요. 서점에서 새 일자리를 구했어요.",
+            "fr": "J'ai une nouvelle : j'ai trouvé un nouveau travail dans une librairie.",
+            "de": "Ich habe Neuigkeiten: Ich habe eine neue Arbeit in einer Buchhandlung gefunden.",
+            "ja": "知らせがあります。書店で新しい仕事が見つかりました。"
+          }
+        },
+        {
+          "id": "read-08-01-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I start on Monday, April 7.",
+            "ko": "4월 7일 월요일부터 시작해요.",
+            "fr": "Je commence le lundi 7 avril.",
+            "de": "Ich fange am Montag, den 7. April, an.",
+            "ja": "4月7日の月曜日から始めます。"
+          }
+        },
+        {
+          "id": "read-08-01-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The shop is open from 9:00 to 6:00, and I work four days a week.",
+            "ko": "가게는 9시부터 6시까지 열고, 저는 일주일에 나흘 일해요.",
+            "fr": "Le magasin est ouvert de 9 h à 18 h, et je travaille quatre jours par semaine.",
+            "de": "Der Laden ist von 9 bis 18 Uhr geöffnet, und ich arbeite vier Tage pro Woche.",
+            "ja": "店は9時から6時まで開いていて、私は週に4日働きます。"
+          }
+        },
+        {
+          "id": "read-08-01-7",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "If you are free on Saturday, I would like to invite you for lunch.",
+            "ko": "토요일에 시간이 되면 점심에 초대하고 싶어요.",
+            "fr": "Si tu es libre samedi, j'aimerais t'inviter à déjeuner.",
+            "de": "Wenn du am Samstag Zeit hast, möchte ich dich zum Mittagessen einladen.",
+            "ja": "土曜日に時間があれば、昼ごはんに招待したいです。"
+          }
+        },
+        {
+          "id": "read-08-01-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "We can meet at 12:30 near the station.",
+            "ko": "12시 30분에 역 근처에서 만나요.",
+            "fr": "On peut se retrouver à 12 h 30 près de la gare.",
+            "de": "Wir können uns um 12:30 Uhr in der Nähe des Bahnhofs treffen.",
+            "ja": "12時30分に駅の近くで会えます。"
+          }
+        },
+        {
+          "id": "read-08-01-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Please tell me if the time is good for you.",
+            "ko": "시간이 괜찮은지 알려 주세요.",
+            "fr": "Dis-moi si l'heure te convient.",
+            "de": "Sag mir bitte, ob die Zeit für dich passt.",
+            "ja": "その時間でよいか教えてください。"
+          }
+        },
+        {
+          "id": "read-08-01-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Best wishes, Leo",
+            "ko": "레오 드림",
+            "fr": "Amitiés, Léo",
+            "de": "Viele Grüße, Leo",
+            "ja": "レオより"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-01-q1",
+          "q": {
+            "en": "What is Leo's news?",
+            "ko": "레오의 소식은 무엇인가요?",
+            "fr": "Quelle est la nouvelle de Léo ?",
+            "de": "Was sind Leos Neuigkeiten?",
+            "ja": "レオの知らせは何ですか。"
+          },
+          "options": [
+            {
+              "en": "He found a new job",
+              "ko": "새 일자리를 구했다",
+              "fr": "Il a trouvé un nouveau travail",
+              "de": "Er hat eine neue Arbeit gefunden",
+              "ja": "新しい仕事が見つかった"
+            },
+            {
+              "en": "He moved to a new town",
+              "ko": "새 도시로 이사했다",
+              "fr": "Il a déménagé dans une nouvelle ville",
+              "de": "Er ist in eine neue Stadt gezogen",
+              "ja": "新しい町に引っ越した"
+            },
+            {
+              "en": "He bought a bookshop",
+              "ko": "서점을 샀다",
+              "fr": "Il a acheté une librairie",
+              "de": "Er hat eine Buchhandlung gekauft",
+              "ja": "書店を買った"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-08-01-q2",
+          "q": {
+            "en": "Why does Leo write about Saturday?",
+            "ko": "레오는 왜 토요일 이야기를 하나요?",
+            "fr": "Pourquoi Léo parle-t-il de samedi ?",
+            "de": "Warum schreibt Leo über den Samstag?",
+            "ja": "レオはなぜ土曜日のことを書いていますか。"
+          },
+          "options": [
+            {
+              "en": "To say he is busy",
+              "ko": "바쁘다고 말하려고",
+              "fr": "Pour dire qu'il est occupé",
+              "de": "Um zu sagen, dass er beschäftigt ist",
+              "ja": "忙しいと伝えるため"
+            },
+            {
+              "en": "To ask for a book",
+              "ko": "책을 부탁하려고",
+              "fr": "Pour demander un livre",
+              "de": "Um um ein Buch zu bitten",
+              "ja": "本を頼むため"
+            },
+            {
+              "en": "To invite Mina to lunch",
+              "ko": "미나를 점심에 초대하려고",
+              "fr": "Pour inviter Mina à déjeuner",
+              "de": "Um Mina zum Mittagessen einzuladen",
+              "ja": "ミナを昼ごはんに招待するため"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-08-01-q3",
+          "q": {
+            "en": "When does Leo start his new job?",
+            "ko": "레오는 새 일을 언제 시작하나요?",
+            "fr": "Quand Léo commence-t-il son nouveau travail ?",
+            "de": "Wann beginnt Leo seine neue Arbeit?",
+            "ja": "レオはいつ新しい仕事を始めますか。"
+          },
+          "options": [
+            {
+              "en": "On Saturday, April 5",
+              "ko": "4월 5일 토요일",
+              "fr": "Le samedi 5 avril",
+              "de": "Am Samstag, den 5. April",
+              "ja": "4月5日の土曜日"
+            },
+            {
+              "en": "On Monday, April 7",
+              "ko": "4월 7일 월요일",
+              "fr": "Le lundi 7 avril",
+              "de": "Am Montag, den 7. April",
+              "ja": "4月7日の月曜日"
+            },
+            {
+              "en": "On Sunday, April 6",
+              "ko": "4월 6일 일요일",
+              "fr": "Le dimanche 6 avril",
+              "de": "Am Sonntag, den 6. April",
+              "ja": "4月6日の日曜日"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "A bus timetable",
+        "ko": "버스 시간표",
+        "fr": "Un horaire de bus",
+        "de": "Ein Busfahrplan",
+        "ja": "バスの時刻表"
+      },
+      "form": "timetable",
+      "sentences": [
+        {
+          "id": "read-08-02-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Bus 12: from the station to the lake",
+            "ko": "12번 버스: 역에서 호수까지",
+            "fr": "Bus 12 : de la gare au lac",
+            "de": "Bus 12: vom Bahnhof zum See",
+            "ja": "12番バス：駅から湖まで"
+          }
+        },
+        {
+          "id": "read-08-02-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Monday to Friday: first bus 6:00 a.m.",
+            "ko": "월요일~금요일: 첫차 오전 6시",
+            "fr": "Lundi au vendredi : premier bus à 6 h",
+            "de": "Montag bis Freitag: erster Bus 6 Uhr",
+            "ja": "月曜日から金曜日：始発 午前6時"
+          }
+        },
+        {
+          "id": "read-08-02-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Monday to Friday: last bus 8:00 p.m.",
+            "ko": "월요일~금요일: 막차 오후 8시",
+            "fr": "Lundi au vendredi : dernier bus à 20 h",
+            "de": "Montag bis Freitag: letzter Bus 20 Uhr",
+            "ja": "月曜日から金曜日：終バス 午後8時"
+          }
+        },
+        {
+          "id": "read-08-02-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Monday to Friday: a bus every 20 minutes",
+            "ko": "월요일~금요일: 20분마다 운행",
+            "fr": "Lundi au vendredi : un bus toutes les 20 minutes",
+            "de": "Montag bis Freitag: alle 20 Minuten ein Bus",
+            "ja": "月曜日から金曜日：20分ごとに運行"
+          }
+        },
+        {
+          "id": "read-08-02-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Saturday: first bus 8:00 a.m., last bus 7:00 p.m.",
+            "ko": "토요일: 첫차 오전 8시, 막차 오후 7시",
+            "fr": "Samedi : premier bus à 8 h, dernier bus à 19 h",
+            "de": "Samstag: erster Bus 8 Uhr, letzter Bus 19 Uhr",
+            "ja": "土曜日：始発 午前8時、終バス 午後7時"
+          }
+        },
+        {
+          "id": "read-08-02-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Saturday: a bus every 30 minutes",
+            "ko": "토요일: 30분마다 운행",
+            "fr": "Samedi : un bus toutes les 30 minutes",
+            "de": "Samstag: alle 30 Minuten ein Bus",
+            "ja": "土曜日：30分ごとに運行"
+          }
+        },
+        {
+          "id": "read-08-02-7",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Sunday: first bus 9:00 a.m., last bus 5:00 p.m.",
+            "ko": "일요일: 첫차 오전 9시, 막차 오후 5시",
+            "fr": "Dimanche : premier bus à 9 h, dernier bus à 17 h",
+            "de": "Sonntag: erster Bus 9 Uhr, letzter Bus 17 Uhr",
+            "ja": "日曜日：始発 午前9時、終バス 午後5時"
+          }
+        },
+        {
+          "id": "read-08-02-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Sunday: a bus every hour",
+            "ko": "일요일: 한 시간마다 운행",
+            "fr": "Dimanche : un bus toutes les heures",
+            "de": "Sonntag: jede Stunde ein Bus",
+            "ja": "日曜日：1時間ごとに運行"
+          }
+        },
+        {
+          "id": "read-08-02-9",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "On holidays, buses run like Sunday.",
+            "ko": "공휴일에는 일요일처럼 운행합니다.",
+            "fr": "Les jours fériés, les bus circulent comme le dimanche.",
+            "de": "An Feiertagen fahren die Busse wie sonntags.",
+            "ja": "祝日は、日曜日と同じように運行します。"
+          }
+        },
+        {
+          "id": "read-08-02-10",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "A ticket costs 2 dollars.",
+            "ko": "승차권은 2달러입니다.",
+            "fr": "Un billet coûte 2 dollars.",
+            "de": "Eine Fahrkarte kostet 2 Dollar.",
+            "ja": "乗車券は2ドルです。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-02-q1",
+          "q": {
+            "en": "What time is the last bus on Saturday?",
+            "ko": "토요일 막차는 몇 시인가요?",
+            "fr": "À quelle heure est le dernier bus le samedi ?",
+            "de": "Wann fährt der letzte Bus am Samstag?",
+            "ja": "土曜日の終バスは何時ですか。"
+          },
+          "options": [
+            {
+              "en": "8:00 p.m.",
+              "ko": "오후 8시",
+              "fr": "20 h",
+              "de": "20 Uhr",
+              "ja": "午後8時"
+            },
+            {
+              "en": "5:00 p.m.",
+              "ko": "오후 5시",
+              "fr": "17 h",
+              "de": "17 Uhr",
+              "ja": "午後5時"
+            },
+            {
+              "en": "7:00 p.m.",
+              "ko": "오후 7시",
+              "fr": "19 h",
+              "de": "19 Uhr",
+              "ja": "午後7時"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-08-02-q2",
+          "q": {
+            "en": "How often does the bus run on Sunday?",
+            "ko": "일요일에는 얼마나 자주 운행하나요?",
+            "fr": "À quelle fréquence le bus circule-t-il le dimanche ?",
+            "de": "Wie oft fährt der Bus am Sonntag?",
+            "ja": "日曜日はどのくらいの間隔で運行しますか。"
+          },
+          "options": [
+            {
+              "en": "Every 20 minutes",
+              "ko": "20분마다",
+              "fr": "Toutes les 20 minutes",
+              "de": "Alle 20 Minuten",
+              "ja": "20分ごと"
+            },
+            {
+              "en": "Every 30 minutes",
+              "ko": "30분마다",
+              "fr": "Toutes les 30 minutes",
+              "de": "Alle 30 Minuten",
+              "ja": "30分ごと"
+            },
+            {
+              "en": "Every hour",
+              "ko": "한 시간마다",
+              "fr": "Toutes les heures",
+              "de": "Jede Stunde",
+              "ja": "1時間ごと"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-08-02-q3",
+          "q": {
+            "en": "What happens on holidays?",
+            "ko": "공휴일에는 어떻게 운행하나요?",
+            "fr": "Que se passe-t-il les jours fériés ?",
+            "de": "Was passiert an Feiertagen?",
+            "ja": "祝日はどうなりますか。"
+          },
+          "options": [
+            {
+              "en": "There are no buses",
+              "ko": "운행하지 않는다",
+              "fr": "Il n'y a pas de bus",
+              "de": "Es fahren keine Busse",
+              "ja": "バスは走らない"
+            },
+            {
+              "en": "The buses run like Sunday",
+              "ko": "일요일처럼 운행한다",
+              "fr": "Les bus circulent comme le dimanche",
+              "de": "Die Busse fahren wie sonntags",
+              "ja": "日曜日と同じように運行する"
+            },
+            {
+              "en": "The buses run like Saturday",
+              "ko": "토요일처럼 운행한다",
+              "fr": "Les bus circulent comme le samedi",
+              "de": "Die Busse fahren wie samstags",
+              "ja": "土曜日と同じように運行する"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "A new bakery opens",
+        "ko": "새 빵집 개업",
+        "fr": "Une nouvelle boulangerie ouvre",
+        "de": "Eine neue Bäckerei eröffnet",
+        "ja": "新しいパン屋がオープン"
+      },
+      "form": "news",
+      "sentences": [
+        {
+          "id": "read-08-03-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "A new bakery opened on Main Street yesterday.",
+            "ko": "어제 중앙로에 새 빵집이 문을 열었습니다.",
+            "fr": "Une nouvelle boulangerie a ouvert hier dans la rue principale.",
+            "de": "Gestern hat in der Hauptstraße eine neue Bäckerei eröffnet.",
+            "ja": "昨日、大通りに新しいパン屋がオープンしました。"
+          }
+        },
+        {
+          "id": "read-08-03-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Many neighbors came to try the bread.",
+            "ko": "많은 이웃이 빵을 맛보러 왔습니다.",
+            "fr": "De nombreux voisins sont venus goûter le pain.",
+            "de": "Viele Nachbarn kamen, um das Brot zu probieren.",
+            "ja": "多くの近所の人がパンを味見に訪れました。"
+          }
+        },
+        {
+          "id": "read-08-03-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The owner, a young woman, said she wanted to make good bread for everyone.",
+            "ko": "젊은 여성인 주인은 모두를 위해 좋은 빵을 만들고 싶었다고 말했습니다.",
+            "fr": "La propriétaire, une jeune femme, a dit vouloir faire du bon pain pour tout le monde.",
+            "de": "Die Inhaberin, eine junge Frau, sagte, sie wolle gutes Brot für alle backen.",
+            "ja": "若い女性のオーナーは、みんなにおいしいパンを作りたかったと話しました。"
+          }
+        },
+        {
+          "id": "read-08-03-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "She gets up at 4:00 every morning to bake.",
+            "ko": "주인은 빵을 굽기 위해 매일 아침 4시에 일어납니다.",
+            "fr": "Elle se lève à 4 h chaque matin pour cuire le pain.",
+            "de": "Sie steht jeden Morgen um 4 Uhr zum Backen auf.",
+            "ja": "オーナーはパンを焼くために、毎朝4時に起きます。"
+          }
+        },
+        {
+          "id": "read-08-03-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The bakery sells bread, rolls and small cakes.",
+            "ko": "빵집에서는 빵, 롤, 작은 케이크를 팝니다.",
+            "fr": "La boulangerie vend du pain, des petits pains et des petits gâteaux.",
+            "de": "Die Bäckerei verkauft Brot, Brötchen und kleine Kuchen.",
+            "ja": "パン屋では、パン、ロールパン、小さなケーキを売っています。"
+          }
+        },
+        {
+          "id": "read-08-03-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "A loaf costs 3 dollars.",
+            "ko": "빵 한 개는 3달러입니다.",
+            "fr": "Un pain coûte 3 dollars.",
+            "de": "Ein Brot kostet 3 Dollar.",
+            "ja": "パン1個は3ドルです。"
+          }
+        },
+        {
+          "id": "read-08-03-7",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "On the first day, the owner gave a free cake to every child.",
+            "ko": "첫날에는 주인이 모든 어린이에게 케이크를 무료로 주었습니다.",
+            "fr": "Le premier jour, la propriétaire a offert un gâteau à chaque enfant.",
+            "de": "Am ersten Tag schenkte die Inhaberin jedem Kind einen Kuchen.",
+            "ja": "初日には、すべての子どもに無料でケーキが配られました。"
+          }
+        },
+        {
+          "id": "read-08-03-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The bakery is open from 7:00 to 3:00, Tuesday to Sunday.",
+            "ko": "빵집은 화요일부터 일요일까지 오전 7시부터 오후 3시까지 엽니다.",
+            "fr": "La boulangerie est ouverte de 7 h à 15 h, du mardi au dimanche.",
+            "de": "Die Bäckerei ist von Dienstag bis Sonntag von 7 bis 15 Uhr geöffnet.",
+            "ja": "パン屋は、火曜日から日曜日の午前7時から午後3時まで開いています。"
+          }
+        },
+        {
+          "id": "read-08-03-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "It is closed on Monday.",
+            "ko": "월요일은 쉽니다.",
+            "fr": "Elle est fermée le lundi.",
+            "de": "Montags ist sie geschlossen.",
+            "ja": "月曜日は休みです。"
+          }
+        },
+        {
+          "id": "read-08-03-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Neighbors say the bread is the best in the area.",
+            "ko": "이웃들은 이 지역에서 가장 맛있는 빵이라고 말합니다.",
+            "fr": "Les voisins disent que c'est le meilleur pain du quartier.",
+            "de": "Die Nachbarn sagen, es sei das beste Brot der Gegend.",
+            "ja": "近所の人たちは、この辺りで一番おいしいパンだと言っています。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-03-q1",
+          "q": {
+            "en": "When did the bakery open?",
+            "ko": "빵집은 언제 문을 열었나요?",
+            "fr": "Quand la boulangerie a-t-elle ouvert ?",
+            "de": "Wann hat die Bäckerei eröffnet?",
+            "ja": "パン屋はいつオープンしましたか。"
+          },
+          "options": [
+            {
+              "en": "Yesterday",
+              "ko": "어제",
+              "fr": "Hier",
+              "de": "Gestern",
+              "ja": "昨日"
+            },
+            {
+              "en": "Today",
+              "ko": "오늘",
+              "fr": "Aujourd'hui",
+              "de": "Heute",
+              "ja": "今日"
+            },
+            {
+              "en": "Last week",
+              "ko": "지난주",
+              "fr": "La semaine dernière",
+              "de": "Letzte Woche",
+              "ja": "先週"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-08-03-q2",
+          "q": {
+            "en": "Why does the owner get up at 4:00?",
+            "ko": "주인은 왜 4시에 일어나나요?",
+            "fr": "Pourquoi la propriétaire se lève-t-elle à 4 h ?",
+            "de": "Warum steht die Inhaberin um 4 Uhr auf?",
+            "ja": "オーナーはなぜ4時に起きますか。"
+          },
+          "options": [
+            {
+              "en": "To open the shop",
+              "ko": "가게를 열려고",
+              "fr": "Pour ouvrir le magasin",
+              "de": "Um den Laden zu öffnen",
+              "ja": "店を開けるため"
+            },
+            {
+              "en": "To bake the bread",
+              "ko": "빵을 구우려고",
+              "fr": "Pour cuire le pain",
+              "de": "Um das Brot zu backen",
+              "ja": "パンを焼くため"
+            },
+            {
+              "en": "To clean the street",
+              "ko": "거리를 청소하려고",
+              "fr": "Pour nettoyer la rue",
+              "de": "Um die Straße zu putzen",
+              "ja": "通りを掃除するため"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-08-03-q3",
+          "q": {
+            "en": "What happened on the first day?",
+            "ko": "첫날 무슨 일이 있었나요?",
+            "fr": "Que s'est-il passé le premier jour ?",
+            "de": "Was geschah am ersten Tag?",
+            "ja": "初日に何がありましたか。"
+          },
+          "options": [
+            {
+              "en": "The shop closed early",
+              "ko": "가게가 일찍 닫았다",
+              "fr": "Le magasin a fermé tôt",
+              "de": "Der Laden schloss früh",
+              "ja": "店が早く閉まった"
+            },
+            {
+              "en": "Every child got a free cake",
+              "ko": "모든 어린이가 케이크를 무료로 받았다",
+              "fr": "Chaque enfant a reçu un gâteau gratuit",
+              "de": "Jedes Kind bekam einen Gratiskuchen",
+              "ja": "すべての子どもが無料でケーキをもらった"
+            },
+            {
+              "en": "The bread was free",
+              "ko": "빵이 무료였다",
+              "fr": "Le pain était gratuit",
+              "de": "Das Brot war kostenlos",
+              "ja": "パンが無料だった"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "An email to a shop",
+        "ko": "가게에 보낸 이메일",
+        "fr": "Un e-mail à un magasin",
+        "de": "Eine E-Mail an einen Laden",
+        "ja": "店へのメール"
+      },
+      "form": "email",
+      "sentences": [
+        {
+          "id": "read-08-04-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hello,",
+            "ko": "안녕하세요.",
+            "fr": "Bonjour,",
+            "de": "Guten Tag,",
+            "ja": "こんにちは。"
+          }
+        },
+        {
+          "id": "read-08-04-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I bought a blue jacket from your shop last week.",
+            "ko": "지난주에 귀 매장에서 파란색 재킷을 샀습니다.",
+            "fr": "J'ai acheté une veste bleue dans votre magasin la semaine dernière.",
+            "de": "Letzte Woche habe ich in Ihrem Geschäft eine blaue Jacke gekauft.",
+            "ja": "先週、そちらの店で青い上着を買いました。"
+          }
+        },
+        {
+          "id": "read-08-04-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "When I opened the box at home, the jacket was green.",
+            "ko": "집에서 상자를 열어 보니 재킷이 초록색이었습니다.",
+            "fr": "Quand j'ai ouvert la boîte chez moi, la veste était verte.",
+            "de": "Als ich zu Hause den Karton öffnete, war die Jacke grün.",
+            "ja": "家で箱を開けると、上着は緑色でした。"
+          }
+        },
+        {
+          "id": "read-08-04-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I would like to change it for a blue one.",
+            "ko": "파란색으로 교환하고 싶습니다.",
+            "fr": "Je voudrais l'échanger contre une bleue.",
+            "de": "Ich möchte sie gegen eine blaue umtauschen.",
+            "ja": "青いものと交換したいです。"
+          }
+        },
+        {
+          "id": "read-08-04-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I have the receipt and the box.",
+            "ko": "영수증과 상자는 가지고 있습니다.",
+            "fr": "J'ai le reçu et la boîte.",
+            "de": "Den Kassenbon und den Karton habe ich noch.",
+            "ja": "レシートと箱はあります。"
+          }
+        },
+        {
+          "id": "read-08-04-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I can come to the shop on Thursday after 2:00.",
+            "ko": "목요일 2시 이후에 매장에 갈 수 있습니다.",
+            "fr": "Je peux venir au magasin jeudi après 14 h.",
+            "de": "Ich kann am Donnerstag nach 14 Uhr in den Laden kommen.",
+            "ja": "木曜日の2時すぎなら、お店に行けます。"
+          }
+        },
+        {
+          "id": "read-08-04-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "If this is not possible, please tell me a better day.",
+            "ko": "어려우시면 더 좋은 날을 알려 주십시오.",
+            "fr": "Si ce n'est pas possible, indiquez-moi un autre jour.",
+            "de": "Wenn das nicht geht, nennen Sie mir bitte einen besseren Tag.",
+            "ja": "難しい場合は、都合のよい日を教えてください。"
+          }
+        },
+        {
+          "id": "read-08-04-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Please answer by Wednesday.",
+            "ko": "수요일까지 답변해 주십시오.",
+            "fr": "Merci de répondre d'ici mercredi.",
+            "de": "Bitte antworten Sie bis Mittwoch.",
+            "ja": "水曜日までにお返事をお願いします。"
+          }
+        },
+        {
+          "id": "read-08-04-9",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you for your help.",
+            "ko": "도와주셔서 감사합니다.",
+            "fr": "Merci de votre aide.",
+            "de": "Vielen Dank für Ihre Hilfe.",
+            "ja": "よろしくお願いいたします。"
+          }
+        },
+        {
+          "id": "read-08-04-10",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Best regards, Mina",
+            "ko": "미나 드림",
+            "fr": "Cordialement, Mina",
+            "de": "Mit freundlichen Grüßen, Mina",
+            "ja": "ミナ"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-04-q1",
+          "q": {
+            "en": "Why does Mina write to the shop?",
+            "ko": "미나는 왜 가게에 이메일을 쓰나요?",
+            "fr": "Pourquoi Mina écrit-elle au magasin ?",
+            "de": "Warum schreibt Mina an den Laden?",
+            "ja": "ミナはなぜ店にメールを書きますか。"
+          },
+          "options": [
+            {
+              "en": "The jacket has the wrong color",
+              "ko": "재킷 색이 달라서",
+              "fr": "La veste n'est pas de la bonne couleur",
+              "de": "Die Jacke hat die falsche Farbe",
+              "ja": "上着の色が違うから"
+            },
+            {
+              "en": "The jacket is dirty",
+              "ko": "재킷이 더러워서",
+              "fr": "La veste est sale",
+              "de": "Die Jacke ist schmutzig",
+              "ja": "上着が汚れているから"
+            },
+            {
+              "en": "The jacket is too small",
+              "ko": "재킷이 너무 작아서",
+              "fr": "La veste est trop petite",
+              "de": "Die Jacke ist zu klein",
+              "ja": "上着が小さすぎるから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-08-04-q2",
+          "q": {
+            "en": "When can Mina come to the shop?",
+            "ko": "미나는 언제 매장에 갈 수 있나요?",
+            "fr": "Quand Mina peut-elle venir au magasin ?",
+            "de": "Wann kann Mina in den Laden kommen?",
+            "ja": "ミナはいつ店に行けますか。"
+          },
+          "options": [
+            {
+              "en": "On Monday morning",
+              "ko": "월요일 오전",
+              "fr": "Lundi matin",
+              "de": "Montag früh",
+              "ja": "月曜日の朝"
+            },
+            {
+              "en": "On Thursday after 2:00",
+              "ko": "목요일 2시 이후",
+              "fr": "Jeudi après 14 h",
+              "de": "Donnerstag nach 14 Uhr",
+              "ja": "木曜日の2時すぎ"
+            },
+            {
+              "en": "On Saturday",
+              "ko": "토요일",
+              "fr": "Samedi",
+              "de": "Samstag",
+              "ja": "土曜日"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-08-04-q3",
+          "q": {
+            "en": "What does Mina still have?",
+            "ko": "미나에게 아직 무엇이 있나요?",
+            "fr": "Que possède encore Mina ?",
+            "de": "Was hat Mina noch?",
+            "ja": "ミナは何を持っていますか。"
+          },
+          "options": [
+            {
+              "en": "The old jacket only",
+              "ko": "헌 재킷만",
+              "fr": "Seulement l'ancienne veste",
+              "de": "Nur die alte Jacke",
+              "ja": "古い上着だけ"
+            },
+            {
+              "en": "A new card",
+              "ko": "새 카드",
+              "fr": "Une nouvelle carte",
+              "de": "Eine neue Karte",
+              "ja": "新しいカード"
+            },
+            {
+              "en": "The receipt and the box",
+              "ko": "영수증과 상자",
+              "fr": "Le reçu et la boîte",
+              "de": "Den Kassenbon und den Karton",
+              "ja": "レシートと箱"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "A class schedule",
+        "ko": "수업 시간표",
+        "fr": "Un emploi du temps",
+        "de": "Ein Stundenplan",
+        "ja": "授業の時間割"
+      },
+      "form": "timetable",
+      "sentences": [
+        {
+          "id": "read-08-06-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Language class: week of April 7",
+            "ko": "어학 수업: 4월 7일 주",
+            "fr": "Cours de langue : semaine du 7 avril",
+            "de": "Sprachkurs: Woche vom 7. April",
+            "ja": "語学クラス：4月7日の週"
+          }
+        },
+        {
+          "id": "read-08-06-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Monday: reading, 9:00 to 10:30",
+            "ko": "월요일: 읽기, 9시~10시 30분",
+            "fr": "Lundi : lecture, de 9 h à 10 h 30",
+            "de": "Montag: Lesen, 9 bis 10:30 Uhr",
+            "ja": "月曜日：読む練習、9時から10時30分"
+          }
+        },
+        {
+          "id": "read-08-06-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Monday: speaking, 11:00 to 12:00",
+            "ko": "월요일: 말하기, 11시~12시",
+            "fr": "Lundi : expression orale, de 11 h à 12 h",
+            "de": "Montag: Sprechen, 11 bis 12 Uhr",
+            "ja": "月曜日：話す練習、11時から12時"
+          }
+        },
+        {
+          "id": "read-08-06-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Tuesday: writing, 9:00 to 10:30",
+            "ko": "화요일: 쓰기, 9시~10시 30분",
+            "fr": "Mardi : écriture, de 9 h à 10 h 30",
+            "de": "Dienstag: Schreiben, 9 bis 10:30 Uhr",
+            "ja": "火曜日：書く練習、9時から10時30分"
+          }
+        },
+        {
+          "id": "read-08-06-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Wednesday: no class",
+            "ko": "수요일: 수업 없음",
+            "fr": "Mercredi : pas de cours",
+            "de": "Mittwoch: kein Unterricht",
+            "ja": "水曜日：授業なし"
+          }
+        },
+        {
+          "id": "read-08-06-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thursday: listening, 9:00 to 10:30",
+            "ko": "목요일: 듣기, 9시~10시 30분",
+            "fr": "Jeudi : écoute, de 9 h à 10 h 30",
+            "de": "Donnerstag: Hören, 9 bis 10:30 Uhr",
+            "ja": "木曜日：聞く練習、9時から10時30分"
+          }
+        },
+        {
+          "id": "read-08-06-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thursday: games, 1:00 p.m. to 2:00 p.m.",
+            "ko": "목요일: 게임, 오후 1시~2시",
+            "fr": "Jeudi : jeux, de 13 h à 14 h",
+            "de": "Donnerstag: Spiele, 13 bis 14 Uhr",
+            "ja": "木曜日：ゲーム、午後1時から2時"
+          }
+        },
+        {
+          "id": "read-08-06-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Friday: test, 9:00 to 10:00",
+            "ko": "금요일: 시험, 9시~10시",
+            "fr": "Vendredi : examen, de 9 h à 10 h",
+            "de": "Freitag: Prüfung, 9 bis 10 Uhr",
+            "ja": "金曜日：テスト、9時から10時"
+          }
+        },
+        {
+          "id": "read-08-06-9",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Bring a pen and a notebook to every class.",
+            "ko": "수업마다 펜과 공책을 가져오세요.",
+            "fr": "Apportez un stylo et un cahier à chaque cours.",
+            "de": "Bringen Sie zu jedem Unterricht einen Stift und ein Heft mit.",
+            "ja": "毎回、ペンとノートを持ってきてください。"
+          }
+        },
+        {
+          "id": "read-08-06-10",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "If you are late, wait outside until the break.",
+            "ko": "늦으면 쉬는 시간까지 밖에서 기다리세요.",
+            "fr": "Si vous êtes en retard, attendez dehors jusqu'à la pause.",
+            "de": "Wenn Sie zu spät kommen, warten Sie draußen bis zur Pause.",
+            "ja": "遅れた場合は、休み時間まで外で待ってください。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-06-q1",
+          "q": {
+            "en": "Which day is the test?",
+            "ko": "시험은 무슨 요일인가요?",
+            "fr": "Quel jour a lieu l'examen ?",
+            "de": "An welchem Tag ist die Prüfung?",
+            "ja": "テストは何曜日ですか。"
+          },
+          "options": [
+            {
+              "en": "Monday",
+              "ko": "월요일",
+              "fr": "Lundi",
+              "de": "Montag",
+              "ja": "月曜日"
+            },
+            {
+              "en": "Thursday",
+              "ko": "목요일",
+              "fr": "Jeudi",
+              "de": "Donnerstag",
+              "ja": "木曜日"
+            },
+            {
+              "en": "Friday",
+              "ko": "금요일",
+              "fr": "Vendredi",
+              "de": "Freitag",
+              "ja": "金曜日"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "read-08-06-q2",
+          "q": {
+            "en": "What is the reading class time on Monday?",
+            "ko": "월요일 읽기 수업은 몇 시인가요?",
+            "fr": "Quel est l'horaire du cours de lecture le lundi ?",
+            "de": "Wann ist der Leseunterricht am Montag?",
+            "ja": "月曜日の読む練習は何時ですか。"
+          },
+          "options": [
+            {
+              "en": "11:00 to 12:00",
+              "ko": "11시~12시",
+              "fr": "De 11 h à 12 h",
+              "de": "11 bis 12 Uhr",
+              "ja": "11時から12時"
+            },
+            {
+              "en": "9:00 to 10:30",
+              "ko": "9시~10시 30분",
+              "fr": "De 9 h à 10 h 30",
+              "de": "9 bis 10:30 Uhr",
+              "ja": "9時から10時30分"
+            },
+            {
+              "en": "1:00 to 2:00",
+              "ko": "1시~2시",
+              "fr": "De 13 h à 14 h",
+              "de": "13 bis 14 Uhr",
+              "ja": "1時から2時"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-08-06-q3",
+          "q": {
+            "en": "What happens if you are late?",
+            "ko": "늦으면 어떻게 되나요?",
+            "fr": "Que se passe-t-il si vous êtes en retard ?",
+            "de": "Was passiert, wenn Sie zu spät kommen?",
+            "ja": "遅れるとどうなりますか。"
+          },
+          "options": [
+            {
+              "en": "You wait outside until the break",
+              "ko": "쉬는 시간까지 밖에서 기다린다",
+              "fr": "Vous attendez dehors jusqu'à la pause",
+              "de": "Sie warten draußen bis zur Pause",
+              "ja": "休み時間まで外で待つ"
+            },
+            {
+              "en": "You cannot come again",
+              "ko": "다시 올 수 없다",
+              "fr": "Vous ne pouvez plus revenir",
+              "de": "Sie dürfen nicht wiederkommen",
+              "ja": "もう来られない"
+            },
+            {
+              "en": "You pay a dollar",
+              "ko": "1달러를 낸다",
+              "fr": "Vous payez un dollar",
+              "de": "Sie zahlen einen Dollar",
+              "ja": "1ドル払う"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "New bus lines",
+        "ko": "새 버스 노선",
+        "fr": "De nouvelles lignes de bus",
+        "de": "Neue Buslinien",
+        "ja": "バス路線の変更"
+      },
+      "form": "news",
+      "sentences": [
+        {
+          "id": "read-08-07-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The town will change two bus lines next month.",
+            "ko": "마을은 다음 달에 버스 노선 두 개를 바꿀 예정입니다.",
+            "fr": "La ville va modifier deux lignes de bus le mois prochain.",
+            "de": "Die Stadt ändert nächsten Monat zwei Buslinien.",
+            "ja": "町は来月、バスの路線を2つ変更します。"
+          }
+        },
+        {
+          "id": "read-08-07-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "From May 1, bus 5 will no longer stop at the market.",
+            "ko": "5월 1일부터 5번 버스는 시장에 서지 않습니다.",
+            "fr": "À partir du 1er mai, le bus 5 ne s'arrêtera plus au marché.",
+            "de": "Ab dem 1. Mai hält der Bus 5 nicht mehr am Markt.",
+            "ja": "5月1日から、5番バスは市場に止まらなくなります。"
+          }
+        },
+        {
+          "id": "read-08-07-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It will stop at the new library instead.",
+            "ko": "대신 새 도서관에 섭니다.",
+            "fr": "Il s'arrêtera plutôt à la nouvelle bibliothèque.",
+            "de": "Stattdessen hält er an der neuen Bibliothek.",
+            "ja": "代わりに新しい図書館に止まります。"
+          }
+        },
+        {
+          "id": "read-08-07-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Bus 9 will start earlier, at 5:30 a.m.",
+            "ko": "9번 버스는 첫차 시간을 오전 5시 30분으로 앞당깁니다.",
+            "fr": "Le bus 9 partira plus tôt, à 5 h 30.",
+            "de": "Der Bus 9 fährt früher los, schon um 5:30 Uhr.",
+            "ja": "9番バスは始発を早めて、午前5時30分に出発します。"
+          }
+        },
+        {
+          "id": "read-08-07-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The town says many workers asked for this change.",
+            "ko": "마을은 많은 직장인이 이 변경을 요청했다고 밝혔습니다.",
+            "fr": "La ville dit que beaucoup de travailleurs ont demandé ce changement.",
+            "de": "Die Stadt sagt, viele Arbeiter hätten diese Änderung gewünscht.",
+            "ja": "町は、多くの働く人がこの変更を求めたと話しています。"
+          }
+        },
+        {
+          "id": "read-08-07-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "A new bus stop will open near the school.",
+            "ko": "학교 근처에 새 정류장이 생깁니다.",
+            "fr": "Un nouvel arrêt ouvrira près de l'école.",
+            "de": "In der Nähe der Schule wird eine neue Haltestelle eröffnet.",
+            "ja": "学校の近くに新しいバス停ができます。"
+          }
+        },
+        {
+          "id": "read-08-07-7",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The change should help about 500 people each day.",
+            "ko": "이 변경은 하루 약 500명에게 도움이 될 것입니다.",
+            "fr": "Ce changement devrait aider environ 500 personnes par jour.",
+            "de": "Die Änderung soll täglich etwa 500 Menschen helfen.",
+            "ja": "この変更は、毎日約500人の助けになる見込みです。"
+          }
+        },
+        {
+          "id": "read-08-07-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Maps will be put up at every stop.",
+            "ko": "모든 정류장에 노선도가 붙습니다.",
+            "fr": "Des plans seront affichés à chaque arrêt.",
+            "de": "An jeder Haltestelle werden Karten aufgehängt.",
+            "ja": "すべてのバス停に路線図が貼られます。"
+          }
+        },
+        {
+          "id": "read-08-07-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "During the first week, drivers will help passengers.",
+            "ko": "첫 주에는 기사들이 승객을 도와줍니다.",
+            "fr": "Pendant la première semaine, les chauffeurs aideront les passagers.",
+            "de": "In der ersten Woche helfen die Fahrer den Fahrgästen.",
+            "ja": "最初の1週間は、運転手が乗客を手伝います。"
+          }
+        },
+        {
+          "id": "read-08-07-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "The town asks everyone to check the new timetable.",
+            "ko": "마을은 모두에게 새 시간표를 확인해 달라고 당부했습니다.",
+            "fr": "La ville demande à chacun de consulter le nouvel horaire.",
+            "de": "Die Stadt bittet alle, den neuen Fahrplan zu prüfen.",
+            "ja": "町は、みなさんに新しい時刻表を確認するよう呼びかけています。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-07-q1",
+          "q": {
+            "en": "Where will bus 5 stop instead of the market?",
+            "ko": "5번 버스는 시장 대신 어디에 서나요?",
+            "fr": "Où le bus 5 s'arrêtera-t-il à la place du marché ?",
+            "de": "Wo hält der Bus 5 statt am Markt?",
+            "ja": "5番バスは市場の代わりにどこに止まりますか。"
+          },
+          "options": [
+            {
+              "en": "At the new library",
+              "ko": "새 도서관",
+              "fr": "À la nouvelle bibliothèque",
+              "de": "An der neuen Bibliothek",
+              "ja": "新しい図書館"
+            },
+            {
+              "en": "At the school",
+              "ko": "학교",
+              "fr": "À l'école",
+              "de": "An der Schule",
+              "ja": "学校"
+            },
+            {
+              "en": "At the station",
+              "ko": "역",
+              "fr": "À la gare",
+              "de": "Am Bahnhof",
+              "ja": "駅"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-08-07-q2",
+          "q": {
+            "en": "Why will bus 9 start earlier?",
+            "ko": "9번 버스는 왜 더 일찍 출발하나요?",
+            "fr": "Pourquoi le bus 9 partira-t-il plus tôt ?",
+            "de": "Warum fährt der Bus 9 früher los?",
+            "ja": "9番バスはなぜ早く運行を始めますか。"
+          },
+          "options": [
+            {
+              "en": "The drivers asked for it",
+              "ko": "기사들이 원해서",
+              "fr": "Les chauffeurs l'ont demandé",
+              "de": "Die Fahrer wollten es",
+              "ja": "運転手が望んだから"
+            },
+            {
+              "en": "Many workers asked for it",
+              "ko": "많은 직장인이 요청해서",
+              "fr": "Beaucoup de travailleurs l'ont demandé",
+              "de": "Viele Arbeiter wollten es",
+              "ja": "多くの働く人が求めたから"
+            },
+            {
+              "en": "The school asked for it",
+              "ko": "학교가 원해서",
+              "fr": "L'école l'a demandé",
+              "de": "Die Schule wollte es",
+              "ja": "学校が望んだから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-08-07-q3",
+          "q": {
+            "en": "What will drivers do during the first week?",
+            "ko": "첫 주에 기사들은 무엇을 하나요?",
+            "fr": "Que feront les chauffeurs pendant la première semaine ?",
+            "de": "Was tun die Fahrer in der ersten Woche?",
+            "ja": "最初の1週間、運転手は何をしますか。"
+          },
+          "options": [
+            {
+              "en": "Drive for free",
+              "ko": "무료로 운행한다",
+              "fr": "Conduire gratuitement",
+              "de": "Kostenlos fahren",
+              "ja": "無料で運転する"
+            },
+            {
+              "en": "Give out tickets",
+              "ko": "승차권을 나눠 준다",
+              "fr": "Distribuer des billets",
+              "de": "Fahrkarten verteilen",
+              "ja": "乗車券を配る"
+            },
+            {
+              "en": "Help passengers",
+              "ko": "승객을 돕는다",
+              "fr": "Aider les passagers",
+              "de": "Den Fahrgästen helfen",
+              "ja": "乗客を手伝う"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "An invitation",
+        "ko": "초대 이메일",
+        "fr": "Une invitation",
+        "de": "Eine Einladung",
+        "ja": "招待のメール"
+      },
+      "form": "email",
+      "sentences": [
+        {
+          "id": "read-08-08-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Dear friends,",
+            "ko": "친구들에게,",
+            "fr": "Chers amis,",
+            "de": "Liebe Freunde,",
+            "ja": "みなさんへ"
+          }
+        },
+        {
+          "id": "read-08-08-2",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I am moving to a new apartment on Saturday, April 12.",
+            "ko": "4월 12일 토요일에 새 집으로 이사해요.",
+            "fr": "Je déménage dans un nouvel appartement le samedi 12 avril.",
+            "de": "Am Samstag, den 12. April, ziehe ich in eine neue Wohnung um.",
+            "ja": "4月12日の土曜日に、新しい部屋へ引っ越します。"
+          }
+        },
+        {
+          "id": "read-08-08-3",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I would like to have a small party on Sunday, April 13.",
+            "ko": "4월 13일 일요일에 작은 파티를 하고 싶어요.",
+            "fr": "J'aimerais faire une petite fête le dimanche 13 avril.",
+            "de": "Am Sonntag, den 13. April, möchte ich eine kleine Party geben.",
+            "ja": "4月13日の日曜日に、小さなパーティーを開きたいです。"
+          }
+        },
+        {
+          "id": "read-08-08-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It will start at 3:00 p.m.",
+            "ko": "오후 3시에 시작해요.",
+            "fr": "Elle commencera à 15 h.",
+            "de": "Sie beginnt um 15 Uhr.",
+            "ja": "午後3時に始まります。"
+          }
+        },
+        {
+          "id": "read-08-08-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The new address is Green Street, number 14.",
+            "ko": "새 주소는 그린 거리 14번지예요.",
+            "fr": "La nouvelle adresse est rue des Verts, numéro 14.",
+            "de": "Die neue Adresse ist Grünstraße 14.",
+            "ja": "新しい住所はグリーン通り14番です。"
+          }
+        },
+        {
+          "id": "read-08-08-6",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Take bus 12 and get off at the park.",
+            "ko": "12번 버스를 타고 공원에서 내리세요.",
+            "fr": "Prenez le bus 12 et descendez au parc.",
+            "de": "Nehmt den Bus 12 und steigt am Park aus.",
+            "ja": "12番バスに乗って、公園で降りてください。"
+          }
+        },
+        {
+          "id": "read-08-08-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "If you come by car, you can park behind the building.",
+            "ko": "차로 오면 건물 뒤에 주차할 수 있어요.",
+            "fr": "Si vous venez en voiture, vous pouvez vous garer derrière l'immeuble.",
+            "de": "Wenn ihr mit dem Auto kommt, könnt ihr hinter dem Haus parken.",
+            "ja": "車で来る場合は、建物の裏に止められます。"
+          }
+        },
+        {
+          "id": "read-08-08-8",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "I will make soup and rice, and you can bring a drink or a cake.",
+            "ko": "수프와 밥은 제가 만들 테니 음료나 케이크를 가져와도 좋아요.",
+            "fr": "Je ferai de la soupe et du riz, et vous pouvez apporter une boisson ou un gâteau.",
+            "de": "Ich koche Suppe und Reis, und ihr könnt ein Getränk oder einen Kuchen mitbringen.",
+            "ja": "スープとご飯は私が作るので、飲み物かケーキを持ってきてください。"
+          }
+        },
+        {
+          "id": "read-08-08-9",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "Please tell me by Tuesday if you can come.",
+            "ko": "올 수 있는지 화요일까지 알려 주세요.",
+            "fr": "Dites-moi d'ici mardi si vous pouvez venir.",
+            "de": "Sagt mir bitte bis Dienstag, ob ihr kommen könnt.",
+            "ja": "来られるかどうか、火曜日までに教えてください。"
+          }
+        },
+        {
+          "id": "read-08-08-10",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you have any questions, call me.",
+            "ko": "궁금한 점이 있으면 전화해 주세요.",
+            "fr": "Si vous avez des questions, appelez-moi.",
+            "de": "Wenn ihr Fragen habt, ruft mich an.",
+            "ja": "わからないことがあれば、電話してください。"
+          }
+        },
+        {
+          "id": "read-08-08-11",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "I hope to see you all!",
+            "ko": "모두 만나면 좋겠어요!",
+            "fr": "J'espère vous voir tous !",
+            "de": "Ich hoffe, euch alle zu sehen!",
+            "ja": "みなさんに会えるのを楽しみにしています！"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-08-q1",
+          "q": {
+            "en": "When is the party?",
+            "ko": "파티는 언제인가요?",
+            "fr": "Quand a lieu la fête ?",
+            "de": "Wann ist die Party?",
+            "ja": "パーティーはいつですか。"
+          },
+          "options": [
+            {
+              "en": "Saturday, April 12, at 3:00 p.m.",
+              "ko": "4월 12일 토요일 오후 3시",
+              "fr": "Le samedi 12 avril à 15 h",
+              "de": "Samstag, den 12. April, um 15 Uhr",
+              "ja": "4月12日の土曜日、午後3時"
+            },
+            {
+              "en": "Sunday, April 13, at 3:00 p.m.",
+              "ko": "4월 13일 일요일 오후 3시",
+              "fr": "Le dimanche 13 avril à 15 h",
+              "de": "Sonntag, den 13. April, um 15 Uhr",
+              "ja": "4月13日の日曜日、午後3時"
+            },
+            {
+              "en": "Sunday, April 13, at 12:00",
+              "ko": "4월 13일 일요일 12시",
+              "fr": "Le dimanche 13 avril à 12 h",
+              "de": "Sonntag, den 13. April, um 12 Uhr",
+              "ja": "4月13日の日曜日、12時"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-08-08-q2",
+          "q": {
+            "en": "What will happen on Saturday, April 12?",
+            "ko": "4월 12일 토요일에는 무슨 일이 있나요?",
+            "fr": "Que se passera-t-il le samedi 12 avril ?",
+            "de": "Was passiert am Samstag, den 12. April?",
+            "ja": "4月12日の土曜日には何がありますか。"
+          },
+          "options": [
+            {
+              "en": "Mina will move to a new apartment",
+              "ko": "미나가 새 집으로 이사한다",
+              "fr": "Mina déménagera dans un nouvel appartement",
+              "de": "Mina zieht in eine neue Wohnung um",
+              "ja": "ミナが新しい部屋へ引っ越す"
+            },
+            {
+              "en": "The party",
+              "ko": "파티",
+              "fr": "La fête",
+              "de": "Die Party",
+              "ja": "パーティー"
+            },
+            {
+              "en": "Mina will start a new job",
+              "ko": "미나가 새 일을 시작한다",
+              "fr": "Mina commencera un nouveau travail",
+              "de": "Mina fängt eine neue Arbeit an",
+              "ja": "ミナが新しい仕事を始める"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-08-08-q3",
+          "q": {
+            "en": "What can the guests bring?",
+            "ko": "손님들은 무엇을 가져올 수 있나요?",
+            "fr": "Que peuvent apporter les invités ?",
+            "de": "Was können die Gäste mitbringen?",
+            "ja": "招待された人は何を持ってきてもよいですか。"
+          },
+          "options": [
+            {
+              "en": "Soup and rice",
+              "ko": "수프와 밥",
+              "fr": "De la soupe et du riz",
+              "de": "Suppe und Reis",
+              "ja": "スープとご飯"
+            },
+            {
+              "en": "A chair",
+              "ko": "의자",
+              "fr": "Une chaise",
+              "de": "Einen Stuhl",
+              "ja": "いす"
+            },
+            {
+              "en": "A drink or a cake",
+              "ko": "음료나 케이크",
+              "fr": "Une boisson ou un gâteau",
+              "de": "Ein Getränk oder einen Kuchen",
+              "ja": "飲み物かケーキ"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Weather news",
+        "ko": "날씨 소식",
+        "fr": "Les nouvelles de la météo",
+        "de": "Wetternachrichten",
+        "ja": "天気のニュース"
+      },
+      "form": "news",
+      "sentences": [
+        {
+          "id": "read-08-09-1",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "Heavy rain is coming to the town this weekend.",
+            "ko": "이번 주말 마을에 많은 비가 내립니다.",
+            "fr": "De fortes pluies arrivent sur la ville ce week-end.",
+            "de": "Dieses Wochenende kommt starker Regen in die Stadt.",
+            "ja": "今週末、町では大雨になります。"
+          }
+        },
+        {
+          "id": "read-08-09-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The rain will start on Friday night.",
+            "ko": "비는 금요일 밤에 시작됩니다.",
+            "fr": "La pluie commencera vendredi soir.",
+            "de": "Der Regen beginnt am Freitagabend.",
+            "ja": "雨は金曜日の夜に降り始めます。"
+          }
+        },
+        {
+          "id": "read-08-09-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "It will continue all day Saturday.",
+            "ko": "토요일 하루 종일 이어집니다.",
+            "fr": "Elle continuera toute la journée de samedi.",
+            "de": "Er hält den ganzen Samstag an.",
+            "ja": "土曜日は一日中降り続きます。"
+          }
+        },
+        {
+          "id": "read-08-09-4",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "On Sunday, the weather will be better, with some sun in the afternoon.",
+            "ko": "일요일에는 날씨가 나아지고 오후에는 해가 나겠습니다.",
+            "fr": "Dimanche, le temps sera meilleur, avec un peu de soleil l'après-midi.",
+            "de": "Am Sonntag wird das Wetter besser, nachmittags scheint etwas die Sonne.",
+            "ja": "日曜日は天気がよくなって、午後は日が差すそうです。"
+          }
+        },
+        {
+          "id": "read-08-09-5",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The river could rise, so the town asks people to stay away from it.",
+            "ko": "강물이 불어날 수 있어 마을은 강에 가까이 가지 말라고 당부합니다.",
+            "fr": "La rivière pourrait monter, alors la ville demande à chacun de s'en tenir éloigné.",
+            "de": "Der Fluss könnte steigen, deshalb bittet die Stadt, ihm fernzubleiben.",
+            "ja": "川の水が増えるおそれがあるため、町は近づかないよう呼びかけています。"
+          }
+        },
+        {
+          "id": "read-08-09-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "The children's game on Saturday has moved to next week.",
+            "ko": "토요일 어린이 경기는 다음 주로 미뤄졌습니다.",
+            "fr": "Le match des enfants de samedi est reporté à la semaine prochaine.",
+            "de": "Das Spiel der Kinder am Samstag wurde auf nächste Woche verschoben.",
+            "ja": "土曜日の子どもの試合は、来週に延期されました。"
+          }
+        },
+        {
+          "id": "read-08-09-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The market will stay open, but only until noon.",
+            "ko": "시장은 문을 열지만 정오까지만 합니다.",
+            "fr": "Le marché restera ouvert, mais seulement jusqu'à midi.",
+            "de": "Der Markt bleibt geöffnet, aber nur bis mittags.",
+            "ja": "市場は開きますが、正午までです。"
+          }
+        },
+        {
+          "id": "read-08-09-8",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "Drivers should go slowly because the roads will be wet.",
+            "ko": "도로가 젖어 있으니 운전자는 천천히 달려야 합니다.",
+            "fr": "Les conducteurs doivent rouler lentement, car les routes seront mouillées.",
+            "de": "Autofahrer sollten langsam fahren, weil die Straßen nass sein werden.",
+            "ja": "道がぬれるので、運転手はゆっくり走ってください。"
+          }
+        },
+        {
+          "id": "read-08-09-9",
+          "p": 2,
+          "key": false,
+          "t": {
+            "en": "If you do not need to go out, please stay at home.",
+            "ko": "외출할 필요가 없다면 집에 계십시오.",
+            "fr": "Si vous n'avez pas besoin de sortir, restez chez vous.",
+            "de": "Wenn Sie nicht ausgehen müssen, bleiben Sie bitte zu Hause.",
+            "ja": "外出する必要がなければ、家にいてください。"
+          }
+        },
+        {
+          "id": "read-08-09-10",
+          "p": 2,
+          "key": true,
+          "t": {
+            "en": "The next weather news will come on Saturday at 8:00 a.m.",
+            "ko": "다음 날씨 소식은 토요일 오전 8시에 전해 드립니다.",
+            "fr": "Les prochaines nouvelles de la météo seront diffusées samedi à 8 h.",
+            "de": "Die nächsten Wetternachrichten kommen am Samstag um 8 Uhr.",
+            "ja": "次の天気のニュースは、土曜日の午前8時にお伝えします。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-09-q1",
+          "q": {
+            "en": "When will the rain start?",
+            "ko": "비는 언제 시작되나요?",
+            "fr": "Quand la pluie commencera-t-elle ?",
+            "de": "Wann beginnt der Regen?",
+            "ja": "雨はいつ降り始めますか。"
+          },
+          "options": [
+            {
+              "en": "On Saturday morning",
+              "ko": "토요일 아침",
+              "fr": "Samedi matin",
+              "de": "Am Samstagmorgen",
+              "ja": "土曜日の朝"
+            },
+            {
+              "en": "On Friday night",
+              "ko": "금요일 밤",
+              "fr": "Vendredi soir",
+              "de": "Am Freitagabend",
+              "ja": "金曜日の夜"
+            },
+            {
+              "en": "On Sunday",
+              "ko": "일요일",
+              "fr": "Dimanche",
+              "de": "Am Sonntag",
+              "ja": "日曜日"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-08-09-q2",
+          "q": {
+            "en": "Why does the town ask people to stay away from the river?",
+            "ko": "마을은 왜 강에 가까이 가지 말라고 하나요?",
+            "fr": "Pourquoi la ville demande-t-elle de s'éloigner de la rivière ?",
+            "de": "Warum bittet die Stadt, dem Fluss fernzubleiben?",
+            "ja": "町はなぜ川に近づかないよう呼びかけていますか。"
+          },
+          "options": [
+            {
+              "en": "The river could rise",
+              "ko": "강물이 불어날 수 있어서",
+              "fr": "La rivière pourrait monter",
+              "de": "Der Fluss könnte steigen",
+              "ja": "川の水が増えるおそれがあるから"
+            },
+            {
+              "en": "The water is cold",
+              "ko": "물이 차가워서",
+              "fr": "L'eau est froide",
+              "de": "Das Wasser ist kalt",
+              "ja": "水が冷たいから"
+            },
+            {
+              "en": "The bridge is closed",
+              "ko": "다리가 닫혀서",
+              "fr": "Le pont est fermé",
+              "de": "Die Brücke ist gesperrt",
+              "ja": "橋が閉鎖されているから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "read-08-09-q3",
+          "q": {
+            "en": "What happened to the children's game?",
+            "ko": "어린이 경기는 어떻게 되었나요?",
+            "fr": "Qu'est-il arrivé au match des enfants ?",
+            "de": "Was ist mit dem Kinderspiel passiert?",
+            "ja": "子どもの試合はどうなりましたか。"
+          },
+          "options": [
+            {
+              "en": "It was canceled",
+              "ko": "취소되었다",
+              "fr": "Il a été annulé",
+              "de": "Es wurde abgesagt",
+              "ja": "中止になった"
+            },
+            {
+              "en": "It moved to Sunday",
+              "ko": "일요일로 옮겨졌다",
+              "fr": "Il a été reporté à dimanche",
+              "de": "Es wurde auf Sonntag verschoben",
+              "ja": "日曜日に移った"
+            },
+            {
+              "en": "It moved to next week",
+              "ko": "다음 주로 미뤄졌다",
+              "fr": "Il a été reporté à la semaine prochaine",
+              "de": "Es wurde auf nächste Woche verschoben",
+              "ja": "来週に延期された"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "A reply to a friend",
+        "ko": "친구에게 보내는 답장",
+        "fr": "Une réponse à un ami",
+        "de": "Eine Antwort an einen Freund",
+        "ja": "友だちへの返信"
+      },
+      "form": "email",
+      "sentences": [
+        {
+          "id": "read-08-10-1",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Hi Leo,",
+            "ko": "레오에게,",
+            "fr": "Salut Léo,",
+            "de": "Hallo Leo,",
+            "ja": "レオへ"
+          }
+        },
+        {
+          "id": "read-08-10-2",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Thank you for your email.",
+            "ko": "이메일 고마워요.",
+            "fr": "Merci pour ton e-mail.",
+            "de": "Danke für deine E-Mail.",
+            "ja": "メールをありがとう。"
+          }
+        },
+        {
+          "id": "read-08-10-3",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Congratulations on your new job at the bookshop!",
+            "ko": "서점에서 새 일을 시작한 것 축하해요!",
+            "fr": "Félicitations pour ton nouveau travail à la librairie !",
+            "de": "Glückwunsch zu deiner neuen Arbeit in der Buchhandlung!",
+            "ja": "書店での新しい仕事、おめでとう！"
+          }
+        },
+        {
+          "id": "read-08-10-4",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I hope your first week goes well.",
+            "ko": "첫 주가 잘 지나가길 바라요.",
+            "fr": "J'espère que ta première semaine se passera bien.",
+            "de": "Ich hoffe, deine erste Woche läuft gut.",
+            "ja": "最初の1週間がうまくいくといいですね。"
+          }
+        },
+        {
+          "id": "read-08-10-5",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "I would love to have lunch with you.",
+            "ko": "점심을 같이 먹고 싶어요.",
+            "fr": "J'aimerais beaucoup déjeuner avec toi.",
+            "de": "Ich würde sehr gern mit dir zu Mittag essen.",
+            "ja": "ぜひ一緒に昼ごはんを食べたいです。"
+          }
+        },
+        {
+          "id": "read-08-10-6",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "But the weather news says heavy rain is coming on Saturday.",
+            "ko": "그런데 날씨 소식을 보니 토요일에 많은 비가 온대요.",
+            "fr": "Mais la météo annonce de fortes pluies samedi.",
+            "de": "Aber laut Wetternachrichten kommt am Samstag starker Regen.",
+            "ja": "でも、天気のニュースによると、土曜日は大雨になるそうです。"
+          }
+        },
+        {
+          "id": "read-08-10-7",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "On Sunday, the weather will be better, with some sun in the afternoon.",
+            "ko": "일요일에는 날씨가 나아지고 오후에는 해도 난대요.",
+            "fr": "Dimanche, le temps sera meilleur, avec un peu de soleil l'après-midi.",
+            "de": "Am Sonntag wird das Wetter besser, nachmittags scheint etwas die Sonne.",
+            "ja": "日曜日は天気がよくなって、午後は日が差すそうです。"
+          }
+        },
+        {
+          "id": "read-08-10-8",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "So can we meet on Sunday instead?",
+            "ko": "그러니까 대신 일요일에 만날 수 있을까요?",
+            "fr": "Alors, on peut se retrouver dimanche à la place ?",
+            "de": "Können wir uns stattdessen am Sonntag treffen?",
+            "ja": "それで、代わりに日曜日に会えませんか。"
+          }
+        },
+        {
+          "id": "read-08-10-9",
+          "p": 1,
+          "key": true,
+          "t": {
+            "en": "12:30 near the station is good for me.",
+            "ko": "12시 30분에 역 근처면 저는 좋아요.",
+            "fr": "12 h 30 près de la gare me convient très bien.",
+            "de": "12:30 Uhr in der Nähe des Bahnhofs passt mir gut.",
+            "ja": "12時30分に駅の近くなら、私は大丈夫です。"
+          }
+        },
+        {
+          "id": "read-08-10-10",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I will take bus 12, because it runs every hour on Sunday.",
+            "ko": "일요일에는 12번 버스가 한 시간마다 있어서 그걸 탈게요.",
+            "fr": "Je prendrai le bus 12, car il passe toutes les heures le dimanche.",
+            "de": "Ich nehme den Bus 12, weil er sonntags jede Stunde fährt.",
+            "ja": "日曜日は1時間ごとに来る12番バスで行きます。"
+          }
+        },
+        {
+          "id": "read-08-10-11",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "The first bus is at 9:00 a.m., so I will not be late.",
+            "ko": "첫차가 오전 9시라서 늦지 않을 거예요.",
+            "fr": "Le premier bus est à 9 h, donc je ne serai pas en retard.",
+            "de": "Der erste Bus fährt um 9 Uhr, also komme ich nicht zu spät.",
+            "ja": "始発は午前9時なので、遅れません。"
+          }
+        },
+        {
+          "id": "read-08-10-12",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "I will bring a small cake for dessert.",
+            "ko": "디저트로 작은 케이크를 가져갈게요.",
+            "fr": "J'apporterai un petit gâteau pour le dessert.",
+            "de": "Zum Nachtisch bringe ich einen kleinen Kuchen mit.",
+            "ja": "デザートに小さなケーキを持っていきます。"
+          }
+        },
+        {
+          "id": "read-08-10-13",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Please tell me by Friday if Sunday is good for you.",
+            "ko": "일요일이 괜찮은지 금요일까지 알려 주세요.",
+            "fr": "Dis-moi d'ici vendredi si dimanche te convient.",
+            "de": "Sag mir bitte bis Freitag, ob der Sonntag für dich passt.",
+            "ja": "日曜日で大丈夫か、金曜日までに教えてください。"
+          }
+        },
+        {
+          "id": "read-08-10-14",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "If you have any questions, call me.",
+            "ko": "궁금한 점이 있으면 전화해 주세요.",
+            "fr": "Si tu as des questions, appelle-moi.",
+            "de": "Wenn du Fragen hast, ruf mich an.",
+            "ja": "わからないことがあれば、電話してください。"
+          }
+        },
+        {
+          "id": "read-08-10-15",
+          "p": 1,
+          "key": false,
+          "t": {
+            "en": "Best wishes, Mina",
+            "ko": "미나 드림",
+            "fr": "Amitiés, Mina",
+            "de": "Viele Grüße, Mina",
+            "ja": "ミナより"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-08-10-q1",
+          "q": {
+            "en": "Why does Mina want to meet on Sunday?",
+            "ko": "미나는 왜 일요일에 만나고 싶어 하나요?",
+            "fr": "Pourquoi Mina veut-elle se retrouver dimanche ?",
+            "de": "Warum möchte Mina sich am Sonntag treffen?",
+            "ja": "ミナはなぜ日曜日に会いたいのですか。"
+          },
+          "options": [
+            {
+              "en": "She has to work on Saturday",
+              "ko": "토요일에 일해야 해서",
+              "fr": "Elle doit travailler samedi",
+              "de": "Sie muss am Samstag arbeiten",
+              "ja": "土曜日は仕事があるから"
+            },
+            {
+              "en": "It will rain heavily on Saturday",
+              "ko": "토요일에 비가 많이 와서",
+              "fr": "Il pleuvra beaucoup samedi",
+              "de": "Am Samstag regnet es stark",
+              "ja": "土曜日は大雨になるから"
+            },
+            {
+              "en": "The bus does not run on Saturday",
+              "ko": "토요일에는 버스가 없어서",
+              "fr": "Il n'y a pas de bus le samedi",
+              "de": "Am Samstag fährt kein Bus",
+              "ja": "土曜日はバスがないから"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-08-10-q2",
+          "q": {
+            "en": "Where and when will they meet?",
+            "ko": "두 사람은 어디에서 몇 시에 만나나요?",
+            "fr": "Où et à quelle heure se retrouveront-ils ?",
+            "de": "Wo und wann treffen sie sich?",
+            "ja": "二人はどこで何時に会いますか。"
+          },
+          "options": [
+            {
+              "en": "At the lake at 9:00",
+              "ko": "9시에 호수에서",
+              "fr": "Au lac à 9 h",
+              "de": "Um 9 Uhr am See",
+              "ja": "9時に湖で"
+            },
+            {
+              "en": "Near the station at 12:30",
+              "ko": "12시 30분에 역 근처에서",
+              "fr": "Près de la gare à 12 h 30",
+              "de": "Um 12:30 Uhr in der Nähe des Bahnhofs",
+              "ja": "12時30分に駅の近くで"
+            },
+            {
+              "en": "At the bookshop at 3:00",
+              "ko": "3시에 서점에서",
+              "fr": "À la librairie à 15 h",
+              "de": "Um 15 Uhr in der Buchhandlung",
+              "ja": "3時に書店で"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "read-08-10-q3",
+          "q": {
+            "en": "What will Mina bring?",
+            "ko": "미나는 무엇을 가져가나요?",
+            "fr": "Qu'apportera Mina ?",
+            "de": "Was bringt Mina mit?",
+            "ja": "ミナは何を持っていきますか。"
+          },
+          "options": [
+            {
+              "en": "A small cake",
+              "ko": "작은 케이크",
+              "fr": "Un petit gâteau",
+              "de": "Einen kleinen Kuchen",
+              "ja": "小さなケーキ"
+            },
+            {
+              "en": "Some soup",
+              "ko": "수프",
+              "fr": "De la soupe",
+              "de": "Suppe",
+              "ja": "スープ"
+            },
+            {
+              "en": "A book",
+              "ko": "책",
+              "fr": "Un livre",
+              "de": "Ein Buch",
+              "ja": "本"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

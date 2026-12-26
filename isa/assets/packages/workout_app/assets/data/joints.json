@@ -1,0 +1,2320 @@
+[
+ {
+  "id": "ex_03",
+  "draft_status": "DRAFT, not checked",
+  "name": "Standard Push-Up",
+  "category": "strength",
+  "equipment": "none",
+  "equipmentGroup": "bodyweight",
+  "equipmentLabel": "Body weight",
+  "counted_by": "reps",
+  "targets": [
+   "6 reps",
+   "12 reps",
+   "18 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "plank",
+  "main_muscles": [
+   "Pectoralis major"
+  ],
+  "other_muscles": [
+   "Deltoid",
+   "Triceps brachii",
+   "Serratus anterior",
+   "Rectus abdominis"
+  ],
+  "how_to": "Start in a high plank with hands under shoulders, lower chest near the floor with elbows angled back, and press up.",
+  "tempo": {
+   "down": 2,
+   "hold": 0.6,
+   "up": 1.4,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Lower (Eccentric)",
+   "hold": "Bottom Pause",
+   "up": "Press (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 72,
+    "end": -20,
+    "direction": "extend back"
+   },
+   "elbow": {
+    "start": 6,
+    "end": 102,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 80,
+    "end": 80,
+    "direction": "hold palm flat"
+   },
+   "spine": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "hip": {
+    "start": 2,
+    "end": 2,
+    "direction": "hold braced"
+   },
+   "knee": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold straight"
+   },
+   "ankle": {
+    "start": 18,
+    "end": 10,
+    "direction": "pivot on toes"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Pectoralis major",
+     "Triceps brachii"
+    ],
+    "secondary": [
+     "Deltoid",
+     "Rectus abdominis",
+     "Serratus anterior"
+    ],
+    "cue": "Lower smoothly; pecs and front deltoids brake the descent while core holds a straight plank."
+   },
+   "hold": {
+    "primary": [
+     "Pectoralis major",
+     "Serratus anterior"
+    ],
+    "secondary": [
+     "Deltoid",
+     "Triceps brachii",
+     "Rectus abdominis"
+    ],
+    "cue": "Hover chest just above the floor without letting hips sag."
+   },
+   "up": {
+    "primary": [
+     "Pectoralis major",
+     "Triceps brachii",
+     "Deltoid"
+    ],
+    "secondary": [
+     "Serratus anterior",
+     "Rectus abdominis"
+    ],
+    "cue": "Press the floor away evenly through palms and lock core tension."
+   }
+  }
+ },
+ {
+  "id": "ex_28",
+  "draft_status": "DRAFT, not checked",
+  "name": "Bodyweight Air Squat",
+  "category": "strength",
+  "equipment": "none",
+  "equipmentGroup": "bodyweight",
+  "equipmentLabel": "Body weight",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "18 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 60,
+  "viewPlane": "side",
+  "stance": "standing",
+  "main_muscles": [
+   "Rectus femoris",
+   "Vastus lateralis",
+   "Vastus medialis",
+   "Gluteus maximus"
+  ],
+  "other_muscles": [
+   "Vastus intermedius",
+   "Adductor magnus"
+  ],
+  "how_to": "Stand with feet shoulder-width apart, sit hips back and down as if toward a chair, and press through full feet to stand.",
+  "tempo": {
+   "down": 2,
+   "hold": 0.6,
+   "up": 1.4,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Sit Down (Eccentric)",
+   "hold": "Bottom Pause",
+   "up": "Stand (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 6,
+    "end": 82,
+    "direction": "lift forward"
+   },
+   "elbow": {
+    "start": 8,
+    "end": 16,
+    "direction": "hold soft"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 0,
+    "end": 4,
+    "direction": "hold braced"
+   },
+   "hip": {
+    "start": 2,
+    "end": 108,
+    "direction": "bend"
+   },
+   "knee": {
+    "start": 4,
+    "end": 106,
+    "direction": "bend"
+   },
+   "ankle": {
+    "start": 2,
+    "end": 24,
+    "direction": "bend (dorsiflex)"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Rectus femoris",
+     "Vastus lateralis",
+     "Vastus medialis"
+    ],
+    "secondary": [
+     "Gluteus maximus",
+     "Adductor magnus"
+    ],
+    "cue": "Sit hips back and down; quads control knee bend while arms counterbalance."
+   },
+   "hold": {
+    "primary": [
+     "Gluteus maximus",
+     "Rectus femoris"
+    ],
+    "secondary": [
+     "Vastus lateralis",
+     "Vastus medialis",
+     "Adductor magnus"
+    ],
+    "cue": "Stay balanced over mid-foot with knees tracking over toes."
+   },
+   "up": {
+    "primary": [
+     "Gluteus maximus",
+     "Rectus femoris",
+     "Vastus lateralis",
+     "Vastus medialis"
+    ],
+    "secondary": [
+     "Adductor magnus"
+    ],
+    "cue": "Drive through full feet; glutes and quads extend hips and knees together."
+   }
+  }
+ },
+ {
+  "id": "ex_24",
+  "draft_status": "DRAFT, not checked",
+  "name": "Forearm Plank",
+  "category": "strength",
+  "equipment": "mat",
+  "equipmentGroup": "bodyweight",
+  "equipmentLabel": "Mat / Body weight",
+  "counted_by": "time",
+  "targets": [
+   "20 sec",
+   "35 sec",
+   "50 sec"
+  ],
+  "sets": 3,
+  "rest_sec": 60,
+  "viewPlane": "side",
+  "stance": "forearm_plank",
+  "main_muscles": [
+   "Rectus abdominis",
+   "Transversus abdominis",
+   "External oblique"
+  ],
+  "other_muscles": [
+   "Deltoid",
+   "Gluteus maximus"
+  ],
+  "how_to": "Support yourself on forearms and toes on a mat, keep ribs tucked and glutes lightly braced, and hold a straight line.",
+  "tempo": {
+   "down": 0.8,
+   "hold": 3,
+   "up": 0.8,
+   "pauseTop": 0.2
+  },
+  "phaseLabels": {
+   "down": "Set Brace",
+   "hold": "Isometric Hold",
+   "up": "Steady Breath"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 82,
+    "end": 88,
+    "direction": "hold stacked"
+   },
+   "elbow": {
+    "start": 88,
+    "end": 90,
+    "direction": "hold 90 deg"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 2,
+    "end": 0,
+    "direction": "hold flat"
+   },
+   "hip": {
+    "start": 6,
+    "end": 0,
+    "direction": "straighten & brace"
+   },
+   "knee": {
+    "start": 4,
+    "end": 0,
+    "direction": "hold straight"
+   },
+   "ankle": {
+    "start": 16,
+    "end": 18,
+    "direction": "hold toes planted"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Rectus abdominis",
+     "Transversus abdominis"
+    ],
+    "secondary": [
+     "Deltoid",
+     "External oblique"
+    ],
+    "cue": "Stack elbows directly under shoulders and tuck ribs slightly."
+   },
+   "hold": {
+    "primary": [
+     "Rectus abdominis",
+     "Transversus abdominis",
+     "External oblique"
+    ],
+    "secondary": [
+     "Deltoid",
+     "Gluteus maximus"
+    ],
+    "cue": "Brace abdomen and glutes steadily without holding your breath."
+   },
+   "up": {
+    "primary": [
+     "Transversus abdominis",
+     "External oblique"
+    ],
+    "secondary": [
+     "Rectus abdominis",
+     "Gluteus maximus"
+    ],
+    "cue": "Maintain steady breathing while keeping hips level."
+   }
+  }
+ },
+ {
+  "id": "ex_26",
+  "draft_status": "DRAFT, not checked",
+  "name": "Glute Bridge",
+  "category": "strength",
+  "equipment": "mat",
+  "equipmentGroup": "bodyweight",
+  "equipmentLabel": "Mat / Body weight",
+  "counted_by": "reps",
+  "targets": [
+   "10 reps",
+   "15 reps",
+   "20 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 60,
+  "viewPlane": "side",
+  "stance": "supine",
+  "main_muscles": [
+   "Gluteus maximus"
+  ],
+  "other_muscles": [
+   "Biceps femoris",
+   "Semitendinosus",
+   "Multifidus"
+  ],
+  "how_to": "Lie on your back with knees bent and feet hip-width apart, press through heels to lift hips level, and lower slowly.",
+  "tempo": {
+   "down": 1.4,
+   "hold": 0.9,
+   "up": 1.5,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Drive Hips Up",
+   "hold": "Top Squeeze",
+   "up": "Lower Slowly"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 8,
+    "end": 16,
+    "direction": "press into mat"
+   },
+   "elbow": {
+    "start": 5,
+    "end": 5,
+    "direction": "hold straight"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold palms down"
+   },
+   "spine": {
+    "start": 0,
+    "end": -3,
+    "direction": "hold neutral"
+   },
+   "hip": {
+    "start": 58,
+    "end": 0,
+    "direction": "straighten (extend)"
+   },
+   "knee": {
+    "start": 96,
+    "end": 86,
+    "direction": "straighten slightly"
+   },
+   "ankle": {
+    "start": 10,
+    "end": 5,
+    "direction": "hold heels planted"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Gluteus maximus"
+    ],
+    "secondary": [
+     "Biceps femoris",
+     "Semitendinosus",
+     "Multifidus"
+    ],
+    "cue": "Press through heels to lift hips until knees, hips, and shoulders align."
+   },
+   "hold": {
+    "primary": [
+     "Gluteus maximus",
+     "Biceps femoris"
+    ],
+    "secondary": [
+     "Semitendinosus",
+     "Multifidus"
+    ],
+    "cue": "Squeeze glutes at the top without arching the lower back."
+   },
+   "up": {
+    "primary": [
+     "Gluteus maximus"
+    ],
+    "secondary": [
+     "Biceps femoris",
+     "Multifidus"
+    ],
+    "cue": "Lower hips slowly under control back to the mat."
+   }
+  }
+ },
+ {
+  "id": "ex_80",
+  "draft_status": "DRAFT, not checked",
+  "name": "Jumping Jacks",
+  "category": "cardio",
+  "equipment": "none",
+  "equipmentGroup": "bodyweight",
+  "equipmentLabel": "Body weight",
+  "counted_by": "count",
+  "targets": [
+   "20 jacks",
+   "35 jacks",
+   "50 jacks"
+  ],
+  "sets": 3,
+  "rest_sec": 45,
+  "viewPlane": "front",
+  "stance": "front_standing",
+  "main_muscles": [
+   "Deltoid",
+   "Gastrocnemius",
+   "Soleus"
+  ],
+  "other_muscles": [
+   "Gluteus medius",
+   "Adductor longus",
+   "Rectus femoris"
+  ],
+  "how_to": "Step or hop feet out smoothly while sweeping arms overhead, then return to standing with soft knees.",
+  "tempo": {
+   "down": 0.45,
+   "hold": 0.15,
+   "up": 0.45,
+   "pauseTop": 0.15
+  },
+  "phaseLabels": {
+   "down": "Hop Out & Sweep",
+   "hold": "Top Open",
+   "up": "Return In"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 8,
+    "end": 162,
+    "direction": "lift to the side"
+   },
+   "elbow": {
+    "start": 10,
+    "end": 14,
+    "direction": "hold soft"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold upright"
+   },
+   "hip": {
+    "start": 3,
+    "end": 24,
+    "direction": "abduct out"
+   },
+   "knee": {
+    "start": 4,
+    "end": 14,
+    "direction": "bend softly"
+   },
+   "ankle": {
+    "start": 0,
+    "end": 18,
+    "direction": "spring on balls"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Deltoid",
+     "Gastrocnemius",
+     "Soleus"
+    ],
+    "secondary": [
+     "Gluteus medius",
+     "Rectus femoris"
+    ],
+    "cue": "Sweep arms out and up while springing feet wide with soft knees."
+   },
+   "hold": {
+    "primary": [
+     "Deltoid",
+     "Gluteus medius"
+    ],
+    "secondary": [
+     "Gastrocnemius",
+     "Soleus"
+    ],
+    "cue": "Land softly on the mid-foot with arms high."
+   },
+   "up": {
+    "primary": [
+     "Adductor longus",
+     "Gastrocnemius"
+    ],
+    "secondary": [
+     "Deltoid",
+     "Rectus femoris"
+    ],
+    "cue": "Draw legs back together smoothly as arms lower to your sides."
+   }
+  }
+ },
+ {
+  "id": "ex_31",
+  "draft_status": "DRAFT, not checked",
+  "name": "Dumbbell Goblet Squat",
+  "category": "strength",
+  "equipment": "dumbbells",
+  "equipmentGroup": "dumbbells",
+  "equipmentLabel": "Dumbbells",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "15 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "standing",
+  "prop": "goblet_dumbbell",
+  "main_muscles": [
+   "Rectus femoris",
+   "Vastus lateralis",
+   "Vastus medialis",
+   "Gluteus maximus"
+  ],
+  "other_muscles": [
+   "Vastus intermedius",
+   "Rectus abdominis"
+  ],
+  "how_to": "Hold one dumbbell vertically at chest height, keep torso tall, squat down smoothly, and drive back up.",
+  "tempo": {
+   "down": 2.2,
+   "hold": 0.7,
+   "up": 1.5,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Lower (Eccentric)",
+   "hold": "Bottom Pause",
+   "up": "Drive Up (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 26,
+    "end": 42,
+    "direction": "hold front rack"
+   },
+   "elbow": {
+    "start": 118,
+    "end": 116,
+    "direction": "hold tucked"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold support"
+   },
+   "spine": {
+    "start": 0,
+    "end": 2,
+    "direction": "hold tall"
+   },
+   "hip": {
+    "start": 2,
+    "end": 112,
+    "direction": "bend"
+   },
+   "knee": {
+    "start": 4,
+    "end": 110,
+    "direction": "bend"
+   },
+   "ankle": {
+    "start": 2,
+    "end": 24,
+    "direction": "bend (dorsiflex)"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Rectus femoris",
+     "Vastus lateralis",
+     "Vastus medialis"
+    ],
+    "secondary": [
+     "Gluteus maximus",
+     "Rectus abdominis"
+    ],
+    "cue": "Keep dumbbell snug at chest; core braces upright while knees and hips flex."
+   },
+   "hold": {
+    "primary": [
+     "Gluteus maximus",
+     "Rectus femoris"
+    ],
+    "secondary": [
+     "Vastus medialis",
+     "Rectus abdominis"
+    ],
+    "cue": "Stay tall at the bottom with elbows inside knees."
+   },
+   "up": {
+    "primary": [
+     "Rectus femoris",
+     "Vastus lateralis",
+     "Vastus medialis",
+     "Gluteus maximus"
+    ],
+    "secondary": [
+     "Rectus abdominis"
+    ],
+    "cue": "Drive feet into the floor and keep chest lifted as you stand."
+   }
+  }
+ },
+ {
+  "id": "ex_19",
+  "draft_status": "DRAFT, not checked",
+  "name": "Standing Dumbbell Biceps Curl",
+  "category": "strength",
+  "equipment": "dumbbells",
+  "equipmentGroup": "dumbbells",
+  "equipmentLabel": "Dumbbells",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "15 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 60,
+  "viewPlane": "side",
+  "stance": "standing",
+  "prop": "hand_dumbbells",
+  "main_muscles": [
+   "Biceps brachii",
+   "Brachialis"
+  ],
+  "other_muscles": [
+   "Brachioradialis"
+  ],
+  "how_to": "Stand tall with elbows tucked near your sides, curl dumbbells smoothly toward your shoulders, and lower under control.",
+  "tempo": {
+   "down": 1.3,
+   "hold": 0.6,
+   "up": 1.8,
+   "pauseTop": 0.3
+  },
+  "phaseLabels": {
+   "down": "Curl Up (Concentric)",
+   "hold": "Top Squeeze",
+   "up": "Lower (Eccentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 4,
+    "end": 12,
+    "direction": "hold at side"
+   },
+   "elbow": {
+    "start": 8,
+    "end": 132,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 4,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold upright"
+   },
+   "hip": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "knee": {
+    "start": 4,
+    "end": 4,
+    "direction": "hold soft"
+   },
+   "ankle": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold flat"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Biceps brachii",
+     "Brachialis"
+    ],
+    "secondary": [
+     "Brachioradialis"
+    ],
+    "cue": "Keep upper arms quiet at your sides while curling forearms up."
+   },
+   "hold": {
+    "primary": [
+     "Biceps brachii"
+    ],
+    "secondary": [
+     "Brachialis",
+     "Brachioradialis"
+    ],
+    "cue": "Pause briefly near shoulder height without swinging the torso."
+   },
+   "up": {
+    "primary": [
+     "Biceps brachii",
+     "Brachialis"
+    ],
+    "secondary": [
+     "Brachioradialis"
+    ],
+    "cue": "Lower the dumbbells slowly to full controlled extension."
+   }
+  }
+ },
+ {
+  "id": "ex_18",
+  "draft_status": "DRAFT, not checked",
+  "name": "Standing Dumbbell Overhead Press",
+  "category": "strength",
+  "equipment": "dumbbells",
+  "equipmentGroup": "dumbbells",
+  "equipmentLabel": "Dumbbells",
+  "counted_by": "reps",
+  "targets": [
+   "6 reps",
+   "10 reps",
+   "12 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "front",
+  "stance": "front_standing",
+  "prop": "hand_dumbbells",
+  "main_muscles": [
+   "Deltoid"
+  ],
+  "other_muscles": [
+   "Triceps brachii",
+   "Trapezius",
+   "Serratus anterior"
+  ],
+  "how_to": "Hold dumbbells at shoulder height, brace your core, press straight overhead without arching your back, and lower slowly.",
+  "tempo": {
+   "down": 1.4,
+   "hold": 0.5,
+   "up": 1.8,
+   "pauseTop": 0.3
+  },
+  "phaseLabels": {
+   "down": "Press Up (Concentric)",
+   "hold": "Overhead Lock",
+   "up": "Lower (Eccentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 80,
+    "end": 170,
+    "direction": "lift overhead"
+   },
+   "elbow": {
+    "start": 108,
+    "end": 8,
+    "direction": "straighten"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold stacked"
+   },
+   "spine": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold braced"
+   },
+   "hip": {
+    "start": 4,
+    "end": 4,
+    "direction": "hold neutral"
+   },
+   "knee": {
+    "start": 5,
+    "end": 5,
+    "direction": "hold soft"
+   },
+   "ankle": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold flat"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Deltoid",
+     "Triceps brachii"
+    ],
+    "secondary": [
+     "Trapezius",
+     "Serratus anterior"
+    ],
+    "cue": "Press dumbbells vertically while keeping ribs tucked and glutes braced."
+   },
+   "hold": {
+    "primary": [
+     "Deltoid",
+     "Trapezius"
+    ],
+    "secondary": [
+     "Triceps brachii",
+     "Serratus anterior"
+    ],
+    "cue": "Finish with wrists stacked over shoulders and soft elbows."
+   },
+   "up": {
+    "primary": [
+     "Deltoid"
+    ],
+    "secondary": [
+     "Triceps brachii",
+     "Serratus anterior"
+    ],
+    "cue": "Lower dumbbells with control back to shoulder level."
+   }
+  }
+ },
+ {
+  "id": "ex_10",
+  "draft_status": "DRAFT, not checked",
+  "name": "Dumbbell Bent-Over Row",
+  "category": "strength",
+  "equipment": "dumbbells",
+  "equipmentGroup": "dumbbells",
+  "equipmentLabel": "Dumbbells",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "15 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "standing",
+  "prop": "hand_dumbbells",
+  "main_muscles": [
+   "Latissimus dorsi",
+   "Rhomboid major",
+   "Trapezius"
+  ],
+  "other_muscles": [
+   "Biceps brachii",
+   "Brachioradialis",
+   "Iliocostalis"
+  ],
+  "how_to": "Hinge forward at the hips with a flat back, let dumbbells hang under shoulders, and row them toward your ribs.",
+  "tempo": {
+   "down": 1.3,
+   "hold": 0.6,
+   "up": 1.7,
+   "pauseTop": 0.3
+  },
+  "phaseLabels": {
+   "down": "Row Up (Concentric)",
+   "hold": "Top Squeeze",
+   "up": "Lower (Eccentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 62,
+    "end": -14,
+    "direction": "pull back (extend)"
+   },
+   "elbow": {
+    "start": 8,
+    "end": 96,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 0,
+    "end": -2,
+    "direction": "hold flat"
+   },
+   "hip": {
+    "start": 64,
+    "end": 64,
+    "direction": "hold hinged"
+   },
+   "knee": {
+    "start": 22,
+    "end": 22,
+    "direction": "hold bent"
+   },
+   "ankle": {
+    "start": 8,
+    "end": 8,
+    "direction": "hold planted"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Latissimus dorsi",
+     "Rhomboid major",
+     "Trapezius"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Brachioradialis",
+     "Iliocostalis"
+    ],
+    "cue": "Draw elbows back toward hips while spinal extensors hold your torso steady."
+   },
+   "hold": {
+    "primary": [
+     "Rhomboid major",
+     "Latissimus dorsi",
+     "Trapezius"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Iliocostalis"
+    ],
+    "cue": "Squeeze shoulder blades together gently at rib height."
+   },
+   "up": {
+    "primary": [
+     "Latissimus dorsi",
+     "Iliocostalis"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Brachioradialis"
+    ],
+    "cue": "Lower dumbbells straight down under shoulders without rounding your back."
+   }
+  }
+ },
+ {
+  "id": "ex_32",
+  "draft_status": "DRAFT, not checked",
+  "name": "Dumbbell Romanian Deadlift",
+  "category": "strength",
+  "equipment": "dumbbells",
+  "equipmentGroup": "dumbbells",
+  "equipmentLabel": "Dumbbells",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "10 reps",
+   "12 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "standing",
+  "prop": "hand_dumbbells",
+  "main_muscles": [
+   "Biceps femoris",
+   "Semitendinosus",
+   "Semimembranosus",
+   "Gluteus maximus"
+  ],
+  "other_muscles": [
+   "Iliocostalis",
+   "Longissimus"
+  ],
+  "how_to": "Hold dumbbells in front of thighs, push hips straight back with soft knees and flat back, then squeeze glutes to stand.",
+  "tempo": {
+   "down": 2.2,
+   "hold": 0.6,
+   "up": 1.4,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Hinge Back (Eccentric)",
+   "hold": "Hamstring Stretch",
+   "up": "Drive Hips (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 5,
+    "end": 78,
+    "direction": "hang vertically"
+   },
+   "elbow": {
+    "start": 5,
+    "end": 5,
+    "direction": "hold straight"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 0,
+    "end": 2,
+    "direction": "hold flat"
+   },
+   "hip": {
+    "start": 2,
+    "end": 86,
+    "direction": "bend (hinge)"
+   },
+   "knee": {
+    "start": 6,
+    "end": 18,
+    "direction": "hold soft"
+   },
+   "ankle": {
+    "start": 0,
+    "end": 4,
+    "direction": "hold planted"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Biceps femoris",
+     "Semitendinosus",
+     "Semimembranosus"
+    ],
+    "secondary": [
+     "Gluteus maximus",
+     "Iliocostalis",
+     "Longissimus"
+    ],
+    "cue": "Push hips straight back as dumbbells glide along your thighs and shins."
+   },
+   "hold": {
+    "primary": [
+     "Biceps femoris",
+     "Gluteus maximus"
+    ],
+    "secondary": [
+     "Semitendinosus",
+     "Iliocostalis"
+    ],
+    "cue": "Stop at mid-shin with a flat back and loaded hamstrings."
+   },
+   "up": {
+    "primary": [
+     "Gluteus maximus",
+     "Biceps femoris",
+     "Semitendinosus"
+    ],
+    "secondary": [
+     "Iliocostalis",
+     "Longissimus"
+    ],
+    "cue": "Drive hips forward and squeeze glutes to return upright."
+   }
+  }
+ },
+ {
+  "id": "ex_11",
+  "draft_status": "DRAFT, not checked",
+  "name": "Wide-Grip Lat Pulldown",
+  "category": "strength",
+  "equipment": "lat_pulldown",
+  "equipmentGroup": "machine",
+  "equipmentLabel": "Lat pulldown machine",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "15 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "front",
+  "stance": "seated_lat",
+  "prop": "lat_pulldown",
+  "main_muscles": [
+   "Latissimus dorsi",
+   "Teres major"
+  ],
+  "other_muscles": [
+   "Rhomboid major",
+   "Biceps brachii"
+  ],
+  "how_to": "Grip the bar slightly wider than shoulders, draw shoulder blades down, and pull the bar to your upper chest with control.",
+  "tempo": {
+   "down": 1.5,
+   "hold": 0.6,
+   "up": 2,
+   "pauseTop": 0.3
+  },
+  "phaseLabels": {
+   "down": "Pull Down (Concentric)",
+   "hold": "Chest Pause",
+   "up": "Return Up (Eccentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 162,
+    "end": 42,
+    "direction": "pull down (adduct)"
+   },
+   "elbow": {
+    "start": 10,
+    "end": 108,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral grip"
+   },
+   "spine": {
+    "start": 0,
+    "end": -4,
+    "direction": "hold tall"
+   },
+   "hip": {
+    "start": 90,
+    "end": 90,
+    "direction": "hold seated"
+   },
+   "knee": {
+    "start": 90,
+    "end": 90,
+    "direction": "hold under pad"
+   },
+   "ankle": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold flat"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Latissimus dorsi",
+     "Teres major"
+    ],
+    "secondary": [
+     "Rhomboid major",
+     "Biceps brachii"
+    ],
+    "cue": "Lead with elbows down toward your sides while drawing shoulder blades down."
+   },
+   "hold": {
+    "primary": [
+     "Latissimus dorsi",
+     "Teres major"
+    ],
+    "secondary": [
+     "Rhomboid major",
+     "Biceps brachii"
+    ],
+    "cue": "Pause briefly with the bar near collarbone height."
+   },
+   "up": {
+    "primary": [
+     "Latissimus dorsi"
+    ],
+    "secondary": [
+     "Teres major",
+     "Biceps brachii"
+    ],
+    "cue": "Let the bar rise smoothly overhead without shrugging your shoulders."
+   }
+  }
+ },
+ {
+  "id": "ex_42",
+  "draft_status": "DRAFT, not checked",
+  "name": "Seated Cable Row",
+  "category": "strength",
+  "equipment": "cable_machine",
+  "equipmentGroup": "machine",
+  "equipmentLabel": "Cable machine",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "15 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "seated_row",
+  "prop": "cable_row",
+  "main_muscles": [
+   "Latissimus dorsi",
+   "Rhomboid major",
+   "Trapezius"
+  ],
+  "other_muscles": [
+   "Biceps brachii",
+   "Brachialis",
+   "Teres major"
+  ],
+  "how_to": "Sit tall with knees slightly bent, draw shoulder blades back, pull the handle to your lower ribs, and extend slowly.",
+  "tempo": {
+   "down": 1.4,
+   "hold": 0.7,
+   "up": 1.8,
+   "pauseTop": 0.3
+  },
+  "phaseLabels": {
+   "down": "Pull Handle (Concentric)",
+   "hold": "Mid-Back Squeeze",
+   "up": "Extend (Eccentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 72,
+    "end": -16,
+    "direction": "pull back (extend)"
+   },
+   "elbow": {
+    "start": 8,
+    "end": 96,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 8,
+    "end": -2,
+    "direction": "sit tall"
+   },
+   "hip": {
+    "start": 86,
+    "end": 94,
+    "direction": "hold seated"
+   },
+   "knee": {
+    "start": 24,
+    "end": 24,
+    "direction": "hold soft bend"
+   },
+   "ankle": {
+    "start": 8,
+    "end": 8,
+    "direction": "hold on footplate"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Latissimus dorsi",
+     "Rhomboid major",
+     "Trapezius"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Brachialis",
+     "Teres major"
+    ],
+    "cue": "Pull handle smoothly toward lower ribs while keeping shoulders down."
+   },
+   "hold": {
+    "primary": [
+     "Rhomboid major",
+     "Trapezius",
+     "Latissimus dorsi"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Teres major"
+    ],
+    "cue": "Hold shoulder blades drawn together without leaning far back."
+   },
+   "up": {
+    "primary": [
+     "Latissimus dorsi",
+     "Rhomboid major"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Brachialis"
+    ],
+    "cue": "Extend arms smoothly forward while keeping torso upright."
+   }
+  }
+ },
+ {
+  "id": "ex_66",
+  "draft_status": "DRAFT, not checked",
+  "name": "Leg Press Machine",
+  "category": "strength",
+  "equipment": "leg_press",
+  "equipmentGroup": "machine",
+  "equipmentLabel": "Leg press machine",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "15 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "leg_press",
+  "prop": "leg_press",
+  "main_muscles": [
+   "Rectus femoris",
+   "Vastus lateralis",
+   "Vastus medialis",
+   "Gluteus maximus"
+  ],
+  "other_muscles": [
+   "Vastus intermedius",
+   "Adductor magnus"
+  ],
+  "how_to": "Place feet shoulder-width on the sled, unlock safety stops, bend knees smoothly, and press without locking knees.",
+  "tempo": {
+   "down": 2,
+   "hold": 0.6,
+   "up": 1.4,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Lower Sled (Eccentric)",
+   "hold": "Bottom Pause",
+   "up": "Press Sled (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 18,
+    "end": 18,
+    "direction": "hold side handles"
+   },
+   "elbow": {
+    "start": 22,
+    "end": 22,
+    "direction": "hold steady"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold against pad"
+   },
+   "hip": {
+    "start": 66,
+    "end": 114,
+    "direction": "bend"
+   },
+   "knee": {
+    "start": 16,
+    "end": 102,
+    "direction": "bend"
+   },
+   "ankle": {
+    "start": 4,
+    "end": 20,
+    "direction": "bend (dorsiflex)"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Rectus femoris",
+     "Vastus lateralis",
+     "Vastus medialis"
+    ],
+    "secondary": [
+     "Gluteus maximus",
+     "Adductor magnus"
+    ],
+    "cue": "Lower the sled under control while keeping lower back flat on the seat pad."
+   },
+   "hold": {
+    "primary": [
+     "Gluteus maximus",
+     "Rectus femoris"
+    ],
+    "secondary": [
+     "Vastus lateralis",
+     "Vastus medialis"
+    ],
+    "cue": "Pause briefly with knees aligned over mid-foot."
+   },
+   "up": {
+    "primary": [
+     "Rectus femoris",
+     "Vastus lateralis",
+     "Vastus medialis",
+     "Gluteus maximus"
+    ],
+    "secondary": [
+     "Vastus intermedius",
+     "Adductor magnus"
+    ],
+    "cue": "Press through full feet to extend the sled without snapping knees straight."
+   }
+  }
+ },
+ {
+  "id": "ex_12",
+  "draft_status": "DRAFT, not checked",
+  "name": "Strict Pull-Up",
+  "category": "strength",
+  "equipment": "pullup_bar",
+  "equipmentGroup": "bench_bar",
+  "equipmentLabel": "Pull-up bar",
+  "counted_by": "reps",
+  "targets": [
+   "3 reps",
+   "6 reps",
+   "10 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 90,
+  "viewPlane": "front",
+  "stance": "hanging_bar",
+  "prop": "pullup_bar",
+  "main_muscles": [
+   "Latissimus dorsi",
+   "Teres major"
+  ],
+  "other_muscles": [
+   "Biceps brachii",
+   "Brachialis",
+   "Rhomboid major"
+  ],
+  "how_to": "Hang with straight arms slightly wider than shoulders, pull your chest toward the bar, and lower all the way down.",
+  "tempo": {
+   "down": 1.5,
+   "hold": 0.6,
+   "up": 2.0,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Pull Up (Concentric)",
+   "hold": "Bar Pause",
+   "up": "Lower to Hang (Eccentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 172,
+    "end": 46,
+    "direction": "pull down (adduct)"
+   },
+   "elbow": {
+    "start": 8,
+    "end": 114,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "grip bar firmly"
+   },
+   "spine": {
+    "start": 0,
+    "end": -4,
+    "direction": "lift chest tall"
+   },
+   "hip": {
+    "start": 4,
+    "end": 10,
+    "direction": "hold hollow brace"
+   },
+   "knee": {
+    "start": 8,
+    "end": 16,
+    "direction": "hold ankles together"
+   },
+   "ankle": {
+    "start": 0,
+    "end": 6,
+    "direction": "hold off floor"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Latissimus dorsi",
+     "Teres major"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Brachialis",
+     "Rhomboid major"
+    ],
+    "cue": "Depress shoulder blades first, then drive elbows down toward your ribs to lift your chest to the bar."
+   },
+   "hold": {
+    "primary": [
+     "Latissimus dorsi",
+     "Teres major",
+     "Rhomboid major"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Brachialis"
+    ],
+    "cue": "Hold collarbone height near the bar with ribs braced and legs steady off the floor."
+   },
+   "up": {
+    "primary": [
+     "Latissimus dorsi",
+     "Biceps brachii"
+    ],
+    "secondary": [
+     "Teres major",
+     "Brachialis"
+    ],
+    "cue": "Lower smoothly to a full controlled hang without dropping onto your shoulders."
+   }
+  }
+ },
+ {
+  "id": "ex_40",
+  "draft_status": "DRAFT, not checked",
+  "name": "Barbell Bench Press",
+  "category": "strength",
+  "equipment": "barbell_rack",
+  "equipmentGroup": "bench_bar",
+  "equipmentLabel": "Bench press rack",
+  "counted_by": "reps",
+  "targets": [
+   "5 reps",
+   "8 reps",
+   "10 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 90,
+  "viewPlane": "side",
+  "stance": "bench_press",
+  "prop": "barbell_bench",
+  "main_muscles": [
+   "Pectoralis major"
+  ],
+  "other_muscles": [
+   "Triceps brachii",
+   "Deltoid"
+  ],
+  "how_to": "Set your feet flat and shoulder blades pinned on a bench, lower the bar smoothly to mid-chest, and press up evenly.",
+  "tempo": {
+   "down": 2.0,
+   "hold": 0.6,
+   "up": 1.4,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Lower Bar (Eccentric)",
+   "hold": "Chest Pause",
+   "up": "Press Bar (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 88,
+    "end": -12,
+    "direction": "lower under control"
+   },
+   "elbow": {
+    "start": 6,
+    "end": 98,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold stacked under bar"
+   },
+   "spine": {
+    "start": -4,
+    "end": -4,
+    "direction": "hold upper back pinned"
+   },
+   "hip": {
+    "start": 78,
+    "end": 78,
+    "direction": "hold seated on bench"
+   },
+   "knee": {
+    "start": 88,
+    "end": 88,
+    "direction": "hold bent"
+   },
+   "ankle": {
+    "start": 4,
+    "end": 4,
+    "direction": "hold feet planted"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Pectoralis major"
+    ],
+    "secondary": [
+     "Deltoid",
+     "Triceps brachii"
+    ],
+    "cue": "Keep shoulder blades tucked on the pad and guide the bar down smoothly toward mid-chest."
+   },
+   "hold": {
+    "primary": [
+     "Pectoralis major",
+     "Deltoid"
+    ],
+    "secondary": [
+     "Triceps brachii"
+    ],
+    "cue": "Pause lightly right above the chest with forearms vertical and feet planted flat."
+   },
+   "up": {
+    "primary": [
+     "Pectoralis major",
+     "Triceps brachii",
+     "Deltoid"
+    ],
+    "secondary": [],
+    "cue": "Press the bar evenly back over your shoulders while keeping glutes and upper back on the bench."
+   }
+  }
+ },
+ {
+  "id": "ex_96",
+  "draft_status": "DRAFT, not checked",
+  "name": "Bulgarian Split Squat",
+  "category": "strength",
+  "equipment": "bench",
+  "equipmentGroup": "bench_bar",
+  "equipmentLabel": "Bench",
+  "counted_by": "reps",
+  "targets": [
+   "6 each leg",
+   "10 each leg",
+   "12 each leg"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "split_squat",
+  "prop": "rear_bench",
+  "symmetry": "asymmetric",
+  "main_muscles": [
+   "Rectus femoris",
+   "Vastus lateralis",
+   "Vastus medialis",
+   "Gluteus maximus"
+  ],
+  "other_muscles": [
+   "Vastus intermedius",
+   "Gluteus medius",
+   "Soleus"
+  ],
+  "how_to": "Rest one back foot lightly on a bench behind you, keep torso upright, lower back knee down smoothly, and drive up.",
+  "tempo": {
+   "down": 2.1,
+   "hold": 0.6,
+   "up": 1.5,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Lower Split (Eccentric)",
+   "hold": "Bottom Pause",
+   "up": "Drive Up (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 6,
+    "end": 44,
+    "direction": "lift forward for balance"
+   },
+   "elbow": {
+    "start": 10,
+    "end": 28,
+    "direction": "hold soft"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 4,
+    "end": 10,
+    "direction": "hold tall"
+   },
+   "hip": {
+    "start": 12,
+    "end": 96,
+    "direction": "lead flexes / rear extends",
+    "left": {
+     "start": 12,
+     "end": 96,
+     "direction": "bend (lead leg)"
+    },
+    "right": {
+     "start": -14,
+     "end": -8,
+     "direction": "extend back (rear leg)"
+    }
+   },
+   "knee": {
+    "start": 8,
+    "end": 98,
+    "direction": "lead & rear bend unevenly",
+    "left": {
+     "start": 8,
+     "end": 98,
+     "direction": "bend over front foot"
+    },
+    "right": {
+     "start": 26,
+     "end": 106,
+     "direction": "drop toward floor"
+    }
+   },
+   "ankle": {
+    "start": 4,
+    "end": 22,
+    "direction": "lead dorsiflexes / rear rests on bench",
+    "left": {
+     "start": 4,
+     "end": 22,
+     "direction": "bend (planted front foot)"
+    },
+    "right": {
+     "start": -32,
+     "end": -40,
+     "direction": "rest instep on bench"
+    }
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Rectus femoris",
+     "Vastus lateralis",
+     "Vastus medialis"
+    ],
+    "secondary": [
+     "Gluteus maximus",
+     "Gluteus medius",
+     "Soleus"
+    ],
+    "cue": "Keep weight on your planted front foot as your rear knee lowers smoothly in front of the bench."
+   },
+   "hold": {
+    "primary": [
+     "Gluteus maximus",
+     "Rectus femoris",
+     "Vastus medialis"
+    ],
+    "secondary": [
+     "Gluteus medius",
+     "Vastus intermedius",
+     "Soleus"
+    ],
+    "cue": "Hover your rear knee cleanly above the floor while keeping hips square."
+   },
+   "up": {
+    "primary": [
+     "Gluteus maximus",
+     "Rectus femoris",
+     "Vastus lateralis",
+     "Vastus medialis"
+    ],
+    "secondary": [
+     "Gluteus medius",
+     "Soleus"
+    ],
+    "cue": "Press straight down through your front mid-foot and heel to stand tall."
+   }
+  }
+ },
+ {
+  "id": "ex_108",
+  "draft_status": "DRAFT, not checked",
+  "name": "Sumo Bodyweight Squat",
+  "category": "strength",
+  "equipment": "none",
+  "equipmentGroup": "bodyweight",
+  "equipmentLabel": "Body weight",
+  "counted_by": "reps",
+  "targets": [
+   "10 reps",
+   "14 reps",
+   "18 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 60,
+  "viewPlane": "front",
+  "stance": "sumo_squat",
+  "main_muscles": [
+   "Adductor magnus",
+   "Adductor longus",
+   "Rectus femoris",
+   "Gluteus maximus"
+  ],
+  "other_muscles": [
+   "Vastus medialis",
+   "Gracilis",
+   "Pectineus"
+  ],
+  "how_to": "Stand with feet wider than shoulders and toes angled slightly outward, sit hips straight down tracking knees over toes, and stand.",
+  "tempo": {
+   "down": 2.0,
+   "hold": 0.7,
+   "up": 1.4,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Sit Wide (Eccentric)",
+   "hold": "Wide Squat Hold",
+   "up": "Stand Tall (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 10,
+    "end": 42,
+    "direction": "clasp hands forward"
+   },
+   "elbow": {
+    "start": 14,
+    "end": 96,
+    "direction": "bend in front"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 0,
+    "end": 2,
+    "direction": "hold upright"
+   },
+   "hip": {
+    "start": 18,
+    "end": 104,
+    "direction": "bend & abduct wide"
+   },
+   "knee": {
+    "start": 6,
+    "end": 102,
+    "direction": "track wide over toes"
+   },
+   "ankle": {
+    "start": 4,
+    "end": 22,
+    "direction": "hold wide feet planted"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Adductor magnus",
+     "Adductor longus",
+     "Rectus femoris"
+    ],
+    "secondary": [
+     "Gluteus maximus",
+     "Vastus medialis",
+     "Gracilis",
+     "Pectineus"
+    ],
+    "cue": "Lower pelvis straight down between wide feet while pressing knees outward in line with toes."
+   },
+   "hold": {
+    "primary": [
+     "Adductor magnus",
+     "Gluteus maximus",
+     "Rectus femoris"
+    ],
+    "secondary": [
+     "Adductor longus",
+     "Vastus medialis",
+     "Gracilis"
+    ],
+    "cue": "Stay tall through the chest with full feet rooted wide on the floor."
+   },
+   "up": {
+    "primary": [
+     "Gluteus maximus",
+     "Adductor magnus",
+     "Adductor longus",
+     "Rectus femoris"
+    ],
+    "secondary": [
+     "Vastus medialis",
+     "Pectineus"
+    ],
+    "cue": "Push evenly through both heels and inner thighs to return to standing."
+   }
+  }
+ },
+ {
+  "id": "ex_121",
+  "draft_status": "DRAFT, not checked",
+  "name": "Bench Triceps Dip",
+  "category": "strength",
+  "equipment": "bench",
+  "equipmentGroup": "bench_bar",
+  "equipmentLabel": "Bench",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "16 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 60,
+  "viewPlane": "side",
+  "stance": "bench_dip",
+  "prop": "dip_bench",
+  "main_muscles": [
+   "Triceps brachii",
+   "Anconeus"
+  ],
+  "other_muscles": [
+   "Deltoid",
+   "Pectoralis major"
+  ],
+  "how_to": "Place hands beside hips on a sturdy bench, keep back close to the edge, bend elbows smoothly behind you, and press up.",
+  "tempo": {
+   "down": 1.8,
+   "hold": 0.6,
+   "up": 1.3,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Lower Hips (Eccentric)",
+   "hold": "Bottom Pause",
+   "up": "Press Up (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": -14,
+    "end": -58,
+    "direction": "extend behind torso"
+   },
+   "elbow": {
+    "start": 6,
+    "end": 92,
+    "direction": "bend straight back"
+   },
+   "wrist": {
+    "start": 78,
+    "end": 86,
+    "direction": "grip bench edge"
+   },
+   "spine": {
+    "start": 0,
+    "end": 0,
+    "direction": "slide vertically near edge"
+   },
+   "hip": {
+    "start": 82,
+    "end": 96,
+    "direction": "hold piked clear of floor"
+   },
+   "knee": {
+    "start": 12,
+    "end": 26,
+    "direction": "hold soft bend"
+   },
+   "ankle": {
+    "start": 6,
+    "end": 10,
+    "direction": "anchor heels on floor"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Triceps brachii",
+     "Anconeus"
+    ],
+    "secondary": [
+     "Deltoid",
+     "Pectoralis major"
+    ],
+    "cue": "Keep your back just in front of the bench edge as elbows bend straight backward."
+   },
+   "hold": {
+    "primary": [
+     "Triceps brachii"
+    ],
+    "secondary": [
+     "Anconeus",
+     "Deltoid",
+     "Pectoralis major"
+    ],
+    "cue": "Pause at a comfortable shoulder angle with shoulders down away from your ears."
+   },
+   "up": {
+    "primary": [
+     "Triceps brachii",
+     "Anconeus"
+    ],
+    "secondary": [
+     "Pectoralis major",
+     "Deltoid"
+    ],
+    "cue": "Press downward into the bench edge to straighten your elbows smoothly."
+   }
+  }
+ },
+ {
+  "id": "ex_142",
+  "draft_status": "DRAFT, not checked",
+  "name": "Incline Dumbbell Press",
+  "category": "strength",
+  "equipment": "bench",
+  "equipmentGroup": "bench_bar",
+  "equipmentLabel": "Bench + dumbbells",
+  "counted_by": "reps",
+  "targets": [
+   "6 reps",
+   "10 reps",
+   "12 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "incline_press",
+  "prop": "incline_bench_db",
+  "main_muscles": [
+   "Pectoralis major",
+   "Deltoid"
+  ],
+  "other_muscles": [
+   "Triceps brachii",
+   "Serratus anterior"
+  ],
+  "how_to": "Set an adjustable bench to a moderate incline and hold a pair of dumbbells near your upper chest, press both dumbbells smoothly overhead, and lower with control.",
+  "tempo": {
+   "down": 2.0,
+   "hold": 0.6,
+   "up": 1.4,
+   "pauseTop": 0.4
+  },
+  "phaseLabels": {
+   "down": "Lower Dumbbells (Eccentric)",
+   "hold": "Upper-Chest Pause",
+   "up": "Press Up (Concentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 122,
+    "end": 22,
+    "direction": "lower toward collarbone"
+   },
+   "elbow": {
+    "start": 8,
+    "end": 104,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold stacked"
+   },
+   "spine": {
+    "start": 0,
+    "end": 0,
+    "direction": "rest on incline pad"
+   },
+   "hip": {
+    "start": 112,
+    "end": 112,
+    "direction": "hold seated on incline"
+   },
+   "knee": {
+    "start": 86,
+    "end": 86,
+    "direction": "hold bent"
+   },
+   "ankle": {
+    "start": 4,
+    "end": 4,
+    "direction": "hold feet planted"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Pectoralis major",
+     "Deltoid"
+    ],
+    "secondary": [
+     "Triceps brachii",
+     "Serratus anterior"
+    ],
+    "cue": "Lower both dumbbells evenly beside your upper chest while keeping upper back against the angled pad."
+   },
+   "hold": {
+    "primary": [
+     "Pectoralis major",
+     "Deltoid"
+    ],
+    "secondary": [
+     "Serratus anterior",
+     "Triceps brachii"
+    ],
+    "cue": "Pause briefly with wrists stacked above elbows and feet steady on the floor."
+   },
+   "up": {
+    "primary": [
+     "Pectoralis major",
+     "Deltoid",
+     "Triceps brachii"
+    ],
+    "secondary": [
+     "Serratus anterior"
+    ],
+    "cue": "Press both dumbbells straight up over your shoulders without clanking them together."
+   }
+  }
+ },
+ {
+  "id": "ex_143",
+  "draft_status": "DRAFT, not checked",
+  "name": "Chest-Supported Incline Row",
+  "category": "strength",
+  "equipment": "bench",
+  "equipmentGroup": "bench_bar",
+  "equipmentLabel": "Bench + dumbbells",
+  "counted_by": "reps",
+  "targets": [
+   "8 reps",
+   "12 reps",
+   "15 reps"
+  ],
+  "sets": 3,
+  "rest_sec": 75,
+  "viewPlane": "side",
+  "stance": "chest_supported_row",
+  "prop": "incline_row_bench_db",
+  "main_muscles": [
+   "Latissimus dorsi",
+   "Rhomboid major",
+   "Trapezius"
+  ],
+  "other_muscles": [
+   "Teres major",
+   "Biceps brachii",
+   "Brachialis"
+  ],
+  "how_to": "Lie chest-down on an angled bench with feet braced and a pair of dumbbells hanging straight below your shoulders, row both dumbbells toward your hips, and lower slowly.",
+  "tempo": {
+   "down": 1.4,
+   "hold": 0.7,
+   "up": 1.8,
+   "pauseTop": 0.3
+  },
+  "phaseLabels": {
+   "down": "Row Dumbbells (Concentric)",
+   "hold": "Back Squeeze",
+   "up": "Lower Slowly (Eccentric)"
+  },
+  "joints": {
+   "shoulder": {
+    "start": 52,
+    "end": -24,
+    "direction": "pull back (extend)"
+   },
+   "elbow": {
+    "start": 6,
+    "end": 98,
+    "direction": "bend"
+   },
+   "wrist": {
+    "start": 0,
+    "end": 0,
+    "direction": "hold neutral"
+   },
+   "spine": {
+    "start": 0,
+    "end": 0,
+    "direction": "rest chest on pad"
+   },
+   "hip": {
+    "start": 18,
+    "end": 18,
+    "direction": "brace hips on bench"
+   },
+   "knee": {
+    "start": 16,
+    "end": 16,
+    "direction": "hold braced"
+   },
+   "ankle": {
+    "start": 14,
+    "end": 14,
+    "direction": "plant toes on floor"
+   }
+  },
+  "phaseMuscles": {
+   "down": {
+    "primary": [
+     "Latissimus dorsi",
+     "Rhomboid major",
+     "Trapezius"
+    ],
+    "secondary": [
+     "Teres major",
+     "Biceps brachii",
+     "Brachialis"
+    ],
+    "cue": "Keep your chest heavy on the pad while sweeping elbows back toward your hips."
+   },
+   "hold": {
+    "primary": [
+     "Rhomboid major",
+     "Trapezius",
+     "Latissimus dorsi"
+    ],
+    "secondary": [
+     "Teres major",
+     "Biceps brachii"
+    ],
+    "cue": "Pause with shoulder blades drawn together and neck relaxed past the top of the pad."
+   },
+   "up": {
+    "primary": [
+     "Latissimus dorsi",
+     "Teres major"
+    ],
+    "secondary": [
+     "Biceps brachii",
+     "Brachialis"
+    ],
+    "cue": "Lower both dumbbells straight down under your shoulders under smooth control."
+   }
+  }
+ }
+]

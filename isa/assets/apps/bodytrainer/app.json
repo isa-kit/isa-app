@@ -1,0 +1,13 @@
+{
+  "id": "bodytrainer",
+  "name": "Body Trainer",
+  "category": "Health",
+  "description": "Pick muscles on the 3D body or via quick picks (Full body, Legs, Arms, Core), filter DRAFT exercises by your kit, build and follow routines with rest tracking, plan your week without guilt, and log sessions locally. Educational reference, not medical advice — stop if something hurts. The Learn page is the new Workout lessons: today's workout, a map of moves to grow into and your progress, kept in this applet. Draft content, not yet checked by a coach.",
+  "icon": "fitness_center",
+  "color": "#C8361F",
+  "store": {
+    "type": "sqflite",
+    "namespace": "isan_bodytrainer"
+  },
+  "seedVersion": "2026-12-19.bodytrainer.3"
+}

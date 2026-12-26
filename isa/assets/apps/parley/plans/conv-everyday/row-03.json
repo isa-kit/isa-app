@@ -1,0 +1,1075 @@
+{
+  "plan": "conv-everyday",
+  "row": 3,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "At the café",
+        "ko": "카페에서",
+        "fr": "Au café",
+        "de": "Im Café",
+        "ja": "カフェで"
+      },
+      "setting": {
+        "en": "You order a coffee at a café.",
+        "ko": "카페에서 커피를 주문해요.",
+        "fr": "Vous commandez un café dans un café.",
+        "de": "Sie bestellen in einem Café einen Kaffee.",
+        "ja": "カフェでコーヒーを注文します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Server",
+          "ko": "점원",
+          "fr": "Serveur",
+          "de": "Bedienung",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-01-1",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Hello! What would you like?",
+            "ko": "어서 오세요! 뭘 드릴까요?",
+            "fr": "Bonjour ! Que désirez-vous ?",
+            "de": "Hallo! Was möchten Sie?",
+            "ja": "いらっしゃいませ。ご注文は？"
+          }
+        },
+        {
+          "id": "conv-03-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "A coffee, please.",
+            "ko": "커피 한 잔 주세요.",
+            "fr": "Un café, s'il vous plaît.",
+            "de": "Einen Kaffee, bitte.",
+            "ja": "コーヒーをお願いします。"
+          }
+        },
+        {
+          "id": "conv-03-01-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Anything else?",
+            "ko": "다른 건요?",
+            "fr": "Autre chose ?",
+            "de": "Sonst noch etwas?",
+            "ja": "他にはよろしいですか？"
+          }
+        },
+        {
+          "id": "conv-03-01-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, that's all. Thank you.",
+            "ko": "아니요, 그게 다예요. 감사합니다.",
+            "fr": "Non, c'est tout. Merci.",
+            "de": "Nein, das ist alles. Danke.",
+            "ja": "いいえ、以上です。ありがとうございます。"
+          }
+        },
+        {
+          "id": "conv-03-01-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Here you are.",
+            "ko": "여기 있어요.",
+            "fr": "Voilà.",
+            "de": "Bitte sehr.",
+            "ja": "どうぞ。"
+          }
+        },
+        {
+          "id": "conv-03-01-6",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Thank you!",
+            "ko": "감사합니다!",
+            "fr": "Merci !",
+            "de": "Danke!",
+            "ja": "ありがとうございます！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "A table for two",
+        "ko": "두 명 자리",
+        "fr": "Une table pour deux",
+        "de": "Ein Tisch für zwei",
+        "ja": "二人の席"
+      },
+      "setting": {
+        "en": "You ask for a table at a restaurant and order.",
+        "ko": "식당에서 자리를 부탁하고 주문해요.",
+        "fr": "Vous demandez une table au restaurant et vous commandez.",
+        "de": "Sie bitten in einem Restaurant um einen Tisch und bestellen.",
+        "ja": "レストランで席をお願いして、注文します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Server",
+          "ko": "점원",
+          "fr": "Serveur",
+          "de": "Bedienung",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-02-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Welcome! How many people?",
+            "ko": "어서 오세요! 몇 분이세요?",
+            "fr": "Bienvenue ! Vous êtes combien ?",
+            "de": "Willkommen! Wie viele Personen?",
+            "ja": "いらっしゃいませ。何名様ですか？"
+          }
+        },
+        {
+          "id": "conv-03-02-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Two people, please.",
+            "ko": "두 명이에요.",
+            "fr": "Deux personnes, s'il vous plaît.",
+            "de": "Zwei Personen, bitte.",
+            "ja": "二人です。"
+          }
+        },
+        {
+          "id": "conv-03-02-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "This way, please. Here is the menu.",
+            "ko": "이쪽으로 오세요. 메뉴 여기 있어요.",
+            "fr": "Par ici, s'il vous plaît. Voici la carte.",
+            "de": "Hier entlang, bitte. Hier ist die Speisekarte.",
+            "ja": "こちらへどうぞ。メニューです。"
+          }
+        },
+        {
+          "id": "conv-03-02-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. I'd like the soup, please.",
+            "ko": "감사합니다. 수프 주세요.",
+            "fr": "Merci. Je voudrais la soupe, s'il vous plaît.",
+            "de": "Danke. Ich möchte die Suppe, bitte.",
+            "ja": "ありがとうございます。スープをお願いします。"
+          }
+        },
+        {
+          "id": "conv-03-02-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Very good. And to drink?",
+            "ko": "알겠습니다. 음료는요?",
+            "fr": "Très bien. Et comme boisson ?",
+            "de": "Sehr gut. Und zu trinken?",
+            "ja": "かしこまりました。お飲み物は？"
+          }
+        },
+        {
+          "id": "conv-03-02-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Water, please.",
+            "ko": "물 주세요.",
+            "fr": "De l'eau, s'il vous plaît.",
+            "de": "Wasser, bitte.",
+            "ja": "お水をお願いします。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "What do you recommend?",
+        "ko": "추천해 주세요",
+        "fr": "Que conseillez-vous ?",
+        "de": "Was empfehlen Sie?",
+        "ja": "おすすめは？"
+      },
+      "setting": {
+        "en": "You ask the server what is good.",
+        "ko": "점원에게 뭐가 맛있는지 물어봐요.",
+        "fr": "Vous demandez au serveur ce qui est bon.",
+        "de": "Sie fragen die Bedienung, was gut ist.",
+        "ja": "店員さんにおすすめを聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Server",
+          "ko": "점원",
+          "fr": "Serveur",
+          "de": "Bedienung",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-03-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "What do you recommend?",
+            "ko": "뭘 추천하세요?",
+            "fr": "Que me conseillez-vous ?",
+            "de": "Was empfehlen Sie?",
+            "ja": "おすすめは何ですか？"
+          }
+        },
+        {
+          "id": "conv-03-03-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "The chicken is very good.",
+            "ko": "닭고기가 아주 맛있어요.",
+            "fr": "Le poulet est très bon.",
+            "de": "Das Hähnchen ist sehr gut.",
+            "ja": "チキンがおいしいですよ。"
+          }
+        },
+        {
+          "id": "conv-03-03-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Is it spicy?",
+            "ko": "매운가요?",
+            "fr": "C'est épicé ?",
+            "de": "Ist es scharf?",
+            "ja": "辛いですか？"
+          }
+        },
+        {
+          "id": "conv-03-03-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "No, it isn't spicy.",
+            "ko": "아니요, 안 매워요.",
+            "fr": "Non, ce n'est pas épicé.",
+            "de": "Nein, es ist nicht scharf.",
+            "ja": "いいえ、辛くありません。"
+          }
+        },
+        {
+          "id": "conv-03-03-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good. I'd like the chicken, please.",
+            "ko": "좋아요. 닭고기 주세요.",
+            "fr": "Bien. Je voudrais le poulet, s'il vous plaît.",
+            "de": "Gut. Ich möchte das Hähnchen, bitte.",
+            "ja": "いいですね。チキンをお願いします。"
+          }
+        },
+        {
+          "id": "conv-03-03-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Would you like rice with it?",
+            "ko": "밥도 같이 드릴까요?",
+            "fr": "Voulez-vous du riz avec ?",
+            "de": "Möchten Sie Reis dazu?",
+            "ja": "ご飯はおつけしますか？"
+          }
+        },
+        {
+          "id": "conv-03-03-7",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Yes, with rice, please.",
+            "ko": "네, 밥도 주세요.",
+            "fr": "Oui, avec du riz, s'il vous plaît.",
+            "de": "Ja, mit Reis, bitte.",
+            "ja": "はい、ご飯もお願いします。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "How much is it?",
+        "ko": "얼마예요?",
+        "fr": "C'est combien ?",
+        "de": "Was kostet das?",
+        "ja": "いくらですか？"
+      },
+      "setting": {
+        "en": "You ask the price of food and drinks.",
+        "ko": "음식과 음료의 가격을 물어봐요.",
+        "fr": "Vous demandez le prix des plats et des boissons.",
+        "de": "Sie fragen nach dem Preis von Essen und Getränken.",
+        "ja": "料理や飲み物の値段を聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Server",
+          "ko": "점원",
+          "fr": "Serveur",
+          "de": "Bedienung",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-04-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How much is the soup?",
+            "ko": "수프는 얼마예요?",
+            "fr": "Combien coûte la soupe ?",
+            "de": "Wie viel kostet die Suppe?",
+            "ja": "スープはいくらですか？"
+          }
+        },
+        {
+          "id": "conv-03-04-2",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "It's 4 dollars.",
+            "ko": "4달러예요.",
+            "fr": "C'est 4 dollars.",
+            "de": "Sie kostet 4 Dollar.",
+            "ja": "4ドルです。"
+          }
+        },
+        {
+          "id": "conv-03-04-3",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "And the chicken?",
+            "ko": "닭고기는요?",
+            "fr": "Et le poulet ?",
+            "de": "Und das Hähnchen?",
+            "ja": "チキンは？"
+          }
+        },
+        {
+          "id": "conv-03-04-4",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "The chicken is 9 dollars.",
+            "ko": "닭고기는 9달러예요.",
+            "fr": "Le poulet coûte 9 dollars.",
+            "de": "Das Hähnchen kostet 9 Dollar.",
+            "ja": "チキンは9ドルです。"
+          }
+        },
+        {
+          "id": "conv-03-04-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "And how much is the coffee?",
+            "ko": "커피는 얼마예요?",
+            "fr": "Et le café, c'est combien ?",
+            "de": "Und was kostet der Kaffee?",
+            "ja": "コーヒーはいくらですか？"
+          }
+        },
+        {
+          "id": "conv-03-04-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "The coffee is 3 dollars.",
+            "ko": "커피는 3달러예요.",
+            "fr": "Le café coûte 3 dollars.",
+            "de": "Der Kaffee kostet 3 Dollar.",
+            "ja": "コーヒーは3ドルです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "The bill",
+        "ko": "계산서",
+        "fr": "L'addition",
+        "de": "Die Rechnung",
+        "ja": "お会計"
+      },
+      "setting": {
+        "en": "You ask for the bill and pay by card.",
+        "ko": "계산서를 부탁하고 카드로 계산해요.",
+        "fr": "Vous demandez l'addition et payez par carte.",
+        "de": "Sie bitten um die Rechnung und zahlen mit Karte.",
+        "ja": "お会計をお願いして、カードで払います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Server",
+          "ko": "점원",
+          "fr": "Serveur",
+          "de": "Bedienung",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-06-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "The bill, please.",
+            "ko": "계산서 주세요.",
+            "fr": "L'addition, s'il vous plaît.",
+            "de": "Die Rechnung, bitte.",
+            "ja": "お会計をお願いします。"
+          }
+        },
+        {
+          "id": "conv-03-06-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Of course. That's 16 dollars.",
+            "ko": "네. 16달러예요.",
+            "fr": "Bien sûr. Ça fait 16 dollars.",
+            "de": "Gern. Das macht 16 Dollar.",
+            "ja": "はい。16ドルです。"
+          }
+        },
+        {
+          "id": "conv-03-06-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can I pay by card?",
+            "ko": "카드로 계산해도 돼요?",
+            "fr": "Je peux payer par carte ?",
+            "de": "Kann ich mit Karte zahlen?",
+            "ja": "カードで払えますか？"
+          }
+        },
+        {
+          "id": "conv-03-06-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, of course.",
+            "ko": "네, 물론이죠.",
+            "fr": "Oui, bien sûr.",
+            "de": "Ja, natürlich.",
+            "ja": "はい、もちろんです。"
+          }
+        },
+        {
+          "id": "conv-03-06-5",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Here you are.",
+            "ko": "여기 있어요.",
+            "fr": "Voilà.",
+            "de": "Bitte sehr.",
+            "ja": "どうぞ。"
+          }
+        },
+        {
+          "id": "conv-03-06-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Thank you. Have a nice day!",
+            "ko": "감사합니다. 좋은 하루 보내세요!",
+            "fr": "Merci. Bonne journée !",
+            "de": "Danke. Einen schönen Tag noch!",
+            "ja": "ありがとうございます。良い一日を！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "What I like",
+        "ko": "좋아하는 것",
+        "fr": "Ce que j'aime",
+        "de": "Was ich mag",
+        "ja": "好きなもの"
+      },
+      "setting": {
+        "en": "You and a friend say what you like to drink.",
+        "ko": "친구와 좋아하는 음료 이야기를 해요.",
+        "fr": "Vous parlez avec un ami de ce que vous aimez boire.",
+        "de": "Sie sprechen mit einem Freund darüber, was Sie gern trinken.",
+        "ja": "友達と好きな飲み物について話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-07-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What do you like to drink?",
+            "ko": "뭘 마시는 걸 좋아해요?",
+            "fr": "Qu'est-ce que tu aimes boire ?",
+            "de": "Was trinkst du gern?",
+            "ja": "何を飲むのが好きですか？"
+          }
+        },
+        {
+          "id": "conv-03-07-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I like tea. And you?",
+            "ko": "저는 차를 좋아해요. 그쪽은요?",
+            "fr": "J'aime le thé. Et toi ?",
+            "de": "Ich mag Tee. Und du?",
+            "ja": "私はお茶が好きです。そちらは？"
+          }
+        },
+        {
+          "id": "conv-03-07-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I like coffee with milk.",
+            "ko": "저는 우유 넣은 커피를 좋아해요.",
+            "fr": "J'aime le café au lait.",
+            "de": "Ich mag Kaffee mit Milch.",
+            "ja": "私はミルク入りのコーヒーが好きです。"
+          }
+        },
+        {
+          "id": "conv-03-07-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I don't like milk.",
+            "ko": "저는 우유를 안 좋아해요.",
+            "fr": "Je n'aime pas le lait.",
+            "de": "Ich mag keine Milch.",
+            "ja": "私は牛乳が好きではありません。"
+          }
+        },
+        {
+          "id": "conv-03-07-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you like sugar?",
+            "ko": "설탕은 좋아해요?",
+            "fr": "Tu aimes le sucre ?",
+            "de": "Magst du Zucker?",
+            "ja": "砂糖は好きですか？"
+          }
+        },
+        {
+          "id": "conv-03-07-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, I don't like sugar.",
+            "ko": "아니요, 설탕은 안 좋아해요.",
+            "fr": "Non, je n'aime pas le sucre.",
+            "de": "Nein, ich mag keinen Zucker.",
+            "ja": "いいえ、砂糖は好きではありません。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "Is everything good?",
+        "ko": "맛있게 드셨어요?",
+        "fr": "Tout va bien ?",
+        "de": "Schmeckt es?",
+        "ja": "お味はいかがですか？"
+      },
+      "setting": {
+        "en": "The server checks on you during the meal.",
+        "ko": "식사 중에 점원이 맛이 어떤지 물어봐요.",
+        "fr": "Pendant le repas, le serveur vous demande si tout va bien.",
+        "de": "Während des Essens fragt die Bedienung, ob alles gut ist.",
+        "ja": "食事の途中で、店員さんが様子を聞きに来ます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Server",
+          "ko": "점원",
+          "fr": "Serveur",
+          "de": "Bedienung",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-08-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Is everything good?",
+            "ko": "맛은 어떠세요?",
+            "fr": "Tout va bien ?",
+            "de": "Schmeckt alles?",
+            "ja": "お味はいかがですか？"
+          }
+        },
+        {
+          "id": "conv-03-08-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, it's delicious.",
+            "ko": "네, 아주 맛있어요.",
+            "fr": "Oui, c'est délicieux.",
+            "de": "Ja, es ist sehr lecker.",
+            "ja": "はい、とてもおいしいです。"
+          }
+        },
+        {
+          "id": "conv-03-08-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Would you like some more water?",
+            "ko": "물 더 드릴까요?",
+            "fr": "Voulez-vous encore de l'eau ?",
+            "de": "Möchten Sie noch Wasser?",
+            "ja": "お水のおかわりはいかがですか？"
+          }
+        },
+        {
+          "id": "conv-03-08-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, please.",
+            "ko": "네, 부탁해요.",
+            "fr": "Oui, s'il vous plaît.",
+            "de": "Ja, bitte.",
+            "ja": "はい、お願いします。"
+          }
+        },
+        {
+          "id": "conv-03-08-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "And a dessert?",
+            "ko": "디저트도 드릴까요?",
+            "fr": "Et un dessert ?",
+            "de": "Und ein Dessert?",
+            "ja": "デザートはいかがですか？"
+          }
+        },
+        {
+          "id": "conv-03-08-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, thank you. I'm full.",
+            "ko": "아니요, 괜찮아요. 배불러요.",
+            "fr": "Non, merci. Je n'ai plus faim.",
+            "de": "Nein, danke. Ich bin satt.",
+            "ja": "いいえ、結構です。お腹がいっぱいです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Sharing a meal",
+        "ko": "같이 먹기",
+        "fr": "Partager un repas",
+        "de": "Gemeinsam essen",
+        "ja": "いっしょに食べる"
+      },
+      "setting": {
+        "en": "You decide with a friend what to eat and drink.",
+        "ko": "친구와 무엇을 먹고 마실지 정해요.",
+        "fr": "Vous décidez avec un ami de ce que vous mangez et buvez.",
+        "de": "Sie entscheiden mit einem Freund, was Sie essen und trinken.",
+        "ja": "友達と何を食べて飲むか決めます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-09-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Are you hungry?",
+            "ko": "배고파요?",
+            "fr": "Tu as faim ?",
+            "de": "Hast du Hunger?",
+            "ja": "お腹はすいていますか？"
+          }
+        },
+        {
+          "id": "conv-03-09-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'm very hungry.",
+            "ko": "네, 아주 배고파요.",
+            "fr": "Oui, j'ai très faim.",
+            "de": "Ja, ich habe großen Hunger.",
+            "ja": "はい、とてもお腹がすいています。"
+          }
+        },
+        {
+          "id": "conv-03-09-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Shall we share a salad?",
+            "ko": "샐러드 하나 같이 먹을까요?",
+            "fr": "On partage une salade ?",
+            "de": "Sollen wir einen Salat teilen?",
+            "ja": "サラダを分けませんか？"
+          }
+        },
+        {
+          "id": "conv-03-09-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good idea. I like salad.",
+            "ko": "좋아요. 저는 샐러드를 좋아해요.",
+            "fr": "Bonne idée. J'aime la salade.",
+            "de": "Gute Idee. Ich mag Salat.",
+            "ja": "いいですね。私はサラダが好きです。"
+          }
+        },
+        {
+          "id": "conv-03-09-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Would you like some tea?",
+            "ko": "차 한 잔 어때요?",
+            "fr": "Tu veux un thé ?",
+            "de": "Möchtest du einen Tee?",
+            "ja": "お茶はどうですか？"
+          }
+        },
+        {
+          "id": "conv-03-09-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, please. Thank you!",
+            "ko": "네, 좋아요. 고마워요!",
+            "fr": "Oui, volontiers. Merci !",
+            "de": "Ja, gern. Danke!",
+            "ja": "はい、いただきます。ありがとう！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "Lunch at a restaurant",
+        "ko": "식당에서 점심",
+        "fr": "Déjeuner au restaurant",
+        "de": "Mittagessen im Restaurant",
+        "ja": "レストランで昼食"
+      },
+      "setting": {
+        "en": "You order lunch, ask the price and pay.",
+        "ko": "점심을 주문하고 가격을 물어보고 계산해요.",
+        "fr": "Vous commandez un déjeuner, demandez le prix et payez.",
+        "de": "Sie bestellen Mittagessen, fragen nach dem Preis und zahlen.",
+        "ja": "昼食を注文して、値段を聞いて、支払います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Server",
+          "ko": "점원",
+          "fr": "Serveur",
+          "de": "Bedienung",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-03-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello! What would you like?",
+            "ko": "어서 오세요! 뭘 드릴까요?",
+            "fr": "Bonjour ! Que désirez-vous ?",
+            "de": "Hallo! Was möchten Sie?",
+            "ja": "いらっしゃいませ。ご注文は？"
+          }
+        },
+        {
+          "id": "conv-03-10-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "What do you recommend?",
+            "ko": "뭘 추천하세요?",
+            "fr": "Que me conseillez-vous ?",
+            "de": "Was empfehlen Sie?",
+            "ja": "おすすめは何ですか？"
+          }
+        },
+        {
+          "id": "conv-03-10-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "The chicken is very good.",
+            "ko": "닭고기가 아주 맛있어요.",
+            "fr": "Le poulet est très bon.",
+            "de": "Das Hähnchen ist sehr gut.",
+            "ja": "チキンがおいしいですよ。"
+          }
+        },
+        {
+          "id": "conv-03-10-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'd like the chicken, please.",
+            "ko": "닭고기 주세요.",
+            "fr": "Je voudrais le poulet, s'il vous plaît.",
+            "de": "Ich möchte das Hähnchen, bitte.",
+            "ja": "チキンをお願いします。"
+          }
+        },
+        {
+          "id": "conv-03-10-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "And to drink?",
+            "ko": "음료는요?",
+            "fr": "Et comme boisson ?",
+            "de": "Und zu trinken?",
+            "ja": "お飲み物は？"
+          }
+        },
+        {
+          "id": "conv-03-10-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Tea, please. How much is it?",
+            "ko": "차 주세요. 얼마예요?",
+            "fr": "Un thé, s'il vous plaît. C'est combien ?",
+            "de": "Einen Tee, bitte. Was kostet er?",
+            "ja": "お茶をお願いします。いくらですか？"
+          }
+        },
+        {
+          "id": "conv-03-10-7",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "It's 3 dollars.",
+            "ko": "3달러예요.",
+            "fr": "C'est 3 dollars.",
+            "de": "Er kostet 3 Dollar.",
+            "ja": "3ドルです。"
+          }
+        },
+        {
+          "id": "conv-03-10-8",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Good. I like tea.",
+            "ko": "좋아요. 저는 차를 좋아해요.",
+            "fr": "Bien. J'aime le thé.",
+            "de": "Gut. Ich mag Tee.",
+            "ja": "いいですね。私はお茶が好きです。"
+          }
+        },
+        {
+          "id": "conv-03-10-9",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Anything else?",
+            "ko": "다른 건요?",
+            "fr": "Autre chose ?",
+            "de": "Sonst noch etwas?",
+            "ja": "他にはよろしいですか？"
+          }
+        },
+        {
+          "id": "conv-03-10-10",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, that's all. The bill, please.",
+            "ko": "아니요, 그게 다예요. 계산서 주세요.",
+            "fr": "Non, c'est tout. L'addition, s'il vous plaît.",
+            "de": "Nein, das ist alles. Die Rechnung, bitte.",
+            "ja": "いいえ、以上です。お会計をお願いします。"
+          }
+        },
+        {
+          "id": "conv-03-10-11",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "That's 16 dollars.",
+            "ko": "16달러예요.",
+            "fr": "Ça fait 16 dollars.",
+            "de": "Das macht 16 Dollar.",
+            "ja": "16ドルです。"
+          }
+        },
+        {
+          "id": "conv-03-10-12",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can I pay by card?",
+            "ko": "카드로 계산해도 돼요?",
+            "fr": "Je peux payer par carte ?",
+            "de": "Kann ich mit Karte zahlen?",
+            "ja": "カードで払えますか？"
+          }
+        }
+      ]
+    }
+  ]
+}

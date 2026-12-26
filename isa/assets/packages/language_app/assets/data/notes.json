@@ -1,0 +1,1806 @@
+{
+ "status": "DRAFT",
+ "about": "Up to three short notes per theme for en>ko, en>fr, en>de, en>ja, and ko>en, each citing a phrase of that theme.",
+ "notes": [
+  {
+   "id": "note-c1-en-ko-1",
+   "theme": "c1",
+   "pair": "en>ko",
+   "title": "Polite endings at the end",
+   "text": "Korean puts the verb at the very end of the sentence, and polite speech often ends in -요 (-yo) or -세요 (-seyo). You often leave out 'I' and 'you' when the situation makes it clear who is speaking.",
+   "phrase": "ph-c-01-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-en-ko-2",
+   "theme": "c1",
+   "pair": "en>ko",
+   "title": "Two ways to say goodbye",
+   "text": "Korean chooses a goodbye based on who is leaving and who is staying. Say 안녕히 가세요 when the other person is going, and often use 안녕히 계세요 when you are the one leaving.",
+   "phrase": "ph-c-01-01-6",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-en-fr-1",
+   "theme": "c1",
+   "pair": "en>fr",
+   "title": "Vous and tu in greetings",
+   "text": "French uses vous with strangers, neighbors you do not know well, and shop staff, while tu is for close friends and family. When in doubt on a first meeting, vous is often the safest choice.",
+   "phrase": "ph-c-01-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-en-fr-2",
+   "theme": "c1",
+   "pair": "en>fr",
+   "title": "Spaces before question and exclamation marks",
+   "text": "In standard French writing, a two-part mark like ? or ! often has a space right before it. Our typing check still counts your answer as almost right if you leave that space out.",
+   "phrase": "ph-c-01-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-en-de-1",
+   "theme": "c1",
+   "pair": "en>de",
+   "title": "All nouns start with a capital letter",
+   "text": "In German, every noun is capitalized, even in the middle of a sentence, such as Morgen or Tag. Polite speech with adults you do not know well also capitalizes Sie and Ihnen.",
+   "phrase": "ph-c-01-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-en-de-2",
+   "theme": "c1",
+   "pair": "en>de",
+   "title": "How are you uses dative Ihnen",
+   "text": "Instead of asking 'How are you?', German asks how it goes *to* you: Wie geht es Ihnen? With a close friend, Ihnen often changes to dir.",
+   "phrase": "ph-c-01-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-en-ja-1",
+   "theme": "c1",
+   "pair": "en>ja",
+   "title": "Polite greetings and bowed endings",
+   "text": "おはようございます adds ございます to make a morning greeting polite for neighbors, teachers, and coworkers. With close family at home, people often shorten it to おはよう.",
+   "phrase": "ph-c-01-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-en-ja-2",
+   "theme": "c1",
+   "pair": "en>ja",
+   "title": "Questions end with か",
+   "text": "A polite Japanese statement becomes a question simply by adding か at the end after です or ます. Word order stays the same, and subjects like 'you' are often left out.",
+   "phrase": "ph-c-01-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-ko-en-1",
+   "theme": "c1",
+   "pair": "ko>en",
+   "title": "주어를 생략하지 않는 영어 인사",
+   "text": "한국어에서는 '잘 지내요'처럼 주어를 자주 빼지만, 영어에서는 I'm fine처럼 주어 I나 You를 꼭 넣어 말해요. 되물을 때도 And you?처럼 짧고 분명하게 덧붙여요.",
+   "phrase": "ph-c-01-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c1-ko-en-2",
+   "theme": "c1",
+   "pair": "ko>en",
+   "title": "시간대에 따라 달라지는 인사말",
+   "text": "한국어의 '안녕하세요'와 달리 영어는 아침에는 Good morning, 저녁에는 Good evening처럼 시간대를 나누어 인사하는 경우가 자주 있어요. 시간과 상관없이 편하게 인사할 때는 Hello를 쓰면 돼요.",
+   "phrase": "ph-c-01-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-en-ko-1",
+   "theme": "c2",
+   "pair": "en>ko",
+   "title": "Saying where you came from",
+   "text": "In Korean, -에서 (-eseo) marks the place an action starts from, so 캐나다에서 왔어요 literally says 'I came from Canada.' Korean often uses this past form 왔어요 for 'I am from.'",
+   "phrase": "ph-c-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-en-ko-2",
+   "theme": "c2",
+   "pair": "en>ko",
+   "title": "Two number systems in Korean",
+   "text": "Korean uses native numbers (하나, 둘, 셋...) for counting items and ages with 살, and Sino-Korean numbers (일, 이, 삼...) for phone numbers, dates, and money. Large round ages often switch to Sino-Korean in formal talk, though everyday speech uses native numbers.",
+   "phrase": "ph-c-02-04-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-en-fr-1",
+   "theme": "c2",
+   "pair": "en>fr",
+   "title": "Prepositions before country names",
+   "text": "French countries have grammatical gender, so 'from' changes form: du before masculine countries like du Canada or du Brésil, and often de before feminine ones or vowel-initial names. Always learn a country together with its little word.",
+   "phrase": "ph-c-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-en-fr-2",
+   "theme": "c2",
+   "pair": "en>fr",
+   "title": "Talking about age with avoir",
+   "text": "French expresses age with the verb avoir ('to have') plus ans, never être ('to be'). Leaving out ans at the end is not allowed in French, even though English often drops 'years old.'",
+   "phrase": "ph-c-02-04-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-en-de-1",
+   "theme": "c2",
+   "pair": "en>de",
+   "title": "Coming from a country with aus",
+   "text": "German uses aus ('out of') for your home country or town, as in Ich komme aus Kanada. Most country names stand without an article, though a few exceptions like die Schweiz often keep one.",
+   "phrase": "ph-c-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-en-de-2",
+   "theme": "c2",
+   "pair": "en>de",
+   "title": "Verb stays in second place",
+   "text": "In German questions that start with a question word like Woher, the conjugated verb comes right after it in second position. Notice how kommen ends in -en with Sie and -e with ich.",
+   "phrase": "ph-c-02-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-en-ja-1",
+   "theme": "c2",
+   "pair": "en>ja",
+   "title": "Topic marker は and から",
+   "text": "から marks the starting point ('from'), so カナダから来ました means 'I came from Canada.' Note that the topic particle は is written with the hiragana ha, even though it is pronounced wa.",
+   "phrase": "ph-c-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-en-ja-2",
+   "theme": "c2",
+   "pair": "en>ja",
+   "title": "Counters after numbers",
+   "text": "Japanese often attaches a counter word right after a number depending on what is being counted, such as つ for general items or 歳 (sai) for years of age. Numbers like 1, 6, 8, and 10 often trigger a small sound change before 歳.",
+   "phrase": "ph-c-02-03-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-ko-en-1",
+   "theme": "c2",
+   "pair": "ko>en",
+   "title": "출신지를 묻고 답하는 be동사 + from",
+   "text": "어디에서 왔는지 물을 때 영어는 come 대신 be동사와 from을 써서 Where are you from?이라고 자주 물어요. 답할 때도 I'm from Canada처럼 나라 이름 앞에 from을 붙여요.",
+   "phrase": "ph-c-02-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c2-ko-en-2",
+   "theme": "c2",
+   "pair": "ko>en",
+   "title": "나이를 말할 때 years old 생략",
+   "text": "한국어에서는 숫자 뒤에 '살'을 꼭 붙이지만, 영어에서는 I'm eighteen처럼 숫자만 말해도 나이를 뜻하는 경우가 자주 있어요. 사람 나이에는 be동사(am, is, are)를 써요.",
+   "phrase": "ph-c-02-04-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-en-ko-1",
+   "theme": "c3",
+   "pair": "en>ko",
+   "title": "Word order when ordering with counters",
+   "text": "When ordering in Korean, put the item first, then the number and counter, and 주세요 ('please give me') at the end: 커피 한 잔 주세요. Drinks in cups often use the counter 잔, while general items often use 개.",
+   "phrase": "ph-c-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-en-ko-2",
+   "theme": "c3",
+   "pair": "en>ko",
+   "title": "Asking prices with 얼마예요",
+   "text": "얼마예요? asks 'How much is it?' without needing a word for 'it.' To name a specific dish, put the dish with 은/는 in front of 얼마예요.",
+   "phrase": "ph-c-03-04-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-en-fr-1",
+   "theme": "c3",
+   "pair": "en>fr",
+   "title": "Polite ordering with un or une",
+   "text": "Every noun in French is masculine (un café) or feminine (une soupe), and you almost always include the article when ordering. Adding s'il vous plaît at the end softens a short noun phrase into a polite request.",
+   "phrase": "ph-c-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-en-fr-2",
+   "theme": "c3",
+   "pair": "en>fr",
+   "title": "Partitive du, de la, and de l' for food",
+   "text": "When talking about food in general use le or la after aimer, whereas asking for 'some' food or water often uses du, de la, or de l'eau. Watch this switch between liking a food and ordering some of it.",
+   "phrase": "ph-c-03-07-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-en-de-1",
+   "theme": "c3",
+   "pair": "en>de",
+   "title": "Accusative einen when ordering",
+   "text": "Because the drink you order is the direct object of an implied 'I would like,' masculine der Kaffee becomes einen Kaffee in Einen Kaffee, bitte. Feminine die Suppe and neuter das Wasser often look unchanged in the accusative.",
+   "phrase": "ph-c-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-en-de-2",
+   "theme": "c3",
+   "pair": "en>de",
+   "title": "Möchten for polite café requests",
+   "text": "Was möchten Sie? uses möchten ('would like'), which sounds much warmer and politer at a café than wollen ('want'). You can answer with Ich möchte... or simply name the item plus bitte.",
+   "phrase": "ph-c-03-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-en-ja-1",
+   "theme": "c3",
+   "pair": "en>ja",
+   "title": "Object particle を with お願いします",
+   "text": "To ask for food or drink at a counter, name the item, add the object particle を (pronounced o), and finish with お願いします or ください. Staff often greet you with いらっしゃいませ, which needs no spoken reply beyond a nod.",
+   "phrase": "ph-c-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-en-ja-2",
+   "theme": "c3",
+   "pair": "en>ja",
+   "title": "Talking about likes with が好きです",
+   "text": "In Japanese, 'like' (好き) behaves like an adjective rather than a transitive verb, so the thing you like is marked with が instead of を. Keep です at the end for polite conversation.",
+   "phrase": "ph-c-03-07-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-ko-en-1",
+   "theme": "c3",
+   "pair": "ko>en",
+   "title": "주문할 때 쓰는 A ... please와 would like",
+   "text": "카페나 식당에서 주문할 때 I want보다 A coffee, please나 I'd like...를 쓰는 것이 훨씬 자연스럽고 정중해요. 셀 수 있는 잔이나 메뉴 한 개 앞에는 보통 a나 an을 붙여요.",
+   "phrase": "ph-c-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c3-ko-en-2",
+   "theme": "c3",
+   "pair": "ko>en",
+   "title": "가격을 묻는 단수·복수 표현",
+   "text": "점원의 What would you like?는 '무엇을 드릴까요?'라는 뜻으로 가장 자주 쓰이는 인사예요. 계산할 때는 가격 앞에 That's나 It's를 붙여 말하는 경우가 많아요.",
+   "phrase": "ph-c-03-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-en-ko-1",
+   "theme": "c5",
+   "pair": "en>ko",
+   "title": "Location words come after the noun",
+   "text": "English prepositions like 'near' or 'in front of' become location nouns placed after the place name in Korean, such as 이 근처 ('this vicinity'). Add -에 있어요 for 'is at' or -예요 for 'is.'",
+   "phrase": "ph-c-05-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-en-ko-2",
+   "theme": "c5",
+   "pair": "en>ko",
+   "title": "Direction suffix -으로 / -로",
+   "text": "Korean marks direction ('toward' or 'by means of') with -으로 after most consonants and -로 after vowels or ㄹ. That is why 왼쪽 takes 왼쪽으로 ('to the left') while 지하철 ('subway') often takes 지하철로.",
+   "phrase": "ph-c-05-02-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-en-fr-1",
+   "theme": "c5",
+   "pair": "en>fr",
+   "title": "Où est versus où sont",
+   "text": "Use où est before a singular place like la gare or l'arrêt de bus, and où sont before plural nouns. Always start street questions to strangers with Excusez-moi or Bonjour first.",
+   "phrase": "ph-c-05-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-en-fr-2",
+   "theme": "c5",
+   "pair": "en>fr",
+   "title": "Contractions au and du with directions",
+   "text": "French never says à le or de le; they always contract to au and du before a masculine consonant-initial noun, as in au coin ('at the corner'). Before a feminine noun, à la and de la stay separate.",
+   "phrase": "ph-c-05-02-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-en-de-1",
+   "theme": "c5",
+   "pair": "en>de",
+   "title": "Gender and case after in, an, and zu",
+   "text": "Place nouns keep their gender: der Bahnhof ('the station'), die Haltestelle ('the stop'). When asking *where* something stands (no movement), prepositions like in often take the dative case, as in in der Nähe.",
+   "phrase": "ph-c-05-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-en-de-2",
+   "theme": "c5",
+   "pair": "en>de",
+   "title": "Time before manner before place",
+   "text": "German transit sentences often place clock time early (Um neun Uhr) and keep the verb right after it if the time starts the sentence. Separable verbs like abfahren split, sending ab to the very end.",
+   "phrase": "ph-c-05-08-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-en-ja-1",
+   "theme": "c5",
+   "pair": "en>ja",
+   "title": "Asking where with はどこですか",
+   "text": "To ask where a place is, put the place first with は and follow it with どこですか ('where is?'): 駅はどこですか？ Always open with すみません when stopping someone on the street.",
+   "phrase": "ph-c-05-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-en-ja-2",
+   "theme": "c5",
+   "pair": "en>ja",
+   "title": "Means and time particles で and に",
+   "text": "Specific clock times take に (9時に出ます, 'leaves at 9'), while transport methods like bus or taxi take で (バスで). Relative time words such as 'today' or 'tomorrow' often take no に at all.",
+   "phrase": "ph-c-05-08-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-ko-en-1",
+   "theme": "c5",
+   "pair": "ko>en",
+   "title": "길 묻기 전에 붙이는 Excuse me",
+   "text": "모르는 사람에게 길을 물을 때는 Excuse me로 먼저 말을 건 뒤 where is the station?처럼 묻는 것이 자연스러워요. 특정한 역이나 정류장을 가리킬 때는 보통 the를 앞에 붙여요.",
+   "phrase": "ph-c-05-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c5-ko-en-2",
+   "theme": "c5",
+   "pair": "ko>en",
+   "title": "도보와 교통수단 전치사 on foot, by bus",
+   "text": "걸어서 갈 때는 on foot을 자주 쓰고, 버스나 기차를 탈 때는 관사 없이 by bus, by train이라고 말해요. 걸리는 시간은 It's about ten minutes처럼 It으로 시작해요.",
+   "phrase": "ph-c-05-03-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-en-ko-1",
+   "theme": "c6",
+   "pair": "en>ko",
+   "title": "Native hours and Sino-Korean minutes",
+   "text": "Telling clock time in Korean mixes both number sets: hours use shortened native numbers (한 시, 두 시, 세 시, 네 시), while minutes use Sino-Korean numbers (십오 분, 삼십 분). Thirty minutes is often shortened to 반 ('half').",
+   "phrase": "ph-c-06-02-4",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-en-ko-2",
+   "theme": "c6",
+   "pair": "en>ko",
+   "title": "Suggesting plans with -아요/-어요 or -(으)ㄹ까요",
+   "text": "Ending a verb in 같이 만나요 or 만날까요 turns it into a warm 'let's meet' or 'shall we meet?' Specific days and clock times take the particle -에, though 오늘 ('today') and 내일 ('tomorrow') stand without -에.",
+   "phrase": "ph-c-06-08-4",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-en-fr-1",
+   "theme": "c6",
+   "pair": "en>fr",
+   "title": "Days of the week and 24-hour time",
+   "text": "Days of the week are not capitalized in French (lundi, mardi) unless they start a sentence. Without le, samedi means 'on Saturday' this week, while le samedi often means 'every Saturday.'",
+   "phrase": "ph-c-06-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-en-fr-2",
+   "theme": "c6",
+   "pair": "en>fr",
+   "title": "Saying clock times with heures",
+   "text": "French always includes heure or heures in clock times (quatre heures et demie), unlike English where 'o'clock' is often omitted. Schedules and timetables often use the 24-hour clock.",
+   "phrase": "ph-c-06-02-4",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-en-de-1",
+   "theme": "c6",
+   "pair": "en>de",
+   "title": "Am for days and um for clock times",
+   "text": "German pairs days of the week with am (am Samstag, 'on Saturday') and exact clock times with um (um elf Uhr, 'at eleven'). Note that halb fünf in German means 4:30 — halfway *to* five, not 5:30!",
+   "phrase": "ph-c-06-04-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-en-de-2",
+   "theme": "c6",
+   "pair": "en>de",
+   "title": "Time words pull the verb second",
+   "text": "When a sentence starts with Und morgen or Am Freitag, the verb comes immediately before the subject: morgen ist Dienstag. Keep days of the week capitalized because they are nouns.",
+   "phrase": "ph-c-06-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-en-ja-1",
+   "theme": "c6",
+   "pair": "en>ja",
+   "title": "Days of the week share planet elements",
+   "text": "Japanese days end in 曜日 (youbi), starting with moon (月), fire (火), water (水), wood (木), gold (金), earth (土), and sun (日). Learn the first kanji of each day and you can read every timetable.",
+   "phrase": "ph-c-06-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-en-ja-2",
+   "theme": "c6",
+   "pair": "en>ja",
+   "title": "Polite invitations with ましょう and ませんか",
+   "text": "会いましょう means 'let's meet!' when a plan is already welcome, while ませんか ('won't you...?') is often used for a gentler first invitation. Half past the hour simply adds 半 (han) after 時.",
+   "phrase": "ph-c-06-08-4",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-ko-en-1",
+   "theme": "c6",
+   "pair": "ko>en",
+   "title": "요일에는 on, 시각에는 at",
+   "text": "영어에서 요일 앞에는 on Saturday처럼 on을 쓰고, 시각 앞에는 at eleven처럼 at을 써요. 요일 이름의 첫 글자는 문장 중간에서도 항상 대문자로 적어요.",
+   "phrase": "ph-c-06-04-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c6-ko-en-2",
+   "theme": "c6",
+   "pair": "ko>en",
+   "title": "today, tomorrow 앞에는 전치사를 쓰지 않기",
+   "text": "요일이나 시각과 달리 today, tomorrow, yesterday 앞에는 on이나 at을 붙이지 않는 것이 규칙이에요. 약속을 제안할 때는 Let's meet...나 How about...?을 자주 써요.",
+   "phrase": "ph-c-06-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-en-ko-1",
+   "theme": "c4",
+   "pair": "en>ko",
+   "title": "Demonstratives 이, 그, 저 in shops",
+   "text": "Korean splits 'this/that' three ways: 이 (near me), 그 (near you or just mentioned), and 저 (over there away from both of us, as in 저쪽). In shops, 이거 ('this one here') is often all you need while pointing.",
+   "phrase": "ph-c-04-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-en-ko-2",
+   "theme": "c4",
+   "pair": "en>ko",
+   "title": "Ongoing action -고 있어요",
+   "text": "재킷을 찾고 있어요 uses -고 있어요 ('am looking for') to show what you are searching for right now. To ask to try clothes on, Korean often compounds 입어 보다 ('wear and see').",
+   "phrase": "ph-c-04-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-en-fr-1",
+   "theme": "c4",
+   "pair": "en>fr",
+   "title": "Adjective agreement for colors and sizes",
+   "text": "French color and size adjectives must match the noun's gender (une veste bleue, un manteau noir), and most colors follow the noun rather than preceding it. A few common short adjectives like grand and petit often stand before the noun.",
+   "phrase": "ph-c-04-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-en-fr-2",
+   "theme": "c4",
+   "pair": "en>fr",
+   "title": "Direct object pronouns le, la, les",
+   "text": "When referring back to an item like une veste, French chooses Elle or la to match its feminine gender rather than a neutral 'it.' Watch whether the item you named was un or une.",
+   "phrase": "ph-c-04-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-en-de-1",
+   "theme": "c4",
+   "pair": "en>de",
+   "title": "Demonstrative pronouns keep noun gender",
+   "text": "Because die Jacke is feminine and der Mantel is masculine, 'it' in German becomes sie for the jacket and er (or accusative ihn) for the coat. Learning der, die, or das with every clothing word saves guesswork later.",
+   "phrase": "ph-c-04-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-en-de-2",
+   "theme": "c4",
+   "pair": "en>de",
+   "title": "Dative Ihnen with helfen and passen",
+   "text": "Verbs like helfen ('help') and passen ('fit') take a dative person in German: Kann ich Ihnen helfen? and Es passt mir. Even though English says 'help you' as a direct object, German treats it as 'give help to you.'",
+   "phrase": "ph-c-04-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-en-ja-1",
+   "theme": "c4",
+   "pair": "en>ja",
+   "title": "これ, それ, あれ and こちら",
+   "text": "これ ('this near me'), それ ('that near you'), and あれ ('that over there') stand alone as nouns, so これのMサイズ means 'an M size of this.' Shop staff often use the politer directional series こちら and あちら.",
+   "phrase": "ph-c-04-02-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-en-ja-2",
+   "theme": "c4",
+   "pair": "en>ja",
+   "title": "Adjectives ending in い versus な",
+   "text": "True い-adjectives like 高い ('expensive') change their final い to くて or すぎます ('too expensive': 高すぎます). Keep an eye on how the final い drops before adding すぎます.",
+   "phrase": "ph-c-04-06-4",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-ko-en-1",
+   "theme": "c4",
+   "pair": "ko>en",
+   "title": "물건을 찾을 때 쓰는 I'm looking for",
+   "text": "가게에서 찾는 물건을 말할 때는 I find 대신 현재진행형 I'm looking for a jacket을 자주 써요. 바지(pants)나 신발(shoes)처럼 짝을 이루는 옷은 영어에서 항상 복수(they, them)로 받아요.",
+   "phrase": "ph-c-04-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c4-ko-en-2",
+   "theme": "c4",
+   "pair": "ko>en",
+   "title": "사이즈와 색상을 묻는 Do you have this in...?",
+   "text": "다른 사이즈나 색상이 있는지 물을 때는 Do you have this in medium?이나 in black?처럼 전치사 in을 써요. 너무 비싸다고 정중히 말할 때는 It's a bit too expensive라고 완곡하게 표현하는 경우가 자주 있어요.",
+   "phrase": "ph-c-04-02-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-en-ko-1",
+   "theme": "r1",
+   "pair": "en>ko",
+   "title": "Compact noun endings on signs",
+   "text": "Korean signs often drop full sentence endings and use crisp noun labels like 영업 중 ('in business / open') or 깨지기 쉬움 ('easy to break / fragile'). Adding -ㅁ/-음 turns a verb or adjective into a compact sign label.",
+   "phrase": "ph-r-01-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-en-ko-2",
+   "theme": "r1",
+   "pair": "en>ko",
+   "title": "Polite public requests with -(으)세요",
+   "text": "Door and transit signs that ask people to act use -어 주세요 or -(으)세요, such as 밀어 주세요 ('please push'). Even on short signs, Korean keeps this polite request ending.",
+   "phrase": "ph-r-01-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-en-fr-1",
+   "theme": "r1",
+   "pair": "en>fr",
+   "title": "Infinitives and past participles on signs",
+   "text": "French signs often use either a vous command (Poussez, 'Push') or an infinitive verb (Ne pas entrer, 'Do not enter') instead of a personal subject. Short status signs like Ouvert and Fermé work just like English 'Open' and 'Closed.'",
+   "phrase": "ph-r-01-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-en-fr-2",
+   "theme": "r1",
+   "pair": "en>fr",
+   "title": "24-hour opening times with h",
+   "text": "French timetables and shop doors write hours with a lowercase h, such as 6 h or 17 h, rather than a.m. and p.m. Notice the space before and after colons in standard French typography.",
+   "phrase": "ph-r-01-09-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-en-de-1",
+   "theme": "r1",
+   "pair": "en>de",
+   "title": "Infinitives work as neutral sign commands",
+   "text": "German public signs almost never use an imperative addressed to one person; instead they put Bitte plus the dictionary -en verb form, such as Bitte drücken ('Please push') or Trocken halten ('Keep dry'). This sounds clear and polite to everyone at once.",
+   "phrase": "ph-r-01-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-en-de-2",
+   "theme": "r1",
+   "pair": "en>de",
+   "title": "Compound sign words",
+   "text": "German joins noun concepts into single words on signs, like Öffnungszeiten ('opening times'). Break long sign words into two familiar halves and read from the right-hand base noun backward.",
+   "phrase": "ph-r-01-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-en-ja-1",
+   "theme": "r1",
+   "pair": "en>ja",
+   "title": "Kanji compounds make signs fast to scan",
+   "text": "Public signs pack meaning into two- or three-kanji blocks like 営業中 ('currently open'), 入口 ('entrance'), and 出口 ('exit'). Adding 中 (chuu) right after an activity noun often means 'currently in progress.'",
+   "phrase": "ph-r-01-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-en-ja-2",
+   "theme": "r1",
+   "pair": "en>ja",
+   "title": "Polite sign requests with てください and お〜ください",
+   "text": "Everyday door signs use 〜てください, such as 押してください ('please push'), while station notices often use the extra-polite frame お待ちください ('please wait'). Both ask politely without sounding harsh.",
+   "phrase": "ph-r-01-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-ko-en-1",
+   "theme": "r1",
+   "pair": "ko>en",
+   "title": "짧고 간결한 영어 표지판 동사",
+   "text": "영어 표지판은 주어 없이 Please push나 Keep dry처럼 동사 원형으로 짧게 안내하는 경우가 자주 있어요. 영업 상태도 Open, Closed처럼 과거분사나 형용사 한 단어로 적어요.",
+   "phrase": "ph-r-01-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r1-ko-en-2",
+   "theme": "r1",
+   "pair": "ko>en",
+   "title": "요일 범위와 시간 표기 읽기",
+   "text": "Every 20 minutes에서 every는 '매 ~마다'라는 뜻으로 배차 간격을 나타낼 때 자주 쓰여요. 월요일부터 금요일까지는 Monday to Friday로 간단히 이어 적어요.",
+   "phrase": "ph-r-01-09-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-en-ko-1",
+   "theme": "c7",
+   "pair": "en>ko",
+   "title": "Habitual present tense for daily routines",
+   "text": "Korean uses the simple polite present (-아요/-어요, as in 일곱 시에 일어나요) both for daily habits and for things happening right now. Time words at the front make it clear that you mean every day.",
+   "phrase": "ph-c-07-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-en-ko-2",
+   "theme": "c7",
+   "pair": "en>ko",
+   "title": "Linking sequence actions with 그다음엔",
+   "text": "그다음엔 ('and after that') contracts 그다음에는 to connect morning or evening steps smoothly in conversation. Notice how 뭘 contracts 무엇을 ('what' + object marker) in natural spoken Korean.",
+   "phrase": "ph-c-07-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-en-fr-1",
+   "theme": "c7",
+   "pair": "en>fr",
+   "title": "Reflexive verbs for morning and bedtime routines",
+   "text": "Many French daily-routine verbs carry a reflexive pronoun (je me lève, tu te couches) where English just says 'get up' or 'go to bed.' Remember to change me, te, and se to match the person doing the action.",
+   "phrase": "ph-c-07-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-en-fr-2",
+   "theme": "c7",
+   "pair": "en>fr",
+   "title": "Informal tu questions in family and home talk",
+   "text": "At home or with friends, questions often keep statement word order and place the question phrase at the end (Tu te lèves à quelle heure ?) or use qu'est-ce que. In formal settings, est-ce que or inversion is often preferred.",
+   "phrase": "ph-c-07-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-en-de-1",
+   "theme": "c7",
+   "pair": "en>de",
+   "title": "Separable prefix verbs in daily life",
+   "text": "Routine verbs like aufstehen ('get up') and fernsehen ('watch TV') split in main clauses: the core verb stays in second place (Ich stehe um sieben Uhr auf) and the prefix jumps to the end. Do not stop reading until the final word, because that prefix can change the whole meaning!",
+   "phrase": "ph-c-07-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-en-de-2",
+   "theme": "c7",
+   "pair": "en>de",
+   "title": "Wann versus um wie viel Uhr",
+   "text": "Wann stehst du auf? asks 'When do you get up?' in natural everyday German, and the answer uses um before the hour. With housemates and friends, German uses du and the -st verb ending.",
+   "phrase": "ph-c-07-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-en-ja-1",
+   "theme": "c7",
+   "pair": "en>ja",
+   "title": "Polite -ます present covers daily habits",
+   "text": "Japanese uses the -ます form (起きます, 寝ます) for regular daily habits as well as future actions. Add たまに ('once in a while') or 毎日 ('every day') before the verb without any extra preposition.",
+   "phrase": "ph-c-07-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-en-ja-2",
+   "theme": "c7",
+   "pair": "en>ja",
+   "title": "Connecting actions with それから and 〜て",
+   "text": "それから ('and then') starts a new sentence cleanly when listing your routine. Inside a single sentence, Japanese often chains actions by putting the first verb into its -て form.",
+   "phrase": "ph-c-07-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-ko-en-1",
+   "theme": "c7",
+   "pair": "ko>en",
+   "title": "일상 습관을 나타내는 현재시제와 구동사",
+   "text": "매일 반복되는 일과는 I get up, I go to bed처럼 현재시제와 짧은 구동사로 표현하는 경우가 자주 있어요. 집을 나설 때는 leave home처럼 home 앞에 전치사를 쓰지 않아요.",
+   "phrase": "ph-c-07-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c7-ko-en-2",
+   "theme": "c7",
+   "pair": "ko>en",
+   "title": "가끔, 자주 같은 빈도부사의 위치",
+   "text": "sometimes, usually, always 같은 빈도부사는 보통 일반동사 바로 앞이나 문장 맨 앞에 놓여요. 전화나 집안 문제를 말할 때 고장 난 상태는 broken을 써서 is broken으로 말해요.",
+   "phrase": "ph-c-07-02-4",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-en-ko-1",
+   "theme": "r2",
+   "pair": "en>ko",
+   "title": "Existence verb 있어요 for 'there is'",
+   "text": "Korean expresses 'There is soup in the fridge' by putting the place with -에 first, then the item with -이/-가, and 있어요 at the end: 냉장고에 수프가 있어요. Its negative counterpart is 없어요 ('there isn't any').",
+   "phrase": "ph-r-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-en-ko-2",
+   "theme": "r2",
+   "pair": "en>ko",
+   "title": "Honorific food verb 드세요",
+   "text": "When offering food or telling someone politely to eat, Korean replaces 먹다 with the honorific verb 드시다 -> 드세요. Using 먹으세요 to an adult often sounds awkward, so 드세요 is the standard polite choice.",
+   "phrase": "ph-r-02-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-en-fr-1",
+   "theme": "r2",
+   "pair": "en>fr",
+   "title": "Il y a for 'there is' and 'there are'",
+   "text": "Il y a covers both singular 'there is' and plural 'there are' without changing form. Follow it with du, de la, des, or un/une depending on whether the item is uncountable or countable.",
+   "phrase": "ph-r-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-en-fr-2",
+   "theme": "r2",
+   "pair": "en>fr",
+   "title": "Object pronouns attached to imperatives",
+   "text": "In positive French commands, object pronouns attach after the verb with a hyphen: Mange-la ('Eat it,' where la matches feminine la soupe). Notice that -er verbs drop their final -s in tu commands, except before y or en.",
+   "phrase": "ph-r-02-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-en-de-1",
+   "theme": "r2",
+   "pair": "en>de",
+   "title": "Starting with the place puts the verb next",
+   "text": "Im Kühlschrank ist Suppe starts with the location ('In the fridge', where im contracts in + dem) and immediately places ist second before Suppe. German notes often front the place or time this way to keep them short.",
+   "phrase": "ph-r-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-en-de-2",
+   "theme": "r2",
+   "pair": "en>de",
+   "title": "Stem-vowel shift in du commands",
+   "text": "Strong verbs whose stem vowel shifts e -> i in the du form keep that i in friendly notes: essen becomes Iss! ('Eat!'). Adding bitte right after the verb keeps a short household note warm.",
+   "phrase": "ph-r-02-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-en-ja-1",
+   "theme": "r2",
+   "pair": "en>ja",
+   "title": "あります for things, います for people and pets",
+   "text": "Japanese splits 'there is' into two verbs: あります for inanimate things like soup, keys, or notes, and います for living people and animals. The place where something exists takes に before あります.",
+   "phrase": "ph-r-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-en-ja-2",
+   "theme": "r2",
+   "pair": "en>ja",
+   "title": "Friendly household notes still use 〜てください",
+   "text": "Even between housemates or family members, written notes often use 〜てください (今日食べてください) because it is clear and considerate. Japanese commonly drops 'it' when the previous line already named the soup.",
+   "phrase": "ph-r-02-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-ko-en-1",
+   "theme": "r2",
+   "pair": "ko>en",
+   "title": "어딘가에 무엇이 있다고 할 때 쓰는 There is / There are",
+   "text": "새로운 물건이 어디에 있다고 알리는 짧은 쪽지에서는 There is soup in the fridge처럼 There is(단수·셀 수 없는 명사)나 There are(복수)로 문장을 자주 시작해요. 장소 표현은 보통 문장 뒤에 와요.",
+   "phrase": "ph-r-02-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r2-ko-en-2",
+   "theme": "r2",
+   "pair": "ko>en",
+   "title": "앞에 나온 명사를 대명사 it, them으로 받기",
+   "text": "한국어 쪽지에서는 '오늘 드세요'처럼 목적어를 빼지만, 영어에서는 Please eat it today처럼 앞 문장의 soup를 it으로 꼭 받아 줘요. 복수 명사였다면 it 대신 them을 써요.",
+   "phrase": "ph-r-02-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-en-ko-1",
+   "theme": "r4",
+   "pair": "en>ko",
+   "title": "Item + number + counter on lists",
+   "text": "On Korean shopping lists, the noun comes first and the number + specific counter follows: 사과 6개 ('apples, 6 pieces'), 우유 2병 ('milk, 2 bottles'). Bottles use 병, cups use 잔, and general items often use 개.",
+   "phrase": "ph-r-04-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-en-ko-2",
+   "theme": "r4",
+   "pair": "en>ko",
+   "title": "Adjectives stand directly before nouns with -(으)ㄴ",
+   "text": "Korean descriptive verbs turn into noun modifiers by adding -ㄴ or -은, such as 작은 방 ('a small room') from 작다. Unlike English relative clauses, even longer descriptions always stand *before* the noun they describe.",
+   "phrase": "ph-r-04-08-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-en-fr-1",
+   "theme": "r4",
+   "pair": "en>fr",
+   "title": "Quantities always take de without an article",
+   "text": "After containers and quantities like 2 bouteilles or un kilo, French uses plain de (or d' before a vowel): 2 bouteilles de lait, never *du lait*. Compound nouns like liste de courses follow the same pattern.",
+   "phrase": "ph-r-04-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-en-fr-2",
+   "theme": "r4",
+   "pair": "en>fr",
+   "title": "Adjective position and plural marks",
+   "text": "Written French marks plural nouns and adjectives with -s (or -x), even though that final -s is often silent when spoken aloud. Paying attention to le/la versus les helps you hear and read plurals reliably.",
+   "phrase": "ph-r-04-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-en-de-1",
+   "theme": "r4",
+   "pair": "en>de",
+   "title": "Umlauts in German plurals",
+   "text": "German forms plurals in several ways rather than one -s rule; der Apfel becomes 6 Äpfel simply by adding an umlaut, while die Flasche becomes 2 Flaschen. Measure containers after numbers often stay cleanly juxtaposed without 'of': 2 Flaschen Milch.",
+   "phrase": "ph-r-04-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-en-de-2",
+   "theme": "r4",
+   "pair": "en>de",
+   "title": "Compound nouns take the last word's gender",
+   "text": "In compounds like Einkaufsliste ('shopping list'), the final part (-liste, feminine) always decides the gender and plural of the whole word. Read the right-hand part first to see what kind of thing it is.",
+   "phrase": "ph-r-04-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-en-ja-1",
+   "theme": "r4",
+   "pair": "en>ja",
+   "title": "Numbers and counters can follow the noun on lists",
+   "text": "On shopping lists and orders, Japanese puts the item first and the quantity right after it without a particle: りんご6個 ('6 apples'), 牛乳2本 ('2 long bottles of milk'). Long cylindrical items like bottles, pens, and umbrellas use the counter 本.",
+   "phrase": "ph-r-04-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-en-ja-2",
+   "theme": "r4",
+   "pair": "en>ja",
+   "title": "Linking nouns with の in descriptions",
+   "text": "Japanese connects two nouns with の where English uses 'of' in reverse order: 町の中心 ('the town's center / the center of town'). The main noun always comes after の.",
+   "phrase": "ph-r-04-09-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-ko-en-1",
+   "theme": "r4",
+   "pair": "ko>en",
+   "title": "셀 수 없는 물질명사를 세는 단위 표현",
+   "text": "우유(milk), 빵(bread), 물(water)은 영어에서 바로 숫자를 붙이지 않고 2 bottles of milk, a loaf of bread처럼 용기나 단위를 앞에 써서 세는 경우가 자주 있어요. 사과처럼 셀 수 있는 명사는 6 apples처럼 복수형 -s만 붙이면 돼요.",
+   "phrase": "ph-r-04-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r4-ko-en-2",
+   "theme": "r4",
+   "pair": "ko>en",
+   "title": "메뉴와 장소 설명에서의 관사와 전치사",
+   "text": "마을 중심처럼 특정 위치를 설명할 때는 in the center of town처럼 전치사 in과 of로 명사를 뒤에서 이어 줘요. 한국어와 어순이 반대라는 점을 기억하면 읽기 쉬워요.",
+   "phrase": "ph-r-04-09-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-en-ko-1",
+   "theme": "c8",
+   "pair": "en>ko",
+   "title": "Workplace location -에서 versus -에",
+   "text": "Actions like working or studying at a place take -에서 (식당 주방에서 일해요), whereas static existence or going somewhere takes -에. Confusing -에 and -에서 is common at first, so ask whether an active event happens there.",
+   "phrase": "ph-c-08-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-en-ko-2",
+   "theme": "c8",
+   "pair": "en>ko",
+   "title": "Idiomatic 마음에 들어요 for liking something",
+   "text": "To ask if someone likes their new job, room, or item, Korean often says 마음에 들어요? ('Does it enter your heart?'). It sounds much more natural than translating 'like' word for word.",
+   "phrase": "ph-c-08-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-en-fr-1",
+   "theme": "c8",
+   "pair": "en>fr",
+   "title": "Jobs take no article after être",
+   "text": "When stating a profession after Je suis ('I am'), French drops un/une: Je suis professeur, not *un professeur*. However, if you add C'est or an adjective describing the person, un or une comes back.",
+   "phrase": "ph-c-08-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-en-fr-2",
+   "theme": "c8",
+   "pair": "en>fr",
+   "title": "Ça vous plaît for 'Do you like it?'",
+   "text": "Instead of 'you like it,' French often flips the subject with plaire: Ça vous plaît ? ('Does that please you?'). Answer Oui, ça me plaît beaucoup to sound natural at work or school.",
+   "phrase": "ph-c-08-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-en-de-1",
+   "theme": "c8",
+   "pair": "en>de",
+   "title": "Professions without ein and genitive eines",
+   "text": "Notice eines Restaurants ('of a restaurant') in in der Küche eines Restaurants: neuter and masculine nouns add -(e)s in the genitive case. Like French, German also drops ein/eine when naming a bare profession after Ich bin.",
+   "phrase": "ph-c-08-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-en-de-2",
+   "theme": "c8",
+   "pair": "en>de",
+   "title": "Gefallen flips subject and dative person",
+   "text": "Gefällt es Ihnen? literally asks 'Is it pleasing to you?', using dative Ihnen (or dir with friends). The thing liked is the grammatical subject that drives the verb ending.",
+   "phrase": "ph-c-08-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-en-ja-1",
+   "theme": "c8",
+   "pair": "en>ja",
+   "title": "Ongoing status with 〜ています for jobs",
+   "text": "Japanese talks about where you currently work or live using the 〜ています state form (働いています), rather than plain 働きます. The workplace where the action happens is marked with で.",
+   "phrase": "ph-c-08-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-en-ja-2",
+   "theme": "c8",
+   "pair": "en>ja",
+   "title": "Polite prefix お on listener's work",
+   "text": "Adding お to お仕事は何ですか shows respect when asking about someone else's job. When answering about your own job, drop the お and use plain 仕事.",
+   "phrase": "ph-c-08-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-ko-en-1",
+   "theme": "c8",
+   "pair": "ko>en",
+   "title": "직업과 근무지를 말하는 전치사 in, at, for",
+   "text": "일하는 공간 안을 말할 때는 I work in the kitchen, 학교나 가게 같은 지점을 말할 때는 at, 소속 회사를 말할 때는 for를 자주 써요. 직업을 말할 때는 I'm a teacher처럼 관사 a/an을 꼭 붙여요.",
+   "phrase": "ph-c-08-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c8-ko-en-2",
+   "theme": "c8",
+   "pair": "ko>en",
+   "title": "도움과 의미를 정중히 묻는 표현",
+   "text": "일이 마음에 드는지 물을 때는 Do you like it?처럼 짧고 친근하게 물어요. 수업이나 회의에서 뜻을 물을 때는 What does ... mean? 틀을 그대로 쓰면 편리해요.",
+   "phrase": "ph-c-08-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-en-ko-1",
+   "theme": "r3",
+   "pair": "en>ko",
+   "title": "Casual vs polite endings in text messages",
+   "text": "Close friends texting by first name often drop -요 (미나, 안녕!), while polite messages to neighbors or shops keep -아요/-어요 (시간 있어요?). Never drop -요 with someone older or in a shop message unless invited to.",
+   "phrase": "ph-r-03-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-en-ko-2",
+   "theme": "r3",
+   "pair": "en>ko",
+   "title": "Making friendly suggestions with -(으)ㄹ까요",
+   "text": "공원에서 만날까요? ('Shall we meet at the park?') invites the other person's opinion gently instead of pushing a fixed plan. Attach -ㄹ까요 after vowel stems and -을까요 after consonant stems.",
+   "phrase": "ph-r-03-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-en-fr-1",
+   "theme": "r3",
+   "pair": "en>fr",
+   "title": "Casual On for 'we' in everyday messages",
+   "text": "In text messages and spoken French, on ('we') with a singular verb (On peut se retrouver... ?) is far more common than nous pouvons. In formal letters, nous is still used.",
+   "phrase": "ph-r-03-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-en-fr-2",
+   "theme": "r3",
+   "pair": "en>fr",
+   "title": "Two ways to ask questions in short texts",
+   "text": "French messages mix inverted questions like Es-tu libre samedi ? and conversational rising-tone questions like On peut... ? Both mean a natural yes-or-no question.",
+   "phrase": "ph-r-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-en-de-1",
+   "theme": "r3",
+   "pair": "en>de",
+   "title": "Modal verb können sends the main verb last",
+   "text": "In Können wir uns im Park treffen?, können stands first for the yes/no question while the infinitive treffen ('meet') waits at the very end. Notice reflexive uns ('each other') with sich treffen.",
+   "phrase": "ph-r-03-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-en-de-2",
+   "theme": "r3",
+   "pair": "en>de",
+   "title": "Having time uses Zeit haben",
+   "text": "Where English asks 'Are you free on Saturday?', German usually asks Hast du am Samstag Zeit? ('Do you have time on Saturday?'). Frei haben often refers specifically to having a day off work or school.",
+   "phrase": "ph-r-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-en-ja-1",
+   "theme": "r3",
+   "pair": "en>ja",
+   "title": "Plain periods in written messages",
+   "text": "In Japanese text messages and emails, polite questions ending in か often finish with a normal period 。 (土曜日は空いていますか。) rather than a question mark, because か already marks the question. Casual texts often use ？ too.",
+   "phrase": "ph-r-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-en-ja-2",
+   "theme": "r3",
+   "pair": "en>ja",
+   "title": "Potential verbs like 会えますか",
+   "text": "会う ('meet') changes its final u-sound to e + ます to form 会えます ('can meet'): 公園で会えますか。 Notice that meeting *at* an activity spot uses で, while meeting *a person* marks the person with に.",
+   "phrase": "ph-r-03-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-ko-en-1",
+   "theme": "r3",
+   "pair": "ko>en",
+   "title": "메시지에서 시간을 묻는 Are you free...?",
+   "text": "한국어의 '토요일에 시간 있어요?'는 영어 메시지에서 Do you have time?보다 Are you free on Saturday?로 가장 자주 표현해요. 짧고 자연스러워서 친구끼리 약속 잡을 때 아주 유용해요.",
+   "phrase": "ph-r-03-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r3-ko-en-2",
+   "theme": "r3",
+   "pair": "ko>en",
+   "title": "제안할 때 쓰는 Can we meet at...?",
+   "text": "만날 장소를 정할 때 공원이나 역처럼 약속 지점 앞에는 at the park처럼 전치사 at을 자주 써요. Can we...?는 상대방의 사정을 배려하며 제안하는 부드러운 표현이에요.",
+   "phrase": "ph-r-03-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-en-ko-1",
+   "theme": "c9",
+   "pair": "en>ko",
+   "title": "Body part + -이/-가 아파요 for pain",
+   "text": "Korean says *what* hurts as the subject of 아프다 ('to hurt / be painful'): 머리가 아파요 ('My head hurts / I have a headache'). You rarely need the word 'my' before body parts in Korean.",
+   "phrase": "ph-c-09-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-en-ko-2",
+   "theme": "c9",
+   "pair": "en>ko",
+   "title": "Looks tired with -아/-어 보여요",
+   "text": "Attaching -아/-어 보여요 to a descriptive verb means 'looks...': 피곤해 보여요 ('You look tired'). Add 괜찮아요? with rising intonation to ask 'Are you okay?'",
+   "phrase": "ph-c-09-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-en-fr-1",
+   "theme": "c9",
+   "pair": "en>fr",
+   "title": "Avoir mal à + body part",
+   "text": "French expresses pain with avoir mal à plus the definite article, not 'my': j'ai mal à la tête ('I have pain at the head'), au dos ('back'), or aux dents ('teeth'). Remember à + le contracts to au and à + les to aux.",
+   "phrase": "ph-c-09-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-en-fr-2",
+   "theme": "c9",
+   "pair": "en>fr",
+   "title": "Depuis with the present tense",
+   "text": "When symptoms started in the past and still hurt now, French pairs depuis ('since / for') with the *present* tense rather than the past perfect. Depuis quand ? asks 'Since when / How long?'",
+   "phrase": "ph-c-09-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-en-de-1",
+   "theme": "c9",
+   "pair": "en>de",
+   "title": "Compound -schmerzen or wehtun",
+   "text": "German names common aches with plural -schmerzen compounds without an article (Ich habe Kopfschmerzen, Halsschmerzen) or says Mein Kopf tut weh ('My head hurts'). Both are understood at every pharmacy and clinic.",
+   "phrase": "ph-c-09-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-en-de-2",
+   "theme": "c9",
+   "pair": "en>de",
+   "title": "Geht es dir gut uses dative",
+   "text": "Asking if someone is okay uses es geht plus dative dir (or Ihnen formally) and gut: Geht es dir gut? Note how aussehen ('look/appear') splits into Du siehst müde aus.",
+   "phrase": "ph-c-09-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-en-ja-1",
+   "theme": "c9",
+   "pair": "en>ja",
+   "title": "Body part takes が before 痛いです",
+   "text": "In 頭が痛いです ('I have a headache'), 頭 ('head') is marked with が before the adjective 痛い ('painful'). If you also establish yourself as the topic, Japanese uses the double pattern 私は頭が痛いです.",
+   "phrase": "ph-c-09-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-en-ja-2",
+   "theme": "c9",
+   "pair": "en>ja",
+   "title": "Softening observations with 〜ようですね",
+   "text": "Saying someone *is* tired directly can sound abrupt, so Japanese adds ようですね ('it seems that..., doesn't it?') as in 疲れているようですね. This polite observation shows care without presuming.",
+   "phrase": "ph-c-09-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-ko-en-1",
+   "theme": "c9",
+   "pair": "ko>en",
+   "title": "증상을 말할 때 쓰는 have a headache / have a cold",
+   "text": "한국어는 '머리가 아파요'처럼 부위를 주어로 말하지만, 영어는 I have a headache, I have a fever처럼 have 뒤에 관사 a를 붙여 증상을 말하는 경우가 자주 있어요. 감기도 have a cold라고 해요.",
+   "phrase": "ph-c-09-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c9-ko-en-2",
+   "theme": "c9",
+   "pair": "ko>en",
+   "title": "언제부터 아팠는지 묻는 Since when?과 How long?",
+   "text": "증상이 시작된 시점을 짧게 물을 때는 Since when?을 쓰고, 지금까지 이어진 기간을 말할 때는 현재완료나 for three days처럼 기간 전치사 for를 자주 함께 써요.",
+   "phrase": "ph-c-09-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-en-ko-1",
+   "theme": "r5",
+   "pair": "en>ko",
+   "title": "Plain narrative past -았/었다 in stories",
+   "text": "Written stories and diary-style narratives in Korean often switch from polite conversational -았어요 to the plain written ending -았다/-었다 (일어났다, 먹었다). This plain form is standard for books and articles, not rude!",
+   "phrase": "ph-r-05-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-en-ko-2",
+   "theme": "r5",
+   "pair": "en>ko",
+   "title": "Chaining past events with present-looking -고",
+   "text": "In 차를 끓이고 빵을 먹었다, the first verb 끓이고 ('made tea and...') wears no past-tense suffix of its own; the final verb 먹었다 carries the past tense for both actions. Korean often marks tense once at the end of the sentence.",
+   "phrase": "ph-r-05-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-en-fr-1",
+   "theme": "r5",
+   "pair": "en>fr",
+   "title": "Passé composé with avoir versus être",
+   "text": "French tells completed story events with the passé composé: most verbs use avoir (elle a fait, mangé), while movement and reflexive verbs like aller and se réveiller use être (elle s'est réveillée, elle est allée). With être, the past participle agrees with elle by adding -e!",
+   "phrase": "ph-r-05-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-en-fr-2",
+   "theme": "r5",
+   "pair": "en>fr",
+   "title": "Repeating or dropping auxiliary avoir",
+   "text": "When two past actions share the same auxiliary avoir, French can write Elle a fait du thé et mangé du pain without repeating elle a. Watch both participles so you catch both completed events.",
+   "phrase": "ph-r-05-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-en-de-1",
+   "theme": "r5",
+   "pair": "en>de",
+   "title": "Präteritum is the tense of written stories",
+   "text": "While spoken German mostly tells past events with Perfekt (ist aufgewacht, hat gegessen), written stories use the one-word Präteritum past: Mina wachte um 7 Uhr auf, sie machte Tee und aß. Notice irregular vowel shifts like essen -> aß and gehen -> ging.",
+   "phrase": "ph-r-05-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-en-de-2",
+   "theme": "r5",
+   "pair": "en>de",
+   "title": "Separable prefixes still go last in the past",
+   "text": "Even in past-tense story sentences, separable verbs like aufwachen split just like in the present: wachte ... auf. Always check the final word of a German story clause.",
+   "phrase": "ph-r-05-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-en-ja-1",
+   "theme": "r5",
+   "pair": "en>ja",
+   "title": "Polite past -ました and -て sequencing",
+   "text": "To narrate two events in order, Japanese puts the first verb into its -て form and marks past tense only on the final verb: お茶を入れて、パンを食べました. Keep reading to the final -ました/-ませんでした to see when and whether it happened.",
+   "phrase": "ph-r-05-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-en-ja-2",
+   "theme": "r5",
+   "pair": "en>ja",
+   "title": "Goal and boundary particle まで",
+   "text": "まで ('all the way to / until') marks how far someone walked or waited, as in バス停まで歩きました ('walked to the bus stop'). It works for both physical places and clock times.",
+   "phrase": "ph-r-05-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-ko-en-1",
+   "theme": "r5",
+   "pair": "ko>en",
+   "title": "이야기 글의 불규칙 과거형 동사 주의하기",
+   "text": "영어의 짧은 하루 이야기는 대부분 단순과거 시제로 쓰이며, wake -> woke, make -> made, eat -> ate처럼 불규칙하게 바뀌는 동사가 자주 나와요. and로 이어진 두 동사 모두 과거형으로 맞춰 써요.",
+   "phrase": "ph-r-05-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r5-ko-en-2",
+   "theme": "r5",
+   "pair": "ko>en",
+   "title": "교통수단·장소 이동의 walk to",
+   "text": "어디까지 걸어갔다고 할 때는 walked to the bus stop처럼 목적지 앞에 전치사 to를 붙여요. 단, 집으로 걸어갔다고 할 때는 walked home처럼 to를 쓰지 않아요.",
+   "phrase": "ph-r-05-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-en-ko-1",
+   "theme": "c10",
+   "pair": "en>ko",
+   "title": "Spoken past tense -았/었어요",
+   "text": "In spoken conversation about yesterday or earlier plans, add -았어요 after bright vowels (ㅗ, ㅏ -> 좋았어요, 갔어요) and -었어요 elsewhere, while 하다 becomes 했어요. Vowel contraction often merges 가 + 았어요 into 갔어요.",
+   "phrase": "ph-c-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-en-ko-2",
+   "theme": "c10",
+   "pair": "en>ko",
+   "title": "With someone uses -과/-와 or -(이)랑",
+   "text": "여동생과 ('with my younger sister') uses -과 after a consonant (-와 after a vowel). In casual speech, people also often use -(이)랑 or 하고 with the exact same meaning.",
+   "phrase": "ph-c-10-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-en-fr-1",
+   "theme": "c10",
+   "pair": "en>fr",
+   "title": "Passé composé for events vs imparfait for how it felt",
+   "text": "French splits the past into completed actions (Qu'as-tu fait hier ? / J'ai fait...) and background descriptions or feelings in the imparfait (C'était bien ?, 'Was it nice?'). Whenever English says 'it was' to describe a mood, weather, or scene, c'était is often right.",
+   "phrase": "ph-c-10-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-en-fr-2",
+   "theme": "c10",
+   "pair": "en>fr",
+   "title": "Placement of rien, pas, and adverbs in the past",
+   "text": "In compound past tenses, short words like pas, bien, or déjà usually sit *between* the helper verb (ai, est) and the past participle, rather than at the end of the clause.",
+   "phrase": "ph-c-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-en-de-1",
+   "theme": "c10",
+   "pair": "en>de",
+   "title": "Spoken past uses Perfekt, except war and hatte",
+   "text": "In everyday German conversation, past actions use haben or sein plus a ge- participle at the end (Was hast du gestern gemacht?). However, 'was' and 'had' almost always use simple war and hatte (Ich war ... im Park; War es schön?).",
+   "phrase": "ph-c-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-en-de-2",
+   "theme": "c10",
+   "pair": "en>de",
+   "title": "Mit always triggers the dative case",
+   "text": "After mit ('with'), every article or possessive takes its dative ending, turning feminine meine Schwester into mit meiner Schwester. This rule has no exceptions!",
+   "phrase": "ph-c-10-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-en-ja-1",
+   "theme": "c10",
+   "pair": "en>ja",
+   "title": "Past adjectives change final い to かったです",
+   "text": "Unlike English where 'is' changes to 'was' and 'fun' stays unchanged, Japanese conjugates the adjective itself for past tense: 楽しい -> 楽しかったです ('was fun'), keeps です unchanged for politeness! Note irregular いい -> よかったです.",
+   "phrase": "ph-c-10-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-en-ja-2",
+   "theme": "c10",
+   "pair": "en>ja",
+   "title": "Companion particle と ('with')",
+   "text": "Putting と after a person marks who you did something with: 妹と公園に行きました ('went to the park with my younger sister'). Destination 'to the park' takes に or へ.",
+   "phrase": "ph-c-10-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-ko-en-1",
+   "theme": "c10",
+   "pair": "ko>en",
+   "title": "과거 의문문을 만드는 Did와 Was/Were 구별",
+   "text": "어제 무엇을 했는지 일반동사로 물을 때는 What did you do yesterday?처럼 did 뒤에 동사 원형(do)을 써요. 반면 상태나 기분을 물을 때는 Was it nice?처럼 be동사의 과거형(Was, Were)을 앞으로 내보내요.",
+   "phrase": "ph-c-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-c10-ko-en-2",
+   "theme": "c10",
+   "pair": "ko>en",
+   "title": "생각과 의견을 부드럽게 말하는 I think",
+   "text": "반대 의견을 말할 때도 영어에서는 바로 No라고 하기보다 I see your point, but...나 I'm not sure처럼 완곡하게 시작하는 경우가 자주 있어요.",
+   "phrase": "ph-c-10-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-en-ko-1",
+   "theme": "r7",
+   "pair": "en>ko",
+   "title": "Conditional -(으)면 for 'when / if'",
+   "text": "In instructions and recipes, -(으)면 covers both 'if' and 'when' once a step happens: 물이 끓으면 ('when the water boils'). Follow it with -(으)세요 for clear, polite directions.",
+   "phrase": "ph-r-07-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-en-ko-2",
+   "theme": "r7",
+   "pair": "en>ko",
+   "title": "Simultaneous time with -는 동안",
+   "text": "Attaching -는 동안 to a verb stem expresses 'while ... is happening,' as in 물이 끓는 동안 ('while the water boils/heats'). Notice how ㄹ-stem verbs drop ㄹ before -는, while regular stems like 끓- keep their consonant.",
+   "phrase": "ph-r-07-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-en-fr-1",
+   "theme": "r7",
+   "pair": "en>fr",
+   "title": "Vous commands for recipes and public instructions",
+   "text": "Written instructions address readers politely as vous: mettez ('put'), versez ('pour'). When an object pronoun follows a positive command, attach it with a hyphen: versez-la ('pour it,' matching feminine l'eau).",
+   "phrase": "ph-r-07-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-en-fr-2",
+   "theme": "r7",
+   "pair": "en>fr",
+   "title": "Pendant que versus quand",
+   "text": "French uses pendant que ('while') for an ongoing background process and quand ('when') for the trigger moment. Note that irregular bouillir ('boil') shortens to l'eau bout in the singular present.",
+   "phrase": "ph-r-07-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-en-de-1",
+   "theme": "r7",
+   "pair": "en>de",
+   "title": "Polite Sie commands put Sie right after the verb",
+   "text": "Formal instructions start directly with the verb followed by Sie: Kochen Sie Wasser ('Boil water'), Gießen Sie es ('Pour it'). Unlike English, you cannot drop Sie in this imperative form!",
+   "phrase": "ph-r-07-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-en-de-2",
+   "theme": "r7",
+   "pair": "en>de",
+   "title": "Subordinate clauses send the verb to the end",
+   "text": "Conjunctions like wenn ('when/if') and während ('while') push their clause's conjugated verb to the end before the comma (Wenn das Wasser kocht, ...), and the main clause after the comma immediately starts with its verb (gießen Sie...).",
+   "phrase": "ph-r-07-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-en-ja-1",
+   "theme": "r7",
+   "pair": "en>ja",
+   "title": "Step-by-step instructions often use plain polite -ます",
+   "text": "Recipes and manuals in Japanese often state steps in calm -ます statements (お湯をわかします, 'you boil hot water') rather than repeating 〜てください on every line. Announcements switch to 〜てください when asking passengers or visitors to act.",
+   "phrase": "ph-r-07-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-en-ja-2",
+   "theme": "r7",
+   "pair": "en>ja",
+   "title": "Sequence trigger 〜たら for 'when / once'",
+   "text": "Adding ら to a verb's past -た form (わいたら, 'once it boils') creates a very natural 'when step A finishes, do step B' connector. For ongoing parallel actions, Japanese uses 〜あいだに ('while').",
+   "phrase": "ph-r-07-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-ko-en-1",
+   "theme": "r7",
+   "pair": "ko>en",
+   "title": "설명서와 안내문의 명령문과 시간 접속사",
+   "text": "조리법이나 사용 설명서는 When the water boils, pour it...처럼 시간 부사절 뒤에 동사 원형 명령문을 자주 써요. When이나 If가 이끄는 절에서는 미래의 일이라도 will 없이 현재시제(boils)를 쓰는 것이 규칙이에요.",
+   "phrase": "ph-r-07-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r7-ko-en-2",
+   "theme": "r7",
+   "pair": "ko>en",
+   "title": "동안을 나타내는 while과 during 구별",
+   "text": "물이 데워지는 동안처럼 주어+동사가 이어질 때는 접속사 While을 쓰고, 명사만 올 때는 during을 써요.",
+   "phrase": "ph-r-07-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-en-ko-1",
+   "theme": "r6",
+   "pair": "en>ko",
+   "title": "Repeated past habits and -마다 ('every')",
+   "text": "Attaching -마다 right to a time noun means 'every': 봄마다 ('every spring'), 날마다 ('every day'), while 매일 아침 also says 'every morning.' Korean uses the same -았다/-었다 past for both single events and repeated past habits.",
+   "phrase": "ph-r-06-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-en-ko-2",
+   "theme": "r6",
+   "pair": "en>ko",
+   "title": "Spatial nouns like 집 뒤에는",
+   "text": "To say 'behind her house,' Korean puts 집 ('house') before 뒤 ('back/behind') and adds -에는 to set that location as the topic of the description: 집 뒤에는 작은 정원이 있었다.",
+   "phrase": "ph-r-06-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-en-fr-1",
+   "theme": "r6",
+   "pair": "en>fr",
+   "title": "Imparfait for recurring past scenes and habits",
+   "text": "Stories about how a place looked or what someone used to do every season use the imparfait (-ait, -aient): avait ('had'), plantait ('used to plant'), travaillait ('worked'). When one sudden event interrupts that backdrop, French switches back to the passé composé.",
+   "phrase": "ph-r-06-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-en-fr-2",
+   "theme": "r6",
+   "pair": "en>fr",
+   "title": "Possession with de instead of 's",
+   "text": "French has no apostrophe-s possessive, so 'Mina's grandmother' is always written in reverse as La grand-mère de Mina. Watch how sa maison agrees in gender with feminine maison ('her/his house'), not with the owner's gender!",
+   "phrase": "ph-r-06-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-en-de-1",
+   "theme": "r6",
+   "pair": "en>de",
+   "title": "Accusative time expressions like jeden Frühling",
+   "text": "Definite time frequency phrases without a preposition stand in the accusative case in German: Jeden Frühling ('every spring') and Jeden Morgen ('every morning'), because der Frühling and der Morgen are masculine.",
+   "phrase": "ph-r-06-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-en-de-2",
+   "theme": "r6",
+   "pair": "en>de",
+   "title": "Two-way prepositions like hinter and in",
+   "text": "Spatial prepositions such as hinter ('behind') and in take the dative case when describing a static location (hinter ihrem Haus, im Garten) and the accusative when describing movement into that place.",
+   "phrase": "ph-r-06-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-en-ja-1",
+   "theme": "r6",
+   "pair": "en>ja",
+   "title": "Past continuous 〜ていました for ongoing habits",
+   "text": "Japanese stories often describe a long-term past routine or state with 〜ていました (毎朝、庭で働いていました, 'worked / used to work in the garden every morning') alongside simple -ました.",
+   "phrase": "ph-r-06-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-en-ja-2",
+   "theme": "r6",
+   "pair": "en>ja",
+   "title": "Location nouns linked with の",
+   "text": "Position words like 裏 ('back/behind'), 前 ('front'), and 近く ('near') are nouns in Japanese, so they connect with の: 家の裏に ('at the back of the house / behind the house').",
+   "phrase": "ph-r-06-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-ko-en-1",
+   "theme": "r6",
+   "pair": "ko>en",
+   "title": "과거의 반복된 습관과 배경 묘사",
+   "text": "영어 이야기에서 Every spring이나 every morning이 과거 동사(planted, worked)와 함께 쓰이면 '매번 ~하곤 했다'는 과거 습관을 나타내요. used to나 would를 쓰기도 하지만 단순과거만으로도 자주 표현해요.",
+   "phrase": "ph-r-06-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r6-ko-en-2",
+   "theme": "r6",
+   "pair": "ko>en",
+   "title": "소유격 's와 위치 전치사 behind",
+   "text": "사람의 가족이나 소유물은 Mina's grandmother처럼 's로 자연스럽게 나타내고, 집 뒤라는 위치는 behind her house처럼 전치사구로 명사 뒤에서 설명해요.",
+   "phrase": "ph-r-06-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-en-ko-1",
+   "theme": "r8",
+   "pair": "en>ko",
+   "title": "Email openings and closings (-에게 and 드림)",
+   "text": "Friendly Korean emails and letters address the recipient with -에게 ('To Mina,') or formal -님께, and close with the sender's name plus 드림 or 올림 ('offered by'). Inside emails, Korean usually returns to polite -아요/-어요 or formal -습니다.",
+   "phrase": "ph-r-08-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-en-ko-2",
+   "theme": "r8",
+   "pair": "en>ko",
+   "title": "Hoping and wishing with -기를 바라요",
+   "text": "Turning a clause into a noun with -기 plus -를 바라요 expresses warm email wishes like 한 주 잘 보냈기를 바라요 ('I hope you had a good week'). Timetables and news items often switch to formal -습니다/-겠습니다.",
+   "phrase": "ph-r-08-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-en-fr-1",
+   "theme": "r8",
+   "pair": "en>fr",
+   "title": "Email greetings and gender agreement in past participles",
+   "text": "Notice ta semaine s'est bien passée ('your week went well'): reflexive se passer conjugates with être and adds -e to match feminine la semaine. Casual emails open with Salut or Coucou, while work messages open with Bonjour and close with Cordialement.",
+   "phrase": "ph-r-08-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-en-fr-2",
+   "theme": "r8",
+   "pair": "en>fr",
+   "title": "Future plans and news shifts",
+   "text": "Public notices and news reports use the simple future (-ra, -ront) or aller + infinitive to announce schedule changes starting from a date (À partir du 1er mai, using 1er only for the first of the month).",
+   "phrase": "ph-r-08-07-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-en-de-1",
+   "theme": "r8",
+   "pair": "en>de",
+   "title": "Comma after German email greetings drops capitalization",
+   "text": "After Hallo Mina, or Liebe Mina, in a German email, the first line of the body traditionally starts with a *lowercase* letter unless that first word is a noun or Sie! In standalone line displays it may start capitalized, so watch for both.",
+   "phrase": "ph-r-08-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-en-de-2",
+   "theme": "r8",
+   "pair": "en>de",
+   "title": "Hoping clauses without dass",
+   "text": "German can say Ich hoffe, dass du eine gute Woche hattest (verb last) OR drop dass and keep normal verb-second order: Ich hoffe, du hattest eine gute Woche. Both forms are very common in everyday emails.",
+   "phrase": "ph-r-08-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-en-ja-1",
+   "theme": "r8",
+   "pair": "en>ja",
+   "title": "Addressing recipients with へ or さんへ",
+   "text": "Short emails to friends start with the name plus へ (ミナへ, pronounced Mina e, 'To Mina'), while polite messages to colleagues use 〜さんへ or 〜様 (sama). Notice how written emails often use polite ですか。 with a period.",
+   "phrase": "ph-r-08-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-en-ja-2",
+   "theme": "r8",
+   "pair": "en>ja",
+   "title": "Change-of-state 〜なくなります in notices",
+   "text": "Timetable and town notices use 〜なくなります (止まらなくなります, 'will no longer stop') to announce that something that used to happen is stopping from a certain date.",
+   "phrase": "ph-r-08-07-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-ko-en-1",
+   "theme": "r8",
+   "pair": "ko>en",
+   "title": "이메일의 시작 인사와 끝인사",
+   "text": "친한 사이의 이메일은 Hi Mina,로 가볍게 시작하고 Best나 Best regards,로 마무리하는 경우가 자주 있어요. 공손한 업무 편지나 공지에서는 Dear로 시작하고 Sincerely로 맺어요.",
+   "phrase": "ph-r-08-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r8-ko-en-2",
+   "theme": "r8",
+   "pair": "ko>en",
+   "title": "시간표와 확정된 일정에 쓰는 현재·미래 표현",
+   "text": "날짜부터 바뀐다고 알릴 때는 From May 1 뒤에 will no longer stop처럼 no longer('더 이상 ~않다')를 동사 앞에 넣어 명확하게 안내해요.",
+   "phrase": "ph-r-08-07-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-en-ko-1",
+   "theme": "r9",
+   "pair": "en>ko",
+   "title": "Formal -습니다/-입니다 in articles and public letters",
+   "text": "Newspaper articles and letters to a town office use the formal polite style ending in -습니다/-ㅂ니다 (늘었습니다, 'has increased') and -입니다 ('is'). Giving a reason often pairs noun-clause -기 때문에 with 입니다.",
+   "phrase": "ph-r-09-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-en-ko-2",
+   "theme": "r9",
+   "pair": "en>ko",
+   "title": "Long modifier clauses precede the noun",
+   "text": "In 지난봄에 오른 버스 승차권 가격 ('the bus ticket price that went up last spring'), everything before 버스 승차권 가격 modifies it, where English puts 'which went up last spring' *after* the noun. Read to the head noun first, then fold the modifier in!",
+   "phrase": "ph-r-09-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-en-fr-1",
+   "theme": "r9",
+   "pair": "en>fr",
+   "title": "De plus en plus de for growing trends",
+   "text": "French articles express 'more and more people' with de plus en plus de + plural noun (de plus en plus d'habitants), using plain de/d' without des. Notice how Ces dernières années ('In recent years') pairs with the *present* tense when the trend is still continuing today!",
+   "phrase": "ph-r-09-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-en-fr-2",
+   "theme": "r9",
+   "pair": "en>fr",
+   "title": "Relative clauses with qui versus que",
+   "text": "Qui introduces a relative clause when it acts as the subject of the following verb (qui a augmenté, 'which went up'), whereas que acts as the direct object. Checking whether a new subject immediately follows helps you choose between qui and que.",
+   "phrase": "ph-r-09-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-en-de-1",
+   "theme": "r9",
+   "pair": "en>de",
+   "title": "Present tense for ongoing 'in recent years' trends",
+   "text": "Just like French, German uses the *present* tense with In den letzten Jahren ('In recent years') when people are still riding bikes to work today: fahren immer mehr Menschen... Note immer mehr ('more and more').",
+   "phrase": "ph-r-09-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-en-de-2",
+   "theme": "r9",
+   "pair": "en>de",
+   "title": "Relative pronouns match gender, number, and clause case",
+   "text": "In der Preis der Busfahrkarten, der im letzten Frühling gestiegen ist, the relative pronoun der after the comma refers back to masculine der Preis and pushes gestiegen ist to the end of the relative clause.",
+   "phrase": "ph-r-09-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-en-ja-1",
+   "theme": "r9",
+   "pair": "en>ja",
+   "title": "Ongoing trends use 〜ています",
+   "text": "ここ数年 ('over the past few years') pairs with 増えています ('have been increasing / are up') to show a trend continuing into the present. Means of commuting takes で: 自転車で通勤する人 ('people who commute by bike').",
+   "phrase": "ph-r-09-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-en-ja-2",
+   "theme": "r9",
+   "pair": "en>ja",
+   "title": "Nominalizing whole reason clauses with ことです",
+   "text": "To say 'One reason is that the town built...', Japanese turns the entire clause 町が...作った into a noun phrase by adding こと ('the fact that') before です. Modifier clauses like 昨年の春に上がった ('which went up last spring') always sit directly in front of the noun they describe.",
+   "phrase": "ph-r-09-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-ko-en-1",
+   "theme": "r9",
+   "pair": "ko>en",
+   "title": "최근부터 지금까지 이어진 변화를 나타내는 현재완료",
+   "text": "기사에서 In recent years('최근 몇 년 사이')와 함께 지금까지 이어지는 변화를 말할 때는 have started처럼 현재완료 시제를 자주 써요. 반면 last spring처럼 끝난 과거 시점이 나오면 went up처럼 단순과거를 써요.",
+   "phrase": "ph-r-09-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r9-ko-en-2",
+   "theme": "r9",
+   "pair": "ko>en",
+   "title": "명사를 뒤에서 설명하는 관계대명사 which와 that절",
+   "text": "한국어는 '지난봄에 오른 가격'처럼 앞에서 꾸미지만, 영어 기사는 the price ..., which went up last spring처럼 명사 뒤에 쉼표와 which절을 붙여 부연 설명을 이어 가요.",
+   "phrase": "ph-r-09-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-en-ko-1",
+   "theme": "r10",
+   "pair": "en>ko",
+   "title": "Quoting your own opinion with -(으)ㄴ/는다고 생각합니다",
+   "text": "To state a reasoned opinion in Korean, wrap the claim in indirect quotation -다고 plus 생각합니다 ('I think that...'), and express 'should' with -아야/-어야 하다: 시작해야 한다고 생각합니다. In plain conversation, 생각합니다 softens to 생각해요.",
+   "phrase": "ph-r-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-en-ko-2",
+   "theme": "r10",
+   "pair": "en>ko",
+   "title": "Neither... nor with -지도 ... -지도 못합니다",
+   "text": "Repeating -지도 after two verb stems before 못합니다 expresses 'can neither listen well nor remember much': 잘 듣지도, 많이 기억하지도 못합니다. It is a clear, balanced pattern in persuasive writing.",
+   "phrase": "ph-r-10-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-en-fr-1",
+   "theme": "r10",
+   "pair": "en>fr",
+   "title": "Expressing 'should' with conditionnel devrait",
+   "text": "After Je pense que ('I think that'), French keeps normal indicative tenses for facts, and uses the conditional devrait ('should') from devoir to recommend a change. Note au lieu de ('instead of') before times or nouns.",
+   "phrase": "ph-r-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-en-fr-2",
+   "theme": "r10",
+   "pair": "en>fr",
+   "title": "Negation without pas when using peu or personne",
+   "text": "Notice retient peu de choses ('remembers little / not much'), which needs no ne...pas because peu ('few/little') already limits the meaning. Full negatives like personne ('nobody') pair ne with personne (ne ... personne) without adding pas.",
+   "phrase": "ph-r-10-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-en-de-1",
+   "theme": "r10",
+   "pair": "en>de",
+   "title": "Opinion frames with Ich finde and sollte",
+   "text": "Ich finde ('I think / find') can introduce an opinion directly without dass, keeping normal verb-second word order: der Schultag sollte später beginnen. Notice statt ('instead of') for comparing 9 Uhr statt um 8 Uhr.",
+   "phrase": "ph-r-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-en-de-2",
+   "theme": "r10",
+   "pair": "en>de",
+   "title": "Weil sends the verb to the end of the reason clause",
+   "text": "In weil sie spät ins Bett gehen ('because they go to bed late'), weil ('because') always pushes gehen to the very end of the clause. Contrast denn ('for / because'), which keeps normal main-clause word order.",
+   "phrase": "ph-r-10-01-2",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-en-ja-1",
+   "theme": "r10",
+   "pair": "en>ja",
+   "title": "Stating opinions with 〜べきだと思います",
+   "text": "Japanese frames personal opinions at the *end* of the sentence with 〜と思います ('I think that...'), where と quotes a plain-form clause. Attaching べきだ to a dictionary verb expresses 'should' in essays and proposals.",
+   "phrase": "ph-r-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-en-ja-2",
+   "theme": "r10",
+   "pair": "en>ja",
+   "title": "Connecting negative abilities with 〜ず",
+   "text": "In written opinions and stories, negative 〜ないで ('without / not ... and') often tightens to 〜ず, as in よく聞けず、あまり覚えられません ('cannot listen well and cannot remember much'). Notice how あまり pairs with a negative verb to mean 'not very much.'",
+   "phrase": "ph-r-10-01-3",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-ko-en-1",
+   "theme": "r10",
+   "pair": "ko>en",
+   "title": "의견글에서 주장을 여는 I think와 조동사 should",
+   "text": "영어 의견글은 결론에 해당하는 주장을 I think ... should ...나 In my opinion으로 문단 첫머리에 먼저 밝히는 경우가 자주 있어요. '~대신에'를 비교할 때는 instead of를 뒤에 붙여요.",
+   "phrase": "ph-r-10-01-1",
+   "status": "DRAFT"
+  },
+  {
+   "id": "note-r10-ko-en-2",
+   "theme": "r10",
+   "pair": "ko>en",
+   "title": "이유를 잇는 because, so, for this reason",
+   "text": "한 문장 안에서 이유와 결과를 이을 때는 because나 so 중 하나만 써야 하며 둘을 동시에 쓰지 않아요. 새 문장으로 결론을 정리할 때는 For this reason,으로 시작하면 논리가 또렷해져요.",
+   "phrase": "ph-r-10-01-2",
+   "status": "DRAFT"
+  }
+ ]
+}

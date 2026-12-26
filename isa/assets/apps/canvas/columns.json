@@ -1,0 +1,239 @@
+{
+  "entries": [
+    {
+      "name": "title",
+      "type": "text",
+      "label": {
+        "en": "Title",
+        "ko": "제목",
+        "zh": "标题",
+        "hi": "शीर्षक",
+        "es": "Título",
+        "fr": "Titre",
+        "ar": "العنوان",
+        "pt": "Título",
+        "ru": "Название",
+        "de": "Titel",
+        "ja": "タイトル",
+        "tr": "Başlık",
+        "vi": "Tiêu đề",
+        "it": "Titolo",
+        "fa": "عنوان",
+        "pl": "Tytuł",
+        "uk": "Назва",
+        "nl": "Titel",
+        "sv": "Titel",
+        "cs": "Název",
+        "el": "Τίτλος"
+      }
+    },
+    {
+      "name": "type",
+      "type": "enum",
+      "label": {
+        "en": "Kind",
+        "ko": "종류",
+        "zh": "类型",
+        "hi": "प्रकार",
+        "es": "Tipo",
+        "fr": "Type",
+        "ar": "النوع",
+        "pt": "Tipo",
+        "ru": "Вид",
+        "de": "Art",
+        "ja": "種類",
+        "tr": "Tür",
+        "vi": "Loại",
+        "it": "Tipo",
+        "fa": "نوع",
+        "pl": "Rodzaj",
+        "uk": "Вид",
+        "nl": "Soort",
+        "sv": "Typ",
+        "cs": "Druh",
+        "el": "Είδος"
+      },
+      "options": [
+        "designboard",
+        "boardframe",
+        "framever",
+        "boardcomment",
+        "note"
+      ],
+      "default": "designboard",
+      "hidden": true
+    },
+    {
+      "name": "attachment",
+      "type": "attachments",
+      "hidden": true
+    },
+    {
+      "name": "pages",
+      "type": "json",
+      "hidden": true
+    },
+    {
+      "name": "page",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "x",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "y",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "w",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "h",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "order",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "n",
+      "type": "integer",
+      "hidden": true
+    },
+    {
+      "name": "note",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "answers",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "source",
+      "type": "json",
+      "hidden": true
+    },
+    {
+      "name": "file",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "canvas",
+      "type": "json",
+      "hidden": true
+    },
+    {
+      "name": "frame",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "version",
+      "type": "integer",
+      "hidden": true
+    },
+    {
+      "name": "px",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "py",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "text",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "ask",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "state",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "comment",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "createdBy",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "createdAt",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "boundPath",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "boundFormat",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "boundMtime",
+      "type": "integer",
+      "hidden": true
+    },
+    {
+      "name": "boundMeta",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "boundSig",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "boundSync",
+      "type": "json",
+      "hidden": true
+    }
+  ],
+  "relations": [
+    {
+      "name": "fromId",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "toId",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "type",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "order",
+      "type": "number",
+      "hidden": true
+    }
+  ]
+}

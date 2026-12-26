@@ -1,0 +1,481 @@
+{
+ "status": "DRAFT",
+ "floors": [
+  {
+   "number": 1,
+   "name": "Number",
+   "familiar": "Early math, arithmetic, fractions",
+   "phone_rows": [
+    [
+     "sort"
+    ],
+    [
+     "number"
+    ],
+    [
+     "ops"
+    ],
+    [
+     "parts",
+     "measure"
+    ]
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Relationships",
+   "familiar": "Algebra, geometry, functions, trigonometry",
+   "phone_rows": [
+    [
+     "unk",
+     "shape"
+    ],
+    [
+     "ways",
+     "change"
+    ],
+    [
+     "chance",
+     "turn"
+    ]
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Change",
+   "familiar": "Calculus, linear algebra",
+   "phone_rows": [
+    [
+     "rates",
+     "many"
+    ],
+    [
+     "multi",
+     "unfold"
+    ]
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Proof and structure",
+   "familiar": "Analysis, abstract algebra, topology",
+   "phone_rows": [
+    [
+     "logic"
+    ],
+    [
+     "anal",
+     "group"
+    ],
+    [
+     "exact",
+     "whole"
+    ],
+    [
+     "concl",
+     "cplx"
+    ],
+    [
+     "topo"
+    ]
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "sort",
+   "floor": 1,
+   "name": "Sorting and patterns",
+   "familiar": "Early math",
+   "row": 1,
+   "columns": "1 / 5",
+   "sections": [
+    "Same and different",
+    "More and less",
+    "What comes next",
+    "Shapes around us"
+   ],
+   "needs": []
+  },
+  {
+   "id": "number",
+   "floor": 1,
+   "name": "Counting and number",
+   "familiar": "Number sense",
+   "row": 2,
+   "columns": "1 / 5",
+   "sections": [
+    "Counting",
+    "Place value",
+    "The number line",
+    "Below zero"
+   ],
+   "needs": [
+    "sort"
+   ]
+  },
+  {
+   "id": "ops",
+   "floor": 1,
+   "name": "Combining and sharing",
+   "familiar": "Arithmetic",
+   "row": 3,
+   "columns": "1 / 5",
+   "sections": [
+    "Adding and taking away",
+    "Multiplying",
+    "Sharing equally",
+    "Which step first"
+   ],
+   "needs": [
+    "number"
+   ]
+  },
+  {
+   "id": "parts",
+   "floor": 1,
+   "name": "Parts and ratios",
+   "familiar": "Fractions",
+   "row": 4,
+   "columns": "1 / 3",
+   "sections": [
+    "Fractions",
+    "Decimals",
+    "Percent",
+    "Ratios"
+   ],
+   "needs": [
+    "ops"
+   ]
+  },
+  {
+   "id": "measure",
+   "floor": 1,
+   "name": "Measuring",
+   "familiar": "Length, time, money",
+   "row": 4,
+   "columns": "3 / 5",
+   "sections": [
+    "Length and weight",
+    "Telling time",
+    "Money",
+    "Changing units"
+   ],
+   "needs": [
+    "parts"
+   ]
+  },
+  {
+   "id": "ways",
+   "floor": 2,
+   "name": "Counting the ways",
+   "familiar": "Combinatorics",
+   "row": 1,
+   "columns": "1",
+   "sections": [
+    "Choosing and arranging",
+    "Patterns that build up",
+    "Networks",
+    "Shortest routes"
+   ],
+   "needs": [
+    "ops"
+   ]
+  },
+  {
+   "id": "unk",
+   "floor": 2,
+   "name": "Unknowns and balance",
+   "familiar": "Algebra",
+   "row": 1,
+   "columns": "2 / 4",
+   "sections": [
+    "A letter for a number",
+    "Keeping both sides equal",
+    "Brackets",
+    "Two unknowns at once"
+   ],
+   "needs": [
+    "parts"
+   ]
+  },
+  {
+   "id": "shape",
+   "floor": 2,
+   "name": "Shape and space",
+   "familiar": "Geometry",
+   "row": 1,
+   "columns": "4",
+   "sections": [
+    "Angles",
+    "Triangles",
+    "Area and volume",
+    "Euclid’s proofs"
+   ],
+   "needs": [
+    "measure"
+   ]
+  },
+  {
+   "id": "change",
+   "floor": 2,
+   "name": "Changing together",
+   "familiar": "Functions",
+   "row": 2,
+   "columns": "2 / 5",
+   "sections": [
+    "Tables and graphs",
+    "Straight lines",
+    "Curves",
+    "Growth that speeds up"
+   ],
+   "needs": [
+    "unk",
+    "shape"
+   ]
+  },
+  {
+   "id": "chance",
+   "floor": 2,
+   "name": "Chance and data",
+   "familiar": "Probability and statistics",
+   "row": 3,
+   "columns": "1 / 3",
+   "sections": [
+    "Counting outcomes",
+    "How likely",
+    "Averages",
+    "How spread out"
+   ],
+   "needs": [
+    "ways",
+    "change"
+   ]
+  },
+  {
+   "id": "turn",
+   "floor": 2,
+   "name": "Turning and waves",
+   "familiar": "Trigonometry",
+   "row": 3,
+   "columns": "3 / 5",
+   "sections": [
+    "Slope from an angle",
+    "Around the circle",
+    "Waves"
+   ],
+   "needs": [
+    "change",
+    "shape"
+   ]
+  },
+  {
+   "id": "rates",
+   "floor": 3,
+   "name": "Rates and totals",
+   "familiar": "Calculus",
+   "row": 1,
+   "columns": "1 / 3",
+   "sections": [
+    "Closer and closer",
+    "Speed at one moment",
+    "Adding up tiny pieces",
+    "Sums that never end"
+   ],
+   "needs": [
+    "change"
+   ]
+  },
+  {
+   "id": "many",
+   "floor": 3,
+   "name": "Many directions at once",
+   "familiar": "Linear algebra",
+   "row": 1,
+   "columns": "3 / 5",
+   "sections": [
+    "Arrows",
+    "Grids that transform",
+    "Directions that stay put"
+   ],
+   "needs": [
+    "unk",
+    "shape"
+   ]
+  },
+  {
+   "id": "multi",
+   "floor": 3,
+   "name": "Change in many directions",
+   "familiar": "Many-variable calculus",
+   "row": 2,
+   "columns": "1 / 3",
+   "sections": [
+    "Slopes every way",
+    "Highest and lowest points",
+    "Adding over areas",
+    "Flow and fields"
+   ],
+   "needs": [
+    "rates",
+    "many"
+   ]
+  },
+  {
+   "id": "unfold",
+   "floor": 3,
+   "name": "How things unfold",
+   "familiar": "Differential equations",
+   "row": 2,
+   "columns": "3 / 5",
+   "sections": [
+    "Rules for change",
+    "Growth and decay",
+    "Swings and springs",
+    "Linked systems"
+   ],
+   "needs": [
+    "rates",
+    "many"
+   ]
+  },
+  {
+   "id": "logic",
+   "floor": 4,
+   "name": "Saying it for certain",
+   "familiar": "Logic and proof",
+   "row": 1,
+   "columns": "1 / 5",
+   "sections": [
+    "If this, then that",
+    "Sets",
+    "Ways to prove",
+    "Sizes of infinity"
+   ],
+   "needs": [
+    "shape"
+   ]
+  },
+  {
+   "id": "anal",
+   "floor": 4,
+   "name": "Why limits work",
+   "familiar": "Real analysis",
+   "row": 2,
+   "columns": "1 / 4",
+   "sections": [
+    "No gaps in the line",
+    "Limits made exact",
+    "Unbroken curves",
+    "Why calculus is true"
+   ],
+   "needs": [
+    "logic",
+    "rates"
+   ]
+  },
+  {
+   "id": "group",
+   "floor": 4,
+   "name": "Structure and symmetry",
+   "familiar": "Abstract algebra",
+   "row": 2,
+   "columns": "4",
+   "sections": [
+    "Moves that undo",
+    "Number-like worlds",
+    "The same underneath"
+   ],
+   "needs": [
+    "logic",
+    "many"
+   ]
+  },
+  {
+   "id": "exact",
+   "floor": 4,
+   "name": "Chance made exact",
+   "familiar": "Probability theory",
+   "row": 3,
+   "columns": "1",
+   "sections": [
+    "Random amounts",
+    "Long-run averages",
+    "The bell curve"
+   ],
+   "needs": [
+    "anal",
+    "chance"
+   ]
+  },
+  {
+   "id": "cplx",
+   "floor": 4,
+   "name": "Numbers that turn",
+   "familiar": "Complex analysis",
+   "row": 3,
+   "columns": "2",
+   "sections": [
+    "A root of −1",
+    "Turn by multiplying",
+    "Smooth in the plane"
+   ],
+   "needs": [
+    "anal",
+    "turn"
+   ]
+  },
+  {
+   "id": "topo",
+   "floor": 4,
+   "name": "Shape without measuring",
+   "familiar": "Topology",
+   "row": 3,
+   "columns": "3",
+   "sections": [
+    "In one piece",
+    "Holes",
+    "Stretch, never tear"
+   ],
+   "needs": [
+    "anal",
+    "shape"
+   ]
+  },
+  {
+   "id": "whole",
+   "floor": 4,
+   "name": "Secrets of whole numbers",
+   "familiar": "Number theory",
+   "row": 3,
+   "columns": "4",
+   "sections": [
+    "Primes",
+    "Clock arithmetic",
+    "Whole-number puzzles"
+   ],
+   "needs": [
+    "group",
+    "ops"
+   ]
+  },
+  {
+   "id": "concl",
+   "floor": 4,
+   "name": "Drawing conclusions",
+   "familiar": "Statistical inference",
+   "row": 4,
+   "columns": "1",
+   "sections": [
+    "From a few to the whole",
+    "How sure are we",
+    "Real or just luck",
+    "Lines through data"
+   ],
+   "needs": [
+    "exact",
+    "chance"
+   ]
+  }
+ ]
+}

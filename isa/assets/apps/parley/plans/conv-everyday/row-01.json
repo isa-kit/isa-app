@@ -1,0 +1,1063 @@
+{
+  "plan": "conv-everyday",
+  "row": 1,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Good morning",
+        "ko": "아침 인사",
+        "fr": "Bonjour",
+        "de": "Guten Morgen",
+        "ja": "朝のあいさつ"
+      },
+      "setting": {
+        "en": "You greet your neighbor in the morning.",
+        "ko": "아침에 이웃에게 인사해요.",
+        "fr": "Vous saluez votre voisin le matin.",
+        "de": "Sie begrüßen morgens Ihren Nachbarn.",
+        "ja": "朝、近所の人にあいさつします。"
+      },
+      "roles": {
+        "A": {
+          "en": "Neighbor",
+          "ko": "이웃",
+          "fr": "Voisin",
+          "de": "Nachbar",
+          "ja": "近所の人"
+        },
+        "B": {
+          "en": "New neighbor",
+          "ko": "새 이웃",
+          "fr": "Nouveau voisin",
+          "de": "Neuer Nachbar",
+          "ja": "引っ越してきた人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-01-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Good morning!",
+            "ko": "안녕하세요!",
+            "fr": "Bonjour !",
+            "de": "Guten Morgen!",
+            "ja": "おはようございます。"
+          }
+        },
+        {
+          "id": "conv-01-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good morning! How are you?",
+            "ko": "안녕하세요! 잘 지내세요?",
+            "fr": "Bonjour ! Comment allez-vous ?",
+            "de": "Guten Morgen! Wie geht es Ihnen?",
+            "ja": "おはようございます。お元気ですか？"
+          }
+        },
+        {
+          "id": "conv-01-01-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm fine, thank you. And you?",
+            "ko": "네, 잘 지내요. 감사합니다. 어떠세요?",
+            "fr": "Je vais bien, merci. Et vous ?",
+            "de": "Gut, danke. Und Ihnen?",
+            "ja": "元気です。ありがとうございます。そちらは？"
+          }
+        },
+        {
+          "id": "conv-01-01-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "I'm fine too.",
+            "ko": "저도 잘 지내요.",
+            "fr": "Moi aussi, je vais bien.",
+            "de": "Mir geht es auch gut.",
+            "ja": "私も元気です。"
+          }
+        },
+        {
+          "id": "conv-01-01-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Have a nice day!",
+            "ko": "좋은 하루 보내세요!",
+            "fr": "Bonne journée !",
+            "de": "Einen schönen Tag noch!",
+            "ja": "良い一日を！"
+          }
+        },
+        {
+          "id": "conv-01-01-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you, goodbye!",
+            "ko": "감사합니다. 안녕히 가세요!",
+            "fr": "Merci, au revoir !",
+            "de": "Danke, auf Wiedersehen!",
+            "ja": "ありがとうございます。さようなら。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "Good evening",
+        "ko": "저녁 인사",
+        "fr": "Bonsoir",
+        "de": "Guten Abend",
+        "ja": "夜のあいさつ"
+      },
+      "setting": {
+        "en": "You meet a friend in the evening and say good night.",
+        "ko": "저녁에 친구를 만나고 잘 자라고 인사해요.",
+        "fr": "Vous retrouvez un ami le soir et lui souhaitez bonne nuit.",
+        "de": "Sie treffen abends einen Freund und wünschen eine gute Nacht.",
+        "ja": "夜、友達に会っておやすみを言います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-02-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Good evening! How are you?",
+            "ko": "안녕하세요! 잘 지냈어요?",
+            "fr": "Bonsoir ! Comment vas-tu ?",
+            "de": "Guten Abend! Wie geht's dir?",
+            "ja": "こんばんは。お元気ですか？"
+          }
+        },
+        {
+          "id": "conv-01-02-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good evening! I'm good. And you?",
+            "ko": "안녕하세요! 저는 잘 지내요. 잘 지냈어요?",
+            "fr": "Bonsoir ! Je vais bien. Et toi ?",
+            "de": "Guten Abend! Mir geht's gut. Und dir?",
+            "ja": "こんばんは。元気です。そちらは？"
+          }
+        },
+        {
+          "id": "conv-01-02-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm a little tired.",
+            "ko": "조금 피곤해요.",
+            "fr": "Je suis un peu fatigué.",
+            "de": "Ich bin ein bisschen müde.",
+            "ja": "少し疲れています。"
+          }
+        },
+        {
+          "id": "conv-01-02-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Rest well.",
+            "ko": "푹 쉬세요.",
+            "fr": "Repose-toi bien.",
+            "de": "Ruh dich gut aus.",
+            "ja": "ゆっくり休んでくださいね。"
+          }
+        },
+        {
+          "id": "conv-01-02-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Thanks. Good night!",
+            "ko": "고마워요. 잘 자요!",
+            "fr": "Merci. Bonne nuit !",
+            "de": "Danke. Gute Nacht!",
+            "ja": "ありがとう。おやすみなさい。"
+          }
+        },
+        {
+          "id": "conv-01-02-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good night! See you tomorrow.",
+            "ko": "잘 자요! 내일 봐요.",
+            "fr": "Bonne nuit ! À demain.",
+            "de": "Gute Nacht! Bis morgen.",
+            "ja": "おやすみなさい。また明日。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "My name is",
+        "ko": "제 이름은",
+        "fr": "Je m'appelle",
+        "de": "Ich heiße",
+        "ja": "私の名前は"
+      },
+      "setting": {
+        "en": "You meet a neighbor and say your name.",
+        "ko": "이웃을 만나 이름을 말해요.",
+        "fr": "Vous rencontrez un voisin et dites votre prénom.",
+        "de": "Sie lernen einen Nachbarn kennen und sagen Ihren Namen.",
+        "ja": "近所の人に会って名前を言います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Neighbor",
+          "ko": "이웃",
+          "fr": "Voisin",
+          "de": "Nachbar",
+          "ja": "近所の人"
+        },
+        "B": {
+          "en": "New neighbor",
+          "ko": "새 이웃",
+          "fr": "Nouveau voisin",
+          "de": "Neuer Nachbar",
+          "ja": "引っ越してきた人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-03-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello! What's your name?",
+            "ko": "안녕하세요! 이름이 뭐예요?",
+            "fr": "Bonjour ! Comment vous appelez-vous ?",
+            "de": "Hallo! Wie heißen Sie?",
+            "ja": "こんにちは。お名前は？"
+          }
+        },
+        {
+          "id": "conv-01-03-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "My name is {name}. And you?",
+            "ko": "제 이름은 {name}입니다. 그쪽은요?",
+            "fr": "Je m'appelle {name}. Et vous ?",
+            "de": "Ich heiße {name}. Und Sie?",
+            "ja": "私は{name}です。そちらは？"
+          }
+        },
+        {
+          "id": "conv-01-03-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm Mina. Nice to meet you.",
+            "ko": "저는 미나예요. 만나서 반가워요.",
+            "fr": "Moi, c'est Mina. Enchantée.",
+            "de": "Ich bin Mina. Freut mich.",
+            "ja": "ミナです。はじめまして。"
+          }
+        },
+        {
+          "id": "conv-01-03-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Nice to meet you too.",
+            "ko": "저도 만나서 반가워요.",
+            "fr": "Moi de même.",
+            "de": "Mich freut es auch.",
+            "ja": "こちらこそ、よろしくお願いします。"
+          }
+        },
+        {
+          "id": "conv-01-03-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you live here?",
+            "ko": "여기 사세요?",
+            "fr": "Vous habitez ici ?",
+            "de": "Wohnen Sie hier?",
+            "ja": "こちらにお住まいですか？"
+          }
+        },
+        {
+          "id": "conv-01-03-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I live here.",
+            "ko": "네, 여기 살아요.",
+            "fr": "Oui, j'habite ici.",
+            "de": "Ja, ich wohne hier.",
+            "ja": "はい、ここに住んでいます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "Thank you",
+        "ko": "감사 인사",
+        "fr": "Merci",
+        "de": "Danke",
+        "ja": "お礼"
+      },
+      "setting": {
+        "en": "A server brings your water and you thank them.",
+        "ko": "점원이 물을 가져다주면 고맙다고 말해요.",
+        "fr": "Le serveur apporte votre eau et vous le remerciez.",
+        "de": "Die Bedienung bringt Ihr Wasser und Sie bedanken sich.",
+        "ja": "店員さんが水を持ってきてくれて、お礼を言います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Server",
+          "ko": "점원",
+          "fr": "Serveur",
+          "de": "Bedienung",
+          "ja": "店員"
+        },
+        "B": {
+          "en": "Customer",
+          "ko": "손님",
+          "fr": "Client",
+          "de": "Kunde",
+          "ja": "お客さん"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-04-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Here is your water.",
+            "ko": "물 여기 있어요.",
+            "fr": "Voici votre eau.",
+            "de": "Hier ist Ihr Wasser.",
+            "ja": "お水です。"
+          }
+        },
+        {
+          "id": "conv-01-04-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you very much!",
+            "ko": "정말 감사합니다!",
+            "fr": "Merci beaucoup !",
+            "de": "Vielen Dank!",
+            "ja": "どうもありがとうございます！"
+          }
+        },
+        {
+          "id": "conv-01-04-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "You're welcome.",
+            "ko": "천만에요.",
+            "fr": "Je vous en prie.",
+            "de": "Gern geschehen.",
+            "ja": "どういたしまして。"
+          }
+        },
+        {
+          "id": "conv-01-04-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Thanks, that's very kind.",
+            "ko": "고마워요. 친절하시네요.",
+            "fr": "Merci, c'est gentil.",
+            "de": "Danke, das ist nett.",
+            "ja": "ありがとうございます。ご親切に。"
+          }
+        },
+        {
+          "id": "conv-01-04-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "No problem.",
+            "ko": "별말씀을요.",
+            "fr": "Pas de problème.",
+            "de": "Kein Problem.",
+            "ja": "とんでもないです。"
+          }
+        },
+        {
+          "id": "conv-01-04-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. Have a nice day.",
+            "ko": "감사합니다. 좋은 하루 보내세요.",
+            "fr": "Merci. Bonne journée.",
+            "de": "Danke. Einen schönen Tag.",
+            "ja": "ありがとうございます。良い一日を。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "Sorry",
+        "ko": "사과하기",
+        "fr": "Pardon",
+        "de": "Entschuldigung",
+        "ja": "謝る"
+      },
+      "setting": {
+        "en": "You bump into someone and say sorry.",
+        "ko": "사람과 부딪혀서 사과해요.",
+        "fr": "Vous heurtez quelqu'un et vous vous excusez.",
+        "de": "Sie stoßen mit jemandem zusammen und entschuldigen sich.",
+        "ja": "人にぶつかって謝ります。"
+      },
+      "roles": {
+        "A": {
+          "en": "Stranger",
+          "ko": "낯선 사람",
+          "fr": "Inconnu",
+          "de": "Fremder",
+          "ja": "知らない人"
+        },
+        "B": {
+          "en": "Stranger",
+          "ko": "낯선 사람",
+          "fr": "Inconnu",
+          "de": "Fremder",
+          "ja": "知らない人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-06-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Oh, sorry!",
+            "ko": "아, 죄송합니다!",
+            "fr": "Oh, pardon !",
+            "de": "Oh, Entschuldigung!",
+            "ja": "あ、すみません！"
+          }
+        },
+        {
+          "id": "conv-01-06-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "That's okay.",
+            "ko": "괜찮아요.",
+            "fr": "Ce n'est pas grave.",
+            "de": "Schon gut.",
+            "ja": "大丈夫です。"
+          }
+        },
+        {
+          "id": "conv-01-06-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm very sorry.",
+            "ko": "정말 죄송합니다.",
+            "fr": "Toutes mes excuses.",
+            "de": "Es tut mir sehr leid.",
+            "ja": "本当に申し訳ありません。"
+          }
+        },
+        {
+          "id": "conv-01-06-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "No problem. Are you okay?",
+            "ko": "괜찮아요. 괜찮으세요?",
+            "fr": "Pas de problème. Vous allez bien ?",
+            "de": "Kein Problem. Geht es Ihnen gut?",
+            "ja": "大丈夫ですよ。お怪我はありませんか？"
+          }
+        },
+        {
+          "id": "conv-01-06-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'm fine. Thank you.",
+            "ko": "네, 괜찮아요. 감사합니다.",
+            "fr": "Oui, ça va. Merci.",
+            "de": "Ja, mir geht es gut. Danke.",
+            "ja": "はい、大丈夫です。ありがとうございます。"
+          }
+        },
+        {
+          "id": "conv-01-06-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Have a nice day.",
+            "ko": "좋은 하루 보내세요.",
+            "fr": "Bonne journée.",
+            "de": "Einen schönen Tag noch.",
+            "ja": "良い一日を。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "Excuse me",
+        "ko": "실례합니다",
+        "fr": "Excusez-moi",
+        "de": "Entschuldigen Sie",
+        "ja": "すみません"
+      },
+      "setting": {
+        "en": "You ask a stranger if a seat is free.",
+        "ko": "낯선 사람에게 자리가 비어 있는지 물어요.",
+        "fr": "Vous demandez à un inconnu si la place est libre.",
+        "de": "Sie fragen einen Fremden, ob der Platz frei ist.",
+        "ja": "知らない人に席が空いているか聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Stranger",
+          "ko": "낯선 사람",
+          "fr": "Inconnu",
+          "de": "Fremder",
+          "ja": "知らない人"
+        },
+        "B": {
+          "en": "Stranger",
+          "ko": "낯선 사람",
+          "fr": "Inconnu",
+          "de": "Fremder",
+          "ja": "知らない人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-07-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Excuse me!",
+            "ko": "실례합니다!",
+            "fr": "Excusez-moi !",
+            "de": "Entschuldigung!",
+            "ja": "すみません！"
+          }
+        },
+        {
+          "id": "conv-01-07-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Yes? Can I help you?",
+            "ko": "네? 도와 드릴까요?",
+            "fr": "Oui ? Je peux vous aider ?",
+            "de": "Ja? Kann ich Ihnen helfen?",
+            "ja": "はい、何でしょうか？"
+          }
+        },
+        {
+          "id": "conv-01-07-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Is this seat free, please?",
+            "ko": "이 자리 비어 있어요?",
+            "fr": "Cette place est libre, s'il vous plaît ?",
+            "de": "Ist dieser Platz frei, bitte?",
+            "ja": "この席は空いていますか？"
+          }
+        },
+        {
+          "id": "conv-01-07-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, please sit.",
+            "ko": "네, 앉으세요.",
+            "fr": "Oui, asseyez-vous.",
+            "de": "Ja, setzen Sie sich.",
+            "ja": "はい、どうぞ座ってください。"
+          }
+        },
+        {
+          "id": "conv-01-07-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you very much.",
+            "ko": "정말 감사합니다.",
+            "fr": "Merci beaucoup.",
+            "de": "Vielen Dank.",
+            "ja": "どうもありがとうございます。"
+          }
+        },
+        {
+          "id": "conv-01-07-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "You're welcome.",
+            "ko": "천만에요.",
+            "fr": "Je vous en prie.",
+            "de": "Gern geschehen.",
+            "ja": "どういたしまして。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "I don't understand",
+        "ko": "이해하지 못했어요",
+        "fr": "Je ne comprends pas",
+        "de": "Ich verstehe nicht",
+        "ja": "わかりません"
+      },
+      "setting": {
+        "en": "A neighbor speaks fast and you ask for it slowly.",
+        "ko": "이웃이 빨리 말해서 천천히 말해 달라고 해요.",
+        "fr": "Un voisin parle vite et vous demandez de parler plus lentement.",
+        "de": "Ein Nachbar spricht schnell und Sie bitten um langsameres Sprechen.",
+        "ja": "近所の人が早口なので、ゆっくり話してもらいます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Neighbor",
+          "ko": "이웃",
+          "fr": "Voisin",
+          "de": "Nachbar",
+          "ja": "近所の人"
+        },
+        "B": {
+          "en": "New neighbor",
+          "ko": "새 이웃",
+          "fr": "Nouveau voisin",
+          "de": "Neuer Nachbar",
+          "ja": "引っ越してきた人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-08-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello! Do you have a moment?",
+            "ko": "안녕하세요! 잠깐 시간 있어요?",
+            "fr": "Bonjour ! Vous avez un moment ?",
+            "de": "Hallo! Haben Sie einen Moment?",
+            "ja": "こんにちは。今、少しいいですか？"
+          }
+        },
+        {
+          "id": "conv-01-08-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Sorry, I don't understand.",
+            "ko": "죄송해요, 잘 모르겠어요.",
+            "fr": "Pardon, je ne comprends pas.",
+            "de": "Entschuldigung, ich verstehe nicht.",
+            "ja": "すみません、わかりません。"
+          }
+        },
+        {
+          "id": "conv-01-08-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Of course. I'll say it again.",
+            "ko": "물론이죠. 다시 말할게요.",
+            "fr": "Bien sûr. Je répète.",
+            "de": "Natürlich. Ich sage es noch einmal.",
+            "ja": "もちろん。もう一度言いますね。"
+          }
+        },
+        {
+          "id": "conv-01-08-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Slowly, please.",
+            "ko": "천천히 말해 주세요.",
+            "fr": "Plus lentement, s'il vous plaît.",
+            "de": "Bitte langsam.",
+            "ja": "ゆっくりお願いします。"
+          }
+        },
+        {
+          "id": "conv-01-08-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you have time now?",
+            "ko": "지금 시간 있어요?",
+            "fr": "Vous avez le temps maintenant ?",
+            "de": "Haben Sie jetzt Zeit?",
+            "ja": "今、時間はありますか？"
+          }
+        },
+        {
+          "id": "conv-01-08-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, now I understand. Thank you.",
+            "ko": "네, 이제 알겠어요. 감사합니다.",
+            "fr": "Oui, maintenant je comprends. Merci.",
+            "de": "Ja, jetzt verstehe ich. Danke.",
+            "ja": "はい、今わかりました。ありがとうございます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Say it again",
+        "ko": "다시 말해 주세요",
+        "fr": "Répétez, s'il vous plaît",
+        "de": "Noch einmal, bitte",
+        "ja": "もう一度"
+      },
+      "setting": {
+        "en": "A friend asks you something and you ask to hear it again.",
+        "ko": "친구가 뭔가 물어봐서 다시 말해 달라고 해요.",
+        "fr": "Un ami vous pose une question et vous demandez de répéter.",
+        "de": "Ein Freund fragt etwas und Sie bitten, es zu wiederholen.",
+        "ja": "友達に何か聞かれて、もう一度言ってもらいます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-09-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you like this place?",
+            "ko": "이곳 마음에 들어요?",
+            "fr": "Tu aimes cet endroit ?",
+            "de": "Gefällt dir dieser Ort?",
+            "ja": "この場所は好きですか？"
+          }
+        },
+        {
+          "id": "conv-01-09-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Sorry? Can you say that again?",
+            "ko": "네? 다시 한번 말해 줄래요?",
+            "fr": "Pardon ? Tu peux répéter ?",
+            "de": "Wie bitte? Kannst du das wiederholen?",
+            "ja": "え？もう一度言ってもらえますか？"
+          }
+        },
+        {
+          "id": "conv-01-09-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I said, do you like it here?",
+            "ko": "여기가 마음에 드냐고 물었어요.",
+            "fr": "Je disais, tu te plais ici ?",
+            "de": "Ich habe gefragt, ob es dir hier gefällt.",
+            "ja": "ここは気に入りましたか、と聞いたんです。"
+          }
+        },
+        {
+          "id": "conv-01-09-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, it's very nice.",
+            "ko": "네, 아주 좋아요.",
+            "fr": "Oui, c'est très bien.",
+            "de": "Ja, es ist sehr schön.",
+            "ja": "はい、とても素敵です。"
+          }
+        },
+        {
+          "id": "conv-01-09-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Good. See you later!",
+            "ko": "다행이네요. 나중에 봐요!",
+            "fr": "Tant mieux. À tout à l'heure !",
+            "de": "Schön. Bis später!",
+            "ja": "よかった。また後で！"
+          }
+        },
+        {
+          "id": "conv-01-09-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Bye! See you soon.",
+            "ko": "안녕! 곧 봐요.",
+            "fr": "Salut ! À bientôt.",
+            "de": "Tschüss! Bis bald.",
+            "ja": "では、またすぐに。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "Meeting a neighbor",
+        "ko": "이웃 만나기",
+        "fr": "Rencontrer un voisin",
+        "de": "Einen Nachbarn treffen",
+        "ja": "近所の人との会話"
+      },
+      "setting": {
+        "en": "You meet your neighbor, say your name and say goodbye.",
+        "ko": "이웃을 만나 이름을 말하고 헤어져요.",
+        "fr": "Vous rencontrez votre voisin, dites votre prénom et prenez congé.",
+        "de": "Sie treffen Ihren Nachbarn, nennen Ihren Namen und verabschieden sich.",
+        "ja": "近所の人に会って、名前を言い、別れます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Neighbor",
+          "ko": "이웃",
+          "fr": "Voisin",
+          "de": "Nachbar",
+          "ja": "近所の人"
+        },
+        "B": {
+          "en": "New neighbor",
+          "ko": "새 이웃",
+          "fr": "Nouveau voisin",
+          "de": "Neuer Nachbar",
+          "ja": "引っ越してきた人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-01-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Good morning!",
+            "ko": "안녕하세요!",
+            "fr": "Bonjour !",
+            "de": "Guten Morgen!",
+            "ja": "おはようございます。"
+          }
+        },
+        {
+          "id": "conv-01-10-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Good morning! How are you?",
+            "ko": "안녕하세요! 잘 지내세요?",
+            "fr": "Bonjour ! Comment allez-vous ?",
+            "de": "Guten Morgen! Wie geht es Ihnen?",
+            "ja": "おはようございます。お元気ですか？"
+          }
+        },
+        {
+          "id": "conv-01-10-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I'm fine, thank you. And you?",
+            "ko": "네, 잘 지내요. 감사합니다. 어떠세요?",
+            "fr": "Je vais bien, merci. Et vous ?",
+            "de": "Gut, danke. Und Ihnen?",
+            "ja": "元気です。ありがとうございます。そちらは？"
+          }
+        },
+        {
+          "id": "conv-01-10-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm fine too. My name is {name}.",
+            "ko": "저도 잘 지내요. 제 이름은 {name}입니다.",
+            "fr": "Moi aussi. Je m'appelle {name}.",
+            "de": "Mir geht es auch gut. Ich heiße {name}.",
+            "ja": "私も元気です。{name}です。"
+          }
+        },
+        {
+          "id": "conv-01-10-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I'm Mina. Nice to meet you.",
+            "ko": "저는 미나예요. 만나서 반가워요.",
+            "fr": "Moi, c'est Mina. Enchantée.",
+            "de": "Ich bin Mina. Freut mich.",
+            "ja": "ミナです。はじめまして。"
+          }
+        },
+        {
+          "id": "conv-01-10-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Nice to meet you too.",
+            "ko": "저도 만나서 반가워요.",
+            "fr": "Moi de même.",
+            "de": "Mich freut es auch.",
+            "ja": "こちらこそ、よろしくお願いします。"
+          }
+        },
+        {
+          "id": "conv-01-10-7",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you have a moment?",
+            "ko": "잠깐 시간 있어요?",
+            "fr": "Vous avez un moment ?",
+            "de": "Haben Sie einen Moment?",
+            "ja": "今、少しいいですか？"
+          }
+        },
+        {
+          "id": "conv-01-10-8",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Sorry, I don't understand. Slowly, please.",
+            "ko": "죄송해요, 잘 모르겠어요. 천천히 말해 주세요.",
+            "fr": "Pardon, je ne comprends pas. Plus lentement, s'il vous plaît.",
+            "de": "Entschuldigung, ich verstehe nicht. Bitte langsam.",
+            "ja": "すみません、わかりません。ゆっくりお願いします。"
+          }
+        },
+        {
+          "id": "conv-01-10-9",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Of course. Do you have time now?",
+            "ko": "물론이죠. 지금 시간 있어요?",
+            "fr": "Bien sûr. Vous avez le temps maintenant ?",
+            "de": "Natürlich. Haben Sie jetzt Zeit?",
+            "ja": "もちろん。今、時間はありますか？"
+          }
+        },
+        {
+          "id": "conv-01-10-10",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Yes, now I understand. Thank you.",
+            "ko": "네, 이제 알겠어요. 감사합니다.",
+            "fr": "Oui, maintenant je comprends. Merci.",
+            "de": "Ja, jetzt verstehe ich. Danke.",
+            "ja": "はい、今わかりました。ありがとうございます。"
+          }
+        },
+        {
+          "id": "conv-01-10-11",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "You're welcome. Have a nice day!",
+            "ko": "천만에요. 좋은 하루 보내세요!",
+            "fr": "Je vous en prie. Bonne journée !",
+            "de": "Gern geschehen. Einen schönen Tag noch!",
+            "ja": "どういたしまして。良い一日を！"
+          }
+        },
+        {
+          "id": "conv-01-10-12",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. Goodbye!",
+            "ko": "감사합니다. 안녕히 가세요!",
+            "fr": "Merci. Au revoir !",
+            "de": "Danke. Auf Wiedersehen!",
+            "ja": "ありがとうございます。さようなら。"
+          }
+        }
+      ]
+    }
+  ]
+}

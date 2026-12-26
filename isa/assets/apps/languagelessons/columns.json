@@ -1,0 +1,137 @@
+{
+  "pairs": [
+    { "name": "pair", "type": "text", "label": { "en": "Pair code", "ko": "언어 쌍 코드", "fr": "Code paire" } },
+    { "name": "title", "type": "text", "label": { "en": "Language pair", "ko": "언어 쌍", "fr": "Paire de langues" } },
+    { "name": "subtitle", "type": "text", "label": { "en": "Learners", "ko": "학습 대상", "fr": "Pour qui" } },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Status", "ko": "상태", "fr": "Statut" } },
+    { "name": "sortOrder", "type": "integer", "label": { "en": "Order", "ko": "순서", "fr": "Ordre" }, "hidden": true }
+  ],
+  "lessons": [
+    { "name": "title", "type": "text", "label": { "en": "Lesson", "ko": "수업", "fr": "Leçon" } },
+    { "name": "pair", "type": "text", "label": { "en": "Pair", "ko": "언어 쌍", "fr": "Paire" } },
+    { "name": "pairLabel", "type": "text", "label": { "en": "Pair name", "ko": "언어 쌍 이름", "fr": "Nom de paire" }, "hidden": true },
+    { "name": "stringName", "type": "text", "label": { "en": "String", "ko": "줄기", "fr": "Fil" }, "hidden": true },
+    { "name": "branch", "type": "text", "label": { "en": "Branch", "ko": "갈래", "fr": "Branche" }, "hidden": true },
+    { "name": "afterTitle", "type": "text", "label": { "en": "After", "ko": "선행 수업", "fr": "Après" }, "hidden": true },
+    { "name": "forkNote", "type": "text", "label": { "en": "Next fork", "ko": "다음 갈래", "fr": "Embranchement" }, "hidden": true },
+    { "name": "subtitle", "type": "text", "label": { "en": "Summary", "ko": "요약", "fr": "Résumé" }, "hidden": true },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Draft check", "ko": "초안 상태", "fr": "État du brouillon" }, "hidden": true },
+    { "name": "rule", "type": "text", "label": { "en": "Rule", "ko": "규칙", "fr": "Règle" }, "hidden": true },
+    { "name": "story", "type": "text", "label": { "en": "Example in context", "ko": "상황 예시", "fr": "Exemple en contexte" }, "hidden": true },
+    { "name": "repeatNote", "type": "text", "label": { "en": "Repeat later", "ko": "나중에 다시 보기", "fr": "À revoir plus tard" }, "hidden": true },
+    { "name": "sortOrder", "type": "integer", "label": { "en": "Order", "ko": "순서", "fr": "Ordre" }, "hidden": true },
+    { "name": "lesson_id", "type": "text", "label": { "en": "Lesson id", "ko": "수업 ID", "fr": "ID leçon" } },
+    { "name": "subject", "type": "text", "label": { "en": "Subject", "ko": "과목", "fr": "Matière" } },
+    { "name": "string", "type": "text", "label": { "en": "String", "ko": "줄기", "fr": "Fil" } },
+    { "name": "after", "type": "text", "label": { "en": "After", "ko": "선행 수업", "fr": "Après" } },
+    { "name": "fork", "type": "text", "label": { "en": "Fork", "ko": "갈래", "fr": "Embranchement" } },
+    { "name": "level", "type": "number", "label": { "en": "Level", "ko": "수준", "fr": "Niveau" } },
+    { "name": "parts", "type": "text", "label": { "en": "Parts", "ko": "구성 요소", "fr": "Parties" } },
+    { "name": "status", "type": "text", "label": { "en": "Status", "ko": "상태", "fr": "Statut" } }
+  ],
+  "lesson_parts": [
+    { "name": "lessonId", "type": "text", "label": { "en": "Lesson id", "ko": "수업 ID", "fr": "ID leçon" }, "hidden": true },
+    { "name": "pair", "type": "text", "label": { "en": "Pair", "ko": "언어 쌍", "fr": "Paire" } },
+    { "name": "partOrder", "type": "integer", "label": { "en": "Part", "ko": "단계", "fr": "Étape" } },
+    { "name": "partKind", "type": "text", "label": { "en": "Part type", "ko": "단계 종류", "fr": "Type" } },
+    { "name": "heading", "type": "text", "label": { "en": "Part", "ko": "단계", "fr": "Partie" } },
+    { "name": "body", "type": "text", "label": { "en": "Content", "ko": "내용", "fr": "Contenu" } },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Draft check", "ko": "초안 상태", "fr": "Brouillon" } }
+  ],
+  "drills": [
+    { "name": "lessonId", "type": "text", "label": { "en": "Lesson id", "ko": "수업 ID", "fr": "ID leçon" }, "hidden": true },
+    { "name": "pair", "type": "text", "label": { "en": "Pair", "ko": "언어 쌍", "fr": "Paire" } },
+    { "name": "itemOrder", "type": "integer", "label": { "en": "Item", "ko": "문항", "fr": "Élément" } },
+    { "name": "prompt", "type": "text", "label": { "en": "Prompt", "ko": "연습 문장", "fr": "Phrase" } },
+    { "name": "meaning", "type": "text", "label": { "en": "Meaning", "ko": "뜻", "fr": "Sens" } },
+    { "name": "answer", "type": "text", "label": { "en": "Expected typed answer", "ko": "입력 정답 예시", "fr": "Réponse attendue" } },
+    { "name": "repeatLater", "type": "text", "label": { "en": "Repeat later", "ko": "복습 표시", "fr": "Révision" } },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Draft check", "ko": "초안 상태", "fr": "Brouillon" } }
+  ],
+  "placement_checks": [
+    { "name": "pair", "type": "text", "label": { "en": "Pair", "ko": "언어 쌍", "fr": "Paire" } },
+    { "name": "pairLabel", "type": "text", "label": { "en": "Pair name", "ko": "언어 쌍 이름", "fr": "Nom de paire" } },
+    { "name": "itemOrder", "type": "integer", "label": { "en": "Item", "ko": "문항", "fr": "Élément" } },
+    { "name": "prompt", "type": "text", "label": { "en": "Question", "ko": "질문", "fr": "Question" } },
+    { "name": "choiceA", "type": "text", "label": { "en": "Option A", "ko": "보기 A", "fr": "Option A" } },
+    { "name": "choiceB", "type": "text", "label": { "en": "Option B", "ko": "보기 B", "fr": "Option B" } },
+    { "name": "choicesLine", "type": "text", "label": { "en": "Choices", "ko": "보기", "fr": "Choix" } },
+    { "name": "answerNote", "type": "text", "label": { "en": "Check note", "ko": "풀이 메모", "fr": "Note" } },
+    { "name": "picked", "type": "text", "label": { "en": "Selected", "ko": "선택", "fr": "Choix" } },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Draft check", "ko": "초안 상태", "fr": "Brouillon" } }
+  ],
+  "today_cards": [
+    { "name": "pair", "type": "text", "label": { "en": "Pair", "ko": "언어 쌍", "fr": "Paire" } },
+    { "name": "kind", "type": "text", "label": { "en": "Kind", "ko": "종류", "fr": "Type" } },
+    { "name": "title", "type": "text", "label": { "en": "Offer", "ko": "제안", "fr": "Proposition" } },
+    { "name": "subtitle", "type": "text", "label": { "en": "Details", "ko": "설명", "fr": "Détails" } },
+    { "name": "streakNote", "type": "text", "label": { "en": "Note", "ko": "메모", "fr": "Note" } },
+    { "name": "lessonRef", "type": "text", "label": { "en": "Lesson id", "ko": "수업 ID", "fr": "ID leçon" }, "hidden": true },
+    { "name": "status", "type": "text", "label": { "en": "Status", "ko": "상태", "fr": "Statut" } },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Draft check", "ko": "초안 상태", "fr": "Brouillon" } }
+  ],
+  "plan_days": [
+    { "name": "date", "type": "date", "label": { "en": "Date", "ko": "날짜", "fr": "Date" } },
+    { "name": "dayLabel", "type": "text", "label": { "en": "Day", "ko": "요일", "fr": "Jour" } },
+    { "name": "pair", "type": "text", "label": { "en": "Pair", "ko": "언어 쌍", "fr": "Paire" } },
+    { "name": "pairLabel", "type": "text", "label": { "en": "Pair name", "ko": "언어 쌍 이름", "fr": "Paire" } },
+    { "name": "lessonId", "type": "text", "label": { "en": "Lesson id", "ko": "수업 ID", "fr": "ID leçon" }, "hidden": true },
+    { "name": "lessonTitle", "type": "text", "label": { "en": "Lesson", "ko": "수업", "fr": "Leçon" } },
+    { "name": "repeatRule", "type": "text", "label": { "en": "Rhythm", "ko": "반복", "fr": "Rythme" } },
+    { "name": "status", "type": "text", "label": { "en": "Status", "ko": "상태", "fr": "Statut" } },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Draft check", "ko": "초안 상태", "fr": "Brouillon" } }
+  ],
+  "history": [
+    { "name": "pair", "type": "text", "label": { "en": "Pair", "ko": "언어 쌍", "fr": "Paire" } },
+    { "name": "pairLabel", "type": "text", "label": { "en": "Pair name", "ko": "언어 쌍 이름", "fr": "Paire" } },
+    { "name": "lessonId", "type": "text", "label": { "en": "Lesson id", "ko": "수업 ID", "fr": "ID leçon" }, "hidden": true },
+    { "name": "title", "type": "text", "label": { "en": "Lesson", "ko": "수업", "fr": "Leçon" } },
+    { "name": "skillLabel", "type": "text", "label": { "en": "Skill", "ko": "영역", "fr": "Compétence" } },
+    { "name": "finishedDate", "type": "date", "label": { "en": "Finished", "ko": "완료일", "fr": "Terminé le" } },
+    { "name": "summary", "type": "text", "label": { "en": "Summary", "ko": "요약", "fr": "Résumé" } },
+    { "name": "isExample", "type": "boolean", "label": { "en": "Example", "ko": "예시", "fr": "Exemple" } },
+    { "name": "deleted", "type": "boolean", "label": { "en": "Deleted", "ko": "삭제됨", "fr": "Supprimé" }, "hidden": true },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Draft check", "ko": "초안 상태", "fr": "Brouillon" } }
+  ],
+  "prefs": [
+    { "name": "pair", "type": "text", "label": { "en": "Language pair", "ko": "언어 쌍", "fr": "Paire de langues" } },
+    { "name": "level", "type": "text", "label": { "en": "Level", "ko": "수준", "fr": "Niveau" } },
+    { "name": "firstVisitDone", "type": "boolean", "label": { "en": "First visit done", "ko": "처음 안내 완료", "fr": "Premier pas terminé" } },
+    { "name": "planDropped", "type": "boolean", "label": { "en": "Plan dropped", "ko": "계획 비활성", "fr": "Programme retiré" } },
+    { "name": "planPaused", "type": "boolean", "label": { "en": "Plan paused", "ko": "일시 정지", "fr": "En pause" } },
+    { "name": "planStatus", "type": "text", "label": { "en": "Plan status", "ko": "계획 상태", "fr": "État du programme" } },
+    { "name": "planMinutes", "type": "text", "label": { "en": "Minutes per day", "ko": "하루 시간", "fr": "Minutes par jour" } },
+    { "name": "planDaysLabel", "type": "text", "label": { "en": "Selected days", "ko": "선택 요일", "fr": "Jours choisis" } },
+    { "name": "historyCleared", "type": "boolean", "label": { "en": "History cleared", "ko": "기록 비움", "fr": "Historique effacé" } },
+    { "name": "daysInARow", "type": "integer", "label": { "en": "Days in a row (suggestion)", "ko": "연속 일수 (참고용)", "fr": "Jours de suite (suggestion)" } },
+    { "name": "daysThisWeek", "type": "integer", "label": { "en": "Days this week", "ko": "이번 주 일수", "fr": "Jours cette semaine" } },
+    { "name": "drillDraft", "type": "text", "label": { "en": "Typed practice draft", "ko": "입력 연습 초안", "fr": "Essai saisi" } },
+    { "name": "draftStatus", "type": "text", "label": { "en": "Draft check", "ko": "초안 상태", "fr": "Brouillon" } }
+  ],
+  "parts": [
+    { "name": "id", "type": "text" },
+    { "name": "part_id", "type": "text" },
+    { "name": "subject", "type": "text" },
+    { "name": "kind", "type": "text" },
+    { "name": "title", "type": "text" },
+    { "name": "text", "type": "text" },
+    { "name": "slots", "type": "text" },
+    { "name": "answer_rule", "type": "text" },
+    { "name": "refuse", "type": "text" },
+    { "name": "minutes", "type": "number" },
+    { "name": "status", "type": "text" },
+    { "name": "pair", "type": "text" }
+  ],
+  "tries": [
+    { "name": "id", "type": "text" },
+    { "name": "statement", "type": "text" },
+    { "name": "part", "type": "text" },
+    { "name": "lesson", "type": "text" },
+    { "name": "date", "type": "text" },
+    { "name": "outcome", "type": "text" }
+  ],
+  "progress": [
+    { "name": "key", "type": "text", "label": { "en": "Key", "ko": "키", "fr": "Clé" } },
+    { "name": "value", "type": "text", "label": { "en": "Saved value", "ko": "저장된 값", "fr": "Valeur enregistrée" } }
+  ]
+}

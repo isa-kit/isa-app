@@ -1,0 +1,1051 @@
+{
+  "plan": "conv-everyday",
+  "row": 7,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "My morning",
+        "ko": "나의 아침",
+        "fr": "Mon matin",
+        "de": "Mein Morgen",
+        "ja": "私の朝"
+      },
+      "setting": {
+        "en": "A friend asks about your morning.",
+        "ko": "친구가 아침에 뭘 하는지 물어봐요.",
+        "fr": "Un ami vous demande ce que vous faites le matin.",
+        "de": "Ein Freund fragt, was Sie morgens machen.",
+        "ja": "友達に朝の過ごし方を聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-01-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What time do you get up?",
+            "ko": "몇 시에 일어나요?",
+            "fr": "Tu te lèves à quelle heure ?",
+            "de": "Wann stehst du auf?",
+            "ja": "何時に起きますか？"
+          }
+        },
+        {
+          "id": "conv-07-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I get up at seven o'clock.",
+            "ko": "일곱 시에 일어나요.",
+            "fr": "Je me lève à sept heures.",
+            "de": "Ich stehe um sieben Uhr auf.",
+            "ja": "7時に起きます。"
+          }
+        },
+        {
+          "id": "conv-07-01-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "And then? What do you do?",
+            "ko": "그다음엔 뭘 해요?",
+            "fr": "Et ensuite ? Qu'est-ce que tu fais ?",
+            "de": "Und dann? Was machst du?",
+            "ja": "それから何をしますか？"
+          }
+        },
+        {
+          "id": "conv-07-01-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I drink coffee and eat breakfast.",
+            "ko": "커피를 마시고 아침을 먹어요.",
+            "fr": "Je bois un café et je prends le petit-déjeuner.",
+            "de": "Ich trinke Kaffee und frühstücke.",
+            "ja": "コーヒーを飲んで、朝ごはんを食べます。"
+          }
+        },
+        {
+          "id": "conv-07-01-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you go to work by bus?",
+            "ko": "버스로 출근해요?",
+            "fr": "Tu vas au travail en bus ?",
+            "de": "Fährst du mit dem Bus zur Arbeit?",
+            "ja": "バスで仕事に行きますか？"
+          }
+        },
+        {
+          "id": "conv-07-01-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I leave at eight o'clock.",
+            "ko": "네, 여덟 시에 나가요.",
+            "fr": "Oui, je pars à huit heures.",
+            "de": "Ja, ich gehe um acht Uhr los.",
+            "ja": "はい、8時に家を出ます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "My evening",
+        "ko": "나의 저녁",
+        "fr": "Ma soirée",
+        "de": "Mein Abend",
+        "ja": "私の夜"
+      },
+      "setting": {
+        "en": "A friend asks what you do in the evening.",
+        "ko": "친구가 저녁에 뭘 하는지 물어봐요.",
+        "fr": "Un ami vous demande ce que vous faites le soir.",
+        "de": "Ein Freund fragt, was Sie abends machen.",
+        "ja": "友達に夜の過ごし方を聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-02-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What do you do in the evening?",
+            "ko": "저녁에는 뭘 해요?",
+            "fr": "Que fais-tu le soir ?",
+            "de": "Was machst du abends?",
+            "ja": "夜は何をしますか？"
+          }
+        },
+        {
+          "id": "conv-07-02-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I cook dinner and read a book.",
+            "ko": "저녁을 만들고 책을 읽어요.",
+            "fr": "Je prépare le dîner et je lis un livre.",
+            "de": "Ich koche das Abendessen und lese ein Buch.",
+            "ja": "夕食を作って、本を読みます。"
+          }
+        },
+        {
+          "id": "conv-07-02-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you watch TV?",
+            "ko": "텔레비전은 봐요?",
+            "fr": "Tu regardes la télévision ?",
+            "de": "Siehst du fern?",
+            "ja": "テレビは見ますか？"
+          }
+        },
+        {
+          "id": "conv-07-02-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Sometimes. I go to bed at eleven.",
+            "ko": "가끔 봐요. 열한 시에 자요.",
+            "fr": "Parfois. Je me couche à onze heures.",
+            "de": "Manchmal. Ich gehe um elf Uhr ins Bett.",
+            "ja": "たまに見ます。11時に寝ます。"
+          }
+        },
+        {
+          "id": "conv-07-02-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "That's early. I go to bed later.",
+            "ko": "일찍 자네요. 저는 더 늦게 자요.",
+            "fr": "C'est tôt. Moi, je me couche plus tard.",
+            "de": "Das ist früh. Ich gehe später ins Bett.",
+            "ja": "早いですね。私はもっと遅く寝ます。"
+          }
+        },
+        {
+          "id": "conv-07-02-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I like to sleep well.",
+            "ko": "푹 자는 게 좋아요.",
+            "fr": "J'aime bien dormir.",
+            "de": "Ich schlafe gern gut.",
+            "ja": "ぐっすり眠るのが好きです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "My home",
+        "ko": "우리 집",
+        "fr": "Mon logement",
+        "de": "Meine Wohnung",
+        "ja": "私の家"
+      },
+      "setting": {
+        "en": "You describe your apartment to a friend.",
+        "ko": "친구에게 우리 집을 설명해요.",
+        "fr": "Vous décrivez votre appartement à un ami.",
+        "de": "Sie beschreiben einem Freund Ihre Wohnung.",
+        "ja": "友達に自分のアパートを説明します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-03-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Tell me about your apartment.",
+            "ko": "집 이야기를 해 주세요.",
+            "fr": "Parle-moi de ton appartement.",
+            "de": "Erzähl mir von deiner Wohnung.",
+            "ja": "お部屋のことを教えてください。"
+          }
+        },
+        {
+          "id": "conv-07-03-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I have a small apartment with three rooms.",
+            "ko": "방이 세 개인 작은 아파트에 살아요.",
+            "fr": "J'ai un petit appartement de trois pièces.",
+            "de": "Ich habe eine kleine Wohnung mit drei Zimmern.",
+            "ja": "3部屋の小さなアパートに住んでいます。"
+          }
+        },
+        {
+          "id": "conv-07-03-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Is there a kitchen?",
+            "ko": "부엌은 있어요?",
+            "fr": "Il y a une cuisine ?",
+            "de": "Gibt es eine Küche?",
+            "ja": "キッチンはありますか？"
+          }
+        },
+        {
+          "id": "conv-07-03-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, a kitchen, a bedroom and a living room.",
+            "ko": "네, 부엌, 침실, 거실이 있어요.",
+            "fr": "Oui, une cuisine, une chambre et un salon.",
+            "de": "Ja, eine Küche, ein Schlafzimmer und ein Wohnzimmer.",
+            "ja": "はい、キッチンと寝室とリビングがあります。"
+          }
+        },
+        {
+          "id": "conv-07-03-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Is it bright?",
+            "ko": "밝아요?",
+            "fr": "C'est lumineux ?",
+            "de": "Ist sie hell?",
+            "ja": "明るいですか？"
+          }
+        },
+        {
+          "id": "conv-07-03-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I like my apartment a lot.",
+            "ko": "네, 우리 집이 정말 마음에 들어요.",
+            "fr": "Oui, j'aime beaucoup mon appartement.",
+            "de": "Ja, meine Wohnung gefällt mir sehr.",
+            "ja": "はい、自分の部屋がとても気に入っています。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "A neighbor",
+        "ko": "이웃",
+        "fr": "Un voisin",
+        "de": "Ein Nachbar",
+        "ja": "近所の人"
+      },
+      "setting": {
+        "en": "You ask your neighbor if you can borrow some sugar.",
+        "ko": "이웃에게 설탕을 빌려 달라고 부탁해요.",
+        "fr": "Vous demandez à votre voisin un peu de sucre.",
+        "de": "Sie bitten Ihren Nachbarn um etwas Zucker.",
+        "ja": "近所の人に砂糖を貸してほしいと頼みます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Neighbor",
+          "ko": "이웃",
+          "fr": "Voisin",
+          "de": "Nachbar",
+          "ja": "近所の人"
+        },
+        "B": {
+          "en": "New neighbor",
+          "ko": "새 이웃",
+          "fr": "Nouveau voisin",
+          "de": "Neuer Nachbar",
+          "ja": "引っ越してきた人"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-04-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Hello! Sorry to bother you.",
+            "ko": "안녕하세요! 귀찮게 해서 죄송해요.",
+            "fr": "Bonjour ! Excusez-moi de vous déranger.",
+            "de": "Hallo! Entschuldigen Sie die Störung.",
+            "ja": "こんにちは。お邪魔してすみません。"
+          }
+        },
+        {
+          "id": "conv-07-04-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "No problem. What can I do for you?",
+            "ko": "괜찮아요. 무슨 일이세요?",
+            "fr": "Pas de problème. Que puis-je faire pour vous ?",
+            "de": "Kein Problem. Was kann ich für Sie tun?",
+            "ja": "大丈夫ですよ。どうしましたか？"
+          }
+        },
+        {
+          "id": "conv-07-04-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can I borrow some sugar, please?",
+            "ko": "설탕을 좀 빌릴 수 있을까요?",
+            "fr": "Je peux vous emprunter un peu de sucre ?",
+            "de": "Kann ich mir etwas Zucker leihen?",
+            "ja": "砂糖を少し貸してもらえますか？"
+          }
+        },
+        {
+          "id": "conv-07-04-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Of course. Wait a moment.",
+            "ko": "물론이죠. 잠깐만요.",
+            "fr": "Bien sûr. Un instant.",
+            "de": "Natürlich. Einen Moment.",
+            "ja": "もちろん。少し待ってください。"
+          }
+        },
+        {
+          "id": "conv-07-04-5",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. I'll bring it back tomorrow.",
+            "ko": "감사합니다. 내일 돌려 드릴게요.",
+            "fr": "Merci. Je vous le rends demain.",
+            "de": "Danke. Ich bringe es morgen zurück.",
+            "ja": "ありがとうございます。明日お返しします。"
+          }
+        },
+        {
+          "id": "conv-07-04-6",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "No hurry. Have a nice evening!",
+            "ko": "서두르지 않아도 돼요. 좋은 저녁 보내세요!",
+            "fr": "Rien ne presse. Bonne soirée !",
+            "de": "Keine Eile. Einen schönen Abend!",
+            "ja": "急がなくて大丈夫です。良い夜を！"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "A phone call",
+        "ko": "전화 통화",
+        "fr": "Un appel",
+        "de": "Ein Telefonat",
+        "ja": "電話"
+      },
+      "setting": {
+        "en": "You call a friend and ask if you can talk.",
+        "ko": "친구에게 전화해서 통화할 수 있는지 물어봐요.",
+        "fr": "Vous appelez un ami et demandez si vous pouvez parler.",
+        "de": "Sie rufen einen Freund an und fragen, ob er Zeit hat.",
+        "ja": "友達に電話して、話せるか聞きます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-06-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello?",
+            "ko": "여보세요?",
+            "fr": "Allô ?",
+            "de": "Hallo?",
+            "ja": "もしもし。"
+          }
+        },
+        {
+          "id": "conv-07-06-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Hello, it's me. Can you talk now?",
+            "ko": "여보세요, 저예요. 지금 통화할 수 있어요?",
+            "fr": "Allô, c'est moi. Tu peux parler maintenant ?",
+            "de": "Hallo, ich bin's. Kannst du jetzt sprechen?",
+            "ja": "もしもし、私です。今、話せますか？"
+          }
+        },
+        {
+          "id": "conv-07-06-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, I have a few minutes.",
+            "ko": "네, 잠깐은 괜찮아요.",
+            "fr": "Oui, j'ai quelques minutes.",
+            "de": "Ja, ich habe ein paar Minuten.",
+            "ja": "はい、少しなら大丈夫です。"
+          }
+        },
+        {
+          "id": "conv-07-06-4",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "I'm on the bus. I'll be home at six.",
+            "ko": "버스 안이에요. 여섯 시에 집에 도착해요.",
+            "fr": "Je suis dans le bus. Je serai à la maison à six heures.",
+            "de": "Ich bin im Bus. Um sechs bin ich zu Hause.",
+            "ja": "バスの中です。6時に家に着きます。"
+          }
+        },
+        {
+          "id": "conv-07-06-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Okay. I'll call you later.",
+            "ko": "알겠어요. 나중에 전화할게요.",
+            "fr": "D'accord. Je t'appelle plus tard.",
+            "de": "Okay. Ich rufe dich später an.",
+            "ja": "わかりました。あとで電話しますね。"
+          }
+        },
+        {
+          "id": "conv-07-06-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thanks. Talk to you later.",
+            "ko": "고마워요. 이따 이야기해요.",
+            "fr": "Merci. À plus tard.",
+            "de": "Danke. Bis später.",
+            "ja": "ありがとう。では、あとで。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "Leaving a message",
+        "ko": "메시지 남기기",
+        "fr": "Laisser un message",
+        "de": "Eine Nachricht hinterlassen",
+        "ja": "伝言"
+      },
+      "setting": {
+        "en": "You call a friend's home and leave a message.",
+        "ko": "친구 집에 전화해서 메시지를 남겨요.",
+        "fr": "Vous appelez chez un ami et laissez un message.",
+        "de": "Sie rufen bei einem Freund an und hinterlassen eine Nachricht.",
+        "ja": "友達の家に電話して、伝言を残します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-07-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello?",
+            "ko": "여보세요?",
+            "fr": "Allô ?",
+            "de": "Hallo?",
+            "ja": "もしもし。"
+          }
+        },
+        {
+          "id": "conv-07-07-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Hello! Can I speak to your mother?",
+            "ko": "여보세요! 어머니 좀 바꿔 줄래요?",
+            "fr": "Allô ! Je peux parler à ta mère ?",
+            "de": "Hallo! Kann ich mit deiner Mutter sprechen?",
+            "ja": "もしもし。お母さんはいますか？"
+          }
+        },
+        {
+          "id": "conv-07-07-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "She isn't home now.",
+            "ko": "지금 집에 안 계세요.",
+            "fr": "Elle n'est pas là maintenant.",
+            "de": "Sie ist gerade nicht zu Hause.",
+            "ja": "今、家にいません。"
+          }
+        },
+        {
+          "id": "conv-07-07-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Can I leave a message?",
+            "ko": "메시지를 남겨도 될까요?",
+            "fr": "Je peux laisser un message ?",
+            "de": "Kann ich eine Nachricht hinterlassen?",
+            "ja": "伝言をお願いできますか？"
+          }
+        },
+        {
+          "id": "conv-07-07-5",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Of course. What's the message?",
+            "ko": "물론이죠. 뭐라고 전할까요?",
+            "fr": "Bien sûr. Quel est le message ?",
+            "de": "Natürlich. Wie lautet die Nachricht?",
+            "ja": "もちろん。どんなご用件ですか？"
+          }
+        },
+        {
+          "id": "conv-07-07-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Please tell her I called. I'll call again at six.",
+            "ko": "제가 전화했다고 전해 주세요. 여섯 시에 다시 할게요.",
+            "fr": "Dis-lui que j'ai appelé. Je rappelle à six heures.",
+            "de": "Sag ihr bitte, dass ich angerufen habe. Ich rufe um sechs wieder an.",
+            "ja": "電話があったと伝えてください。6時にまたかけます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "Something is broken",
+        "ko": "고장 났어요",
+        "fr": "Quelque chose est cassé",
+        "de": "Etwas ist kaputt",
+        "ja": "壊れています"
+      },
+      "setting": {
+        "en": "Things in your apartment are broken, so you tell the landlord.",
+        "ko": "집에 고장 난 것이 있어서 집주인에게 말해요.",
+        "fr": "Des choses sont cassées chez vous, vous le dites au propriétaire.",
+        "de": "In Ihrer Wohnung ist etwas kaputt und Sie sagen es dem Vermieter.",
+        "ja": "部屋に壊れたものがあるので、大家さんに伝えます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Landlord",
+          "ko": "집주인",
+          "fr": "Propriétaire",
+          "de": "Vermieter",
+          "ja": "大家さん"
+        },
+        "B": {
+          "en": "Tenant",
+          "ko": "세입자",
+          "fr": "Locataire",
+          "de": "Mieter",
+          "ja": "入居者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-08-1",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Hello. The light in my kitchen doesn't work.",
+            "ko": "안녕하세요. 부엌 전등이 안 켜져요.",
+            "fr": "Bonjour. La lumière de ma cuisine ne marche pas.",
+            "de": "Hallo. Das Licht in meiner Küche funktioniert nicht.",
+            "ja": "こんにちは。キッチンの電気がつきません。"
+          }
+        },
+        {
+          "id": "conv-07-08-2",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Oh, that's a problem. Is it the bulb?",
+            "ko": "아, 큰일이네요. 전구 문제인가요?",
+            "fr": "Ah, c'est embêtant. C'est l'ampoule ?",
+            "de": "Oh, das ist ärgerlich. Liegt es an der Birne?",
+            "ja": "あら、困りましたね。電球ですか？"
+          }
+        },
+        {
+          "id": "conv-07-08-3",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, I tried a new one.",
+            "ko": "아니요, 새것으로 바꿔 봤어요.",
+            "fr": "Non, j'en ai essayé une neuve.",
+            "de": "Nein, ich habe eine neue ausprobiert.",
+            "ja": "いいえ、新しいのを試しました。"
+          }
+        },
+        {
+          "id": "conv-07-08-4",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "I can look at it tomorrow morning.",
+            "ko": "내일 아침에 확인해 볼게요.",
+            "fr": "Je peux regarder ça demain matin.",
+            "de": "Ich kann es morgen früh ansehen.",
+            "ja": "明日の朝、見に行けますよ。"
+          }
+        },
+        {
+          "id": "conv-07-08-5",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "Thank you. The washing machine is broken too.",
+            "ko": "감사합니다. 세탁기도 고장 났어요.",
+            "fr": "Merci. Le lave-linge est aussi en panne.",
+            "de": "Danke. Die Waschmaschine ist auch kaputt.",
+            "ja": "ありがとうございます。洗濯機も壊れています。"
+          }
+        },
+        {
+          "id": "conv-07-08-6",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Okay, I'll look at both.",
+            "ko": "알겠어요, 둘 다 볼게요.",
+            "fr": "D'accord, je regarderai les deux.",
+            "de": "In Ordnung, ich sehe mir beides an.",
+            "ja": "わかりました。両方見ますね。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "Calling for a repair",
+        "ko": "수리 전화",
+        "fr": "Appeler un réparateur",
+        "de": "Eine Reparatur anrufen",
+        "ja": "修理の電話"
+      },
+      "setting": {
+        "en": "You call a repair service about your washing machine.",
+        "ko": "세탁기 때문에 수리 서비스에 전화해요.",
+        "fr": "Vous appelez un service de réparation pour votre lave-linge.",
+        "de": "Sie rufen wegen Ihrer Waschmaschine den Reparaturdienst an.",
+        "ja": "洗濯機のことで修理サービスに電話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Repairer",
+          "ko": "수리 기사",
+          "fr": "Réparateur",
+          "de": "Techniker",
+          "ja": "修理の人"
+        },
+        "B": {
+          "en": "Tenant",
+          "ko": "세입자",
+          "fr": "Locataire",
+          "de": "Mieter",
+          "ja": "入居者"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-09-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello, repair service. How can I help?",
+            "ko": "여보세요, 수리 서비스입니다. 무엇을 도와 드릴까요?",
+            "fr": "Allô, service de réparation. Que puis-je faire pour vous ?",
+            "de": "Hallo, Reparaturdienst. Wie kann ich helfen?",
+            "ja": "もしもし、修理サービスです。どうされましたか？"
+          }
+        },
+        {
+          "id": "conv-07-09-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "My washing machine is broken.",
+            "ko": "세탁기가 고장 났어요.",
+            "fr": "Mon lave-linge est en panne.",
+            "de": "Meine Waschmaschine ist kaputt.",
+            "ja": "洗濯機が壊れました。"
+          }
+        },
+        {
+          "id": "conv-07-09-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "When can I come?",
+            "ko": "언제 방문하면 될까요?",
+            "fr": "Quand puis-je passer ?",
+            "de": "Wann kann ich vorbeikommen?",
+            "ja": "いつ伺えばよろしいですか？"
+          }
+        },
+        {
+          "id": "conv-07-09-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Tomorrow at ten o'clock, please.",
+            "ko": "내일 열 시에 와 주세요.",
+            "fr": "Demain à dix heures, s'il vous plaît.",
+            "de": "Morgen um zehn Uhr, bitte.",
+            "ja": "明日の10時にお願いします。"
+          }
+        },
+        {
+          "id": "conv-07-09-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Good. I'll be there at ten.",
+            "ko": "알겠습니다. 열 시에 갈게요.",
+            "fr": "Très bien. Je serai là à dix heures.",
+            "de": "Gut. Ich bin um zehn Uhr da.",
+            "ja": "わかりました。10時に伺います。"
+          }
+        },
+        {
+          "id": "conv-07-09-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you very much.",
+            "ko": "정말 감사합니다.",
+            "fr": "Merci beaucoup.",
+            "de": "Vielen Dank.",
+            "ja": "どうもありがとうございます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "Telling a friend about my day",
+        "ko": "친구에게 하루 이야기하기",
+        "fr": "Raconter ma journée à un ami",
+        "de": "Einem Freund von meinem Tag erzählen",
+        "ja": "友達に一日の話をする"
+      },
+      "setting": {
+        "en": "You phone a friend and talk about your day, your home and a broken machine.",
+        "ko": "친구에게 전화해서 하루와 집, 고장 난 기계에 대해 이야기해요.",
+        "fr": "Vous appelez un ami et parlez de votre journée, de votre logement et d'une machine en panne.",
+        "de": "Sie rufen einen Freund an und sprechen über Ihren Tag, Ihre Wohnung und eine kaputte Maschine.",
+        "ja": "友達に電話して、一日のことや家、壊れた機械の話をします。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-07-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Hello?",
+            "ko": "여보세요?",
+            "fr": "Allô ?",
+            "de": "Hallo?",
+            "ja": "もしもし。"
+          }
+        },
+        {
+          "id": "conv-07-10-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Hello, it's me. Can you talk now?",
+            "ko": "여보세요, 저예요. 지금 통화할 수 있어요?",
+            "fr": "Allô, c'est moi. Tu peux parler maintenant ?",
+            "de": "Hallo, ich bin's. Kannst du jetzt sprechen?",
+            "ja": "もしもし、私です。今、話せますか？"
+          }
+        },
+        {
+          "id": "conv-07-10-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Yes, I have a few minutes.",
+            "ko": "네, 잠깐은 괜찮아요.",
+            "fr": "Oui, j'ai quelques minutes.",
+            "de": "Ja, ich habe ein paar Minuten.",
+            "ja": "はい、少しなら大丈夫です。"
+          }
+        },
+        {
+          "id": "conv-07-10-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I get up at seven o'clock. I leave at eight o'clock.",
+            "ko": "일곱 시에 일어나요. 여덟 시에 나가요.",
+            "fr": "Je me lève à sept heures. Je pars à huit heures.",
+            "de": "Ich stehe um sieben Uhr auf. Ich gehe um acht Uhr los.",
+            "ja": "7時に起きます。8時に家を出ます。"
+          }
+        },
+        {
+          "id": "conv-07-10-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "And in the evening?",
+            "ko": "저녁에는요?",
+            "fr": "Et le soir ?",
+            "de": "Und abends?",
+            "ja": "夜は？"
+          }
+        },
+        {
+          "id": "conv-07-10-6",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "I cook dinner and read a book.",
+            "ko": "저녁을 만들고 책을 읽어요.",
+            "fr": "Je prépare le dîner et je lis un livre.",
+            "de": "Ich koche das Abendessen und lese ein Buch.",
+            "ja": "夕食を作って、本を読みます。"
+          }
+        },
+        {
+          "id": "conv-07-10-7",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do you like your apartment?",
+            "ko": "집은 마음에 들어요?",
+            "fr": "Ton appartement te plaît ?",
+            "de": "Gefällt dir deine Wohnung?",
+            "ja": "お部屋は気に入っていますか？"
+          }
+        },
+        {
+          "id": "conv-07-10-8",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I like my apartment a lot. But my washing machine is broken.",
+            "ko": "네, 우리 집이 정말 마음에 들어요. 그런데 세탁기가 고장 났어요.",
+            "fr": "Oui, j'aime beaucoup mon appartement. Mais mon lave-linge est en panne.",
+            "de": "Ja, meine Wohnung gefällt mir sehr. Aber meine Waschmaschine ist kaputt.",
+            "ja": "はい、自分の部屋がとても気に入っています。でも洗濯機が壊れました。"
+          }
+        },
+        {
+          "id": "conv-07-10-9",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Oh no. Call the repair service.",
+            "ko": "어머, 수리 서비스에 전화해 보세요.",
+            "fr": "Oh non. Appelle le service de réparation.",
+            "de": "Oh nein. Ruf den Reparaturdienst an.",
+            "ja": "あら、修理サービスに電話してみてください。"
+          }
+        },
+        {
+          "id": "conv-07-10-10",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'll call tomorrow. Talk to you later.",
+            "ko": "네, 내일 전화할게요. 이따 이야기해요.",
+            "fr": "Oui, j'appelle demain. À plus tard.",
+            "de": "Ja, ich rufe morgen an. Bis später.",
+            "ja": "はい、明日電話します。では、あとで。"
+          }
+        },
+        {
+          "id": "conv-07-10-11",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Okay. Talk to you later!",
+            "ko": "그래요. 이따 이야기해요!",
+            "fr": "D'accord. À plus tard !",
+            "de": "Okay. Bis später!",
+            "ja": "わかりました。では、あとで！"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1025 @@
+{
+  "picks": [
+    {
+      "name": "partId",
+      "type": "text",
+      "label": {
+        "en": "Muscle id"
+      },
+      "hidden": true
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "label": {
+        "en": "Muscle"
+      }
+    },
+    {
+      "name": "group",
+      "type": "text",
+      "label": {
+        "en": "Region"
+      }
+    },
+    {
+      "name": "pickOrder",
+      "type": "integer",
+      "label": {
+        "en": "Order"
+      },
+      "hidden": true
+    }
+  ],
+  "muscles": [
+    {
+      "name": "partId",
+      "type": "text",
+      "label": {
+        "en": "Muscle id"
+      },
+      "hidden": true
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "label": {
+        "en": "Muscle"
+      }
+    },
+    {
+      "name": "group",
+      "type": "text",
+      "label": {
+        "en": "Region"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "name",
+      "type": "text",
+      "label": {
+        "en": "Group"
+      }
+    },
+    {
+      "name": "quickPick",
+      "type": "text",
+      "label": {
+        "en": "Focus"
+      }
+    },
+    {
+      "name": "goesWellWith",
+      "type": "text",
+      "label": {
+        "en": "Pairs"
+      }
+    },
+    {
+      "name": "partIds",
+      "type": "text",
+      "label": {
+        "en": "Muscle ids"
+      },
+      "hidden": true
+    },
+    {
+      "name": "sortOrder",
+      "type": "integer",
+      "label": {
+        "en": "Order"
+      },
+      "hidden": true
+    }
+  ],
+  "quick_picks": [
+    {
+      "name": "name",
+      "type": "text",
+      "label": {
+        "en": "Quick pick"
+      }
+    },
+    {
+      "name": "fillsGroups",
+      "type": "text",
+      "label": {
+        "en": "Groups filled"
+      }
+    },
+    {
+      "name": "partIds",
+      "type": "text",
+      "label": {
+        "en": "Muscle ids"
+      },
+      "hidden": true
+    }
+  ],
+  "equipment": [
+    {
+      "name": "eqId",
+      "type": "text",
+      "label": {
+        "en": "Kit id"
+      },
+      "hidden": true
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "label": {
+        "en": "Equipment"
+      }
+    },
+    {
+      "name": "placeGroup",
+      "type": "text",
+      "label": {
+        "en": "Where"
+      }
+    },
+    {
+      "name": "householdOk",
+      "type": "boolean",
+      "label": {
+        "en": "Household item"
+      },
+      "hidden": true
+    },
+    {
+      "name": "alwaysYes",
+      "type": "boolean",
+      "label": {
+        "en": "Always available"
+      },
+      "hidden": true
+    },
+    {
+      "name": "toggleable",
+      "type": "boolean",
+      "label": {
+        "en": "Can toggle"
+      },
+      "hidden": true
+    },
+    {
+      "name": "hasKit",
+      "type": "boolean",
+      "label": {
+        "en": "Available (Yes/No)"
+      }
+    },
+    {
+      "name": "sortOrder",
+      "type": "integer",
+      "label": {
+        "en": "Order"
+      },
+      "hidden": true
+    },
+    {
+      "name": "notes",
+      "type": "text",
+      "label": {
+        "en": "Notes"
+      }
+    }
+  ],
+  "moves": [
+    {
+      "name": "name",
+      "type": "text",
+      "label": {
+        "en": "Exercise"
+      }
+    },
+    {
+      "name": "moveId",
+      "type": "text",
+      "label": {
+        "en": "Move id"
+      },
+      "hidden": true
+    },
+    {
+      "name": "draftStatus",
+      "type": "text",
+      "label": {
+        "en": "Status"
+      }
+    },
+    {
+      "name": "type",
+      "type": "text",
+      "label": {
+        "en": "Type key"
+      },
+      "hidden": true
+    },
+    {
+      "name": "typeLabel",
+      "type": "text",
+      "label": {
+        "en": "Type"
+      }
+    },
+    {
+      "name": "group",
+      "type": "text",
+      "label": {
+        "en": "Group"
+      }
+    },
+    {
+      "name": "groups",
+      "type": "text",
+      "label": {
+        "en": "All groups"
+      }
+    },
+    {
+      "name": "primaryIds",
+      "type": "text",
+      "label": {
+        "en": "Target ids"
+      },
+      "hidden": true
+    },
+    {
+      "name": "secondaryIds",
+      "type": "text",
+      "label": {
+        "en": "Secondary ids"
+      },
+      "hidden": true
+    },
+    {
+      "name": "primaryNames",
+      "type": "text",
+      "label": {
+        "en": "Main muscles"
+      }
+    },
+    {
+      "name": "secondaryNames",
+      "type": "text",
+      "label": {
+        "en": "Also works"
+      }
+    },
+    {
+      "name": "equipmentId",
+      "type": "text",
+      "label": {
+        "en": "Kit id"
+      },
+      "hidden": true
+    },
+    {
+      "name": "equipment",
+      "type": "text",
+      "label": {
+        "en": "Equipment"
+      }
+    },
+    {
+      "name": "kitStatus",
+      "type": "text",
+      "label": {
+        "en": "Kit availability"
+      }
+    },
+    {
+      "name": "level",
+      "type": "integer",
+      "label": {
+        "en": "Starting level"
+      }
+    },
+    {
+      "name": "countedBy",
+      "type": "text",
+      "label": {
+        "en": "Counted by"
+      }
+    },
+    {
+      "name": "level1Target",
+      "type": "text",
+      "label": {
+        "en": "Level 1"
+      }
+    },
+    {
+      "name": "level2Target",
+      "type": "text",
+      "label": {
+        "en": "Level 2"
+      }
+    },
+    {
+      "name": "level3Target",
+      "type": "text",
+      "label": {
+        "en": "Level 3"
+      }
+    },
+    {
+      "name": "sets",
+      "type": "integer",
+      "label": {
+        "en": "Sets"
+      }
+    },
+    {
+      "name": "repsRange",
+      "type": "text",
+      "label": {
+        "en": "Suggested target"
+      }
+    },
+    {
+      "name": "restSec",
+      "type": "integer",
+      "label": {
+        "en": "Rest (sec)"
+      }
+    },
+    {
+      "name": "how",
+      "type": "text",
+      "label": {
+        "en": "How to do it"
+      }
+    },
+    {
+      "name": "swaps",
+      "type": "text",
+      "label": {
+        "en": "Kit swaps (hard to none)"
+      }
+    },
+    {
+      "name": "caution",
+      "type": "text",
+      "label": {
+        "en": "Safety"
+      }
+    }
+  ],
+  "results": [
+    {
+      "name": "srcId",
+      "type": "text",
+      "label": {
+        "en": "Move id"
+      },
+      "hidden": true
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "label": {
+        "en": "Exercise"
+      }
+    },
+    {
+      "name": "type",
+      "type": "text",
+      "label": {
+        "en": "Type key"
+      },
+      "hidden": true
+    },
+    {
+      "name": "typeLabel",
+      "type": "text",
+      "label": {
+        "en": "Type"
+      }
+    },
+    {
+      "name": "primaryIds",
+      "type": "text",
+      "label": {
+        "en": "Target ids"
+      },
+      "hidden": true
+    },
+    {
+      "name": "primaryNames",
+      "type": "text",
+      "label": {
+        "en": "Main muscles"
+      }
+    },
+    {
+      "name": "secondaryNames",
+      "type": "text",
+      "label": {
+        "en": "Also works"
+      }
+    },
+    {
+      "name": "equipment",
+      "type": "text",
+      "label": {
+        "en": "Equipment"
+      }
+    },
+    {
+      "name": "how",
+      "type": "text",
+      "label": {
+        "en": "How to do it"
+      }
+    },
+    {
+      "name": "caution",
+      "type": "text",
+      "label": {
+        "en": "Safety"
+      }
+    },
+    {
+      "name": "matched",
+      "type": "text",
+      "label": {
+        "en": "Covers"
+      }
+    },
+    {
+      "name": "summary",
+      "type": "text",
+      "label": {
+        "en": "Of your pick"
+      }
+    },
+    {
+      "name": "hits",
+      "type": "integer",
+      "label": {
+        "en": "Picked muscles hit"
+      }
+    },
+    {
+      "name": "secHits",
+      "type": "integer",
+      "label": {
+        "en": "Also works"
+      },
+      "hidden": true
+    },
+    {
+      "name": "extras",
+      "type": "integer",
+      "label": {
+        "en": "Extra muscles"
+      }
+    },
+    {
+      "name": "rank",
+      "type": "integer",
+      "label": {
+        "en": "Rank"
+      },
+      "hidden": true
+    },
+    {
+      "name": "pos",
+      "type": "integer",
+      "label": {
+        "en": "Position"
+      },
+      "hidden": true
+    }
+  ],
+  "routines": [
+    {
+      "name": "title",
+      "type": "text",
+      "label": {
+        "en": "Routine"
+      }
+    },
+    {
+      "name": "draftStatus",
+      "type": "text",
+      "label": {
+        "en": "Status"
+      }
+    },
+    {
+      "name": "isExample",
+      "type": "boolean",
+      "label": {
+        "en": "Sample"
+      },
+      "hidden": true
+    },
+    {
+      "name": "groupsLabel",
+      "type": "text",
+      "label": {
+        "en": "Muscle groups"
+      }
+    },
+    {
+      "name": "kitSummary",
+      "type": "text",
+      "label": {
+        "en": "Equipment"
+      }
+    },
+    {
+      "name": "movesCount",
+      "type": "integer",
+      "label": {
+        "en": "Exercises"
+      }
+    },
+    {
+      "name": "workMin",
+      "type": "integer",
+      "label": {
+        "en": "Work (min)"
+      }
+    },
+    {
+      "name": "restMin",
+      "type": "integer",
+      "label": {
+        "en": "Rest (min)"
+      }
+    },
+    {
+      "name": "totalMin",
+      "type": "integer",
+      "label": {
+        "en": "Total (min)"
+      }
+    },
+    {
+      "name": "countRest",
+      "type": "boolean",
+      "label": {
+        "en": "Count rest in total"
+      }
+    },
+    {
+      "name": "restSec",
+      "type": "integer",
+      "label": {
+        "en": "Default rest (sec)"
+      }
+    },
+    {
+      "name": "moveNames",
+      "type": "text",
+      "label": {
+        "en": "Included exercises"
+      }
+    },
+    {
+      "name": "primaryIds",
+      "type": "text",
+      "label": {
+        "en": "Target ids"
+      },
+      "hidden": true
+    },
+    {
+      "name": "notes",
+      "type": "text",
+      "label": {
+        "en": "Notes"
+      }
+    }
+  ],
+  "routine_items": [
+    {
+      "name": "routineId",
+      "type": "text",
+      "label": {
+        "en": "Routine id"
+      },
+      "hidden": true
+    },
+    {
+      "name": "routineTitle",
+      "type": "text",
+      "label": {
+        "en": "Routine"
+      }
+    },
+    {
+      "name": "sortOrder",
+      "type": "integer",
+      "label": {
+        "en": "Order"
+      }
+    },
+    {
+      "name": "moveName",
+      "type": "text",
+      "label": {
+        "en": "Exercise"
+      }
+    },
+    {
+      "name": "countedBy",
+      "type": "text",
+      "label": {
+        "en": "Counted by"
+      }
+    },
+    {
+      "name": "sets",
+      "type": "integer",
+      "label": {
+        "en": "Sets"
+      }
+    },
+    {
+      "name": "target",
+      "type": "text",
+      "label": {
+        "en": "Reps / Hold"
+      }
+    },
+    {
+      "name": "restSec",
+      "type": "integer",
+      "label": {
+        "en": "Rest (sec)"
+      }
+    },
+    {
+      "name": "equipment",
+      "type": "text",
+      "label": {
+        "en": "Equipment"
+      }
+    },
+    {
+      "name": "primaryNames",
+      "type": "text",
+      "label": {
+        "en": "Main muscles"
+      }
+    },
+    {
+      "name": "primaryIds",
+      "type": "text",
+      "label": {
+        "en": "Target ids"
+      },
+      "hidden": true
+    },
+    {
+      "name": "how",
+      "type": "text",
+      "label": {
+        "en": "How to do it"
+      }
+    }
+  ],
+  "week_plan": [
+    {
+      "name": "date",
+      "type": "date",
+      "label": {
+        "en": "Date"
+      }
+    },
+    {
+      "name": "dayLabel",
+      "type": "text",
+      "label": {
+        "en": "Day"
+      }
+    },
+    {
+      "name": "routineTitle",
+      "type": "text",
+      "label": {
+        "en": "Routine"
+      }
+    },
+    {
+      "name": "repeatRule",
+      "type": "text",
+      "label": {
+        "en": "Repeat rule"
+      }
+    },
+    {
+      "name": "cycleWeek",
+      "type": "text",
+      "label": {
+        "en": "A/B cycle"
+      }
+    },
+    {
+      "name": "status",
+      "type": "text",
+      "label": {
+        "en": "Status"
+      }
+    },
+    {
+      "name": "isExample",
+      "type": "boolean",
+      "label": {
+        "en": "Sample"
+      },
+      "hidden": true
+    },
+    {
+      "name": "notes",
+      "type": "text",
+      "label": {
+        "en": "Notes"
+      }
+    }
+  ],
+  "history": [
+    {
+      "name": "title",
+      "type": "text",
+      "label": {
+        "en": "Session"
+      }
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "label": {
+        "en": "Date"
+      }
+    },
+    {
+      "name": "durationText",
+      "type": "text",
+      "label": {
+        "en": "Time summary"
+      }
+    },
+    {
+      "name": "workRestSplit",
+      "type": "text",
+      "label": {
+        "en": "Work / rest split"
+      }
+    },
+    {
+      "name": "setsDone",
+      "type": "text",
+      "label": {
+        "en": "Sets"
+      }
+    },
+    {
+      "name": "weightSummary",
+      "type": "text",
+      "label": {
+        "en": "Weight / load"
+      }
+    },
+    {
+      "name": "musclesWorked",
+      "type": "text",
+      "label": {
+        "en": "Muscles worked"
+      }
+    },
+    {
+      "name": "routineTitle",
+      "type": "text",
+      "label": {
+        "en": "Routine"
+      }
+    },
+    {
+      "name": "isExample",
+      "type": "boolean",
+      "label": {
+        "en": "Sample"
+      },
+      "hidden": true
+    },
+    {
+      "name": "notes",
+      "type": "text",
+      "label": {
+        "en": "Notes"
+      }
+    }
+  ],
+  "prefs": [
+    {
+      "name": "firstVisitDone",
+      "type": "boolean",
+      "label": {
+        "en": "Setup complete"
+      }
+    },
+    {
+      "name": "place",
+      "type": "text",
+      "label": {
+        "en": "Place"
+      }
+    },
+    {
+      "name": "repPreset",
+      "type": "text",
+      "label": {
+        "en": "Rep goal"
+      }
+    },
+    {
+      "name": "customReps",
+      "type": "integer",
+      "label": {
+        "en": "Custom reps"
+      }
+    },
+    {
+      "name": "defaultSets",
+      "type": "integer",
+      "label": {
+        "en": "Default sets"
+      }
+    },
+    {
+      "name": "units",
+      "type": "text",
+      "label": {
+        "en": "Weight units"
+      }
+    },
+    {
+      "name": "countRest",
+      "type": "boolean",
+      "label": {
+        "en": "Count rest in total time"
+      }
+    },
+    {
+      "name": "restSec",
+      "type": "integer",
+      "label": {
+        "en": "Default rest (sec)"
+      }
+    },
+    {
+      "name": "restChoice",
+      "type": "text",
+      "label": {
+        "en": "Rest length"
+      }
+    },
+    {
+      "name": "selectedGroupsLabel",
+      "type": "text",
+      "label": {
+        "en": "Selected groups"
+      }
+    },
+    {
+      "name": "activeRoutineTitle",
+      "type": "text",
+      "label": {
+        "en": "Active routine"
+      }
+    },
+    {
+      "name": "activeExerciseName",
+      "type": "text",
+      "label": {
+        "en": "Current exercise"
+      }
+    },
+    {
+      "name": "activeSetLabel",
+      "type": "text",
+      "label": {
+        "en": "Current set"
+      }
+    },
+    {
+      "name": "activeTargetLabel",
+      "type": "text",
+      "label": {
+        "en": "Current target"
+      }
+    },
+    {
+      "name": "upNextLabel",
+      "type": "text",
+      "label": {
+        "en": "Up next"
+      }
+    },
+    {
+      "name": "streakDays",
+      "type": "integer",
+      "label": {
+        "en": "Current streak (days)"
+      }
+    },
+    {
+      "name": "daysThisWeek",
+      "type": "integer",
+      "label": {
+        "en": "Days active this week"
+      }
+    },
+    {
+      "name": "mode",
+      "type": "text",
+      "label": {
+        "en": "Sort"
+      },
+      "hidden": true
+    },
+    {
+      "name": "kind",
+      "type": "text",
+      "label": {
+        "en": "Type filter"
+      },
+      "hidden": true
+    },
+    {
+      "name": "undoNote",
+      "type": "text",
+      "label": {
+        "en": "Undo status"
+      }
+    },
+    {
+      "name": "timerSeconds",
+      "type": "integer",
+      "hidden": true,
+      "description": "Countdown length in seconds. Empty = no countdown."
+    },
+    {
+      "name": "timerEndsAt",
+      "type": "text",
+      "hidden": true,
+      "description": "When a running countdown ends (UTC ISO). Empty = not running."
+    },
+    {
+      "name": "timerLeft",
+      "type": "integer",
+      "hidden": true,
+      "description": "Seconds left on a paused countdown."
+    },
+    {
+      "name": "trackStartedAt",
+      "type": "text",
+      "hidden": true,
+      "description": "When the current tracking stretch started (UTC ISO). Empty = not tracking."
+    },
+    {
+      "name": "trackedSeconds",
+      "type": "integer",
+      "hidden": true,
+      "description": "Total seconds tracked in this session."
+    }
+  ],
+  "time_logs": [
+    {
+      "name": "page",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "start",
+      "type": "text"
+    },
+    {
+      "name": "end",
+      "type": "text"
+    },
+    {
+      "name": "seconds",
+      "type": "integer"
+    }
+  ],
+  "progress": [
+    {
+      "name": "key",
+      "type": "text"
+    },
+    {
+      "name": "value",
+      "type": "text"
+    }
+  ]
+}

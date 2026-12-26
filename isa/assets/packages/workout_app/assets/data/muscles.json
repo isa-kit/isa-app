@@ -1,0 +1,584 @@
+[
+ {
+  "id": "m_ab",
+  "partId": "ab",
+  "name": "Adductor brevis",
+  "group": "Inner thigh"
+ },
+ {
+  "id": "m_adductor_minimus",
+  "partId": "adductor_minimus",
+  "name": "Adductor minimus",
+  "group": "Inner thigh"
+ },
+ {
+  "id": "m_al",
+  "partId": "al",
+  "name": "Adductor longus",
+  "group": "Inner thigh"
+ },
+ {
+  "id": "m_am",
+  "partId": "am",
+  "name": "Adductor magnus",
+  "group": "Inner thigh"
+ },
+ {
+  "id": "m_anconeus",
+  "partId": "anconeus",
+  "name": "Anconeus",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_apl",
+  "partId": "apl",
+  "name": "Abductor pollicis longus",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_bf",
+  "partId": "bf",
+  "name": "Biceps femoris",
+  "group": "Back of thigh"
+ },
+ {
+  "id": "m_biceps",
+  "partId": "biceps",
+  "name": "Biceps brachii",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_brachialis",
+  "partId": "brachialis",
+  "name": "Brachialis",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_brachioradialis",
+  "partId": "brachioradialis",
+  "name": "Brachioradialis",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_coracobrachialis",
+  "partId": "coracobrachialis",
+  "name": "Coracobrachialis",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_deltoid",
+  "partId": "deltoid",
+  "name": "Deltoid",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_diaphragm",
+  "partId": "diaphragm",
+  "name": "Diaphragm",
+  "group": "Chest"
+ },
+ {
+  "id": "m_digastric",
+  "partId": "digastric",
+  "name": "Digastric",
+  "group": "Neck & head"
+ },
+ {
+  "id": "m_ecrb",
+  "partId": "ecrb",
+  "name": "Extensor carpi radialis brevis",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_ecrl",
+  "partId": "ecrl",
+  "name": "Extensor carpi radialis longus",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_ecu",
+  "partId": "ecu",
+  "name": "Extensor carpi ulnaris",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_ed",
+  "partId": "ed",
+  "name": "Extensor digitorum",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_edl",
+  "partId": "edl",
+  "name": "Extensor digitorum longus",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_edm",
+  "partId": "edm",
+  "name": "Extensor digiti minimi",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_ehl",
+  "partId": "ehl",
+  "name": "Extensor hallucis longus",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_ei",
+  "partId": "ei",
+  "name": "Extensor indicis",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_epb",
+  "partId": "epb",
+  "name": "Extensor pollicis brevis",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_epl",
+  "partId": "epl",
+  "name": "Extensor pollicis longus",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_fcr",
+  "partId": "fcr",
+  "name": "Flexor carpi radialis",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_fcu",
+  "partId": "fcu",
+  "name": "Flexor carpi ulnaris",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_fdl",
+  "partId": "fdl",
+  "name": "Flexor digitorum longus",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_fdp",
+  "partId": "fdp",
+  "name": "Flexor digitorum profundus",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_fds",
+  "partId": "fds",
+  "name": "Flexor digitorum superficialis",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_fhl",
+  "partId": "fhl",
+  "name": "Flexor hallucis longus",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_fib",
+  "partId": "fib",
+  "name": "Fibularis longus",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_fib_brevis",
+  "partId": "fib_brevis",
+  "name": "Fibularis brevis",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_fib_tertius",
+  "partId": "fib_tertius",
+  "name": "Fibularis tertius",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_fpl",
+  "partId": "fpl",
+  "name": "Flexor pollicis longus",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_gas",
+  "partId": "gas",
+  "name": "Gastrocnemius",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_gemellus_inferior",
+  "partId": "gemellus_inferior",
+  "name": "Gemellus inferior",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_gemellus_superior",
+  "partId": "gemellus_superior",
+  "name": "Gemellus superior",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_gmax",
+  "partId": "gmax",
+  "name": "Gluteus maximus",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_gmed",
+  "partId": "gmed",
+  "name": "Gluteus medius",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_gmin",
+  "partId": "gmin",
+  "name": "Gluteus minimus",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_grac",
+  "partId": "grac",
+  "name": "Gracilis",
+  "group": "Inner thigh"
+ },
+ {
+  "id": "m_iliocostalis",
+  "partId": "iliocostalis",
+  "name": "Iliocostalis",
+  "group": "Back"
+ },
+ {
+  "id": "m_infraspinatus",
+  "partId": "infraspinatus",
+  "name": "Infraspinatus",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_internal_oblique",
+  "partId": "internal_oblique",
+  "name": "Internal oblique",
+  "group": "Abdomen"
+ },
+ {
+  "id": "m_lats",
+  "partId": "lats",
+  "name": "Latissimus dorsi",
+  "group": "Back"
+ },
+ {
+  "id": "m_levator_scapulae",
+  "partId": "levator_scapulae",
+  "name": "Levator scapulae",
+  "group": "Back"
+ },
+ {
+  "id": "m_longissimus",
+  "partId": "longissimus",
+  "name": "Longissimus",
+  "group": "Back"
+ },
+ {
+  "id": "m_masseter",
+  "partId": "masseter",
+  "name": "Masseter",
+  "group": "Neck & head"
+ },
+ {
+  "id": "m_multifidus",
+  "partId": "multifidus",
+  "name": "Multifidus",
+  "group": "Back"
+ },
+ {
+  "id": "m_obliques",
+  "partId": "obliques",
+  "name": "External oblique",
+  "group": "Abdomen"
+ },
+ {
+  "id": "m_obturator_externus",
+  "partId": "obturator_externus",
+  "name": "Obturator externus",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_obturator_internus",
+  "partId": "obturator_internus",
+  "name": "Obturator internus",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_omohyoid",
+  "partId": "omohyoid",
+  "name": "Omohyoid",
+  "group": "Neck & head"
+ },
+ {
+  "id": "m_palmaris_longus",
+  "partId": "palmaris_longus",
+  "name": "Palmaris longus",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_pec_major",
+  "partId": "pec_major",
+  "name": "Pectoralis major",
+  "group": "Chest"
+ },
+ {
+  "id": "m_pec_minor",
+  "partId": "pec_minor",
+  "name": "Pectoralis minor",
+  "group": "Chest"
+ },
+ {
+  "id": "m_pectineus",
+  "partId": "pectineus",
+  "name": "Pectineus",
+  "group": "Inner thigh"
+ },
+ {
+  "id": "m_piriformis",
+  "partId": "piriformis",
+  "name": "Piriformis",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_plantaris",
+  "partId": "plantaris",
+  "name": "Plantaris",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_platysma",
+  "partId": "platysma",
+  "name": "Platysma",
+  "group": "Neck & head"
+ },
+ {
+  "id": "m_popliteus",
+  "partId": "popliteus",
+  "name": "Popliteus",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_pronator_quadratus",
+  "partId": "pronator_quadratus",
+  "name": "Pronator quadratus",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_pronator_teres",
+  "partId": "pronator_teres",
+  "name": "Pronator teres",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_psoas",
+  "partId": "psoas",
+  "name": "Iliopsoas",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_quadratus_femoris",
+  "partId": "quadratus_femoris",
+  "name": "Quadratus femoris",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_quadratus_lumborum",
+  "partId": "quadratus_lumborum",
+  "name": "Quadratus lumborum",
+  "group": "Abdomen"
+ },
+ {
+  "id": "m_rectus_abdominis",
+  "partId": "rectus_abdominis",
+  "name": "Rectus abdominis",
+  "group": "Abdomen"
+ },
+ {
+  "id": "m_rf",
+  "partId": "rf",
+  "name": "Rectus femoris",
+  "group": "Front of thigh"
+ },
+ {
+  "id": "m_rhomboid_major",
+  "partId": "rhomboid_major",
+  "name": "Rhomboid major",
+  "group": "Back"
+ },
+ {
+  "id": "m_rhomboid_minor",
+  "partId": "rhomboid_minor",
+  "name": "Rhomboid minor",
+  "group": "Back"
+ },
+ {
+  "id": "m_sart",
+  "partId": "sart",
+  "name": "Sartorius",
+  "group": "Front of thigh"
+ },
+ {
+  "id": "m_scm",
+  "partId": "scm",
+  "name": "Sternocleidomastoid",
+  "group": "Neck & head"
+ },
+ {
+  "id": "m_semispinalis",
+  "partId": "semispinalis",
+  "name": "Semispinalis",
+  "group": "Back"
+ },
+ {
+  "id": "m_serratus_anterior",
+  "partId": "serratus_anterior",
+  "name": "Serratus anterior",
+  "group": "Chest"
+ },
+ {
+  "id": "m_serratus_posterior_inferior",
+  "partId": "serratus_posterior_inferior",
+  "name": "Serratus posterior inferior",
+  "group": "Back"
+ },
+ {
+  "id": "m_serratus_posterior_superior",
+  "partId": "serratus_posterior_superior",
+  "name": "Serratus posterior superior",
+  "group": "Back"
+ },
+ {
+  "id": "m_sm",
+  "partId": "sm",
+  "name": "Semimembranosus",
+  "group": "Back of thigh"
+ },
+ {
+  "id": "m_sol",
+  "partId": "sol",
+  "name": "Soleus",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_spinalis",
+  "partId": "spinalis",
+  "name": "Spinalis",
+  "group": "Back"
+ },
+ {
+  "id": "m_st",
+  "partId": "st",
+  "name": "Semitendinosus",
+  "group": "Back of thigh"
+ },
+ {
+  "id": "m_sternohyoid",
+  "partId": "sternohyoid",
+  "name": "Sternohyoid",
+  "group": "Neck & head"
+ },
+ {
+  "id": "m_subscapularis",
+  "partId": "subscapularis",
+  "name": "Subscapularis",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_supinator",
+  "partId": "supinator",
+  "name": "Supinator",
+  "group": "Forearm & hand"
+ },
+ {
+  "id": "m_supraspinatus",
+  "partId": "supraspinatus",
+  "name": "Supraspinatus",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_ta",
+  "partId": "ta",
+  "name": "Tibialis anterior",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_temporalis",
+  "partId": "temporalis",
+  "name": "Temporalis",
+  "group": "Neck & head"
+ },
+ {
+  "id": "m_teres_major",
+  "partId": "teres_major",
+  "name": "Teres major",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_teres_minor",
+  "partId": "teres_minor",
+  "name": "Teres minor",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_tfl",
+  "partId": "tfl",
+  "name": "Tensor fasciae latae",
+  "group": "Hip & glutes"
+ },
+ {
+  "id": "m_tp",
+  "partId": "tp",
+  "name": "Tibialis posterior",
+  "group": "Lower leg"
+ },
+ {
+  "id": "m_transversus_abdominis",
+  "partId": "transversus_abdominis",
+  "name": "Transversus abdominis",
+  "group": "Abdomen"
+ },
+ {
+  "id": "m_transversus_thoracis",
+  "partId": "transversus_thoracis",
+  "name": "Transversus thoracis",
+  "group": "Chest"
+ },
+ {
+  "id": "m_traps",
+  "partId": "traps",
+  "name": "Trapezius",
+  "group": "Back"
+ },
+ {
+  "id": "m_triceps",
+  "partId": "triceps",
+  "name": "Triceps brachii",
+  "group": "Shoulder & upper arm"
+ },
+ {
+  "id": "m_vi",
+  "partId": "vi",
+  "name": "Vastus intermedius",
+  "group": "Front of thigh"
+ },
+ {
+  "id": "m_vl",
+  "partId": "vl",
+  "name": "Vastus lateralis",
+  "group": "Front of thigh"
+ },
+ {
+  "id": "m_vm",
+  "partId": "vm",
+  "name": "Vastus medialis",
+  "group": "Front of thigh"
+ }
+]

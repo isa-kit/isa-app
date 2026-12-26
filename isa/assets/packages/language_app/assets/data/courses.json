@@ -1,0 +1,376 @@
+[
+ {
+  "id": "course-en-ko-1",
+  "pair": "en>ko",
+  "title": {
+   "en": "Korean 1: First letters, cafe orders & getting around",
+   "ko": "한국어 1: 한글 첫걸음부터 카페 주문과 길 찾기까지"
+  },
+  "goal": {
+   "en": "After this you can read Hangul blocks, exchange polite greetings, order and pay at a cafe, and ask the way to a station.",
+   "ko": "이 과정을 마치면 한글 글자를 읽고 기본 인사와 카페 주문, 계산, 역 가는 길 묻기를 할 수 있어요."
+  },
+  "lessons": [
+   "en-ko-01-letters-1",
+   "en-ko-02-letters-2",
+   "en-ko-11-letters-3",
+   "en-ko-12-letters-4",
+   "en-ko-13-letters-5",
+   "en-ko-03-good-morning",
+   "en-ko-04-thank-you",
+   "en-ko-05-excuse-me",
+   "en-ko-06-cafe",
+   "en-ko-07-the-bill",
+   "en-ko-08-what-i-like",
+   "en-ko-14-my-name-is",
+   "en-ko-15-meeting-a-neighbor",
+   "en-ko-16-where-are-you-from",
+   "en-ko-17-numbers-to-ten",
+   "en-ko-18-how-old",
+   "en-ko-19-my-family",
+   "en-ko-20-numbers-to-100",
+   "en-ko-21-sorry",
+   "en-ko-22-i-dont-understand",
+   "en-ko-23-say-it-again",
+   "en-ko-09-the-station",
+   "en-ko-10-left-right",
+   "en-ko-24-a-table-for-two",
+   "en-ko-25-what-do-you-recommend",
+   "en-ko-26-how-much",
+   "en-ko-27-how-far",
+   "en-ko-28-a-train-ticket",
+   "en-ko-29-a-taxi",
+   "en-ko-30-opening-times",
+   "en-ko-31-my-morning",
+   "en-ko-32-my-evening",
+   "en-ko-33-good-evening"
+  ],
+  "can_do": {
+   "en-ko-01-letters-1": {
+    "en": "You can recognize six core Korean consonants and four vowels by sound.",
+    "ko": "기본 한글 자음 여섯 개와 모음 네 개의 소리를 구별할 수 있어요."
+   },
+   "en-ko-02-letters-2": {
+    "en": "You can read stacked Korean syllable blocks with a final consonant.",
+    "ko": "자음과 모음, 받침이 모인 한글 글자 블록을 읽을 수 있어요."
+   },
+   "en-ko-11-letters-3": {
+    "en": "You can read ㅇ (silent or ng), ㄹ, ㅈ, ㅎ and the vowels ㅡ, ㅣ, ㅐ, ㅔ in everyday Korean words.",
+    "ko": "ㅇ(초성 무음·받침 ng), ㄹ, ㅈ, ㅎ과 모음 ㅡ, ㅣ, ㅐ, ㅔ가 들어간 기본 단어를 읽을 수 있어요."
+   },
+   "en-ko-12-letters-4": {
+    "en": "You can recognize the aspirated consonants ㅊ, ㅋ, ㅌ, ㅍ and the y-vowels ㅑ, ㅕ, ㅛ, ㅠ, ㅖ.",
+    "ko": "거센소리 ㅊ, ㅋ, ㅌ, ㅍ과 이중 발음 모음 ㅑ, ㅕ, ㅛ, ㅠ, ㅖ를 구별해 읽을 수 있어요."
+   },
+   "en-ko-13-letters-5": {
+    "en": "You can read double consonants, joined vowels, and syllable blocks ending in two consonants.",
+    "ko": "쌍자음, 복합 모음, 그리고 겹받침이 들어간 한글 글자를 읽을 수 있어요."
+   },
+   "en-ko-03-good-morning": {
+    "en": "You can greet someone politely, trade how-are-yous, and say goodbye.",
+    "ko": "반갑게 인사하고 안부를 주고받은 뒤 헤어질 때 인사를 건넬 수 있어요."
+   },
+   "en-ko-04-thank-you": {
+    "en": "You can thank people warmly and respond politely when thanked.",
+    "ko": "고마움을 정중하게 표현하고 감사 인사에 자연스럽게 답할 수 있어요."
+   },
+   "en-ko-05-excuse-me": {
+    "en": "You can get a stranger's attention politely and ask if a seat is free.",
+    "ko": "낯선 사람에게 정중히 말을 걸고 빈자리가 있는지 물어볼 수 있어요."
+   },
+   "en-ko-06-cafe": {
+    "en": "You can order a drink at a cafe and finish your order politely.",
+    "ko": "카페에서 음료를 주문하고 더 필요한 것이 없다고 말할 수 있어요."
+   },
+   "en-ko-07-the-bill": {
+    "en": "You can ask for the bill and check whether card payment is accepted.",
+    "ko": "식당에서 계산서를 요청하고 카드 결제가 되는지 물어볼 수 있어요."
+   },
+   "en-ko-08-what-i-like": {
+    "en": "You can talk about drinks and flavors you like or do not like.",
+    "ko": "좋아하는 음료와 좋아하지 않는 것을 자연스럽게 말할 수 있어요."
+   },
+   "en-ko-14-my-name-is": {
+    "en": "You can ask someone's name, introduce yourself, and ask whether they live nearby.",
+    "ko": "상대방의 이름을 묻고 자기소개를 한 뒤 이 근처에 사는지 물어볼 수 있어요."
+   },
+   "en-ko-15-meeting-a-neighbor": {
+    "en": "You can greet a neighbor, ask if they have a moment, and wish them a nice day.",
+    "ko": "이웃과 안부를 나누고 잠깐 시간이 있는지 정중히 물어볼 수 있어요."
+   },
+   "en-ko-16-where-are-you-from": {
+    "en": "You can ask where someone is from, say your own country, and welcome a newcomer.",
+    "ko": "어디에서 왔는지 묻고 출신 국가를 말하며 새 이웃을 환영할 수 있어요."
+   },
+   "en-ko-17-numbers-to-ten": {
+    "en": "You can count everyday objects up to ten using native Korean numbers and 개.",
+    "ko": "고유어 숫자와 단위 명사 '개'를 써서 하나부터 열까지 물건을 셀 수 있어요."
+   },
+   "en-ko-18-how-old": {
+    "en": "You can ask and tell ages in appropriate situations using native Korean numbers and 살.",
+    "ko": "적절한 자리에서 고유어 숫자와 '살'을 써서 나이를 묻고 답할 수 있어요."
+   },
+   "en-ko-19-my-family": {
+    "en": "You can describe who is in your family and say whether you live together.",
+    "ko": "가족 구성원을 소개하고 함께 살고 있는지 한국어로 말할 수 있어요."
+   },
+   "en-ko-20-numbers-to-100": {
+    "en": "You can talk respectfully about older relatives' ages and count by tens up to 100.",
+    "ko": "가족 어른의 나이를 높임말로 묻고 100까지 열 단위로 숫자를 셀 수 있어요."
+   },
+   "en-ko-21-sorry": {
+    "en": "You can apologize politely, reassure someone, and check whether they are okay.",
+    "ko": "정중하게 사과하고 괜찮은지 상대방을 살피며 안심시킬 수 있어요."
+   },
+   "en-ko-22-i-dont-understand": {
+    "en": "You can say you do not understand and ask the speaker to talk more slowly.",
+    "ko": "잘 이해하지 못했다고 말하고 천천히 다시 말해 달라고 부탁할 수 있어요."
+   },
+   "en-ko-23-say-it-again": {
+    "en": "You can ask someone to repeat a question and clarify what was asked.",
+    "ko": "방금 한 말을 다시 말해 달라고 요청하고 질문 내용을 확인할 수 있어요."
+   },
+   "en-ko-09-the-station": {
+    "en": "You can ask where a station is and check whether it is nearby.",
+    "ko": "역이 어디에 있는지 묻고 가까운 거리인지 확인할 수 있어요."
+   },
+   "en-ko-10-left-right": {
+    "en": "You can ask how to get somewhere and confirm straight, left, and right turns.",
+    "ko": "가는 길을 묻고 직진, 왼쪽, 오른쪽 방향 안내를 따라갈 수 있어요."
+   },
+   "en-ko-24-a-table-for-two": {
+    "en": "You can ask for a table for two at a restaurant and order food and water.",
+    "ko": "식당에서 두 명 자리를 요청하고 음식과 마실 것을 주문할 수 있어요."
+   },
+   "en-ko-25-what-do-you-recommend": {
+    "en": "You can ask what a restaurant recommends, check if a dish is spicy, and add rice.",
+    "ko": "추천 메뉴와 매운 정도를 묻고 밥을 함께 주문할 수 있어요."
+   },
+   "en-ko-26-how-much": {
+    "en": "You can ask how much menu items cost and understand prices in Sino-Korean numbers.",
+    "ko": "메뉴 가격을 묻고 한자어 숫자로 된 금액을 말하고 알아들을 수 있어요."
+   },
+   "en-ko-27-how-far": {
+    "en": "You can ask how far a place is and compare travel minutes on foot and by bus.",
+    "ko": "거리가 얼마나 먼지 묻고 걸어서나 버스로 몇 분 걸리는지 말할 수 있어요."
+   },
+   "en-ko-28-a-train-ticket": {
+    "en": "You can buy a one-way or round-trip train ticket to the city.",
+    "ko": "기차역에서 편도나 왕복을 골라 시내 가는 표를 살 수 있어요."
+   },
+   "en-ko-29-a-taxi": {
+    "en": "You can tell a taxi driver where to go, ask how long it takes, and ask to stop.",
+    "ko": "택시에서 목적지와 소요 시간을 말하고 원하는 곳에 세워 달라고 할 수 있어요."
+   },
+   "en-ko-30-opening-times": {
+    "en": "You can ask when a shop opens and closes and whether it is open on Sunday.",
+    "ko": "가게가 여닫는 시각과 일요일 영업 여부를 물어볼 수 있어요."
+   },
+   "en-ko-31-my-morning": {
+    "en": "You can describe when you wake up, eat breakfast, and commute in the morning.",
+    "ko": "아침에 일어나는 시각과 식사, 버스로 출근하는 일과를 말할 수 있어요."
+   },
+   "en-ko-32-my-evening": {
+    "en": "You can talk about your evening routine, TV habits, and bedtime.",
+    "ko": "저녁 식사와 독서, 잠자리에 드는 시각 등 저녁 일상을 이야기할 수 있어요."
+   },
+   "en-ko-33-good-evening": {
+    "en": "You can exchange evening greetings, tell someone to rest well, and say good night.",
+    "ko": "저녁 안부를 나누고 푹 쉬라는 말과 잘 자라는 인사를 건넬 수 있어요."
+   }
+  },
+  "status": "DRAFT"
+ },
+ {
+  "id": "course-ko-en-1",
+  "pair": "ko>en",
+  "title": {
+   "en": "English 1: Everyday greetings, plans & work conversations",
+   "ko": "영어 1: 일상 인사와 약속 잡기, 직장과 하루 이야기"
+  },
+  "goal": {
+   "en": "After this you can handle everyday greetings, cafe orders, directions, meeting plans, workplace questions, and short stories about your day.",
+   "ko": "이 과정을 마치면 일상 인사와 주문, 길 묻기, 약속 정하기, 직장에서 도움 청하기, 어제와 오늘 기분 말하기를 할 수 있어요."
+  },
+  "lessons": [
+   "ko-en-01-greetings",
+   "ko-en-02-polite-requests",
+   "ko-en-03-ordering-food",
+   "ko-en-04-cafe-payment",
+   "ko-en-05-asking-the-way",
+   "ko-en-11-days",
+   "ko-en-12-time",
+   "ko-en-13-making-a-plan",
+   "ko-en-14-invitation",
+   "ko-en-15-changing-the-time",
+   "ko-en-31-a-table-for-two",
+   "ko-en-32-what-do-you-recommend",
+   "ko-en-33-how-much",
+   "ko-en-34-how-far",
+   "ko-en-35-a-train-ticket",
+   "ko-en-36-a-taxi",
+   "ko-en-37-opening-times",
+   "ko-en-38-my-morning",
+   "ko-en-39-my-evening",
+   "ko-en-40-good-evening",
+   "ko-en-16-my-work",
+   "ko-en-17-asking-for-help",
+   "ko-en-18-what-does-it-mean",
+   "ko-en-19-yesterday",
+   "ko-en-20-how-i-feel",
+   "ko-en-21-my-name-is",
+   "ko-en-22-meeting-a-neighbor",
+   "ko-en-23-where-are-you-from",
+   "ko-en-24-numbers-to-ten",
+   "ko-en-25-how-old",
+   "ko-en-26-my-family",
+   "ko-en-27-numbers-to-100",
+   "ko-en-28-sorry",
+   "ko-en-29-i-dont-understand",
+   "ko-en-30-say-it-again"
+  ],
+  "can_do": {
+   "ko-en-01-greetings": {
+    "en": "You can greet people politely by time of day and ask how they are.",
+    "ko": "시간대에 맞게 인사하고 안부를 묻고 답할 수 있어요."
+   },
+   "ko-en-02-polite-requests": {
+    "en": "You can ask for help or small favors politely using Could you and Can I have.",
+    "ko": "정중한 표현으로 도움을 청하거나 필요한 것을 부탁할 수 있어요."
+   },
+   "ko-en-03-ordering-food": {
+    "en": "You can order drinks and food at a cafe and choose for here or to go.",
+    "ko": "카페나 식당에서 메뉴를 고르고 매장 식사와 포장을 말할 수 있어요."
+   },
+   "ko-en-04-cafe-payment": {
+    "en": "You can ask the total price, pay by card, and ask for a receipt.",
+    "ko": "계산대에서 총액을 묻고 카드로 결제하며 영수증을 요청할 수 있어요."
+   },
+   "ko-en-05-asking-the-way": {
+    "en": "You can ask for a nearby place and follow simple block and turn directions.",
+    "ko": "가고 싶은 장소를 묻고 직진이나 좌우 회전 안내를 알아들을 수 있어요."
+   },
+   "ko-en-11-days": {
+    "en": "You can talk about days of the week and pick a day to meet.",
+    "ko": "요일을 영어로 말하고 상대방이 괜찮은 요일에 약속을 잡을 수 있어요."
+   },
+   "ko-en-12-time": {
+    "en": "You can ask the time and say what time you leave or meet.",
+    "ko": "지금 몇 시인지 묻고 정각이나 몇 시 반에 만나기로 말할 수 있어요."
+   },
+   "ko-en-13-making-a-plan": {
+    "en": "You can suggest an outing and confirm both the day and time.",
+    "ko": "함께 갈 곳을 제안하고 만날 요일과 시각을 한 문장으로 확인할 수 있어요."
+   },
+   "ko-en-14-invitation": {
+    "en": "You can invite someone to a meal and accept an invitation warmly.",
+    "ko": "친구를 저녁 식사에 초대하고 초대에 기쁘게 수락하며 감사할 수 있어요."
+   },
+   "ko-en-15-changing-the-time": {
+    "en": "You can ask to move a meeting time, explain why, and agree on a new hour.",
+    "ko": "약속 시간을 바꿔 달라고 부탁하고 이유를 말한 뒤 새 시각을 정할 수 있어요."
+   },
+   "ko-en-31-a-table-for-two": {
+    "en": "You can give your party size at a restaurant and order dishes politely with I'd like.",
+    "ko": "식당에서 인원수를 영어로 말하고 I'd like로 정중하게 메뉴를 주문할 수 있어요."
+   },
+   "ko-en-32-what-do-you-recommend": {
+    "en": "You can ask a server for recommendations, check if food is spicy, and order a side of rice.",
+    "ko": "영어로 추천 메뉴와 매운 정도를 묻고 밥을 함께 달라고 말할 수 있어요."
+   },
+   "ko-en-33-how-much": {
+    "en": "You can ask menu prices in English and answer with dollar amounts.",
+    "ko": "음식과 음료가 얼마인지 영어로 묻고 달러 금액으로 답할 수 있어요."
+   },
+   "ko-en-34-how-far": {
+    "en": "You can ask distance and travel time using How far, How long, on foot, and by bus.",
+    "ko": "How far와 How long을 구별해 도보와 버스로 걸리는 시간을 묻고 답할 수 있어요."
+   },
+   "ko-en-35-a-train-ticket": {
+    "en": "You can ask for a one-way or return train ticket to the city.",
+    "ko": "기차 매표소에서 영어로 시내행 편도 또는 왕복 표를 구매할 수 있어요."
+   },
+   "ko-en-36-a-taxi": {
+    "en": "You can give a destination in a taxi, check travel time, and ask the driver to stop.",
+    "ko": "택시에서 영어로 목적지와 소요 시간을 말하고 원하는 곳에 내려 달라고 할 수 있어요."
+   },
+   "ko-en-37-opening-times": {
+    "en": "You can ask when a shop opens and closes and whether it is open on Sunday.",
+    "ko": "가게가 여닫는 시각과 일요일 영업 여부를 영어로 물어볼 수 있어요."
+   },
+   "ko-en-38-my-morning": {
+    "en": "You can talk in English about waking up, eating breakfast, and commuting by bus.",
+    "ko": "아침 기상 시각과 식사, 버스 출근 습관을 영어로 자연스럽게 말할 수 있어요."
+   },
+   "ko-en-39-my-evening": {
+    "en": "You can describe your evening habits, TV watching, and bedtime in English.",
+    "ko": "저녁 식사 준비와 독서, 잠자리에 드는 시각을 영어로 이야기할 수 있어요."
+   },
+   "ko-en-40-good-evening": {
+    "en": "You can use Good evening and Good night in the right moments and tell someone to rest well.",
+    "ko": "Good evening과 Good night을 상황에 맞게 쓰고 푹 쉬라고 인사할 수 있어요."
+   },
+   "ko-en-16-my-work": {
+    "en": "You can ask someone what they do for work and talk about your own job.",
+    "ko": "하는 일을 묻고 일하는 곳이나 직업을 영어로 자연스럽게 소개할 수 있어요."
+   },
+   "ko-en-17-asking-for-help": {
+    "en": "You can ask a coworker for help with equipment and check if you did it right.",
+    "ko": "모르는 기계 사용법을 동료에게 묻고 맞게 따라 했는지 확인할 수 있어요."
+   },
+   "ko-en-18-what-does-it-mean": {
+    "en": "You can ask what an unfamiliar word means and ask someone to speak more slowly.",
+    "ko": "모르는 영어 단어의 뜻을 묻고 조금 더 천천히 말해 달라고 부탁할 수 있어요."
+   },
+   "ko-en-19-yesterday": {
+    "en": "You can ask about yesterday and tell someone what you did during the day and evening.",
+    "ko": "어제 무엇을 했는지 묻고 과거형 동사로 하루 일과를 이야기할 수 있어요."
+   },
+   "ko-en-20-how-i-feel": {
+    "en": "You can describe how you feel today, contrast it with yesterday, and congratulate a friend.",
+    "ko": "오늘과 어제의 기분을 비교해 말하고 좋은 소식에 축하를 건넬 수 있어요."
+   },
+   "ko-en-21-my-name-is": {
+    "en": "You can ask someone's name in English, introduce yourself, and ask if they live here.",
+    "ko": "영어로 이름을 묻고 자기소개를 한 뒤 이 근처에 사는지 물어볼 수 있어요."
+   },
+   "ko-en-22-meeting-a-neighbor": {
+    "en": "You can greet a neighbor in English, ask if they have a moment, and wish them a nice day.",
+    "ko": "이웃에게 영어로 아침 인사를 건네고 잠깐 시간이 있는지 물어볼 수 있어요."
+   },
+   "ko-en-23-where-are-you-from": {
+    "en": "You can ask where someone is from using be from and welcome them warmly.",
+    "ko": "Where are you from으로 출신지를 묻고 새 이웃을 영어로 환영할 수 있어요."
+   },
+   "ko-en-24-numbers-to-ten": {
+    "en": "You can ask How many with plural nouns and count objects from one to ten in English.",
+    "ko": "How many와 복수 명사로 물건 개수를 묻고 1부터 10까지 영어로 셀 수 있어요."
+   },
+   "ko-en-25-how-old": {
+    "en": "You can ask and state ages in English with be when the situation makes it polite.",
+    "ko": "적절한 상황에서 be동사를 써서 영어로 나이를 묻고 답할 수 있어요."
+   },
+   "ko-en-26-my-family": {
+    "en": "You can introduce your family members in English and ask whether relatives live together.",
+    "ko": "가족 구성원을 영어로 소개하고 가족과 함께 사는지 묻고 답할 수 있어요."
+   },
+   "ko-en-27-numbers-to-100": {
+    "en": "You can state older relatives' ages in English and count by tens up to 100.",
+    "ko": "부모님과 조부모님 나이를 영어로 말하고 100까지 열 단위로 셀 수 있어요."
+   },
+   "ko-en-28-sorry": {
+    "en": "You can apologize politely in English, reassure someone, and ask if they are okay.",
+    "ko": "영어로 정중히 사과하고 괜찮은지 상대방 상태를 살필 수 있어요."
+   },
+   "ko-en-29-i-dont-understand": {
+    "en": "You can say Sorry, I don't understand and politely ask someone to speak slowly.",
+    "ko": "영어로 이해하지 못했다고 말하고 천천히 다시 말해 달라고 부탁할 수 있어요."
+   },
+   "ko-en-30-say-it-again": {
+    "en": "You can ask someone in English to repeat what they said and answer their question.",
+    "ko": "영어로 다시 한번 말해 달라고 요청하고 되풀이해 준 질문에 답할 수 있어요."
+   }
+  },
+  "status": "DRAFT"
+ }
+]

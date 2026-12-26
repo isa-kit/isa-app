@@ -1,0 +1,1063 @@
+{
+  "plan": "conv-everyday",
+  "row": 10,
+  "days": [
+    {
+      "n": 1,
+      "type": "new",
+      "title": {
+        "en": "Yesterday",
+        "ko": "어제",
+        "fr": "Hier",
+        "de": "Gestern",
+        "ja": "昨日"
+      },
+      "setting": {
+        "en": "A friend asks what you did yesterday.",
+        "ko": "친구가 어제 뭘 했는지 물어봐요.",
+        "fr": "Un ami vous demande ce que vous avez fait hier.",
+        "de": "Ein Freund fragt, was Sie gestern gemacht haben.",
+        "ja": "友達に昨日何をしたか聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-01-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What did you do yesterday?",
+            "ko": "어제 뭐 했어요?",
+            "fr": "Qu'as-tu fait hier ?",
+            "de": "Was hast du gestern gemacht?",
+            "ja": "昨日は何をしましたか？"
+          }
+        },
+        {
+          "id": "conv-10-01-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I went to the park with my sister.",
+            "ko": "여동생과 공원에 갔어요.",
+            "fr": "J'ai fait un tour au parc avec ma sœur.",
+            "de": "Ich war mit meiner Schwester im Park.",
+            "ja": "妹と公園に行きました。"
+          }
+        },
+        {
+          "id": "conv-10-01-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Was it nice?",
+            "ko": "좋았어요?",
+            "fr": "C'était bien ?",
+            "de": "War es schön?",
+            "ja": "楽しかったですか？"
+          }
+        },
+        {
+          "id": "conv-10-01-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, we walked and talked a lot.",
+            "ko": "네, 걸으면서 이야기를 많이 했어요.",
+            "fr": "Oui, nous avons marché et beaucoup parlé.",
+            "de": "Ja, wir sind gelaufen und haben viel geredet.",
+            "ja": "はい、歩きながらたくさん話しました。"
+          }
+        },
+        {
+          "id": "conv-10-01-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "And in the evening?",
+            "ko": "저녁에는요?",
+            "fr": "Et le soir ?",
+            "de": "Und abends?",
+            "ja": "夜は？"
+          }
+        },
+        {
+          "id": "conv-10-01-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I cooked dinner and went to bed early.",
+            "ko": "저녁을 만들고 일찍 잤어요.",
+            "fr": "J'ai préparé le dîner et j'ai éteint la lumière tôt.",
+            "de": "Ich habe gekocht und bin früh ins Bett gegangen.",
+            "ja": "夕食を作って、早く寝ました。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "type": "new",
+      "title": {
+        "en": "A bad weekend",
+        "ko": "별로였던 주말",
+        "fr": "Un week-end difficile",
+        "de": "Ein schwieriges Wochenende",
+        "ja": "よくなかった週末"
+      },
+      "setting": {
+        "en": "You tell a friend that you lost your bag and found it again.",
+        "ko": "가방을 잃어버렸다가 찾은 이야기를 친구에게 해요.",
+        "fr": "Vous racontez à un ami que vous avez perdu votre sac et l'avez retrouvé.",
+        "de": "Sie erzählen einem Freund, dass Sie Ihre Tasche verloren und wiedergefunden haben.",
+        "ja": "かばんをなくして、見つかった話を友達にします。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-02-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "How was your weekend?",
+            "ko": "주말은 어땠어요?",
+            "fr": "Comment s'est passé ton week-end ?",
+            "de": "Wie war dein Wochenende?",
+            "ja": "週末はどうでしたか？"
+          }
+        },
+        {
+          "id": "conv-10-02-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Not so good. I lost my bag.",
+            "ko": "별로였어요. 가방을 잃어버렸어요.",
+            "fr": "Pas terrible. J'ai perdu mon sac.",
+            "de": "Nicht so gut. Ich habe meine Tasche verloren.",
+            "ja": "あまりよくなかったです。かばんをなくしました。"
+          }
+        },
+        {
+          "id": "conv-10-02-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Oh no! What happened?",
+            "ko": "어머, 무슨 일이에요?",
+            "fr": "Oh non ! Que s'est-il passé ?",
+            "de": "Oh nein! Was ist passiert?",
+            "ja": "えっ、何があったんですか？"
+          }
+        },
+        {
+          "id": "conv-10-02-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I left it on the bus.",
+            "ko": "버스에 두고 내렸어요.",
+            "fr": "Je l'ai oublié dans le bus.",
+            "de": "Ich habe sie im Bus vergessen.",
+            "ja": "バスに置き忘れました。"
+          }
+        },
+        {
+          "id": "conv-10-02-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Did you find it?",
+            "ko": "찾았어요?",
+            "fr": "Tu l'as retrouvé ?",
+            "de": "Hast du sie gefunden?",
+            "ja": "見つかりましたか？"
+          }
+        },
+        {
+          "id": "conv-10-02-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, the driver kept it. I was lucky.",
+            "ko": "네, 기사님이 보관하고 있었어요. 운이 좋았어요.",
+            "fr": "Oui, le chauffeur l'avait gardé. J'ai eu de la chance.",
+            "de": "Ja, der Fahrer hat sie aufbewahrt. Ich hatte Glück.",
+            "ja": "はい、運転手さんが預かってくれていました。運がよかったです。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "type": "new",
+      "title": {
+        "en": "Tomorrow",
+        "ko": "내일",
+        "fr": "Demain",
+        "de": "Morgen",
+        "ja": "明日"
+      },
+      "setting": {
+        "en": "A friend asks what you will do tomorrow.",
+        "ko": "친구가 내일 뭘 할 건지 물어봐요.",
+        "fr": "Un ami vous demande ce que vous ferez demain.",
+        "de": "Ein Freund fragt, was Sie morgen machen werden.",
+        "ja": "友達に明日の予定を聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-03-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What will you do tomorrow?",
+            "ko": "내일은 뭘 할 거예요?",
+            "fr": "Que feras-tu demain ?",
+            "de": "Was machst du morgen?",
+            "ja": "明日は何をしますか？"
+          }
+        },
+        {
+          "id": "conv-10-03-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I will visit my grandmother.",
+            "ko": "할머니를 만나러 갈 거예요.",
+            "fr": "Je vais rendre visite à ma grand-mère.",
+            "de": "Ich werde meine Großmutter besuchen.",
+            "ja": "祖母に会いに行きます。"
+          }
+        },
+        {
+          "id": "conv-10-03-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Where does she live?",
+            "ko": "어디에 사세요?",
+            "fr": "Où habite-t-elle ?",
+            "de": "Wo wohnt sie?",
+            "ja": "どこに住んでいますか？"
+          }
+        },
+        {
+          "id": "conv-10-03-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "In the city. I'll take the train at nine o'clock.",
+            "ko": "시내에요. 아홉 시 기차를 탈 거예요.",
+            "fr": "En ville. Je prendrai le train de neuf heures.",
+            "de": "In der Stadt. Ich nehme den Zug um neun Uhr.",
+            "ja": "市内です。9時の電車に乗ります。"
+          }
+        },
+        {
+          "id": "conv-10-03-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "That's nice. Will you come back in the evening?",
+            "ko": "좋네요. 저녁에 돌아올 거예요?",
+            "fr": "C'est bien. Tu reviendras le soir ?",
+            "de": "Schön. Kommst du abends zurück?",
+            "ja": "いいですね。夜には帰りますか？"
+          }
+        },
+        {
+          "id": "conv-10-03-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'll be home at seven.",
+            "ko": "네, 일곱 시에 집에 올 거예요.",
+            "fr": "Oui, je serai à la maison à sept heures.",
+            "de": "Ja, um sieben bin ich zu Hause.",
+            "ja": "はい、7時には家に着きます。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "type": "new",
+      "title": {
+        "en": "Next year",
+        "ko": "내년",
+        "fr": "L'année prochaine",
+        "de": "Nächstes Jahr",
+        "ja": "来年"
+      },
+      "setting": {
+        "en": "You talk with a friend about your wishes for next year.",
+        "ko": "친구와 내년에 하고 싶은 일을 이야기해요.",
+        "fr": "Vous parlez avec un ami de vos souhaits pour l'année prochaine.",
+        "de": "Sie sprechen mit einem Freund über Ihre Wünsche für nächstes Jahr.",
+        "ja": "友達と来年やりたいことについて話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-04-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What do you want to do next year?",
+            "ko": "내년에는 뭘 하고 싶어요?",
+            "fr": "Que veux-tu faire l'année prochaine ?",
+            "de": "Was möchtest du nächstes Jahr machen?",
+            "ja": "来年は何をしたいですか？"
+          }
+        },
+        {
+          "id": "conv-10-04-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I want to travel. I'd like to go to Brazil.",
+            "ko": "여행을 하고 싶어요. 브라질에 가 보고 싶어요.",
+            "fr": "Je veux voyager. J'aimerais aller au Brésil.",
+            "de": "Ich möchte reisen. Ich würde gern nach Brasilien fahren.",
+            "ja": "旅行がしたいです。ブラジルに行ってみたいです。"
+          }
+        },
+        {
+          "id": "conv-10-04-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "That's a great plan! When will you go?",
+            "ko": "멋진 계획이네요! 언제 갈 거예요?",
+            "fr": "C'est un super projet ! Quand iras-tu ?",
+            "de": "Das ist ein toller Plan! Wann fährst du?",
+            "ja": "すてきな計画ですね。いつ行きますか？"
+          }
+        },
+        {
+          "id": "conv-10-04-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "In the summer, if I have enough money.",
+            "ko": "여름에요, 돈이 충분하면요.",
+            "fr": "En été, si j'ai assez d'argent.",
+            "de": "Im Sommer, wenn ich genug Geld habe.",
+            "ja": "夏です。お金が足りれば。"
+          }
+        },
+        {
+          "id": "conv-10-04-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I hope you can go.",
+            "ko": "갈 수 있으면 좋겠어요.",
+            "fr": "J'espère que tu pourras y aller.",
+            "de": "Ich hoffe, du kannst fahren.",
+            "ja": "行けるといいですね。"
+          }
+        },
+        {
+          "id": "conv-10-04-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. I hope so too.",
+            "ko": "고마워요. 저도 그러길 바라요.",
+            "fr": "Merci. Je l'espère aussi.",
+            "de": "Danke. Das hoffe ich auch.",
+            "ja": "ありがとう。私もそう願っています。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "type": "review"
+    },
+    {
+      "n": 6,
+      "type": "new",
+      "title": {
+        "en": "What do you think?",
+        "ko": "어떻게 생각해요?",
+        "fr": "Qu'en penses-tu ?",
+        "de": "Was denkst du?",
+        "ja": "どう思いますか？"
+      },
+      "setting": {
+        "en": "A friend asks what you think of the new park.",
+        "ko": "친구가 새 공원이 어떤지 물어봐요.",
+        "fr": "Un ami vous demande ce que vous pensez du nouveau parc.",
+        "de": "Ein Freund fragt, was Sie vom neuen Park halten.",
+        "ja": "友達に新しい公園をどう思うか聞かれます。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-06-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Did you see the new park? What do you think?",
+            "ko": "새 공원 봤어요? 어때요?",
+            "fr": "Tu as vu le nouveau parc ? Qu'en penses-tu ?",
+            "de": "Hast du den neuen Park gesehen? Was denkst du?",
+            "ja": "新しい公園を見ましたか？どう思いますか？"
+          }
+        },
+        {
+          "id": "conv-10-06-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I think it's very beautiful.",
+            "ko": "정말 아름답다고 생각해요.",
+            "fr": "Je trouve qu'il est très beau.",
+            "de": "Ich finde ihn sehr schön.",
+            "ja": "とてもきれいだと思います。"
+          }
+        },
+        {
+          "id": "conv-10-06-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Why do you think so?",
+            "ko": "왜 그렇게 생각해요?",
+            "fr": "Pourquoi penses-tu ça ?",
+            "de": "Warum denkst du das?",
+            "ja": "どうしてそう思いますか？"
+          }
+        },
+        {
+          "id": "conv-10-06-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "There are many trees, and it's quiet.",
+            "ko": "나무가 많고 조용해요.",
+            "fr": "Il y a beaucoup d'arbres, et c'est calme.",
+            "de": "Es gibt viele Bäume, und es ist ruhig.",
+            "ja": "木がたくさんあって、静かだからです。"
+          }
+        },
+        {
+          "id": "conv-10-06-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "That's true. I like the quiet too.",
+            "ko": "맞아요. 저도 조용한 게 좋아요.",
+            "fr": "C'est vrai. J'aime aussi le calme.",
+            "de": "Stimmt. Ich mag die Ruhe auch.",
+            "ja": "そうですね。私も静かなのが好きです。"
+          }
+        },
+        {
+          "id": "conv-10-06-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Let's go there on Saturday.",
+            "ko": "토요일에 거기 가요.",
+            "fr": "Allons-y samedi.",
+            "de": "Lass uns am Samstag hingehen.",
+            "ja": "土曜日に行きましょう。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "type": "new",
+      "title": {
+        "en": "How I feel",
+        "ko": "내 기분",
+        "fr": "Comment je me sens",
+        "de": "Wie ich mich fühle",
+        "ja": "私の気持ち"
+      },
+      "setting": {
+        "en": "You tell a friend how you feel after an exam.",
+        "ko": "시험이 끝난 뒤 기분이 어떤지 친구에게 말해요.",
+        "fr": "Vous dites à un ami comment vous vous sentez après un examen.",
+        "de": "Sie erzählen einem Freund, wie Sie sich nach einer Prüfung fühlen.",
+        "ja": "試験のあと、気持ちを友達に話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-07-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "How do you feel today?",
+            "ko": "오늘 기분이 어때요?",
+            "fr": "Comment te sens-tu aujourd'hui ?",
+            "de": "Wie fühlst du dich heute?",
+            "ja": "今日の気分はどうですか？"
+          }
+        },
+        {
+          "id": "conv-10-07-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I feel happy. I passed my test.",
+            "ko": "기뻐요. 시험에 합격했어요.",
+            "fr": "Ça me fait plaisir. J'ai réussi mon examen.",
+            "de": "Ich bin glücklich. Ich habe meine Prüfung bestanden.",
+            "ja": "うれしいです。試験に合格しました。"
+          }
+        },
+        {
+          "id": "conv-10-07-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Congratulations! That's wonderful!",
+            "ko": "축하해요! 정말 잘됐어요!",
+            "fr": "Félicitations ! C'est formidable !",
+            "de": "Glückwunsch! Das ist wunderbar!",
+            "ja": "おめでとう！すばらしいですね！"
+          }
+        },
+        {
+          "id": "conv-10-07-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. Yesterday I was nervous.",
+            "ko": "고마워요. 어제는 긴장했어요.",
+            "fr": "Merci. Hier, j'avais le trac.",
+            "de": "Danke. Gestern war ich nervös.",
+            "ja": "ありがとう。昨日は緊張していました。"
+          }
+        },
+        {
+          "id": "conv-10-07-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Now you can rest.",
+            "ko": "이제 쉬어도 돼요.",
+            "fr": "Maintenant, tu peux te reposer.",
+            "de": "Jetzt kannst du dich ausruhen.",
+            "ja": "もう休んでもいいですよ。"
+          }
+        },
+        {
+          "id": "conv-10-07-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes. I feel relaxed now.",
+            "ko": "네, 이제 마음이 편해요.",
+            "fr": "Oui. Je me sens soulagé maintenant.",
+            "de": "Ja. Jetzt bin ich erleichtert.",
+            "ja": "はい。今はほっとしています。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "new",
+      "title": {
+        "en": "I agree",
+        "ko": "동의해요",
+        "fr": "Je suis d'accord",
+        "de": "Ich stimme zu",
+        "ja": "賛成です"
+      },
+      "setting": {
+        "en": "You and a friend agree to walk instead of taking the bus.",
+        "ko": "친구와 버스 대신 걸어가기로 의견이 맞아요.",
+        "fr": "Vous et un ami êtes d'accord pour marcher plutôt que prendre le bus.",
+        "de": "Sie und ein Freund sind sich einig, zu Fuß zu gehen statt den Bus zu nehmen.",
+        "ja": "友達とバスではなく歩くことで意見が合います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-08-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I think we should walk, not take the bus.",
+            "ko": "버스 말고 걸어가는 게 좋겠어요.",
+            "fr": "Je pense qu'on devrait marcher plutôt que prendre le bus.",
+            "de": "Ich finde, wir sollten laufen, nicht den Bus nehmen.",
+            "ja": "バスではなく歩いたほうがいいと思います。"
+          }
+        },
+        {
+          "id": "conv-10-08-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I agree. The weather is nice.",
+            "ko": "맞아요, 동의해요. 날씨도 좋고요.",
+            "fr": "Je suis d'accord. Il fait beau.",
+            "de": "Ich stimme zu. Das Wetter ist schön.",
+            "ja": "そうですね、賛成です。天気もいいですし。"
+          }
+        },
+        {
+          "id": "conv-10-08-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "And it's good for our health.",
+            "ko": "건강에도 좋고요.",
+            "fr": "Et c'est bon pour la santé.",
+            "de": "Und es ist gut für die Gesundheit.",
+            "ja": "健康にもいいですしね。"
+          }
+        },
+        {
+          "id": "conv-10-08-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "You're right. Let's go.",
+            "ko": "맞아요. 가요.",
+            "fr": "Tu as raison. Allons-y.",
+            "de": "Du hast recht. Gehen wir.",
+            "ja": "そのとおりです。行きましょう。"
+          }
+        },
+        {
+          "id": "conv-10-08-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Do we need the map?",
+            "ko": "지도가 필요해요?",
+            "fr": "On a besoin de la carte ?",
+            "de": "Brauchen wir die Karte?",
+            "ja": "地図は必要ですか？"
+          }
+        },
+        {
+          "id": "conv-10-08-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "No, I know the way.",
+            "ko": "아니요, 길을 알아요.",
+            "fr": "Non, je connais le chemin.",
+            "de": "Nein, ich kenne den Weg.",
+            "ja": "いいえ、道は知っています。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "type": "new",
+      "title": {
+        "en": "I don't think so",
+        "ko": "그렇게 생각하지 않아요",
+        "fr": "Je ne pense pas",
+        "de": "Das glaube ich nicht",
+        "ja": "そうは思いません"
+      },
+      "setting": {
+        "en": "You disagree politely with a friend about a café.",
+        "ko": "카페에 대해 친구와 정중하게 다른 의견을 말해요.",
+        "fr": "Vous n'êtes pas d'accord avec un ami au sujet d'un café, mais poliment.",
+        "de": "Sie widersprechen einem Freund höflich in Bezug auf ein Café.",
+        "ja": "カフェについて、友達にていねいに別の意見を言います。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-09-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I think this café is too expensive.",
+            "ko": "이 카페는 너무 비싼 것 같아요.",
+            "fr": "Je trouve ce café trop cher.",
+            "de": "Ich finde dieses Café zu teuer.",
+            "ja": "このカフェは高すぎると思います。"
+          }
+        },
+        {
+          "id": "conv-10-09-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I don't think so. The coffee is good.",
+            "ko": "저는 그렇게 생각하지 않아요. 커피가 맛있어요.",
+            "fr": "Je ne pense pas. Le café est bon.",
+            "de": "Das glaube ich nicht. Der Kaffee ist gut.",
+            "ja": "私はそうは思いません。コーヒーがおいしいですから。"
+          }
+        },
+        {
+          "id": "conv-10-09-3",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Maybe. But the price is high.",
+            "ko": "그럴 수도 있어요. 그래도 가격이 높아요.",
+            "fr": "Peut-être. Mais le prix est élevé.",
+            "de": "Vielleicht. Aber der Preis ist hoch.",
+            "ja": "そうかもしれません。でも値段は高いです。"
+          }
+        },
+        {
+          "id": "conv-10-09-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I understand what you mean.",
+            "ko": "무슨 말인지 알겠어요.",
+            "fr": "Je comprends ce que tu veux dire.",
+            "de": "Ich verstehe, was du meinst.",
+            "ja": "言いたいことはわかります。"
+          }
+        },
+        {
+          "id": "conv-10-09-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Let's try another place.",
+            "ko": "다른 곳에 가 봐요.",
+            "fr": "Essayons un autre endroit.",
+            "de": "Lass uns einen anderen Ort ausprobieren.",
+            "ja": "別の店に行ってみましょう。"
+          }
+        },
+        {
+          "id": "conv-10-09-6",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Okay, that sounds fair.",
+            "ko": "좋아요, 그게 공평하겠네요.",
+            "fr": "D'accord, c'est juste.",
+            "de": "Okay, das ist fair.",
+            "ja": "いいですよ。それなら公平ですね。"
+          }
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "type": "row",
+      "title": {
+        "en": "Catching up with a friend",
+        "ko": "친구와 근황 나누기",
+        "fr": "Des nouvelles d'un ami",
+        "de": "Mit einem Freund plaudern",
+        "ja": "友達と近況を話す"
+      },
+      "setting": {
+        "en": "You catch up with a friend: work, shopping, health, plans and a dinner invitation.",
+        "ko": "친구와 일, 쇼핑, 건강, 계획, 저녁 초대에 대해 근황을 나눠요.",
+        "fr": "Vous prenez des nouvelles d'un ami : travail, achats, santé, projets et invitation à dîner.",
+        "de": "Sie plaudern mit einem Freund über Arbeit, Einkäufe, Gesundheit, Pläne und eine Einladung zum Essen.",
+        "ja": "友達と、仕事、買い物、体調、予定、夕食の誘いについて話します。"
+      },
+      "roles": {
+        "A": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        },
+        "B": {
+          "en": "Friend",
+          "ko": "친구",
+          "fr": "Ami",
+          "de": "Freund",
+          "ja": "友達"
+        }
+      },
+      "you": "B",
+      "lines": [
+        {
+          "id": "conv-10-10-1",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Good evening! How are you?",
+            "ko": "안녕하세요! 잘 지냈어요?",
+            "fr": "Bonsoir ! Comment vas-tu ?",
+            "de": "Guten Abend! Wie geht's dir?",
+            "ja": "こんばんは。お元気ですか？"
+          }
+        },
+        {
+          "id": "conv-10-10-2",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I'm fine, thank you. I work in a restaurant now.",
+            "ko": "잘 지내요, 고마워요. 지금은 식당에서 일해요.",
+            "fr": "Je vais bien, merci. Je travaille dans un restaurant maintenant.",
+            "de": "Mir geht's gut, danke. Ich arbeite jetzt in einem Restaurant.",
+            "ja": "元気です、ありがとう。今はレストランで働いています。"
+          }
+        },
+        {
+          "id": "conv-10-10-3",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "What did you do yesterday?",
+            "ko": "어제 뭐 했어요?",
+            "fr": "Qu'as-tu fait hier ?",
+            "de": "Was hast du gestern gemacht?",
+            "ja": "昨日は何をしましたか？"
+          }
+        },
+        {
+          "id": "conv-10-10-4",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "I bought a jacket. It was 40 dollars.",
+            "ko": "재킷을 샀어요. 40달러였어요.",
+            "fr": "J'ai acheté une veste. Elle coûtait 40 dollars.",
+            "de": "Ich habe eine Jacke gekauft. Sie hat 40 Dollar gekostet.",
+            "ja": "ジャケットを買いました。40ドルでした。"
+          }
+        },
+        {
+          "id": "conv-10-10-5",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I think it's a good price.",
+            "ko": "좋은 가격인 것 같아요.",
+            "fr": "Je trouve que c'est un bon prix.",
+            "de": "Ich finde, das ist ein guter Preis.",
+            "ja": "いい値段だと思います。"
+          }
+        },
+        {
+          "id": "conv-10-10-6",
+          "who": "B",
+          "key": false,
+          "t": {
+            "en": "I agree. But I have a cold today.",
+            "ko": "맞아요. 그런데 오늘은 감기에 걸렸어요.",
+            "fr": "Je suis d'accord. Mais j'ai un rhume aujourd'hui.",
+            "de": "Ich stimme zu. Aber heute bin ich erkältet.",
+            "ja": "そうですね。でも今日は風邪をひいています。"
+          }
+        },
+        {
+          "id": "conv-10-10-7",
+          "who": "A",
+          "key": true,
+          "t": {
+            "en": "Rest well. Would you like to come to dinner on Friday?",
+            "ko": "푹 쉬세요. 금요일에 저녁 먹으러 올래요?",
+            "fr": "Repose-toi bien. Tu veux venir dîner vendredi ?",
+            "de": "Ruh dich gut aus. Möchtest du am Freitag zum Abendessen kommen?",
+            "ja": "ゆっくり休んでください。金曜日に夕食に来ませんか？"
+          }
+        },
+        {
+          "id": "conv-10-10-8",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Yes, I'd love to! I like soup.",
+            "ko": "네, 좋아요! 저는 수프를 좋아해요.",
+            "fr": "Oui, avec plaisir ! J'aime la soupe.",
+            "de": "Ja, sehr gern! Ich mag Suppe.",
+            "ja": "はい、ぜひ！私はスープが好きです。"
+          }
+        },
+        {
+          "id": "conv-10-10-9",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "I'll cook soup at my apartment, at seven o'clock.",
+            "ko": "우리 집에서 일곱 시에 수프를 끓일게요.",
+            "fr": "Je ferai de la soupe chez moi, à dix-neuf heures.",
+            "de": "Ich koche um sieben Uhr in meiner Wohnung Suppe.",
+            "ja": "7時に私のアパートでスープを作ります。"
+          }
+        },
+        {
+          "id": "conv-10-10-10",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "How do I get to your apartment?",
+            "ko": "집에는 어떻게 가요?",
+            "fr": "Comment aller chez toi ?",
+            "de": "Wie komme ich zu deiner Wohnung?",
+            "ja": "あなたのアパートにはどう行けばいいですか？"
+          }
+        },
+        {
+          "id": "conv-10-10-11",
+          "who": "A",
+          "key": false,
+          "t": {
+            "en": "Take the bus. It's the fifth stop.",
+            "ko": "버스를 타세요. 다섯 번째 정류장이에요.",
+            "fr": "Prends le bus. C'est le cinquième arrêt.",
+            "de": "Nimm den Bus. Es ist die fünfte Haltestelle.",
+            "ja": "バスに乗ってください。5つ目の停留所です。"
+          }
+        },
+        {
+          "id": "conv-10-10-12",
+          "who": "B",
+          "key": true,
+          "t": {
+            "en": "Thank you. I feel happy. See you on Friday!",
+            "ko": "고마워요. 기뻐요. 금요일에 봐요!",
+            "fr": "Merci. Ça me fait plaisir. À vendredi !",
+            "de": "Danke. Ich bin glücklich. Bis Freitag!",
+            "ja": "ありがとう。うれしいです。では金曜日に！"
+          }
+        }
+      ]
+    }
+  ]
+}

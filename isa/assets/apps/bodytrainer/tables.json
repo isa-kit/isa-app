@@ -1,0 +1,93 @@
+{
+  "tables": [
+    {
+      "name": "picks",
+      "label": "Picked muscles",
+      "icon": "check_circle",
+      "description": "Muscles currently highlighted on the 3D body model. Two-way mirror with the anatomy block."
+    },
+    {
+      "name": "muscles",
+      "label": "Muscles",
+      "icon": "monitor_heart",
+      "hidden": true,
+      "description": "Bodytomy muscle taxonomy (97 muscles) used for body selection and exercise scoring."
+    },
+    {
+      "name": "groups",
+      "label": "Muscle groups",
+      "icon": "category",
+      "description": "15 muscle groups with quick-pick labels and 'Goes well with' pairings."
+    },
+    {
+      "name": "quick_picks",
+      "label": "Quick picks",
+      "icon": "bolt",
+      "hidden": true,
+      "description": "Multi-group quick picks (Full body, Legs, Arms, Core) from Tim's 2026-12-09 note."
+    },
+    {
+      "name": "equipment",
+      "label": "Equipment",
+      "icon": "build",
+      "description": "Available home and gym kit (plus always-yes bodyweight, wall, chair, and mat)."
+    },
+    {
+      "name": "moves",
+      "label": "Exercises (DRAFT)",
+      "icon": "fitness_center",
+      "description": "80 DRAFT exercises from trainer-tables mapped to Bodytomy muscles and kit."
+    },
+    {
+      "name": "results",
+      "label": "Matched exercises",
+      "icon": "sort",
+      "description": "Ranked exercises matching the current muscle pick via scoreOverlap."
+    },
+    {
+      "name": "routines",
+      "label": "Routines",
+      "icon": "playlist_play",
+      "description": "Saved and sample workout routines with estimated work, rest, and total time."
+    },
+    {
+      "name": "routine_items",
+      "label": "Session exercises",
+      "icon": "format_list_numbered",
+      "description": "Ordered exercises inside the active routine with sets, targets, and rest seconds."
+    },
+    {
+      "name": "week_plan",
+      "label": "Week plan",
+      "icon": "calendar_month",
+      "description": "Routines placed on days with Every week, Every other week (A/B), Just this week, or Skipped."
+    },
+    {
+      "name": "history",
+      "label": "History",
+      "icon": "history",
+      "description": "Completed workout sessions with sets, weight, work/rest split, and kind streak."
+    },
+    {
+      "name": "prefs",
+      "label": "Settings & state",
+      "icon": "tune",
+      "hidden": true,
+      "description": "Local preferences (place, rep preset, default sets, kg/lb units, countRest, active follow state)."
+    },
+    {
+      "name": "time_logs",
+      "label": "Time logs",
+      "icon": "timer",
+      "hidden": true,
+      "description": "One row per stretch of tracked session time: start/end UTC ISO, seconds."
+    },
+    {
+      "name": "progress",
+      "label": "Saved progress",
+      "icon": "bookmark",
+      "description": "What the Learn page saves: one row per key, the value is that page's own saved state (lessons done, reviews, where you left off). Kept here so it is yours and backs up like any row.",
+      "hidden": true
+    }
+  ]
+}

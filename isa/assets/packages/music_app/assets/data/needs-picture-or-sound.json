@@ -1,0 +1,298 @@
+[
+  {
+    "lesson_id": "pno-01-keys",
+    "link_id": "key-black-groups",
+    "shows": "a two-octave keyboard diagram with one group of black keys highlighted",
+    "asks": "Tap whether the highlighted black keys are a group of two or a group of three (second direction for key-black-groups; needs a keyboard picture)",
+    "answer": "group of two",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-01-keys",
+    "link_id": "key-pattern-c",
+    "shows": "a keyboard diagram with the white key just left of two black keys highlighted",
+    "asks": "Name the highlighted white key",
+    "answer": "C",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-01-keys",
+    "link_id": "key-pattern-f",
+    "shows": "a keyboard diagram with the white key just left of three black keys highlighted",
+    "asks": "Name the highlighted white key",
+    "answer": "F",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-02-middle-c",
+    "link_id": "treble-c4",
+    "plays": "middle C (C4) played alone on piano",
+    "asks": "Find and tap middle C on the on-screen keyboard",
+    "answer": "C4",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-02-middle-c",
+    "link_id": "treble-d4",
+    "plays": "middle C (C4) followed by D above middle C (D4)",
+    "asks": "Identify whether the second note moved higher or lower, and name it",
+    "answer": "D",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-02-middle-c",
+    "link_id": "key-pitch-dir",
+    "plays": "two notes: C4 followed by G4",
+    "asks": "Which direction on the keyboard did the second note move?",
+    "answer": "to the right (higher)",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-03-fingers",
+    "link_id": "finger-3",
+    "shows": "a hand diagram with the middle finger highlighted",
+    "asks": "Enter the piano finger number for the highlighted finger",
+    "answer": "3",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-04-c-position",
+    "link_id": "c-pos-rh-3",
+    "shows": "a keyboard diagram with E4 highlighted for a right hand in C position",
+    "asks": "Which right-hand finger number plays the highlighted key?",
+    "answer": "3",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-04-c-position",
+    "link_id": "c-pos-rh-5",
+    "shows": "a keyboard diagram with G4 highlighted for a right hand in C position",
+    "asks": "Which right-hand finger number plays the highlighted key?",
+    "answer": "5",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-05-staff",
+    "link_id": "staff-height",
+    "shows": "two notes on a blank five-line staff, the second sitting higher than the first",
+    "asks": "Which note sounds higher in pitch: the first or the second?",
+    "answer": "the second note",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-05-staff",
+    "link_id": "staff-step",
+    "shows": "a note on line 1 followed by a note in space 1",
+    "asks": "Is this move a step or a skip?",
+    "answer": "step",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-06-treble",
+    "link_id": "clef-treble",
+    "shows": "a staff with a treble clef at the start",
+    "asks": "Identify this clef and which hand reads it",
+    "answer": "treble clef, right hand",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-06-treble",
+    "link_id": "treble-c4",
+    "shows": "a treble staff with a note on the ledger line below the staff",
+    "asks": "Name the note and tap it on the keyboard",
+    "answer": "C4",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-06-treble",
+    "link_id": "treble-d4",
+    "shows": "a treble staff with a note in the space just below line 1",
+    "asks": "Name the note shown on the staff",
+    "answer": "D",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-06-treble",
+    "link_id": "treble-e4",
+    "shows": "a treble staff with a note on line 1",
+    "asks": "Name the note shown on the staff",
+    "answer": "E",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-06-treble",
+    "link_id": "treble-f4",
+    "shows": "a treble staff with a note in space 1",
+    "asks": "Name the note shown on the staff",
+    "answer": "F",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-06-treble",
+    "link_id": "treble-g4",
+    "shows": "a treble staff with a note on line 2",
+    "asks": "Name the note shown on the staff",
+    "answer": "G",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-06-treble",
+    "link_id": "treble-e4",
+    "plays": "C4 as reference, then E4",
+    "asks": "Hear the second note and pick it from C, D, E, F, G",
+    "answer": "E",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-07-bass-clef",
+    "link_id": "clef-bass",
+    "shows": "a staff with a bass clef at the start",
+    "asks": "Identify this clef and the line between its two dots",
+    "answer": "bass clef, line 4 (F3)",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-07-bass-clef",
+    "link_id": "grand-staff",
+    "shows": "treble and bass staves joined by a left-hand brace",
+    "asks": "Name this two-staff piano layout",
+    "answer": "grand staff",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-08-bass-notes",
+    "link_id": "bass-c3",
+    "shows": "a bass staff with a note in space 2",
+    "asks": "Name the note shown on the bass staff",
+    "answer": "C",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-08-bass-notes",
+    "link_id": "bass-d3",
+    "shows": "a bass staff with a note on line 3",
+    "asks": "Name the note shown on the bass staff",
+    "answer": "D",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-08-bass-notes",
+    "link_id": "bass-e3",
+    "shows": "a bass staff with a note in space 3",
+    "asks": "Name the note shown on the bass staff",
+    "answer": "E",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-08-bass-notes",
+    "link_id": "bass-f3",
+    "shows": "a bass staff with a note on line 4",
+    "asks": "Name the note shown on the bass staff",
+    "answer": "F",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-08-bass-notes",
+    "link_id": "bass-g3",
+    "shows": "a bass staff with a note in space 4",
+    "asks": "Name the note shown on the bass staff",
+    "answer": "G",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-08-bass-notes",
+    "link_id": "bass-c3",
+    "plays": "C3 played on piano followed by C4",
+    "asks": "Which note belongs to the bass staff: the first or the second?",
+    "answer": "the first note (C3)",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-09-note-lengths",
+    "link_id": "note-quarter",
+    "shows": "a single filled notehead with a stem",
+    "asks": "Name this note length",
+    "answer": "quarter note",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-09-note-lengths",
+    "link_id": "note-half",
+    "shows": "a single open notehead with a stem",
+    "asks": "Name this note length",
+    "answer": "half note",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-09-note-lengths",
+    "link_id": "note-whole",
+    "shows": "a single open notehead with no stem",
+    "asks": "Name this note length",
+    "answer": "whole note",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-10-four-beats",
+    "link_id": "downbeat",
+    "plays": "two bars of steady 4/4 clicks with an accented beat 1",
+    "asks": "Tap along on beat 1 (the strong downbeat) of each bar",
+    "answer": "beat 1",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-11-eighths",
+    "link_id": "beam-eighth",
+    "shows": "a pair of filled noteheads joined at the stems by a single beam",
+    "asks": "Identify this note group and how many beats the pair fills",
+    "answer": "two eighth notes (1 beat total)",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-11-eighths",
+    "link_id": "note-eighth",
+    "plays": "one bar of steady clicks with a rhythm of quarter, two eighths, quarter, quarter",
+    "asks": "Which beat had two eighth notes?",
+    "answer": "beat 2",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-12-rests",
+    "link_id": "rest-quarter",
+    "shows": "a quarter rest symbol on a staff",
+    "asks": "Name this rest and its length in 4/4 time",
+    "answer": "quarter rest (1 beat)",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-12-rests",
+    "link_id": "note-dotted-half",
+    "shows": "an open notehead with a stem and a dot immediately to its right",
+    "asks": "How many beats does this note last in 4/4 time?",
+    "answer": "3",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-13-left-position",
+    "link_id": "c-pos-lh-5",
+    "shows": "a keyboard diagram with C3 highlighted for a left hand in C position",
+    "asks": "Which left-hand finger number plays the highlighted key?",
+    "answer": "5",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-15-hands-together",
+    "link_id": "vertical-alignment",
+    "shows": "a grand staff with C4 on the treble staff aligned directly above C3 on the bass staff",
+    "asks": "Should these two notes be played together or one after the other?",
+    "answer": "together",
+    "status": "DRAFT"
+  },
+  {
+    "lesson_id": "pno-16-first-tune",
+    "link_id": "treble-g4",
+    "plays": "bars 1 and 2 of Ode to Joy (E4 E4 F4 G4 | G4 F4 E4 D4) on piano",
+    "asks": "Which note is the highest pitch in these two bars?",
+    "answer": "G4",
+    "status": "DRAFT"
+  }
+]
